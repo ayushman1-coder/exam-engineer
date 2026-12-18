@@ -33,11 +33,25 @@ npm run build
 npm start
 ```
 
+## Production (Cloudflare)
+
+Live site: **https://exam-engineer.ayushmany845.workers.dev**
+
+In Cloudflare → Workers / Pages → Settings → Variables, set at least:
+
+| Variable | Value |
+|---|---|
+| `APP_URL` | `https://exam-engineer.ayushmany845.workers.dev` |
+| `PUBLIC_APP_ORIGIN` | `https://exam-engineer.ayushmany845.workers.dev` |
+| `DATABASE_URL` | your Postgres connection string |
+
+Without `DATABASE_URL`, production cannot load the question bank (local PGlite is for `npm run dev` only). After the DB is connected, run migrate + seed once so questions and solutions are loaded.
+
 Optional environment variables:
 
 | Variable | Purpose |
 |---|---|
-| `DATABASE_URL` | Postgres connection string (production) |
+| `DATABASE_URL` | Postgres connection string (required in production) |
 | `APP_URL` / `PUBLIC_APP_ORIGIN` | Canonical public origin for CSRF checks |
 | `APP_ALLOWED_ORIGINS` | Extra comma-separated allowed origins |
 | `PYQ_TESTING_MODE` | Disable guest quotas when set (any value except `0` / `false` / `off`) |

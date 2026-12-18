@@ -179,12 +179,15 @@ export async function assertGuestWriteAllowed(
   }
 }
 
-/** Extra allowed production origins (comma-separated APP_ALLOWED_ORIGINS). */
+/** Known production hosts, plus extra origins from APP_ALLOWED_ORIGINS. */
 const ALLOWED_PUBLIC_ORIGINS = new Set(
-  (process.env.APP_ALLOWED_ORIGINS || "")
-    .split(",")
-    .map((s) => s.trim())
-    .filter(Boolean),
+  [
+    "https://exam-engineer.ayushmany845.workers.dev",
+    ...(process.env.APP_ALLOWED_ORIGINS || "")
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean),
+  ],
 );
 
 /** Browser-facing origin behind the publish proxy (not the internal req.url). */
