@@ -1,0 +1,51 @@
+import { connection } from "next/server";
+import { getOptionalGuestId } from "@/lib/guest";
+import { parseQuestionFilters } from "@/lib/filters";
+import { json } from "@/lib/http";
+import { countQuestions, listQuestionIds } from "@/lib/questions";
+import { sql } from "@/lib/db";
+
+export async function GET(req: Request) {
+  await connection();
+  const guestId = await getOptionalGuestId();
+  const sp = new URL(req.url).searchParams;
+  const filters = parseQuestionFilters(sp, guestId ?? undefined);
+  filters.limit = filters.limit ?? 50;
+  filters.offset = filters.offset ?? 0;
+  filters.order = filters.order ?? "original";
+
+  const [total, ids] = await Promise.all([
+    countQuestions(filters),
+    listQuestionIds(filters),
+  ]);
+
+  if (!ids.length) {
+    return json({ total, offset: filters.offset, limit: filters.limit, questions: [] });
+  }
+
+  const rows = await sql<{
+    id: string;
+    subject_id: string;
+    chapter_id: string | null;
+    chapter_name: string | null;
+    year: number | null;
+    type: string;
+    q_no: number | null;
+  }>(
+    `select q.id, q.subject_id, q.chapter_id, c.name as chapter_name,
+            q.year, q.type, q.q_no
+     from questions q
+     left join chapters c on c.id = q.chapter_id
+     where q.id = any($1)`,
+    [ids],
+  );
+  const byId = new Map(rows.map((r) => [r.id, r]));
+  const questions = ids.map((id) => byId.get(id)).filter(Boolean);
+
+  return json({
+    total,
+    offset: filters.offset,
+    limit: filters.limit,
+    questions,
+  });
+}

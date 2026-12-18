@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f4f7fb;
+  --bg-elevated: #ffffff;
+  --fg: #142033;
+  --muted: #5b6b7c;
+  --border: #d7e0ea;
+  --brand: #0b5fff;
+  --brand-ink: #073aa0;
+  --accent: #0f8b8d;
+  --danger: #c0392b;
+  --ok: #1f7a4d;
+  --warn: #b7791f;
+  /* NTA-style palette: clearly distinct states */
+  --palette-not-visited: #cfd8dc;
+  --palette-not-answered: #ef5350;
+  --palette-answered: #43a047;
+  --palette-marked: #8e24aa;
+  --palette-answered-marked: #1e88e5;
+  --grid: rgba(20, 32, 51, 0.05);
+  --shadow: 0 10px 30px rgba(20, 32, 51, 0.06);
+}
+
+.dark {
+  --bg: #0b1220;
+  --bg-elevated: #121a2a;
+  --fg: #e8eef7;
+  --muted: #9aabbd;
+  --border: #243247;
+  --brand: #4c8dff;
+  --brand-ink: #9bbcff;
+  --accent: #2bb6b8;
+  --danger: #ff6b5a;
+  --ok: #3ecf8e;
+  --warn: #f0b429;
+  --palette-not-visited: #37474f;
+  --palette-not-answered: #c62828;
+  --palette-answered: #2e7d32;
+  --palette-marked: #6a1b9a;
+  --palette-answered-marked: #1565c0;
+  --grid: rgba(232, 238, 247, 0.04);
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-fg: var(--fg);
+  --color-elevated: var(--bg-elevated);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-accent: var(--accent);
+  --color-danger: var(--danger);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --font-sans: var(--font-ibm-plex);
+  --font-display: var(--font-source-serif);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, color-mix(in oklab, var(--brand) 16%, transparent), transparent 60%),
+    radial-gradient(900px 400px at 90% 0%, color-mix(in oklab, var(--accent) 14%, transparent), transparent 55%),
+    linear-gradient(180deg, var(--bg), color-mix(in oklab, var(--bg) 92%, var(--brand) 8%));
+  background-attachment: fixed;
+  color: var(--fg);
+  font-family: var(--font-ibm-plex), "IBM Plex Sans", sans-serif;
+}
+
+.exam-grid {
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.panel {
+  background: color-mix(in oklab, var(--bg-elevated) 92%, transparent);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(8px);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-radius: 0.55rem;
+  padding: 0.55rem 0.95rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--brand); color: white; }
+.btn-primary:hover { background: var(--brand-ink); }
+.btn-secondary { background: var(--bg-elevated); color: var(--fg); border-color: var(--border); }
+.btn-ghost { background: transparent; color: var(--fg); border-color: var(--border); }
+.btn-danger { background: color-mix(in oklab, var(--danger) 12%, var(--bg-elevated)); color: var(--danger); border-color: color-mix(in oklab, var(--danger) 35%, var(--border)); }
+
+.katex-display { overflow-x: auto; overflow-y: hidden; }

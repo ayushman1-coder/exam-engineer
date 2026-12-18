@@ -1,0 +1,48 @@
+{
+  "name": "pyq-master",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "env -u DATABASE_URL next dev --port 3850",
+    "build": "node scripts/extract-assets.mjs && next build && node scripts/migrate.mjs && SEED_TIME_BUDGET_MS=180000 node scripts/seed.mjs",
+    "start": "node scripts/extract-assets.mjs && next start --port 3850",
+    "lint": "eslint",
+    "migrate": "node scripts/migrate.mjs",
+    "import": "env -u DATABASE_URL node scripts/import-pyq.mjs",
+    "db:reset": "rm -rf .data/pglite && npm run import",
+    "extract-assets": "node scripts/extract-assets.mjs",
+    "seed": "node scripts/seed.mjs",
+    "seed:chunk": "SEED_TIME_BUDGET_MS=12000 node scripts/seed.mjs",
+    "repair-bank": "python3 scripts/repair-chapter-paper-bank.py",
+    "sync:chapters": "python3 scripts/sync_chapter_from_papers.py"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.2",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.4.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "katex": "^0.19.1",
+    "nanoid": "^6.0.2",
+    "next": "16.5.1",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3",
+    "uuid": "^14.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/katex": "^0.16.8",
+    "@types/node": "^20",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/uuid": "^10.0.0",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

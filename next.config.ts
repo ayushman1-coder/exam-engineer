@@ -1,0 +1,48 @@
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  /* config options here */
+  serverExternalPackages: ["@electric-sql/pglite", "pg"],
+  cacheComponents: true,
+  partialPrefetching: true,
+  // Keep internal seed/QA material out of the runtime file trace when possible.
+  outputFileTracingExcludes: {
+    "*": [
+      "./seed/reports/**",
+      "./seed/backups/**",
+      "./seed/**/*.md",
+      "./seed/repair-report.json",
+    ],
+  },
+  // seed/ lives outside public/ and must never be HTTP-reachable.
+  async headers() {
+    return [
+      {
+        source: "/seed/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
+    ];
+  },
+  async redirects() {
+    return [
+      {
+        source: "/seed/:path*",
+        destination: "/404",
+        permanent: false,
+      },
+    ];
+  },
+  // Figures live in public/assets after extract-assets.mjs (static). /api/media
+  // remains available for explicit DB-blob fallbacks; do not rewrite /assets or
+  // Vercel static CDN serving breaks.
+  turbopack: {
+    rules: {
+      "*.css": {
+        loaders: ["@tailwindcss/turbopack"],
+        as: "*.css",
+      },
+    },
+  },
+};
+
+export default nextConfig;

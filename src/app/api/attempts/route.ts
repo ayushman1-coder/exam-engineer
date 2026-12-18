@@ -1,0 +1,100 @@
+import { z } from "zod";
+import {
+  AttemptError,
+  createAttempt,
+  listAttemptsForGuest,
+  publicAttempt,
+  publicAttempts,
+} from "@/lib/attempts";
+import { filterFromJson } from "@/lib/filters";
+import {
+  GuestQuotaError,
+  assertGuestWriteAllowed,
+  clientKeyFromRequest,
+  getOptionalGuestId,
+  requireGuestId,
+} from "@/lib/guest";
+import { json, jsonError, requireSameOrigin } from "@/lib/http";
+
+const createSchema = z.object({
+  mode: z.enum(["practice", "test"]),
+  sourceType: z.enum(["paper", "chapter", "custom", "revision", "bookmark"]),
+  title: z.string().min(1).max(200),
+  paperId: z.string().min(1).optional().nullable(),
+  filter: z.record(z.string(), z.unknown()).optional(),
+  questionIds: z.array(z.string().min(1)).max(500).optional(),
+  count: z.number().int().min(1).max(500).optional(),
+  durationSeconds: z.number().int().min(0).max(60 * 60 * 12).optional().nullable(),
+  order: z.enum(["original", "random", "q_no"]).optional(),
+});
+
+export async function GET(req: Request) {
+  const guestId = await getOptionalGuestId();
+  if (!guestId) return json({ attempts: [] });
+  const sp = new URL(req.url).searchParams;
+  const limit = Number(sp.get("limit") ?? 50);
+  const offset = Number(sp.get("offset") ?? 0);
+  const mode = sp.get("mode");
+  const status = sp.get("status");
+  const attempts = await listAttemptsForGuest(guestId, {
+    limit: Number.isFinite(limit) ? limit : 50,
+    offset: Number.isFinite(offset) ? offset : 0,
+    mode: mode === "practice" || mode === "test" ? mode : undefined,
+    status:
+      status === "in_progress" ||
+      status === "submitted" ||
+      status === "expired" ||
+      status === "abandoned"
+        ? status
+        : undefined,
+  });
+  return json({ attempts: publicAttempts(attempts) });
+}
+
+export async function POST(req: Request) {
+  const forbidden = requireSameOrigin(req);
+  if (forbidden) return forbidden;
+
+  const clientKey = clientKeyFromRequest(req);
+  let guestId: string;
+  try {
+    guestId = await requireGuestId({ clientKey });
+    await assertGuestWriteAllowed(guestId, "attempt", clientKey);
+  } catch (err) {
+    if (err instanceof GuestQuotaError) return jsonError(err.message, err.status);
+    throw err;
+  }
+  let body: unknown;
+  try {
+    body = await req.json();
+  } catch {
+    return jsonError("Invalid JSON body", 400);
+  }
+
+  const parsed = createSchema.safeParse(body);
+  if (!parsed.success) {
+    return jsonError("Invalid request", 400, { details: parsed.error.flatten() });
+  }
+
+  const data = parsed.data;
+  try {
+    const attempt = await createAttempt({
+      guestId,
+      mode: data.mode,
+      sourceType: data.sourceType,
+      title: data.title,
+      paperId: data.paperId,
+      filter: filterFromJson(data.filter, guestId),
+      questionIds: data.questionIds,
+      count: data.count,
+      durationSeconds: data.durationSeconds,
+      order: data.order,
+    });
+    return json({ attempt: publicAttempt(attempt) }, { status: 201 });
+  } catch (err) {
+    if (err instanceof AttemptError) {
+      return jsonError(err.message, err.status);
+    }
+    throw err;
+  }
+}
