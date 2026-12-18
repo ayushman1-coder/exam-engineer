@@ -1,5 +1,5 @@
 {
-  "name": "pyq-master",
+  "name": "exam-engineer",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -11,10 +11,7 @@
     "import": "env -u DATABASE_URL node scripts/import-pyq.mjs",
     "db:reset": "rm -rf .data/pglite && npm run import",
     "extract-assets": "node scripts/extract-assets.mjs",
-    "seed": "node scripts/seed.mjs",
-    "seed:chunk": "SEED_TIME_BUDGET_MS=12000 node scripts/seed.mjs",
-    "repair-bank": "python3 scripts/repair-chapter-paper-bank.py",
-    "sync:chapters": "python3 scripts/sync_chapter_from_papers.py"
+    "seed": "node scripts/seed.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.2",
@@ -44,5 +41,6 @@
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
-  }
+  },
+  "description": "JEE Main previous-year question practice with typed solutions"
 }

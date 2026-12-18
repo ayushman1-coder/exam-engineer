@@ -1,38 +1,53 @@
 # Exam Engineer
 
-JEE Main previous-year question practice: year papers, chapter practice, custom tests, exam mode, and analytics — with typed text+LaTeX worked solutions where available.
+JEE Main previous-year question practice: year papers, chapter practice, custom tests, exam mode, bookmarks, and analytics — with typed text + LaTeX worked solutions where available.
+
+## Features
+
+- Practice by year or chapter (Physics, Chemistry, Mathematics)
+- Custom tests and full exam simulation
+- Instant practice feedback and answer keys after submit
+- Bookmarks, revision, and performance analytics
+- Guest sessions (no account required)
 
 ## Stack
 
-- Next.js (App Router) + TypeScript + Tailwind CSS
+- Next.js (App Router), TypeScript, Tailwind CSS
 - PostgreSQL in production (`DATABASE_URL`)
-- Local: PGlite in `.data/pglite`
-- KaTeX, Recharts, jsPDF
+- Local development uses PGlite (`.data/pglite`)
+- KaTeX for math rendering
 
-## Quick start
+## Setup
 
 ```bash
 npm install
-npm run import    # load seed into local DB
-npm run dev       # http://localhost:3850
+npm run import   # load the question bank into the local database
+npm run dev      # http://localhost:3850
 ```
 
-Production-style:
+Production build:
 
 ```bash
+export DATABASE_URL=postgres://...
 npm run build
 npm start
 ```
 
-## Data
+Optional environment variables:
+
+| Variable | Purpose |
+|---|---|
+| `DATABASE_URL` | Postgres connection string (production) |
+| `APP_URL` / `PUBLIC_APP_ORIGIN` | Canonical public origin for CSRF checks |
+| `APP_ALLOWED_ORIGINS` | Extra comma-separated allowed origins |
+| `PYQ_TESTING_MODE` | Disable guest quotas when set (any value except `0` / `false` / `off`) |
+
+## Data layout
 
 - `seed/bank.json.gz` — question bank
-- `seed/repairs/all_subjects_changed_questions.json` — overlay with ready typed solutions (applied by `scripts/seed.mjs`)
-- `seed/assets-critical/` — figure/option images (copied into `public/assets/` by `npm run extract-assets`)
+- `seed/overlays/changed_questions.json` — solution / content overlay applied at seed time
+- `seed/assets-critical/` — figure and option images (copied to `public/assets` on build/start)
 
-Worked solutions appear only when present in the dataset, after practice feedback or a submitted/expired attempt.
+## License
 
-## Notes
-
-- Guest progress uses an anonymous cookie (no login in v1)
-- Guest quotas stay on by default; unlimited practice needs `PYQ_TESTING_MODE`
+Private project files — retain your own license terms before redistributing the question content.

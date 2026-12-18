@@ -9,7 +9,7 @@ export default function HomePage() {
             JEE Main PYQ Platform
           </p>
           <h1 className="font-[family-name:var(--font-source-serif)] text-5xl leading-[1.05] font-semibold tracking-tight text-fg md:text-7xl">
-            PYQ Forge
+            Exam Engineer
           </h1>
           <p className="mt-5 max-w-xl text-lg text-muted md:text-xl">
             Year-wise papers, chapter practice, custom tests and a real exam simulator — built on

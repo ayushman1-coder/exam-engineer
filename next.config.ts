@@ -5,13 +5,12 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ["@electric-sql/pglite", "pg"],
   cacheComponents: true,
   partialPrefetching: true,
-  // Keep internal seed/QA material out of the runtime file trace when possible.
+  // Keep non-runtime seed material out of the server file trace when possible.
   outputFileTracingExcludes: {
     "*": [
       "./seed/reports/**",
       "./seed/backups/**",
       "./seed/**/*.md",
-      "./seed/repair-report.json",
     ],
   },
   // seed/ lives outside public/ and must never be HTTP-reachable.

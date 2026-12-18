@@ -42,7 +42,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               href="/"
               className="font-[family-name:var(--font-source-serif)] text-xl font-semibold tracking-tight text-brand-ink"
             >
-              PYQ Forge
+              Exam Engineer
             </Link>
           </div>
           <nav className="hidden items-center gap-1 lg:flex">

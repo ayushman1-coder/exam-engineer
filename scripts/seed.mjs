@@ -21,8 +21,8 @@ const ALL_SUBJECTS_REPAIR_IDS = path.join(ROOT, "seed", "all-subjects-repair-ids
 const ALL_SUBJECTS_CHANGED = path.join(
   ROOT,
   "seed",
-  "repairs",
-  "all_subjects_changed_questions.json",
+  "overlays",
+  "changed_questions.json",
 );
 const ASSETS_TAR = path.join(ROOT, "seed", "assets.tar.gz");
 const ASSETS_REPAIR_TAR = path.join(ROOT, "seed", "assets-repair.tar.gz");

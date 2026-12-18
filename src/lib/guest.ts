@@ -179,14 +179,13 @@ export async function assertGuestWriteAllowed(
   }
 }
 
-/**
- * Published Grok Build / Cursor app hosts for this project.
- * Exact origins only — never a shared *.apps.grok.bot wildcard (that would
- * allow CSRF from another published app on the same apex).
- */
-const ALLOWED_PUBLIC_ORIGINS = new Set([
-  "https://pyq-forge.apps.grok.bot",
-]);
+/** Extra allowed production origins (comma-separated APP_ALLOWED_ORIGINS). */
+const ALLOWED_PUBLIC_ORIGINS = new Set(
+  (process.env.APP_ALLOWED_ORIGINS || "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean),
+);
 
 /** Browser-facing origin behind the publish proxy (not the internal req.url). */
 export function publicRequestOrigin(req: Request): string | null {

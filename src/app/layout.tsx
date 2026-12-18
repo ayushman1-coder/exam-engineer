@@ -19,7 +19,7 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "PYQ Forge — JEE Main Practice",
+  title: "Exam Engineer — JEE Main Practice",
   description:
     "Practise JEE Main previous year questions by year and chapter, create custom tests, simulate exams, and analyse performance.",
 };
@@ -40,7 +40,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 <div className="min-h-screen">
                   <div className="border-b border-border px-4 py-3">
                     <div className="font-[family-name:var(--font-source-serif)] text-xl font-semibold text-brand-ink">
-                      PYQ Forge
+                      Exam Engineer
                     </div>
                   </div>
                   <main className="mx-auto max-w-7xl px-4 py-6">{children}</main>

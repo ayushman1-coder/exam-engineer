@@ -48,7 +48,7 @@ export function downloadAttemptPdf(report: ReportPayload) {
 
   doc.setFont("helvetica", "bold");
   doc.setFontSize(18);
-  doc.text("PYQ Forge — Test Report", margin, y);
+  doc.text("Exam Engineer — Test Report", margin, y);
   y += 28;
   doc.setFontSize(12);
   doc.setFont("helvetica", "normal");
