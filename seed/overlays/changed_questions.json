@@ -9356,12 +9356,12 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Find out the major product from the following reaction",
+        "latex": "Find out the major product from the following reaction.",
         "images": [
           {
-            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_stem_figure.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_stem_figure.png",
             "role": "stem_figure",
-            "alt": "3-methylcyclohexenone with 1) MeMgBr/CuI 2) nPrI"
+            "alt": "3-Methylcyclohex-2-en-1-one treated with MeMgBr/CuI then nPrI"
           }
         ]
       },
@@ -9370,36 +9370,36 @@
           "label": "A",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_A.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_A.png",
             "role": "option_figure",
-            "alt": "Product structure option (A)"
+            "alt": "3,3-Dimethyl-2-propylcyclohexan-1-one"
           }
         },
         {
           "label": "B",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_B.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_B.png",
             "role": "option_figure",
-            "alt": "Product structure option (B)"
+            "alt": "1-Methyl-1-propyl-3,3-dimethylcyclohexane derivative"
           }
         },
         {
           "label": "C",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_C.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_C.png",
             "role": "option_figure",
-            "alt": "Product structure option (C)"
+            "alt": "1,3-Dimethylcyclohex-2-en-1-ol"
           }
         },
         {
           "label": "D",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_D.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_D.png",
             "role": "option_figure",
-            "alt": "Product structure option (D)"
+            "alt": "3,3-Dimethyl-6-propylcyclohexan-1-one"
           }
         }
       ],
@@ -19977,7 +19977,7 @@
       "section": null,
       "type": "numerical",
       "stem": {
-        "latex": "1-Phenyl but an-2-one(b)2-Methyl but an-2-ol(c)3-Methyl but an-2-ol(d)1-Phenyl ethanol(e)3,3- dimethyl but an-2-one(f)1-Phenyl prop an-2-ol",
+        "latex": "Among the following, the number of compounds which will give a positive iodoform reaction is ______.\n\n(a) 1-Phenylbutan-2-one\n(b) 2-Methylbutan-2-ol\n(c) 3-Methylbutan-2-ol\n(d) 1-Phenylethanol\n(e) 3,3-dimethylbutan-2-one\n(f) 1-Phenylpropan-2-ol",
         "images": []
       },
       "options": [],
@@ -43387,32 +43387,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-ll. List-I Natural Amino acid List-ll One Letter Code",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\\textbf{List-I (Natural amino acid)} & \\textbf{List-II (One letter code)}\\\\\\mathrm{A.}\\ \\text{Arginine} & \\mathrm{I.}\\ \\mathrm{R}\\\\\\mathrm{B.}\\ \\text{Aspartic acid} & \\mathrm{II.}\\ \\mathrm{D}\\\\\\mathrm{C.}\\ \\text{Asparagine} & \\mathrm{III.}\\ \\mathrm{N}\\\\\\mathrm{D.}\\ \\text{Alanine} & \\mathrm{IV.}\\ \\mathrm{A}\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "-IV, B-I, ",
+          "latex": "(A)–I, (B)–II, (C)–III, (D)–IV",
           "image": null
         },
         {
           "label": "B",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/biomolecules/q143_option_B.jpg",
-            "role": "option_figure",
-            "alt": "option B for Q143"
-          }
+          "latex": "(A)–I, (B)–III, (C)–IV, (D)–II",
+          "image": null
         },
         {
           "label": "C",
-          "latex": "-II, ",
+          "latex": "(A)–III, (B)–I, (C)–II, (D)–IV",
           "image": null
         },
         {
           "label": "D",
-          "latex": "-I",
+          "latex": "(A)–IV, (B)–I, (C)–III, (D)–II",
           "image": null
         }
       ],
@@ -77868,7 +77864,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Formation of which complex, among the following, is not a confirmatory test of $\\mathrm{Pb}^{2+}$ ions",
+        "latex": "Formation of which complex, among the following, is not a confirmatory test of $\\mathrm{Pb}^{2+}$ ions?",
         "images": []
       },
       "options": [
@@ -168227,7 +168223,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "For an amplitude modulated wave the minimum amplitude is$3\\,\\mathrm{V}$, while the modulation index is$60\\%$. The maximum amplitude of the modulated wave is:",
+        "latex": "For an amplitude modulated wave the minimum amplitude is $3\\,\\mathrm{V}$, while the modulation index is $60\\%$. The maximum amplitude of the modulated wave is:",
         "images": []
       },
       "options": [
@@ -168280,7 +168276,7 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "A body is dropped on ground from a height$h_1$and after hitting the ground, it rebounds to a height$h_2$. If the ratio of velocities of the body just before and after hitting ground is$4$, then percentage loss in kinetic energy of the body is$\\dfrac{x}{4}$. The value of$x$is \\_\\_\\_\\_.",
+        "latex": "A body is dropped on ground from a height $h_1$ and after hitting the ground, it rebounds to a height $h_2$. If the ratio of velocities of the body just before and after hitting ground is $4$, then percentage loss in kinetic energy of the body is $\\dfrac{x}{4}$. The value of $x$ is ______.",
         "images": []
       },
       "options": [],
@@ -168622,32 +168618,24 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Element not present in Nessler'sreagent is",
+        "latex": "Element not present in Nessler's reagent is:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "N 6 H (g) EDUCAI CIPLIN I(0)",
+          "latex": "N",
           "image": null
         },
         {
           "label": "B",
           "latex": "Hg",
-          "image": {
-            "path": "assets/chapters/chemistry/coordination-compounds/q235_option_B.png",
-            "role": "option_figure",
-            "alt": "option B for Q235"
-          }
+          "image": null
         },
         {
           "label": "C",
           "latex": "I",
-          "image": {
-            "path": "assets/chapters/chemistry/coordination-compounds/q235_option_C.png",
-            "role": "option_figure",
-            "alt": "option C for Q235"
-          }
+          "image": null
         },
         {
           "label": "D",
@@ -235504,7 +235492,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "The sum of all values of $\\alpha $, for which the points whose position vectors $\\hat{i}-2\\hat{j}+3\\hat{k}$2 j^+3 k^, $2\\hat{i}-3\\hat{j}+4\\hat{k}$3 j^+4 k^, $(\\alpha+1)\\hat{i}+2\\hat{k}$ and $9\\hat{i}+(\\alpha-8)\\hat{j}+6\\hat{k}$8)j^+6 k^ are coplanar, is equal to",
+        "latex": "The sum of all values of $\\alpha$, for which the points whose position vectors $\\hat{i}-2\\hat{j}+3\\hat{k}$, $2\\hat{i}-3\\hat{j}+4\\hat{k}$, $(\\alpha+1)\\hat{i}+2\\hat{k}$ and $9\\hat{i}+(\\alpha-8)\\hat{j}+6\\hat{k}$ are coplanar, is equal to",
         "images": []
       },
       "options": [
@@ -426237,28 +426225,28 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Natural Amino acid)} & \\textbf{List-II (One Letter Code)}\\\\\\mathrm{A.}\\ Arginine\\qquad & \\mathrm{I.}\\ R\\qquad\\\\\\mathrm{B.}\\ Aspartic acid\\qquad & \\mathrm{II.}\\ D\\qquad\\\\\\mathrm{C.}\\ Asparagine\\qquad & \\mathrm{III.}\\ N\\qquad\\\\\\mathrm{D.}\\ \\text{Alanine} & \\mathrm{IV.}\\ \\text{A}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\\textbf{List-I (Natural amino acid)} & \\textbf{List-II (One letter code)}\\\\\\mathrm{A.}\\ \\text{Arginine} & \\mathrm{I.}\\ \\mathrm{R}\\\\\\mathrm{B.}\\ \\text{Aspartic acid} & \\mathrm{II.}\\ \\mathrm{D}\\\\\\mathrm{C.}\\ \\text{Asparagine} & \\mathrm{III.}\\ \\mathrm{N}\\\\\\mathrm{D.}\\ \\text{Alanine} & \\mathrm{IV.}\\ \\mathrm{A}\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "(A)–I, B–II, (C)–III, (D)–IV",
+          "latex": "(A)–I, (B)–II, (C)–III, (D)–IV",
           "image": null
         },
         {
           "label": "B",
-          "latex": "(A)–I, B–III, (C)–IV, (D)–II",
+          "latex": "(A)–I, (B)–III, (C)–IV, (D)–II",
           "image": null
         },
         {
           "label": "C",
-          "latex": "(A)–III, B–I, (C)–II, (D)–IV",
+          "latex": "(A)–III, (B)–I, (C)–II, (D)–IV",
           "image": null
         },
         {
           "label": "D",
-          "latex": "(A)–IV, B–I, (C)–III, (D)–II",
+          "latex": "(A)–IV, (B)–I, (C)–III, (D)–II",
           "image": null
         }
       ],
@@ -460353,7 +460341,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "For an amplitude modulated wave the minimum amplitude is$3\\,\\mathrm{V}$, while the modulation index is$60\\%$. The maximum amplitude of the modulated wave is:",
+        "latex": "For an amplitude modulated wave the minimum amplitude is $3\\,\\mathrm{V}$, while the modulation index is $60\\%$. The maximum amplitude of the modulated wave is:",
         "images": []
       },
       "options": [
@@ -1008318,12 +1008306,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Find out the major product from the following reaction",
+        "latex": "Find out the major product from the following reaction.",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_stem_figure.png",
             "role": "stem_figure",
-            "alt": "3-methylcyclohexenone with 1) MeMgBr/CuI 2) nPrI"
+            "alt": "3-Methylcyclohex-2-en-1-one treated with MeMgBr/CuI then nPrI"
           }
         ]
       },
@@ -1008334,7 +1008322,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_A.png",
             "role": "option_figure",
-            "alt": "Product structure option (A)"
+            "alt": "3,3-Dimethyl-2-propylcyclohexan-1-one"
           }
         },
         {
@@ -1008343,7 +1008331,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_B.png",
             "role": "option_figure",
-            "alt": "Product structure option (B)"
+            "alt": "1-Methyl-1-propyl-3,3-dimethylcyclohexane derivative"
           }
         },
         {
@@ -1008352,7 +1008340,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_C.png",
             "role": "option_figure",
-            "alt": "Product structure option (C)"
+            "alt": "1,3-Dimethylcyclohex-2-en-1-ol"
           }
         },
         {
@@ -1008361,7 +1008349,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q46_option_D.png",
             "role": "option_figure",
-            "alt": "Product structure option (D)"
+            "alt": "3,3-Dimethyl-6-propylcyclohexan-1-one"
           }
         }
       ],
@@ -1008393,7 +1008381,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Formation of which complex, among the following, is not a confirmatory test of$\\mathrm{Pb}^{2+}$ions",
+        "latex": "Formation of which complex, among the following, is not a confirmatory test of $\\mathrm{Pb}^{2+}$ ions?",
         "images": []
       },
       "options": [
@@ -1008446,7 +1008434,7 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "In an ice crystal, each water molecule is hydrogen bonded to ____ neighbouring molecules.",
+        "latex": "In an ice crystal, each water molecule is hydrogen bonded to how many neighbouring molecules?",
         "images": []
       },
       "options": [],
@@ -1008542,7 +1008530,7 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "Among the following, the number of compounds which will give positive iodoform reaction is ____. (a) 1-Phenylbutan-2-one (b) 2-Methylbutan-2-ol (c) 3-Methylbutan-2-ol (d) 1-Phenyl ethanol (e) 3,3-dimethyl but an-2-ol (f) 1-Phenyl prop an-2-ol",
+        "latex": "Among the following, the number of compounds which will give a positive iodoform reaction is ______.\n\n(a) 1-Phenylbutan-2-one\n(b) 2-Methylbutan-2-ol\n(c) 3-Methylbutan-2-ol\n(d) 1-Phenylethanol\n(e) 3,3-dimethylbutan-2-one\n(f) 1-Phenylpropan-2-ol",
         "images": []
       },
       "options": [],
@@ -1009816,7 +1009804,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The sum of all values of$\\alpha$, for which the points whose position vectors$\\hat{i}-2\\hat{j}+3\\hat{k}$2 j^+3 k^,$2\\hat{i}-3\\hat{j}+4\\hat{k}$3 j^+4 k^,$(\\alpha+1)\\hat{i}+2\\hat{k}$and$9\\hat{i}+(\\alpha-8)\\hat{j}+6\\hat{k}$8)j^+6 k^ are coplanar, is equal to",
+        "latex": "The sum of all values of $\\alpha$, for which the points whose position vectors $\\hat{i}-2\\hat{j}+3\\hat{k}$, $2\\hat{i}-3\\hat{j}+4\\hat{k}$, $(\\alpha+1)\\hat{i}+2\\hat{k}$ and $9\\hat{i}+(\\alpha-8)\\hat{j}+6\\hat{k}$ are coplanar, is equal to",
         "images": []
       },
       "options": [
@@ -1010167,7 +1010155,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The strongest acid from the following is",
+        "latex": "The strongest acid from the following is:",
         "images": []
       },
       "options": [
@@ -1010186,7 +1010174,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q38_option_B.png",
             "role": "option_figure",
-            "alt": "m-cresol"
+            "alt": "m-methylphenol"
           }
         },
         {
@@ -1010273,29 +1010261,29 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-2/q42_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Energy vs reaction coordinate with steps I, II, III from A to B"
+            "alt": "Energy versus reaction coordinate from A to B with steps I, II and III"
           }
         ]
       },
       "options": [
         {
           "label": "A",
-          "latex": "Number of intermediates: 2, Number of activated complexes: 3, Rate determining step: I",
+          "latex": "Number of intermediates: 2; Number of activated complexes: 3; Rate determining step: I",
           "image": null
         },
         {
           "label": "B",
-          "latex": "Number of intermediates: 2, Number of activated complexes: 3, Rate determining step: III",
+          "latex": "Number of intermediates: 2; Number of activated complexes: 3; Rate determining step: III",
           "image": null
         },
         {
           "label": "C",
-          "latex": "Number of intermediates: 2, Number of activated complexes: 3, Rate determining step: II",
+          "latex": "Number of intermediates: 2; Number of activated complexes: 3; Rate determining step: II",
           "image": null
         },
         {
           "label": "D",
-          "latex": "Number of intermediates: 3, Number of activated complexes: 2, Rate determining step: II",
+          "latex": "Number of intermediates: 3; Number of activated complexes: 2; Rate determining step: II",
           "image": null
         }
       ],
