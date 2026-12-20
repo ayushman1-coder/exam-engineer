@@ -37,13 +37,14 @@ npm start
 
 Live site: **https://exam-engineer.ayushmany845.workers.dev**
 
-Cloudflare Workers Builds, for automatic deploys from `main`:
+Cloudflare Workers Builds deploys this app from GitHub. The production source is `ayushman1-coder/exam-engineer` on branch `main`. Pushes to `main` start a new production build.
 
 | Setting | Value |
 |---|---|
-| Build command | `npx @opennextjs/cloudflare build` |
-| Deploy command | `npx @opennextjs/cloudflare deploy` |
-| Preview command | `npx @opennextjs/cloudflare upload` |
+| Git repository | `ayushman1-coder/exam-engineer` |
+| Production branch | `main` |
+| Build command | `npx opennextjs-cloudflare build` |
+| Deploy command | `npx wrangler deploy` |
 
 `npm run build` only creates the Next.js output. Cloudflare needs the OpenNext build, which writes `.open-next/worker.js`.
 
