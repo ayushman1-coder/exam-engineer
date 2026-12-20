@@ -3,8 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   serverExternalPackages: ["@electric-sql/pglite", "pg"],
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Cache Components hang on the Cloudflare Workers runtime (OpenNext / workerd).
+  cacheComponents: false,
   // Keep non-runtime seed material out of the server file trace when possible.
   outputFileTracingExcludes: {
     "*": [
