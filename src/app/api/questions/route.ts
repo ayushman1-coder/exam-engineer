@@ -6,7 +6,7 @@ import {
 import { databaseReady, sql } from "@/lib/db";
 import { getOptionalGuestId } from "@/lib/guest";
 import { parseQuestionFilters } from "@/lib/filters";
-import { json } from "@/lib/http";
+import { json, jsonError } from "@/lib/http";
 import { countQuestions, listQuestionIds } from "@/lib/questions";
 
 async function catalogList(filters: ReturnType<typeof parseQuestionFilters>) {
@@ -29,7 +29,12 @@ export async function GET(req: Request) {
   filters.order = filters.order ?? "original";
 
   if (!(await databaseReady())) {
-    return catalogList(filters);
+    try {
+      return await catalogList(filters);
+    } catch (err) {
+      console.error("questions catalog", err);
+      return jsonError("Questions are unavailable", 503);
+    }
   }
 
   try {
@@ -69,6 +74,11 @@ export async function GET(req: Request) {
     });
   } catch (err) {
     console.error("questions", err);
-    return catalogList(filters);
+    try {
+      return await catalogList(filters);
+    } catch (catalogErr) {
+      console.error("questions catalog", catalogErr);
+      return jsonError("Questions are unavailable", 503);
+    }
   }
 }

@@ -51,7 +51,12 @@ export async function GET(
   }
 
   if (!(await databaseReady())) {
-    return catalogQuestionResponse(id, false);
+    try {
+      return await catalogQuestionResponse(id, false);
+    } catch (err) {
+      console.error("questions/id catalog", err);
+      return jsonError("Question is unavailable", 503);
+    }
   }
 
   try {

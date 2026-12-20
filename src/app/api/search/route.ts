@@ -37,7 +37,12 @@ export async function GET(req: Request) {
   const filters = { search: q, limit, offset, order: "original" as const };
 
   if (!(await databaseReady())) {
-    return catalogSearch(q, limit, offset);
+    try {
+      return await catalogSearch(q, limit, offset);
+    } catch (err) {
+      console.error("search catalog", err);
+      return jsonError("Search is unavailable", 503);
+    }
   }
 
   try {
@@ -73,6 +78,11 @@ export async function GET(req: Request) {
     return json({ q, total, offset, limit, questions });
   } catch (err) {
     console.error("search", err);
-    return catalogSearch(q, limit, offset);
+    try {
+      return await catalogSearch(q, limit, offset);
+    } catch (catalogErr) {
+      console.error("search catalog", catalogErr);
+      return jsonError("Search is unavailable", 503);
+    }
   }
 }

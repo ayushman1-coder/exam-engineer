@@ -33,6 +33,8 @@ type CatalogIndex = { papers: CatalogPaper[]; chapters: CatalogChapter[] };
 const index = indexJson as CatalogIndex;
 
 const packCache = new Map<string, Promise<QuestionDetail[]>>();
+const PACK_CACHE_LIMIT = 12;
+let liteCache: Promise<QuestionDetail[]> | undefined;
 
 export function catalogIndex(): CatalogIndex {
   return index;
@@ -217,29 +219,35 @@ function packFileNames(id: string) {
   return encoded === decoded ? [encoded] : [encoded, decoded];
 }
 
-async function readLocalPack(kind: "papers" | "chapters", id: string): Promise<Buffer | null> {
-  const roots = [
-    path.join(process.cwd(), "seed", "catalog", kind),
-    path.join(process.cwd(), "public", "__catalog", kind),
+async function readLocalFile(relPath: string): Promise<Buffer | null> {
+  const candidates = [
+    path.join(process.cwd(), "seed", "catalog", relPath),
+    path.join(process.cwd(), "public", "__catalog", relPath),
   ];
-  for (const root of roots) {
-    for (const name of packFileNames(id)) {
-      try {
-        return await readFile(path.join(root, name));
-      } catch {
-        /* try the next candidate */
-      }
+  for (const file of candidates) {
+    try {
+      return await readFile(/* turbopackIgnore: true */ file);
+    } catch {
+      /* try the next candidate */
     }
   }
   return null;
 }
 
-async function readAssetPack(kind: "papers" | "chapters", id: string): Promise<Buffer | null> {
+async function readLocalPack(kind: "papers" | "chapters", id: string): Promise<Buffer | null> {
+  for (const name of packFileNames(id)) {
+    const buf = await readLocalFile(path.join(kind, name));
+    if (buf) return buf;
+  }
+  return null;
+}
+
+async function readAssetFile(relPath: string): Promise<Buffer | null> {
   try {
     const { getCloudflareContext } = await import("@opennextjs/cloudflare");
     const assets = getCloudflareContext().env.ASSETS;
     if (!assets) return null;
-    const url = `https://assets.local/__catalog/${kind}/${encodeURIComponent(id)}.json.gz`;
+    const url = `https://assets.local/__catalog/${relPath}`;
     const response = await assets.fetch(url, { redirect: "manual" });
     if (!response.ok) {
       await response.body?.cancel();
@@ -249,6 +257,15 @@ async function readAssetPack(kind: "papers" | "chapters", id: string): Promise<B
   } catch {
     return null;
   }
+}
+
+async function readAssetPack(kind: "papers" | "chapters", id: string): Promise<Buffer | null> {
+  const encoded = await readAssetFile(`${kind}/${encodeURIComponent(id)}.json.gz`);
+  if (encoded) return encoded;
+  if (encodeURIComponent(id) !== id) {
+    return readAssetFile(`${kind}/${id}.json.gz`);
+  }
+  return null;
 }
 
 async function readPackBytes(kind: "papers" | "chapters", id: string): Promise<Buffer> {
@@ -271,10 +288,63 @@ async function readPack(kind: "papers" | "chapters", id: string): Promise<Questi
     return parsed.questions || [];
   })();
   packCache.set(key, pending);
+  if (packCache.size > PACK_CACHE_LIMIT) {
+    const oldest = packCache.keys().next().value;
+    if (oldest && oldest !== key) packCache.delete(oldest);
+  }
   try {
     return await pending;
   } catch (err) {
     packCache.delete(key);
+    throw err;
+  }
+}
+
+function asCatalogQuestion(row: Partial<QuestionDetail> & { id: string }): QuestionDetail {
+  return {
+    id: row.id,
+    subject_id: row.subject_id || "",
+    chapter_id: row.chapter_id ?? null,
+    topic_id: row.topic_id ?? null,
+    paper_id: row.paper_id ?? null,
+    q_no: row.q_no ?? null,
+    section: row.section ?? null,
+    type: row.type || "other",
+    stem_latex: row.stem_latex || "",
+    marks: row.marks ?? 4,
+    negative_marks: row.negative_marks ?? 1,
+    difficulty: row.difficulty ?? null,
+    correct_option: null,
+    correct_value: null,
+    value_tolerance: null,
+    solution_latex: null,
+    solution_status: row.solution_status || "pending",
+    year: row.year ?? null,
+    shift: row.shift ?? null,
+    exam_date: row.exam_date ?? null,
+    session_label: row.session_label ?? null,
+    options: [],
+    assets: [],
+    chapter_name: row.chapter_name ?? null,
+    bookmarked: false,
+  };
+}
+
+async function loadLiteQuestions(): Promise<QuestionDetail[]> {
+  if (liteCache) return liteCache;
+  liteCache = (async () => {
+    const local = await readLocalFile("questions-lite.json.gz");
+    const asset = local ?? (await readAssetFile("questions-lite.json.gz"));
+    if (!asset) throw new Error("Catalog questions index not found");
+    const parsed = JSON.parse(gunzipSync(asset).toString("utf8")) as {
+      questions?: Array<Partial<QuestionDetail> & { id: string }>;
+    };
+    return (parsed.questions || []).map(asCatalogQuestion);
+  })();
+  try {
+    return await liteCache;
+  } catch (err) {
+    liteCache = undefined;
     throw err;
   }
 }
@@ -392,26 +462,30 @@ async function loadCatalogQuestionPool(filters: CatalogQuestionFilters): Promise
     }
     return out;
   }
-  const out: QuestionDetail[] = [];
-  const seen = new Set<string>();
-  for (const paper of index.papers) {
-    if (filters.years?.length && !filters.years.includes(paper.year)) continue;
-    if (filters.sessions?.length && (!paper.session_label || !filters.sessions.includes(paper.session_label))) {
-      continue;
+  try {
+    return await loadLiteQuestions();
+  } catch {
+    const out: QuestionDetail[] = [];
+    const seen = new Set<string>();
+    for (const paper of index.papers) {
+      if (filters.years?.length && !filters.years.includes(paper.year)) continue;
+      if (filters.sessions?.length && (!paper.session_label || !filters.sessions.includes(paper.session_label))) {
+        continue;
+      }
+      if (filters.examDates?.length && (!paper.exam_date || !filters.examDates.includes(paper.exam_date))) {
+        continue;
+      }
+      if (filters.shifts?.length && (paper.shift == null || !filters.shifts.includes(paper.shift))) {
+        continue;
+      }
+      for (const question of await catalogPaperQuestions(paper.id)) {
+        if (seen.has(question.id)) continue;
+        seen.add(question.id);
+        out.push(question);
+      }
     }
-    if (filters.examDates?.length && (!paper.exam_date || !filters.examDates.includes(paper.exam_date))) {
-      continue;
-    }
-    if (filters.shifts?.length && (paper.shift == null || !filters.shifts.includes(paper.shift))) {
-      continue;
-    }
-    for (const question of await catalogPaperQuestions(paper.id)) {
-      if (seen.has(question.id)) continue;
-      seen.add(question.id);
-      out.push(question);
-    }
+    return out;
   }
-  return out;
 }
 
 export async function catalogFilterQuestions(filters: CatalogQuestionFilters = {}) {
@@ -427,17 +501,45 @@ export async function catalogFilterQuestions(filters: CatalogQuestionFilters = {
   };
 }
 
+function catalogOwnerId(id: string) {
+  const match = id.match(/^(.*):q\d+$/i);
+  return match?.[1] || null;
+}
+
 export async function catalogQuestionById(id: string): Promise<QuestionDetail | null> {
-  const paperMatch = id.match(/^(.*):q\d+/i);
-  if (paperMatch?.[1] && catalogPaper(paperMatch[1])) {
-    const found = (await catalogPaperQuestions(paperMatch[1])).find((question) => question.id === id);
+  const owner = catalogOwnerId(id);
+  if (owner && catalogPaper(owner)) {
+    const found = (await catalogPaperQuestions(owner)).find((question) => question.id === id);
     if (found) return found;
   }
-  for (const chapter of index.chapters) {
-    const found = (await catalogChapterQuestions(chapter.id)).find((question) => question.id === id);
+  if (owner && catalogChapter(owner)) {
+    const found = (await catalogChapterQuestions(owner)).find((question) => question.id === id);
     if (found) return found;
   }
   return null;
+}
+
+export async function catalogQuestionsByIds(ids: string[]): Promise<QuestionDetail[]> {
+  const wanted = new Set(ids);
+  const found = new Map<string, QuestionDetail>();
+  const papers = new Set<string>();
+  const chapters = new Set<string>();
+  for (const id of ids) {
+    const owner = catalogOwnerId(id);
+    if (owner && catalogPaper(owner)) papers.add(owner);
+    else if (owner && catalogChapter(owner)) chapters.add(owner);
+  }
+  for (const paperId of papers) {
+    for (const question of await catalogPaperQuestions(paperId)) {
+      if (wanted.has(question.id)) found.set(question.id, question);
+    }
+  }
+  for (const chapterId of chapters) {
+    for (const question of await catalogChapterQuestions(chapterId)) {
+      if (wanted.has(question.id)) found.set(question.id, question);
+    }
+  }
+  return ids.map((id) => found.get(id)).filter((question): question is QuestionDetail => Boolean(question));
 }
 
 export function catalogQuestionListItem(question: QuestionDetail) {

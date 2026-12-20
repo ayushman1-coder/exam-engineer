@@ -154,6 +154,29 @@ function writePack(kind, id, payload) {
   writeFileSync(file, gzipSync(Buffer.from(JSON.stringify(payload))));
 }
 
+function liteQuestion(question) {
+  return {
+    id: question.id,
+    subject_id: question.subject_id,
+    chapter_id: question.chapter_id ?? null,
+    chapter_name: question.chapter_name ?? null,
+    paper_id: question.paper_id ?? null,
+    q_no: question.q_no ?? null,
+    section: question.section ?? null,
+    type: question.type,
+    stem_latex: question.stem_latex || "",
+    year: question.year ?? null,
+    shift: question.shift ?? null,
+    exam_date: question.exam_date ?? null,
+    session_label: question.session_label ?? null,
+  };
+}
+
+function writeQuestionsLite(questions) {
+  const file = path.join(PACK_ROOT, "questions-lite.json.gz");
+  writeFileSync(file, gzipSync(Buffer.from(JSON.stringify({ questions }))));
+}
+
 const bank = JSON.parse(gunzipSync(readFileSync(BANK)).toString("utf8"));
 const overlay = new Map();
 try {
@@ -175,6 +198,7 @@ mkdirSync(PACK_ROOT, { recursive: true });
 mkdirSync(path.dirname(INDEX_OUT), { recursive: true });
 
 const papers = [];
+const liteQuestions = [];
 for (const paper of bank.papers || []) {
   const examDate = paper.exam_date || null;
   const sessionLabel = paper.session_label || sessionFromDate(examDate, paper.id);
@@ -203,6 +227,7 @@ for (const paper of bank.papers || []) {
     types,
   });
   writePack("papers", paper.id, { id: paper.id, questions });
+  for (const question of questions) liteQuestions.push(liteQuestion(question));
 }
 
 const chapters = [];
@@ -251,6 +276,7 @@ const index = {
 };
 writeFileSync(INDEX_OUT, JSON.stringify(index) + "\n");
 writeFileSync(path.join(PACK_ROOT, "index.json"), JSON.stringify(index) + "\n");
+writeQuestionsLite(liteQuestions);
 console.log(
-  `catalog: ${papers.length} papers, ${chapters.length} chapters, overlay ${overlay.size}`,
+  `catalog: ${papers.length} papers, ${chapters.length} chapters, ${liteQuestions.length} lite questions, overlay ${overlay.size}`,
 );

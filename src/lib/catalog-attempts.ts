@@ -3,6 +3,7 @@ import {
   catalogChapterQuestions,
   catalogFilterQuestions,
   catalogPaperQuestions,
+  catalogQuestionsByIds,
   stripCatalogAnswers,
 } from "./catalog";
 import { gradeAnswer } from "./marking";
@@ -93,7 +94,7 @@ export async function createCatalogAttempt(input: {
       limit: 500,
       order: input.order ?? "original",
     });
-    questions = matched.questions;
+    questions = await catalogQuestionsByIds(matched.questions.map((question) => question.id));
     if (!questions.length) {
       throw new AttemptError("No questions matched the given filters", 400);
     }
@@ -165,6 +166,9 @@ async function questionsForAttempt(attempt: AttemptRow): Promise<Map<string, Que
   const filter = (attempt.filter_json || {}) as { chapterIds?: string[] };
   for (const chapterId of filter.chapterIds || []) {
     for (const q of await catalogChapterQuestions(chapterId)) map.set(q.id, q);
+  }
+  if (!map.size) {
+    for (const q of await catalogQuestionsByIds(attempt.question_ids)) map.set(q.id, q);
   }
   return map;
 }
