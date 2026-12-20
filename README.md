@@ -37,6 +37,16 @@ npm start
 
 Live site: **https://exam-engineer.ayushmany845.workers.dev**
 
+Cloudflare Workers Builds, for automatic deploys from `main`:
+
+| Setting | Value |
+|---|---|
+| Build command | `npx @opennextjs/cloudflare build` |
+| Deploy command | `npx @opennextjs/cloudflare deploy` |
+| Preview command | `npx @opennextjs/cloudflare upload` |
+
+`npm run build` only creates the Next.js output. Cloudflare needs the OpenNext build, which writes `.open-next/worker.js`.
+
 In Cloudflare → Workers / Pages → Settings → Variables, set at least:
 
 | Variable | Value |

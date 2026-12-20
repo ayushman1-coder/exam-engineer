@@ -12,10 +12,14 @@
     "import": "env -u DATABASE_URL node scripts/import-pyq.mjs",
     "db:reset": "rm -rf .data/pglite && npm run import",
     "extract-assets": "node scripts/extract-assets.mjs",
-    "seed": "node scripts/seed.mjs"
+    "seed": "node scripts/seed.mjs",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.2",
+    "@opennextjs/cloudflare": "^1.20.20",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
     "jspdf": "^4.2.1",
@@ -41,7 +45,8 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.176.0"
   },
   "description": "JEE Main previous-year question practice with typed solutions"
 }
