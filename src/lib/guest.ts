@@ -42,10 +42,15 @@ export async function getOptionalGuestId(): Promise<string | null> {
   const jar = await cookies();
   const existing = jar.get(GUEST_COOKIE)?.value?.trim();
   if (!isGuestId(existing)) return null;
-  const row = await sqlOne<{ id: string }>(`select id from guest_users where id=$1`, [existing]);
-  if (!row) return null;
-  await sql(`update guest_users set last_seen_at=now() where id=$1`, [existing]).catch(() => undefined);
-  return existing;
+  try {
+    const row = await sqlOne<{ id: string }>(`select id from guest_users where id=$1`, [existing]);
+    if (!row) return null;
+    await sql(`update guest_users set last_seen_at=now() where id=$1`, [existing]).catch(() => undefined);
+    return existing;
+  } catch {
+    // Catalog fallback: the cookie is the guest session when Postgres is unavailable.
+    return existing;
+  }
 }
 
 export async function getOrCreateGuestId(opts?: { clientKey?: string }): Promise<string> {
@@ -59,7 +64,11 @@ export async function getOrCreateGuestId(opts?: { clientKey?: string }): Promise
 
   const jar = await cookies();
   const id = nanoid(21);
-  await sql(`insert into guest_users (id) values ($1) on conflict (id) do nothing`, [id]);
+  try {
+    await sql(`insert into guest_users (id) values ($1) on conflict (id) do nothing`, [id]);
+  } catch {
+    /* cookie-only guest when the question database is unavailable */
+  }
   jar.set(GUEST_COOKIE, id, {
     httpOnly: true,
     sameSite: "lax",
@@ -122,6 +131,12 @@ export async function assertGuestWriteAllowed(
   const minuteKey = `${kind}:${clientKey?.slice(0, 128) || guestId}`;
   if (!writeMinuteAllowed(minuteKey, caps.perMinute)) {
     throw new GuestQuotaError("Too many requests. Slow down and try again.");
+  }
+
+  try {
+    await sqlOne(`select 1 as ok`);
+  } catch {
+    return;
   }
 
   if (kind === "report") {

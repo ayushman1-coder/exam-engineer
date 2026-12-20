@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
       "./seed/**/*.md",
     ],
   },
+  outputFileTracingIncludes: {
+    "/api/**/*": ["./seed/catalog/**/*"],
+  },
   // seed/ lives outside public/ and must never be HTTP-reachable.
   async headers() {
     return [

@@ -3,9 +3,14 @@ import {
   getOwnedAttempt,
   listAttemptQuestions,
 } from "@/lib/attempts";
+import {
+  catalogAttemptReport,
+  readCatalogAttempt,
+  type CatalogAttemptState,
+} from "@/lib/catalog-attempts";
 import { getOptionalGuestId } from "@/lib/guest";
 import { json, jsonError } from "@/lib/http";
-import { sql } from "@/lib/db";
+import { databaseReady, sql } from "@/lib/db";
 
 export async function GET(
   _req: Request,
@@ -14,8 +19,19 @@ export async function GET(
   const { id } = await ctx.params;
   const guestId = await getOptionalGuestId();
   if (!guestId) return jsonError("No guest session", 401);
-  const attempt = await getOwnedAttempt(id, guestId);
-  if (!attempt) return jsonError("Attempt not found", 404);
+  const dbUp = await databaseReady();
+  const attempt = dbUp ? await getOwnedAttempt(id, guestId).catch(() => null) : null;
+  if (!attempt) {
+    const state = readCatalogAttempt(id, guestId, null);
+    if (!state) return jsonError("Attempt not found", 404);
+    try {
+      return json(await catalogAttemptReport(state));
+    } catch (err) {
+      const { AttemptError } = await import("@/lib/attempts");
+      if (err instanceof AttemptError) return jsonError(err.message, err.status);
+      throw err;
+    }
+  }
 
   if (!canRevealAnswers(attempt)) {
     return jsonError("Report available after submission", 409);
@@ -115,4 +131,29 @@ export async function GET(
       questions,
     },
   });
+}
+
+export async function POST(
+  req: Request,
+  ctx: { params: Promise<{ id: string }> },
+) {
+  const { id } = await ctx.params;
+  const guestId = await getOptionalGuestId();
+  if (!guestId) return jsonError("No guest session", 401);
+  let incoming: CatalogAttemptState | null = null;
+  try {
+    const body = (await req.json()) as { state?: CatalogAttemptState };
+    incoming = body?.state ?? null;
+  } catch {
+    incoming = null;
+  }
+  const state = readCatalogAttempt(id, guestId, incoming);
+  if (!state) return GET(req, ctx);
+  try {
+    return json(await catalogAttemptReport(state));
+  } catch (err) {
+    const { AttemptError } = await import("@/lib/attempts");
+    if (err instanceof AttemptError) return jsonError(err.message, err.status);
+    throw err;
+  }
 }

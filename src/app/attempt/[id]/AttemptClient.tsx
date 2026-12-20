@@ -14,6 +14,7 @@ import { ReportDialog } from "@/components/ReportDialog";
 import { Timer } from "@/components/Timer";
 import { MathText } from "@/components/MathText";
 import { downloadAttemptPdf } from "@/lib/pdf-report";
+import { loadAttemptState, rememberAttemptResponse } from "@/lib/attempt-state";
 
 type AttemptQuestion = {
   id: string;
@@ -45,9 +46,18 @@ export default function AttemptClient() {
   const submittingRef = useRef(false);
 
   const reload = useCallback(async () => {
-    const res = await fetch(`/api/attempts/${id}`, { credentials: "include" });
+    const state = loadAttemptState(id);
+    const res = state
+      ? await fetch(`/api/attempts/${id}`, {
+          method: "POST",
+          credentials: "include",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ state }),
+        })
+      : await fetch(`/api/attempts/${id}`, { credentials: "include" });
     const json = await res.json();
     if (!res.ok) throw new Error(json.error || "Failed to load attempt");
+    rememberAttemptResponse(id, json);
     setData(json);
     return json;
   }, [id]);
@@ -143,8 +153,12 @@ export default function AttemptClient() {
         previousQuestionId: null,
         nextQuestionId: current.question_id,
         activeSecondsDelta: 0,
+        state: loadAttemptState(id),
       }),
-    });
+    })
+      .then((r) => r.json())
+      .then((payload) => rememberAttemptResponse(id, payload))
+      .catch(() => undefined);
   }, [current?.question_id, attempt?.id, attempt?.status, submitted, id, markVisitedLocal]); // eslint-disable-line react-hooks/exhaustive-deps
 
   async function flushTime(
@@ -156,7 +170,7 @@ export default function AttemptClient() {
     if (!prev && !nextQuestionId) return;
     const seconds = Math.max(0, Math.round((Date.now() - startedRef.current) / 1000));
     markVisitedLocal([prev, nextQuestionId]);
-    await fetch(`/api/attempts/${id}/navigate`, {
+    const navRes = await fetch(`/api/attempts/${id}/navigate`, {
       method: "POST",
       credentials: "include",
       headers: { "content-type": "application/json" },
@@ -164,8 +178,10 @@ export default function AttemptClient() {
         previousQuestionId: prev,
         nextQuestionId: nextQuestionId ?? null,
         activeSecondsDelta: seconds,
+        state: loadAttemptState(id),
       }),
     });
+    rememberAttemptResponse(id, await navRes.json().catch(() => null));
     startedRef.current = Date.now();
   }
 
@@ -191,6 +207,7 @@ export default function AttemptClient() {
     const body: Record<string, unknown> = {
       questionId: current.question_id,
       activeSecondsDelta: seconds,
+      state: loadAttemptState(id),
     };
     if (extra.clear) {
       body.selectedOption = null;
@@ -215,6 +232,7 @@ export default function AttemptClient() {
       setError(json.error || "Save failed");
       return;
     }
+    rememberAttemptResponse(id, json);
     startedRef.current = Date.now();
     await reload();
     setBusy(false);
@@ -231,6 +249,7 @@ export default function AttemptClient() {
             previousQuestionId: current.question_id,
             nextQuestionId: next.question_id,
             activeSecondsDelta: 0,
+            state: loadAttemptState(id),
           }),
         });
       }
@@ -252,12 +271,15 @@ export default function AttemptClient() {
       const res = await fetch(`/api/attempts/${id}/submit`, {
         method: "POST",
         credentials: "include",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ state: loadAttemptState(id) }),
       });
       const json = await res.json();
       if (!res.ok) {
         setError(json.error || "Submit failed");
         return;
       }
+      rememberAttemptResponse(id, json);
       await reload();
     } finally {
       setBusy(false);
@@ -282,7 +304,15 @@ export default function AttemptClient() {
   }
 
   async function downloadPdf() {
-    const res = await fetch(`/api/attempts/${id}/report`, { credentials: "include" });
+    const state = loadAttemptState(id);
+    const res = state
+      ? await fetch(`/api/attempts/${id}/report`, {
+          method: "POST",
+          credentials: "include",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ state }),
+        })
+      : await fetch(`/api/attempts/${id}/report`, { credentials: "include" });
     const payload = await res.json();
     if (!res.ok) {
       setError(payload.error || "Report unavailable");

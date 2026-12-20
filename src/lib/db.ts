@@ -92,6 +92,18 @@ export async function sql<T = Record<string, unknown>>(
   return (await (await local).query<T>(text, params)).rows;
 }
 
+/** True when the question database answered a trivial query. */
+export async function databaseReady(): Promise<boolean> {
+  if (isNextBuild) return false;
+  if (isProd && databaseUrl === "") return false;
+  try {
+    const rows = await sql<{ ok: number }>("select 1 as ok");
+    return Array.isArray(rows) && rows.length > 0;
+  } catch {
+    return false;
+  }
+}
+
 export async function sqlOne<T = Record<string, unknown>>(
   text: string,
   params: unknown[] = [],

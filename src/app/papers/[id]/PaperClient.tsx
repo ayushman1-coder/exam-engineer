@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { PALETTE_LEGEND, PALETTE_COLORS } from "@/components/QuestionPalette";
+import { saveAttemptState } from "@/lib/attempt-state";
 
 function shiftLabel(shift: number | null | undefined) {
   if (shift == null) return "Shift not specified";
@@ -70,6 +71,7 @@ export default function PaperClient() {
       setError(data.error || "Could not start attempt");
       return;
     }
+    if (data.state) saveAttemptState(data.attempt.id, data.state);
     setShowTestBriefing(false);
     router.push(`/attempt/${data.attempt.id}`);
   }

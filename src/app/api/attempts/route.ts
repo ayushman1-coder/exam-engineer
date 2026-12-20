@@ -6,6 +6,8 @@ import {
   publicAttempt,
   publicAttempts,
 } from "@/lib/attempts";
+import { createCatalogAttempt } from "@/lib/catalog-attempts";
+import { databaseReady } from "@/lib/db";
 import { filterFromJson } from "@/lib/filters";
 import {
   GuestQuotaError,
@@ -31,6 +33,7 @@ const createSchema = z.object({
 export async function GET(req: Request) {
   const guestId = await getOptionalGuestId();
   if (!guestId) return json({ attempts: [] });
+  if (!(await databaseReady())) return json({ attempts: [] });
   const sp = new URL(req.url).searchParams;
   const limit = Number(sp.get("limit") ?? 50);
   const offset = Number(sp.get("offset") ?? 0);
@@ -77,14 +80,16 @@ export async function POST(req: Request) {
   }
 
   const data = parsed.data;
+  const filter = filterFromJson(data.filter, guestId);
   try {
+    if (!(await databaseReady())) throw new Error("database unavailable");
     const attempt = await createAttempt({
       guestId,
       mode: data.mode,
       sourceType: data.sourceType,
       title: data.title,
       paperId: data.paperId,
-      filter: filterFromJson(data.filter, guestId),
+      filter,
       questionIds: data.questionIds,
       count: data.count,
       durationSeconds: data.durationSeconds,
@@ -95,6 +100,36 @@ export async function POST(req: Request) {
     if (err instanceof AttemptError) {
       return jsonError(err.message, err.status);
     }
-    throw err;
+    try {
+      const raw = (data.filter || {}) as Record<string, unknown>;
+      const state = await createCatalogAttempt({
+        guestId,
+        mode: data.mode,
+        sourceType: data.sourceType,
+        title: data.title,
+        paperId: data.paperId,
+        filter: {
+          chapterIds: filter.chapterIds,
+          years: filter.years,
+          subjectIds: filter.subjectIds,
+          bookmarked: Boolean(raw.bookmarked),
+          onlyIncorrect: Boolean(raw.onlyIncorrect),
+          onlyUnattempted: Boolean(raw.onlyUnattempted),
+        },
+        count: data.count,
+        durationSeconds: data.durationSeconds,
+        order: data.order,
+      });
+      return json(
+        { attempt: publicAttempt(state.attempt), state },
+        { status: 201 },
+      );
+    } catch (catalogErr) {
+      if (catalogErr instanceof AttemptError) {
+        return jsonError(catalogErr.message, catalogErr.status);
+      }
+      console.error("attempts catalog", catalogErr);
+      return jsonError("Could not start attempt", 500);
+    }
   }
 }

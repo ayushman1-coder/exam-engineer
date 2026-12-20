@@ -3,26 +3,26 @@ import {
   listAttemptQuestions,
   publicAttempt,
 } from "@/lib/attempts";
+import {
+  catalogAttemptPayload,
+  readCatalogAttempt,
+  type CatalogAttemptState,
+} from "@/lib/catalog-attempts";
+import { databaseReady } from "@/lib/db";
 import { getOptionalGuestId } from "@/lib/guest";
-import { json, jsonError } from "@/lib/http";
+import { json, jsonError, requireSameOrigin } from "@/lib/http";
 import { getQuestionsByIds } from "@/lib/questions";
 
-export async function GET(
-  _req: Request,
-  ctx: { params: Promise<{ id: string }> },
-) {
-  const { id } = await ctx.params;
-  const guestId = await getOptionalGuestId();
-  if (!guestId) return jsonError("No guest session", 401);
+async function dbPayload(id: string, guestId: string) {
   const attempt = await getOwnedAttempt(id, guestId);
-  if (!attempt) return jsonError("Attempt not found", 404);
+  if (!attempt) return null;
 
   const attemptFullyRevealed =
     attempt.status === "submitted" || attempt.status === "expired";
 
   const attemptQuestions = await listAttemptQuestions(attempt.id);
   const questions = await getQuestionsByIds(attempt.question_ids, {
-    includeAnswers: true, // strip per-item below
+    includeAnswers: true,
     guestId,
   });
 
@@ -67,7 +67,7 @@ export async function GET(
   const revealSummary = attemptFullyRevealed;
   const pub = publicAttempt(attempt);
 
-  return json({
+  return {
     attempt: {
       ...pub,
       marks_obtained: revealSummary ? attempt.marks_obtained : null,
@@ -77,5 +77,56 @@ export async function GET(
     },
     items,
     answersRevealed: revealSummary,
-  });
+  };
+}
+
+async function catalogResponse(id: string, guestId: string, state: CatalogAttemptState | null) {
+  const found = readCatalogAttempt(id, guestId, state);
+  if (!found) return jsonError("Attempt not found", 404);
+  return json(await catalogAttemptPayload(found));
+}
+
+export async function GET(
+  _req: Request,
+  ctx: { params: Promise<{ id: string }> },
+) {
+  const { id } = await ctx.params;
+  const guestId = await getOptionalGuestId();
+  if (!guestId) return jsonError("No guest session", 401);
+  if (await databaseReady()) {
+    try {
+      const payload = await dbPayload(id, guestId);
+      if (payload) return json(payload);
+    } catch (err) {
+      console.error("attempts/id", err);
+    }
+  }
+  return catalogResponse(id, guestId, null);
+}
+
+export async function POST(
+  req: Request,
+  ctx: { params: Promise<{ id: string }> },
+) {
+  const forbidden = requireSameOrigin(req);
+  if (forbidden) return forbidden;
+  const { id } = await ctx.params;
+  const guestId = await getOptionalGuestId();
+  if (!guestId) return jsonError("No guest session", 401);
+  let state: CatalogAttemptState | null = null;
+  try {
+    const body = (await req.json()) as { state?: CatalogAttemptState };
+    state = body?.state ?? null;
+  } catch {
+    state = null;
+  }
+  if (await databaseReady()) {
+    try {
+      const payload = await dbPayload(id, guestId);
+      if (payload) return json(payload);
+    } catch (err) {
+      console.error("attempts/id", err);
+    }
+  }
+  return catalogResponse(id, guestId, state);
 }

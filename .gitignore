@@ -49,6 +49,8 @@ public/assets/
 public/assets
 public/assets-clean/
 
+# Generated at build from seed/bank.json.gz. Commit the catalog so deploys
+# that only run `next build` still have year and chapter data.
 # raw local copies (seed/ holds publishable archives)
 # data/ and public/assets/ remain ignored (dir or local symlink)
 

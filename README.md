@@ -45,7 +45,7 @@ In Cloudflare → Workers / Pages → Settings → Variables, set at least:
 | `PUBLIC_APP_ORIGIN` | `https://exam-engineer.ayushmany845.workers.dev` |
 | `DATABASE_URL` | your Postgres connection string |
 
-Without `DATABASE_URL`, production cannot load the question bank (local PGlite is for `npm run dev` only). After the DB is connected, run migrate + seed once so questions and solutions are loaded.
+Year lists, chapter lists, papers, and practice can load from the built-in question catalog when Postgres is unavailable. Set `DATABASE_URL` when you want saved guest history, bookmarks, and analytics. After a database is connected, run migrate + seed once so those tables are filled.
 
 Optional environment variables:
 

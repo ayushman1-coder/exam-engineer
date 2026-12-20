@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { FilterPanel } from "@/components/FilterPanel";
+import { saveAttemptState } from "@/lib/attempt-state";
 
 function decodeChapterId(raw: string | string[] | undefined) {
   const value = Array.isArray(raw) ? raw[0] : raw;
@@ -124,6 +125,7 @@ export default function ChapterClient() {
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || `Could not create practice set (${res.status})`);
       if (!data?.attempt?.id) throw new Error("Practice set was created but no attempt id was returned.");
+      if (data.state) saveAttemptState(data.attempt.id, data.state);
       return data.attempt.id as string;
     };
 

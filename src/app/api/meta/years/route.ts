@@ -1,4 +1,5 @@
 import { connection } from "next/server";
+import { catalogYears } from "@/lib/catalog";
 import { sql } from "@/lib/db";
 import { json } from "@/lib/http";
 
@@ -61,9 +62,16 @@ export async function GET() {
       });
     }
 
-    return json({ years: [...years.values()] });
+    const tree = [...years.values()];
+    if (!tree.length) return json({ years: catalogYears() });
+    return json({ years: tree });
   } catch (err) {
     console.error("meta/years", err);
-    return json({ error: "Server error" }, { status: 500 });
+    try {
+      return json({ years: catalogYears() });
+    } catch (catalogErr) {
+      console.error("meta/years catalog", catalogErr);
+      return json({ error: "Server error" }, { status: 500 });
+    }
   }
 }

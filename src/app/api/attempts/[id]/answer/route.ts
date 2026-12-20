@@ -4,6 +4,12 @@ import {
   getOwnedAttempt,
   saveAttemptAnswer,
 } from "@/lib/attempts";
+import {
+  readCatalogAttempt,
+  saveCatalogAnswer,
+  type CatalogAttemptState,
+} from "@/lib/catalog-attempts";
+import { databaseReady } from "@/lib/db";
 import { getOptionalGuestId } from "@/lib/guest";
 import { json, jsonError, requireSameOrigin } from "@/lib/http";
 
@@ -25,9 +31,6 @@ export async function POST(
   const { id } = await ctx.params;
   const guestId = await getOptionalGuestId();
   if (!guestId) return jsonError("No guest session", 401);
-  const attempt = await getOwnedAttempt(id, guestId);
-  if (!attempt) return jsonError("Attempt not found", 404);
-
   let body: unknown;
   try {
     body = await req.json();
@@ -37,6 +40,20 @@ export async function POST(
   const parsed = schema.safeParse(body);
   if (!parsed.success) {
     return jsonError("Invalid request", 400, { details: parsed.error.flatten() });
+  }
+
+  const dbUp = await databaseReady();
+  const attempt = dbUp ? await getOwnedAttempt(id, guestId).catch(() => null) : null;
+  if (!attempt) {
+    const incoming = (body as { state?: CatalogAttemptState }).state ?? null;
+    const state = readCatalogAttempt(id, guestId, incoming);
+    if (!state) return jsonError("Attempt not found", 404);
+    try {
+      return json(await saveCatalogAnswer(state, parsed.data));
+    } catch (err) {
+      if (err instanceof AttemptError) return jsonError(err.message, err.status);
+      throw err;
+    }
   }
 
   try {
