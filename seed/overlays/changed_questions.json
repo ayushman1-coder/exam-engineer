@@ -9432,9 +9432,9 @@
         "latex": "The major product formed in the following reaction is",
         "images": [
           {
-            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_stem_figure.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_stem_figure.png",
             "role": "stem_figure",
-            "alt": "o-substituted benzene with acid and ester; LiBH4 then H3O+"
+            "alt": "Ortho-substituted benzene with CO2H and CO2Et treated with LiBH4 in EtOH, then H3O+"
           }
         ]
       },
@@ -9443,36 +9443,36 @@
           "label": "A",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_A.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_A.png",
             "role": "option_figure",
-            "alt": "Both acid groups retained/hydrolyzed"
+            "alt": "Both side chains end in CO2H"
           }
         },
         {
           "label": "B",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_B.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_B.png",
             "role": "option_figure",
-            "alt": "Acid unchanged, ester reduced to alcohol"
+            "alt": "Acid chain unchanged and ester reduced to alcohol"
           }
         },
         {
           "label": "C",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_C.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_C.png",
             "role": "option_figure",
-            "alt": "Both sides reduced to alcohols"
+            "alt": "Both side chains reduced to alcohols"
           }
         },
         {
           "label": "D",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_D.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_D.png",
             "role": "option_figure",
-            "alt": "Acid reduced, ester retained"
+            "alt": "Acid reduced to alcohol and ester retained"
           }
         }
       ],
@@ -20007,32 +20007,34 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": ". Match List I with List I: List I (Reagents used) List Il(Compound with Functional group detected)\nA. Alkaline solution of copper sulphate and sodium citrate l. HO",
-        "images": []
+        "latex": "Match the following.\n\nList-I gives the reagents used and List-II gives the compound whose functional group is detected.\n\nChoose the correct answer from the options given below:",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q47_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "List I reagents A–D beside List II structures I–IV"
+          }
+        ]
       },
       "options": [
         {
           "label": "A",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/aldehydes-and-ketones/q121_option_A.jpg",
-            "role": "option_figure",
-            "alt": "option A for Q121"
-          }
+          "latex": "$A$-III, $B$-IV, $C$-I, $D$-II",
+          "image": null
         },
         {
           "label": "B",
-          "latex": "A-II, B-IV, C-I, D-(C)A-IV, B-I, C-II, D-I",
+          "latex": "$A$-III, $B$-IV, $C$-II, $D$-I",
           "image": null
         },
         {
           "label": "C",
-          "latex": "Alkaline chloroform solution Ill.",
+          "latex": "$A$-IV, $B$-I, $C$-II, $D$-III",
           "image": null
         },
         {
           "label": "D",
-          "latex": "A-II, B-IV, C-I, D-I",
+          "latex": "$A$-II, $B$-IV, $C$-III, $D$-I",
           "image": null
         }
       ],
@@ -31536,12 +31538,12 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Benzene diaz on i um chloride is reacted with reagents in List I to form products in List II. Match List-I with List-II.",
+        "latex": "Match the following.\n\nBenzene diazonium chloride is reacted with reagents in List-I to form products in List-II.\n\nChoose the correct answer from the options given below:",
         "images": [
           {
-            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q48_stem_figure.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q48_stem_figure.png",
             "role": "stem_figure",
-            "alt": "PhN2Cl with reagents A–D and products I–IV"
+            "alt": "Benzene diazonium chloride with List I reagents A–D and List II products I–IV"
           }
         ]
       },
@@ -43438,7 +43440,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Sulphur (S) containing amino acids from the following are: (a) isoleucine (b) cysteine (c) lysine (d) methionine (e) glutamic acid",
+        "latex": "Sulphur (S) containing amino acids from the following are:\n(a) isoleucine\n(b) cysteine\n(c) lysine\n(d) methionine\n(e) glutamic acid",
         "images": []
       },
       "options": [
@@ -168883,35 +168885,29 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Certain galvanometers have a fixed coremadeof non magnetic metallic material. The function of this metallic material is",
+        "latex": "Certain galvanometers have a fixed core made of non magnetic metallic material. The function of this metallic material is",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "to oscillate the coil in magnetic field for longer",
+          "latex": "to oscillate the coil in magnetic field for longer period of time",
           "image": null
         },
         {
           "label": "B",
-          "latex": "to bring the coil to rest quickly period of time",
+          "latex": "to bring the coil to rest quickly",
           "image": null
         },
         {
           "label": "C",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/physics/electromagnetic-induction/q117_option_C.png",
-            "alt": "option C for Q117"
-          }
+          "latex": "to produce large deflecting torque on the coil",
+          "image": null
         },
         {
           "label": "D",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/physics/electromagnetic-induction/q117_option_D.png",
-            "alt": "option D for Q117"
-          }
+          "latex": "to make the magnetic field radial",
+          "image": null
         }
       ],
       "marks": 4,
@@ -168974,12 +168970,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Benzene diaz on i um chloride is reacted with reagents in List I to form products in List II. Match List-I with List-II.",
+        "latex": "Match the following.\n\nBenzene diazonium chloride is reacted with reagents in List-I to form products in List-II.\n\nChoose the correct answer from the options given below:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q48_stem_figure.png",
             "role": "stem_figure",
-            "alt": "PhN2Cl with reagents A–D and products I–IV"
+            "alt": "Benzene diazonium chloride with List I reagents A–D and List II products I–IV"
           }
         ]
       },
@@ -426278,7 +426274,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Species)} & \\textbf{List-II (Maximum allowed concentration in drinking water)}\\\\\\mathrm{A.}\\ \\mathrm{F}^{-} & \\mathrm{I.}\\ <2\\,\\mathrm{ppm}\\\\\\mathrm{B.}\\ \\mathrm{SO}_{4}^{2-} & \\mathrm{II.}\\ <500\\,\\mathrm{ppm}\\\\\\mathrm{C.}\\ \\mathrm{NO}_{3}^{-} & \\mathrm{III.}\\ <50\\,\\mathrm{ppm}\\\\\\mathrm{D.}\\ \\mathrm{Zn} & \\mathrm{IV.}\\ <5\\,\\mathrm{ppm}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Species)} & \\textbf{List-II (Maximum allowed concentration in drinking water)} \\\\\n\\mathrm{A.}\\ \\mathrm{F}^{-} & \\mathrm{I.}\\ <2\\,\\mathrm{ppm} \\\\\n\\mathrm{B.}\\ \\mathrm{SO}_{4}^{2-} & \\mathrm{II.}\\ <500\\,\\mathrm{ppm} \\\\\n\\mathrm{C.}\\ \\mathrm{NO}_{3}^{-} & \\mathrm{III.}\\ <50\\,\\mathrm{ppm} \\\\\n\\mathrm{D.}\\ \\mathrm{Zn} & \\mathrm{IV.}\\ <5\\,\\mathrm{ppm}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -426331,12 +426327,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n: List I (Reagents used)\nA. Alkaline solution of copper sulphate and sodium citrate\nB. Neutral $\\mathrm{Fe Cl}_{3}$ solution\nC. Alkaline chloroform solution\nD. Potassium iodide and sodium hypochlorite. List II (Compound with Functional group detected) I–IV as shown.",
+        "latex": "Match the following.\n\nList-I gives the reagents used and List-II gives the compound whose functional group is detected.\n\nChoose the correct answer from the options given below:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q47_stem_figure.png",
             "role": "stem_figure",
-            "alt": "List II structures I–IV for reagent match"
+            "alt": "List I reagents A–D beside List II structures I–IV"
           }
         ]
       },
@@ -426390,7 +426386,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Sweetener)} & \\textbf{List-II (Property / Characteristic)}\\\\\\mathrm{A.}\\ \\text{Saccharin} & \\mathrm{I.}\\ \\text{First artificial sweetening agent}\\\\\\mathrm{B.}\\ \\text{Aspartame} & \\mathrm{II.}\\ \\text{Unstable at cooking temperature}\\\\\\mathrm{C.}\\ \\text{Alitame} & \\mathrm{III.}\\ \\text{High potency sweetener}\\\\\\mathrm{D.}\\ \\text{Sucralose} & \\mathrm{IV.}\\ \\text{Stable at cooking temperature}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Sweetener)} & \\textbf{List-II (Property / Characteristic)} \\\\\n\\mathrm{A.}\\ \\text{Saccharin} & \\mathrm{I.}\\ \\text{First artificial sweetening agent} \\\\\n\\mathrm{B.}\\ \\text{Aspartame} & \\mathrm{II.}\\ \\text{Unstable at cooking temperature} \\\\\n\\mathrm{C.}\\ \\text{Alitame} & \\mathrm{III.}\\ \\text{High potency sweetener} \\\\\n\\mathrm{D.}\\ \\text{Sucralose} & \\mathrm{IV.}\\ \\text{Stable at cooking temperature}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -430843,7 +430839,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Species)} & \\textbf{List-II (Maximum allowed concentration in drinking water)}\\\\\\mathrm{A.}\\ \\mathrm{F}^{-} & \\mathrm{I.}\\ <2\\,\\mathrm{ppm}\\\\\\mathrm{B.}\\ \\mathrm{SO}_{4}^{2-} & \\mathrm{II.}\\ <500\\,\\mathrm{ppm}\\\\\\mathrm{C.}\\ \\mathrm{NO}_{3}^{-} & \\mathrm{III.}\\ <50\\,\\mathrm{ppm}\\\\\\mathrm{D.}\\ \\mathrm{Zn} & \\mathrm{IV.}\\ <5\\,\\mathrm{ppm}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Species)} & \\textbf{List-II (Maximum allowed concentration in drinking water)} \\\\\n\\mathrm{A.}\\ \\mathrm{F}^{-} & \\mathrm{I.}\\ <2\\,\\mathrm{ppm} \\\\\n\\mathrm{B.}\\ \\mathrm{SO}_{4}^{2-} & \\mathrm{II.}\\ <500\\,\\mathrm{ppm} \\\\\n\\mathrm{C.}\\ \\mathrm{NO}_{3}^{-} & \\mathrm{III.}\\ <50\\,\\mathrm{ppm} \\\\\n\\mathrm{D.}\\ \\mathrm{Zn} & \\mathrm{IV.}\\ <5\\,\\mathrm{ppm}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -1011872,7 +1011868,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Sulphur (S) containing amino acids from the following are: (a) isoleucine (b) cysteine (c) lysine (d) methionine (e) glutamic acid",
+        "latex": "Sulphur (S) containing amino acids from the following are:\n(a) isoleucine\n(b) cysteine\n(c) lysine\n(d) methionine\n(e) glutamic acid",
         "images": []
       },
       "options": [
@@ -1011957,7 +1011953,7 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "The number of following factors which affect the percent covalent character of the ionic bond is _____. A) Polarising power of cation B) Extent of distortion of anion C) Polaris ability of the anion D) Polarising power of anion",
+        "latex": "The number of following factors which affect the percent covalent character of the ionic bond is _____.\n(A) Polarising power of cation\n(B) Extent of distortion of anion\n(C) Polarisability of the anion\n(D) Polarising power of anion",
         "images": []
       },
       "options": [],
@@ -1013333,12 +1013329,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Which of the following represents the Freundlich adsorption isotherms?",
+        "latex": "Which of the following represents the Freundlich adsorption isotherms?\n\nChoose the correct answer from the options given below:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q38_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Four Freundlich isotherm graphs A–D"
+            "alt": "Freundlich isotherm graphs labelled A, B, C and D"
           }
         ]
       },
@@ -1013445,7 +1013441,7 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "The number of following statement/s which is/are incorrect is _____. A) Line emission spectra are used to study the electronic structure. B) The emission spectra of atoms in the gas phase show a continuous spread of wavelength from red to violet. C) An absorption spectrum is like the photographic negative of an emission spectrum. D) The element helium was discovered in the sun by spectroscopic method.",
+        "latex": "The number of following statement/s which is/are incorrect is _____.\n(A) Line emission spectra are used to study the electronic structure.\n(B) The emission spectra of atoms in the gas phase show a continuous spread of wavelength from red to violet.\n(C) An absorption spectrum is like the photographic negative of an emission spectrum.\n(D) The element helium was discovered in the sun by spectroscopic method.",
         "images": []
       },
       "options": [],
@@ -1013834,7 +1013830,7 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_stem_figure.png",
             "role": "stem_figure",
-            "alt": "o-substituted benzene with acid and ester; LiBH4 then H3O+"
+            "alt": "Ortho-substituted benzene with CO2H and CO2Et treated with LiBH4 in EtOH, then H3O+"
           }
         ]
       },
@@ -1013845,7 +1013841,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_A.png",
             "role": "option_figure",
-            "alt": "Both acid groups retained/hydrolyzed"
+            "alt": "Both side chains end in CO2H"
           }
         },
         {
@@ -1013854,7 +1013850,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_B.png",
             "role": "option_figure",
-            "alt": "Acid unchanged, ester reduced to alcohol"
+            "alt": "Acid chain unchanged and ester reduced to alcohol"
           }
         },
         {
@@ -1013863,7 +1013859,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_C.png",
             "role": "option_figure",
-            "alt": "Both sides reduced to alcohols"
+            "alt": "Both side chains reduced to alcohols"
           }
         },
         {
@@ -1013872,7 +1013868,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q46_opt_D.png",
             "role": "option_figure",
-            "alt": "Acid reduced, ester retained"
+            "alt": "Acid reduced to alcohol and ester retained"
           }
         }
       ],
@@ -1013904,12 +1013900,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "For the logic circuit shown, the output waveform at$Y$is",
+        "latex": "For the logic circuit shown, the output waveform at $Y$ is:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q19_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Inputs A,B waveforms and NAND-NAND-NAND logic circuit"
+            "alt": "Input waveforms A and B, and a circuit of three NAND gates with Y as output"
           }
         ]
       },
@@ -1013920,7 +1013916,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q19_opt_A.png",
             "role": "option_figure",
-            "alt": "Y: 0 until t=1 then 1"
+            "alt": "Y is 0 until t = 1 and then 1"
           }
         },
         {
@@ -1013929,7 +1013925,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q19_opt_B.png",
             "role": "option_figure",
-            "alt": "Y constant 1"
+            "alt": "Y is constant 1"
           }
         },
         {
@@ -1013938,7 +1013934,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q19_opt_C.png",
             "role": "option_figure",
-            "alt": "Y: 1 until t=1 then 0"
+            "alt": "Y is 1 until t = 1 and then 0"
           }
         },
         {
@@ -1013947,7 +1013943,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q19_opt_D.png",
             "role": "option_figure",
-            "alt": "Y constant 0"
+            "alt": "Y is constant 0"
           }
         }
       ],
@@ -1013979,12 +1013975,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Graphical variation of electric field due to a uniformly charged insulating solid sphere of radius$R$, with distance$r$from the centre$O$is represented by:",
+        "latex": "Graphical variation of electric field due to a uniformly charged insulating solid sphere of radius $R$, with distance $r$ from the centre $O$ is represented by:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q12_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Insulating solid sphere radius R centre O"
+            "alt": "Insulating solid sphere of radius R with centre O"
           }
         ]
       },
@@ -1013995,7 +1013991,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q12_opt_A.png",
             "role": "option_figure",
-            "alt": "E vs r: linear rise to R then 1/r^2 decay"
+            "alt": "E versus r: linear rise to r = R, then 1/r^2 decay"
           }
         },
         {
@@ -1014004,7 +1014000,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q12_opt_B.png",
             "role": "option_figure",
-            "alt": "E vs r: concave-up rise then linear decay"
+            "alt": "E versus r: concave-up rise to r = R, then linear decay"
           }
         },
         {
@@ -1014013,7 +1014009,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q12_opt_C.png",
             "role": "option_figure",
-            "alt": "E vs r: constant then decay"
+            "alt": "E versus r: constant until r = R, then decay"
           }
         },
         {
@@ -1014022,7 +1014018,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-1/q12_opt_D.png",
             "role": "option_figure",
-            "alt": "E vs r: rise then constant"
+            "alt": "E versus r: concave-up rise to r = R, then constant"
           }
         }
       ],
