@@ -5,9 +5,13 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 
-// Copy catalog packs into public/ before Next collects static assets.
+// Copy figures and catalog packs into public/ before Next collects static assets.
 // Cloudflare builds run `opennextjs-cloudflare build`, which invokes `next build`
 // without npm lifecycle scripts.
+spawnSync(process.execPath, [path.join(ROOT, "scripts/extract-assets.mjs")], {
+  cwd: ROOT,
+  stdio: "inherit",
+});
 spawnSync(process.execPath, [path.join(ROOT, "scripts/copy-catalog-assets.mjs")], {
   cwd: ROOT,
   stdio: "inherit",

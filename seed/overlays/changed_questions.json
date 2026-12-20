@@ -31290,37 +31290,51 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": ">Residue Q Compound P HCI, >Filter >Filtrate (M.F.CHON) Compound P is neutral, Q Na OH M.F=MOLECULAR FORMULA Oily Liquid R. gives effervescence with Na. HCO while R reacts with Hinsberg's reagent to give solid soluble in Na OH.Compound Pis",
-        "images": []
+        "latex": "Compound $\\mathrm{P}$ (molecular formula $\\mathrm{C_{14}H_{13}ON}$) is heated with $\\mathrm{HCl}$ and filtered. The residue is $\\mathrm{Q}$, and the filtrate on treatment with $\\mathrm{NaOH}$ gives an oily liquid $\\mathrm{R}$. Compound $\\mathrm{P}$ is neutral. $\\mathrm{Q}$ gives effervescence with $\\mathrm{NaHCO_3}$, while $\\mathrm{R}$ reacts with Hinsberg's reagent to give a solid soluble in $\\mathrm{NaOH}$. Compound $\\mathrm{P}$ is:",
+        "images": [
+          {
+            "path": "assets/chapters/chemistry/amines/q137_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Reaction scheme for compound P, residue Q and oily liquid R"
+          }
+        ]
       },
       "options": [
         {
           "label": "A",
           "latex": "",
           "image": {
-            "path": "assets/chapters/chemistry/amines/q137_option_A.jpg",
+            "path": "assets/chapters/chemistry/amines/q137_option_A.png",
             "role": "option_figure",
-            "alt": "option A for Q137"
+            "alt": "N-Methyl-N-phenylbenzamide"
           }
         },
         {
           "label": "B",
-          "latex": "0 H H",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/chemistry/amines/q137_option_B.png",
+            "role": "option_figure",
+            "alt": "4-Methylbiphenyl-3-carboxamide"
+          }
         },
         {
           "label": "C",
           "latex": "",
           "image": {
-            "path": "assets/chapters/chemistry/amines/q137_option_C.jpg",
+            "path": "assets/chapters/chemistry/amines/q137_option_C.png",
             "role": "option_figure",
-            "alt": "option C for Q137"
+            "alt": "3-(Methylamino)benzophenone"
           }
         },
         {
           "label": "D",
-          "latex": "CH,",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/chemistry/amines/q137_option_D.png",
+            "role": "option_figure",
+            "alt": "4-Methyl-N-phenylbenzamide"
+          }
         }
       ],
       "marks": 4,
@@ -31417,33 +31431,51 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "The major products A and B from the following reactions are : H Ne Br, / AcOH Bon H, (e) A 7.) if » ® Be cit N: N. N. NH, OF O% - LOL +O Br Br Br (c) i 3 (0) ® 4 , Nye Nw N N Oe ar. bs ¥~ Oe - O° on Br’ Br (4 marks, fra wrong answetl 2023 (08 Ap, Sit 1",
-        "images": []
+        "latex": "The major products A and B from the following reactions are:",
+        "images": [
+          {
+            "path": "assets/chapters/chemistry/amines/q139_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Acetanilide treated with Br2/AcOH to give A and with LiAlH4 to give B"
+          }
+        ]
       },
       "options": [
         {
           "label": "A",
-          "latex": "H H",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/chemistry/amines/q139_option_A.png",
+            "role": "option_figure",
+            "alt": "A = p-bromoacetanilide; B = N-(1-hydroxyethyl)aniline"
+          }
         },
         {
           "label": "B",
-          "latex": "Br H N Br Br",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/chemistry/amines/q139_option_B.png",
+            "role": "option_figure",
+            "alt": "A = 2,4,6-tribromoacetanilide; B = aniline"
+          }
         },
         {
           "label": "C",
           "latex": "",
           "image": {
-            "path": "assets/chapters/chemistry/amines/q139_option_C.jpg",
+            "path": "assets/chapters/chemistry/amines/q139_option_C.png",
             "role": "option_figure",
-            "alt": "option C for Q139"
+            "alt": "A = p-bromoacetanilide; B = N-ethylaniline"
           }
         },
         {
           "label": "D",
-          "latex": "H H Br H H Br Br",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/chemistry/amines/q139_option_D.png",
+            "role": "option_figure",
+            "alt": "A = 2,4,6-tribromoacetanilide; B = N-(1-hydroxyethyl)aniline"
+          }
         }
       ],
       "marks": 4,
@@ -43302,7 +43334,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\nChoose the correct answer from the options given below: List I (Enzymatic reaction)List II (Enzyme) A.Sucrose → Glucose and Fructose I.Zymase B.Glucose → ethyl alcohol and $CO_2 $II.Pepsin C.Starch → Maltose III.Invertase D.Proteins → Amino acids IV.Diastase",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Enzymatic reaction)} & \\textbf{List-II (Enzyme)} \\\\\n\\mathrm{A.}\\ \\text{Sucrose} \\rightarrow \\text{Glucose and Fructose} & \\mathrm{I.}\\ \\text{Zymase} \\\\\n\\mathrm{B.}\\ \\text{Glucose} \\rightarrow \\text{ethyl alcohol and }\\mathrm{CO_2} & \\mathrm{II.}\\ \\text{Pepsin} \\\\\n\\mathrm{C.}\\ \\text{Starch} \\rightarrow \\text{Maltose} & \\mathrm{III.}\\ \\text{Invertase} \\\\\n\\mathrm{D.}\\ \\text{Proteins} \\rightarrow \\text{Amino acids} & \\mathrm{IV.}\\ \\text{Diastase}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -59662,7 +59694,7 @@
       "section": null,
       "type": "numerical",
       "stem": {
-        "latex": "In ammonium—ph os p homo ly b date, the oxidation state of $ Mo $ is +____",
+        "latex": "In ammonium phosphomolybdate, the oxidation state of $\\mathrm{Mo}$ is $+\\underline{\\hspace{1.5em}}$.",
         "images": []
       },
       "options": [],
@@ -74227,7 +74259,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\nChoose the correct answer from the options given below: List I (Oxide)List II (Type of Bond)\nA. $N_2 O_5 $O 5 I. $1\\,N=O $bond\nB. $NO_2 $II. $1\\,N-O-N $bond\nC. $N_2 O_3 $O 3 III. $1\\,N-N $bond\nD. $N_2 O $OIV. $1\\,N=N/1\\,N\\equiv N $bond",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Oxide)} & \\textbf{List-II (Type of bond)} \\\\\n\\mathrm{A.}\\ \\mathrm{N_2O_5} & \\mathrm{I.}\\ \\text{1 } \\mathrm{N=O}\\ \\text{bond} \\\\\n\\mathrm{B.}\\ \\mathrm{NO_2} & \\mathrm{II.}\\ \\text{1 } \\mathrm{N-O-N}\\ \\text{bond} \\\\\n\\mathrm{C.}\\ \\mathrm{N_2O_3} & \\mathrm{III.}\\ \\text{1 } \\mathrm{N-N}\\ \\text{bond} \\\\\n\\mathrm{D.}\\ \\mathrm{N_2O} & \\mathrm{IV.}\\ \\text{1 } \\mathrm{N=N}\\ /\\ \\text{1 } \\mathrm{N\\equiv N}\\ \\text{bond}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -74331,36 +74363,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-l with. List-I Name of reaction List-ll Reagent used A Hell-Volhard Z elin sky reaction I Na OH+I 2 B lo do form reaction (i)Cr O 2 Cl 2,CS 2（ii) $\\mathrm{H_2O}$ C Et ard reaction (i)Br 2/red phosphorus(ii) $\\mathrm{H_2O}$ D Gatterman-Koch reaction CO, $\\mathrm{HCl}$,anhyd. Al Cl\n\nChoose the correct answer from the options given below: 1()) 11())",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Name of reaction)} & \\textbf{List-II (Reagent used)} \\\\\n\\mathrm{A.}\\ \\text{Hell-Volhard-Zelinsky reaction} & \\mathrm{I.}\\ \\mathrm{NaOH}+\\mathrm{I_2} \\\\\n\\mathrm{B.}\\ \\text{Iodoform reaction} & \\mathrm{II.}\\ \\text{(i) }\\mathrm{CrO_2Cl_2},\\ \\mathrm{CS_2}\\ \\text{(ii) }\\mathrm{H_2O} \\\\\n\\mathrm{C.}\\ \\text{Etard reaction} & \\mathrm{III.}\\ \\text{(i) }\\mathrm{Br_2}/\\text{red phosphorus (ii) }\\mathrm{H_2O} \\\\\n\\mathrm{D.}\\ \\text{Gatterman-Koch reaction} & \\mathrm{IV.}\\ \\mathrm{CO},\\ \\mathrm{HCl},\\ \\text{anhyd. }\\mathrm{AlCl_3}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/p-block-elements-group-15-16-17-18/q162_option_A.png",
-            "role": "option_figure",
-            "alt": "option A for Q162"
-          }
+          "latex": "$A\\rightarrow III;\\ B\\rightarrow I;\\ C\\rightarrow II;\\ D\\rightarrow IV$",
+          "image": null
         },
         {
           "label": "B",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/p-block-elements-group-15-16-17-18/q162_option_B.png",
-            "role": "option_figure",
-            "alt": "option B for Q162"
-          }
+          "latex": "$A\\rightarrow I;\\ B\\rightarrow II;\\ C\\rightarrow III;\\ D\\rightarrow IV$",
+          "image": null
         },
         {
           "label": "C",
-          "latex": "A \\rightarrow III; B \\rightarrow II;C \\rightarrow I; D \\rightarrow IV",
+          "latex": "$A\\rightarrow III;\\ B\\rightarrow II;\\ C\\rightarrow I;\\ D\\rightarrow IV$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "A \\rightarrow III; B \\rightarrow I;C \\rightarrow IV; D \\rightarrow II",
+          "latex": "$A\\rightarrow III;\\ B\\rightarrow I;\\ C\\rightarrow IV;\\ D\\rightarrow II$",
           "image": null
         }
       ],
@@ -77793,33 +77817,29 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-ll. List-I Element detected List-ll Reagent used/Product formed A Nitrogen I Na 2[Fe(CN)NO] B Sulphur ⅡI Ag NO 3 C Phosphorus Fea[Fe(CN)6]s D Halogen (NH 4)Mo O 4\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Element detected)} & \\textbf{List-II (Reagent used / Product formed)} \\\\\n\\mathrm{A.}\\ \\text{Nitrogen} & \\mathrm{I.}\\ \\mathrm{Na_2[Fe(CN)_5NO]} \\\\\n\\mathrm{B.}\\ \\text{Sulphur} & \\mathrm{II.}\\ \\mathrm{AgNO_3} \\\\\n\\mathrm{C.}\\ \\text{Phosphorus} & \\mathrm{III.}\\ \\mathrm{Fe_4[Fe(CN)_6]_3} \\\\\n\\mathrm{D.}\\ \\text{Halogen} & \\mathrm{IV.}\\ (\\mathrm{NH_4})_2\\mathrm{MoO_4}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "A\\rightarrow III;B\\rightarrow I;C\\rightarrow IV;D\\rightarrow II",
+          "latex": "$A\\rightarrow III;\\ B\\rightarrow I;\\ C\\rightarrow IV;\\ D\\rightarrow II$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "A\\rightarrow II;B\\rightarrow IV;C\\rightarrow I;D\\rightarrow III",
+          "latex": "$A\\rightarrow II;\\ B\\rightarrow IV;\\ C\\rightarrow I;\\ D\\rightarrow III$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "A\\rightarrow IV;B\\rightarrow II;C\\rightarrow I;D\\rightarrow III",
+          "latex": "$A\\rightarrow IV;\\ B\\rightarrow II;\\ C\\rightarrow I;\\ D\\rightarrow III$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/practical-chemistry/q081_option_D.png",
-            "role": "option_figure",
-            "alt": "option D for Q81"
-          }
+          "latex": "$A\\rightarrow II;\\ B\\rightarrow I;\\ C\\rightarrow IV;\\ D\\rightarrow III$",
+          "image": null
         }
       ],
       "marks": 4,
@@ -167717,7 +167737,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\nChoose the correct answer from the options given below: List I (Enzymatic reaction)List II (Enzyme) A.Sucrose → Glucose and Fructose I.Zymase B.Glucose → ethyl alcohol and $CO_2$ II.Pepsin C.Starch → Maltose III.Invertase D.Proteins → Amino acids IV.Diastase",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Enzymatic reaction)} & \\textbf{List-II (Enzyme)} \\\\\n\\mathrm{A.}\\ \\text{Sucrose} \\rightarrow \\text{Glucose and Fructose} & \\mathrm{I.}\\ \\text{Zymase} \\\\\n\\mathrm{B.}\\ \\text{Glucose} \\rightarrow \\text{ethyl alcohol and }\\mathrm{CO_2} & \\mathrm{II.}\\ \\text{Pepsin} \\\\\n\\mathrm{C.}\\ \\text{Starch} \\rightarrow \\text{Maltose} & \\mathrm{III.}\\ \\text{Invertase} \\\\\n\\mathrm{D.}\\ \\text{Proteins} \\rightarrow \\text{Amino acids} & \\mathrm{IV.}\\ \\text{Diastase}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -167770,7 +167790,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\nChoose the correct answer from the options given below: List I (Oxide)List II (Type of Bond) A.$N_2 O_5$ O 5 I.$1\\,N=O $bond B.$NO_2$ II.$1\\,N-O-N $bond C.$N_2 O_3$ O 3 III.$1\\,N-N $bond D.$N_2 O $OIV.$1\\,N=N/1\\,N\\equiv N $bond",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Oxide)} & \\textbf{List-II (Type of bond)} \\\\\n\\mathrm{A.}\\ \\mathrm{N_2O_5} & \\mathrm{I.}\\ \\text{1 } \\mathrm{N=O}\\ \\text{bond} \\\\\n\\mathrm{B.}\\ \\mathrm{NO_2} & \\mathrm{II.}\\ \\text{1 } \\mathrm{N-O-N}\\ \\text{bond} \\\\\n\\mathrm{C.}\\ \\mathrm{N_2O_3} & \\mathrm{III.}\\ \\text{1 } \\mathrm{N-N}\\ \\text{bond} \\\\\n\\mathrm{D.}\\ \\mathrm{N_2O} & \\mathrm{IV.}\\ \\text{1 } \\mathrm{N=N}\\ /\\ \\text{1 } \\mathrm{N\\equiv N}\\ \\text{bond}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -235377,7 +235397,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Let the position vectors of the points $ A,\\,B,\\,C $ and $ D $ be $5\\hat i+5\\hat j+2\\lambda\\hat k,\\,\\hat i+2\\hat j+3\\hat k,\\,-2\\hat i+\\lambda\\hat j+4\\hat k $+5 j^+2λk^,i^+2 j^+3 k^,−2 i^+λj^+4 k^ and $-\\hat i+5\\hat j+6\\hat k $+5 j^+6 k^. Let the set $ S=\\{\\lambda\\in\\mathbb{R}: A,B,C\\text{ and }D\\text{ are coplanar}\\}$. Then $\\displaystyle\\sum_{\\lambda\\in S}(\\lambda+2)^{2}$ is equal to:",
+        "latex": "Let the position vectors of the points $A$, $B$, $C$ and $D$ be $5\\hat{i}+5\\hat{j}+2\\lambda\\hat{k}$, $\\hat{i}+2\\hat{j}+3\\hat{k}$, $-2\\hat{i}+\\lambda\\hat{j}+4\\hat{k}$ and $-\\hat{i}+5\\hat{j}+6\\hat{k}$. Let the set $S=\\{\\lambda\\in\\mathbb{R}: A, B, C\\text{ and }D\\text{ are coplanar}\\}$. Then $\\displaystyle\\sum_{\\lambda\\in S}(\\lambda+2)^{2}$ is equal to:",
         "images": []
       },
       "options": [
@@ -246315,8 +246335,14 @@
       "section": null,
       "type": "numerical",
       "stem": {
-        "latex": "AparallelplatecapacitorwithplateareaAandplateseparationdisfilledwithadielectricmaterialof dielectricconstantK=4.Thethicknessof thedielectricmaterial is,where<d. Plate-1 Dielectric Plate-2 2d Let Cand C2bethecapacitanceof thesystemfor andc respectively.If C=2μF 3 ,thevalueofC2is_-μF.",
-        "images": []
+        "latex": "A parallel plate capacitor with plate area $A$ and plate separation $d$ is filled with a dielectric material of dielectric constant $K=4$. The thickness of the dielectric material is $x$, where $x<d$. Let $C_1$ and $C_2$ be the capacitance of the system for $x=\\dfrac{1}{3}d$ and $x=\\dfrac{2}{3}d$, respectively. If $C_1=2\\,\\mu\\mathrm{F}$, then the value of $C_2$ is ______ $\\mu\\mathrm{F}$.",
+        "images": [
+          {
+            "path": "assets/chapters/physics/capacitance/q123_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Parallel plate capacitor with dielectric of thickness x"
+          }
+        ]
       },
       "options": [],
       "marks": 4,
@@ -426052,7 +426078,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Element detected)} & \\textbf{List-II (Reagent used/Product formed)}\\\\\\mathrm{A.}\\ Nitrogen\\qquad & \\mathrm{I.}\\ \\mathrm{Fe}_4[\\mathrm{Fe}(\\mathrm{CN})_6]_3\\qquad\\\\\\mathrm{B.}\\ Sulphur\\qquad & \\mathrm{II.}\\ \\mathrm{Na}_2[\\mathrm{Fe}(\\mathrm{CN})_5\\mathrm{NO}]\\qquad\\\\\\mathrm{C.}\\ Phosphorus\\qquad & \\mathrm{III.}\\ (\\mathrm{NH}_4)_2\\mathrm{Mo O}_4\\qquad\\\\\\mathrm{D.}\\ \\text{Halogen} & \\mathrm{IV.}\\ \\mathrm{Ag NO}_3\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Element detected)} & \\textbf{List-II (Reagent used / Product formed)} \\\\\n\\mathrm{A.}\\ \\text{Nitrogen} & \\mathrm{I.}\\ \\mathrm{Fe_4[Fe(CN)_6]_3} \\\\\n\\mathrm{B.}\\ \\text{Sulphur} & \\mathrm{II.}\\ \\mathrm{Na_2[Fe(CN)_5NO]} \\\\\n\\mathrm{C.}\\ \\text{Phosphorus} & \\mathrm{III.}\\ (\\mathrm{NH_4})_2\\mathrm{MoO_4} \\\\\n\\mathrm{D.}\\ \\text{Halogen} & \\mathrm{IV.}\\ \\mathrm{AgNO_3}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -426105,7 +426131,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\nChoose the correct answer from the options given below: List I (Name of reaction)List II (Reagent used) A.Hell-Volhard-Zelinsky reaction I.$Na OH+I_2$ B.Iodoform reaction II.(i)$ Cr O_2 Cl_2,\\,CS_2$ Cl 2,CS 2 (ii)$H_2 O $O C.Etard reaction III.(i)$ Br_2$/red phosphorous (ii)$H_2 O $O D.Gatterman-Koch reaction IV.$ CO,\\,HCl,$anhyd.$ Al Cl_3$",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Name of reaction)} & \\textbf{List-II (Reagent used)} \\\\\n\\mathrm{A.}\\ \\text{Hell-Volhard-Zelinsky reaction} & \\mathrm{I.}\\ \\mathrm{NaOH}+\\mathrm{I_2} \\\\\n\\mathrm{B.}\\ \\text{Iodoform reaction} & \\mathrm{II.}\\ \\text{(i) }\\mathrm{CrO_2Cl_2},\\ \\mathrm{CS_2}\\ \\text{(ii) }\\mathrm{H_2O} \\\\\n\\mathrm{C.}\\ \\text{Etard reaction} & \\mathrm{III.}\\ \\text{(i) }\\mathrm{Br_2}/\\text{red phosphorus (ii) }\\mathrm{H_2O} \\\\\n\\mathrm{D.}\\ \\text{Gatterman-Koch reaction} & \\mathrm{IV.}\\ \\mathrm{CO},\\ \\mathrm{HCl},\\ \\text{anhyd. }\\mathrm{AlCl_3}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -426158,7 +426184,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\nChoose the correct answer from the options given below: List I (Vitamin)List II (Deficiency disease) A.Vitamin AI.Beri-Beri B.Thiamine II.Cheilosis C.Ascorbic acid III.Xero ph thal mia D.Riboflavin IV.Scurvy",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Vitamin)} & \\textbf{List-II (Deficiency disease)} \\\\\n\\mathrm{A.}\\ \\text{Vitamin A} & \\mathrm{I.}\\ \\text{Beri-Beri} \\\\\n\\mathrm{B.}\\ \\text{Thiamine} & \\mathrm{II.}\\ \\text{Cheilosis} \\\\\n\\mathrm{C.}\\ \\text{Ascorbic acid} & \\mathrm{III.}\\ \\text{Xerophthalmia} \\\\\n\\mathrm{D.}\\ \\text{Riboflavin} & \\mathrm{IV.}\\ \\text{Scurvy}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -432617,7 +432643,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "LISTI-Enzymatic reaction LISTII-Enzyme A.Sucrose\\rightarrow Glucose and Fructose 1.Zymase B.Glucose\\rightarrow ethyl alcohol and $\\mathrm{CO_2}$ Il. Pepsin C.Starch\\rightarrow Maltose Ill. Invertase D.Proteins\\rightarrow Aminoacids IV.Diastase\n\nChoose the correct answer from the options given below.",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Enzymatic reaction)} & \\textbf{List-II (Enzyme)} \\\\\n\\mathrm{A.}\\ \\text{Sucrose} \\rightarrow \\text{Glucose and Fructose} & \\mathrm{I.}\\ \\text{Zymase} \\\\\n\\mathrm{B.}\\ \\text{Glucose} \\rightarrow \\text{ethyl alcohol and }\\mathrm{CO_2} & \\mathrm{II.}\\ \\text{Pepsin} \\\\\n\\mathrm{C.}\\ \\text{Starch} \\rightarrow \\text{Maltose} & \\mathrm{III.}\\ \\text{Invertase} \\\\\n\\mathrm{D.}\\ \\text{Proteins} \\rightarrow \\text{Amino acids} & \\mathrm{IV.}\\ \\text{Diastase}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -432668,7 +432694,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\nChoose the correct answer from the options given below: List I (Enzymatic reaction)List II (Enzyme) A.Sucrose → Glucose and Fructose I.Zymase B.Glucose → ethyl alcohol and $CO_2$ II.Pepsin C.Starch → Maltose III.Invertase D.Proteins → Amino acids IV.Diastase",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Enzymatic reaction)} & \\textbf{List-II (Enzyme)} \\\\\n\\mathrm{A.}\\ \\text{Sucrose} \\rightarrow \\text{Glucose and Fructose} & \\mathrm{I.}\\ \\text{Zymase} \\\\\n\\mathrm{B.}\\ \\text{Glucose} \\rightarrow \\text{ethyl alcohol and }\\mathrm{CO_2} & \\mathrm{II.}\\ \\text{Pepsin} \\\\\n\\mathrm{C.}\\ \\text{Starch} \\rightarrow \\text{Maltose} & \\mathrm{III.}\\ \\text{Invertase} \\\\\n\\mathrm{D.}\\ \\text{Proteins} \\rightarrow \\text{Amino acids} & \\mathrm{IV.}\\ \\text{Diastase}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -1004103,7 +1004129,7 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q17_stem_figure.png",
             "role": "stem_figure",
-            "alt": "H atom levels n=1..4 with transitions A,B,C,D"
+            "alt": "Hydrogen energy levels n=1 to n=4 with transitions A, B, C and D"
           }
         ]
       },
@@ -1004162,7 +1004188,7 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q19_stem_figure.png",
             "role": "stem_figure",
-            "alt": "LED circuit with parallel switches A,B"
+            "alt": "Circuit with switches A and B, an LED, resistor R and a +5 V supply"
           }
         ]
       },
@@ -1004312,8 +1004338,14 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "A parallel plate capacitor with plate area$A$and plate separation$d$is filled with a dielectric material of dielectric constant$K=4$. The thickness of the dielectric material is$ x$, where$ x. Let $C_1$ and $C_2$ be the capacitance of the system for $x=\\dfrac{1}{3}d$ and $x=\\dfrac{2}{3}d$d, respectively. If $C_1=2\\,\\mu F$=2μF then the value of $C_2$ is _____ $\\mu F$.",
-        "images": []
+        "latex": "A parallel plate capacitor with plate area $A$ and plate separation $d$ is filled with a dielectric material of dielectric constant $K=4$. The thickness of the dielectric material is $x$, where $x<d$. Let $C_1$ and $C_2$ be the capacitance of the system for $x=\\dfrac{1}{3}d$ and $x=\\dfrac{2}{3}d$, respectively. If $C_1=2\\,\\mu\\mathrm{F}$, then the value of $C_2$ is ______ $\\mu\\mathrm{F}$.",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q26_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Parallel plate capacitor with dielectric of thickness x between plates separated by d"
+          }
+        ]
       },
       "options": [],
       "marks": 4,
@@ -1004843,12 +1004875,12 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "Consider the graph of Gibbs free energy$G$vs Extent of reaction. The number of statement/s from the following which are true with respect to points$(a)$,$(b)$and$(c)$is ____. A. Reaction is spontaneous at$(a)$and$(b)$\\qquad B. Reaction is at equilibrium at point$(b)$and non-spontaneous at point$(c)$\\qquad C. Reaction is spontaneous at$(a)$and non-spontaneous at$(c)$\\qquad D. Reaction is non-spontaneous at$(a)$and$(b)$",
+        "latex": "Consider the graph of Gibbs free energy $G$ versus extent of reaction. The number of statement(s) from the following which are true with respect to points $(a)$, $(b)$ and $(c)$ is ______.\n\n\\begin{array}{ll}\\mathrm{A.} & \\text{Reaction is spontaneous at }(a)\\text{ and }(b) \\\\\\mathrm{B.} & \\text{Reaction is at equilibrium at point }(b)\\text{ and non-spontaneous at point }(c) \\\\\\mathrm{C.} & \\text{Reaction is spontaneous at }(a)\\text{ and non-spontaneous at }(c) \\\\\\mathrm{D.} & \\text{Reaction is non-spontaneous at }(a)\\text{ and }(b)\\end{array}",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q54_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Gibbs energy vs extent of reaction with points a,b,c"
+            "alt": "Gibbs energy versus extent of reaction with points a, b and c"
           }
         ]
       },
@@ -1004913,7 +1004945,7 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "Number of bromo derivatives obtained on treating ethane with excess of$\\mathrm{Br}_2$in diffused sunlight is ____",
+        "latex": "Number of bromo derivatives obtained on treating ethane with excess of $\\mathrm{Br_2}$ in diffused sunlight is ______.",
         "images": []
       },
       "options": [],
@@ -1004977,7 +1005009,7 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "In ammonium—ph os p homo ly b date, the oxidation state of$Mo$is +____",
+        "latex": "In ammonium phosphomolybdate, the oxidation state of $\\mathrm{Mo}$ is $+\\underline{\\hspace{1.5em}}$.",
         "images": []
       },
       "options": [],
@@ -1005306,23 +1005338,23 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Let$A=\\{x\\in\\mathbb{R}:[x+3]+[x+4]\\le 3\\}$,$ B=\\left\\{x\\in\\mathbb{R}:3^{x}\\left(\\displaystyle\\sum_{r=1}^{\\infty}\\dfrac{3}{10^{r}}\\right)^{x}(r=1∑∞10 r 3)x<3−x}, where $[t]$ denotes greatest integer function. Then:",
+        "latex": "Let $A=\\{x\\in\\mathbb{R}:[x+3]+[x+4]\\le 3\\}$ and $B=\\left\\{x\\in\\mathbb{R}:3^{x}\\left(\\displaystyle\\sum_{r=1}^{\\infty}\\dfrac{3}{10^{r}}\\right)^{x-3}<3^{-3x}\\right\\}$, where $[t]$ denotes the greatest integer function. Then:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "$A=\\varnothing, , B\\ne\\varnothing$",
+          "latex": "$A=\\varnothing,\\ B\\ne\\varnothing$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$B\\subset A, , A\\ne B$",
+          "latex": "$B\\subset A,\\ A\\ne B$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$A\\subset B, , A\\ne B$",
+          "latex": "$A\\subset B,\\ A\\ne B$",
           "image": null
         },
         {
@@ -1006389,7 +1006421,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Let the position vectors of the points$A,\\,B,\\,C$and$D$be$5\\hat i+5\\hat j+2\\lambda\\hat k,\\,\\hat i+2\\hat j+3\\hat k,\\,-2\\hat i+\\lambda\\hat j+4\\hat k$+5 j^+2λk^,i^+2 j^+3 k^,−2 i^+λj^+4 k^ and$-\\hat i+5\\hat j+6\\hat k$+5 j^+6 k^. Let the set$ S=\\{\\lambda\\in\\mathbb{R}: A,B,C\\text{ and }D\\text{ are coplanar}\\}$. Then$\\displaystyle\\sum_{\\lambda\\in S}(\\lambda+2)^{2}$is equal to:",
+        "latex": "Let the position vectors of the points $A$, $B$, $C$ and $D$ be $5\\hat{i}+5\\hat{j}+2\\lambda\\hat{k}$, $\\hat{i}+2\\hat{j}+3\\hat{k}$, $-2\\hat{i}+\\lambda\\hat{j}+4\\hat{k}$ and $-\\hat{i}+5\\hat{j}+6\\hat{k}$. Let the set $S=\\{\\lambda\\in\\mathbb{R}: A, B, C\\text{ and }D\\text{ are coplanar}\\}$. Then $\\displaystyle\\sum_{\\lambda\\in S}(\\lambda+2)^{2}$ is equal to:",
         "images": []
       },
       "options": [
@@ -1006649,7 +1006681,7 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q48_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Acetanilide with Br2/AcOH to A and LiAlH4 to B"
+            "alt": "Acetanilide treated with Br2/AcOH to give A and with LiAlH4 to give B"
           }
         ]
       },
@@ -1006724,7 +1006756,7 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q47_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Ortho CONH2 and COOCH3 benzene with Br2/NaOH, heat"
+            "alt": "ortho-Substituted benzene with CH2CONH2 and COOCH3, treated with Br2/NaOH and heat"
           }
         ]
       },
@@ -1006735,7 +1006767,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q47_option_A.png",
             "role": "option_figure",
-            "alt": "Homophthalic anhydride"
+            "alt": "Fused six-membered anhydride"
           }
         },
         {
@@ -1006744,7 +1006776,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q47_option_B.png",
             "role": "option_figure",
-            "alt": "Isoindolin-1-one"
+            "alt": "Fused lactam shown as the official option"
           }
         },
         {
@@ -1006753,7 +1006785,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q47_option_C.png",
             "role": "option_figure",
-            "alt": "Six-membered diketone fused ring"
+            "alt": "Fused six-membered diketone"
           }
         },
         {
@@ -1006762,7 +1006794,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q47_option_D.png",
             "role": "option_figure",
-            "alt": "Six-membered lactam fused ring"
+            "alt": "Fused six-membered imide"
           }
         }
       ],
@@ -1006799,7 +1006831,7 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q11_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Thin spherical shell centre O radius R"
+            "alt": "Thin spherical shell with centre O and radius R"
           }
         ]
       },
@@ -1006810,7 +1006842,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q11_option_A.png",
             "role": "option_figure",
-            "alt": "V-r graph rising then linear fall after R"
+            "alt": "V-r graph rising then falling linearly after r = R"
           }
         },
         {
@@ -1006819,7 +1006851,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q11_option_B.png",
             "role": "option_figure",
-            "alt": "V constant to R then 1/r decay"
+            "alt": "V constant up to r = R, then decaying as 1/r"
           }
         },
         {
@@ -1006828,7 +1006860,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q11_option_C.png",
             "role": "option_figure",
-            "alt": "V constant to R then linear fall"
+            "alt": "V constant up to r = R, then falling linearly"
           }
         },
         {
@@ -1006837,7 +1006869,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q11_option_D.png",
             "role": "option_figure",
-            "alt": "V linear rise to R then 1/r decay"
+            "alt": "V rising linearly up to r = R, then decaying as 1/r"
           }
         }
       ],
@@ -1006975,29 +1007007,51 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Compound P (M.F.$C_{14}H_{13}ON$is heated with $\\mathrm{HCl}$ and filtered: the residue is Q, and the filtrate on treatment with Na OH gives an oily liquid R. Compound P is neutral. Q gives effervescence with$ Na HCO_3$while R reacts with Hinsberg's reagent to give a solid soluble in Na OH. Compound P is:",
-        "images": []
+        "latex": "Compound $\\mathrm{P}$ (molecular formula $\\mathrm{C_{14}H_{13}ON}$) is heated with $\\mathrm{HCl}$ and filtered. The residue is $\\mathrm{Q}$, and the filtrate on treatment with $\\mathrm{NaOH}$ gives an oily liquid $\\mathrm{R}$. Compound $\\mathrm{P}$ is neutral. $\\mathrm{Q}$ gives effervescence with $\\mathrm{NaHCO_3}$, while $\\mathrm{R}$ reacts with Hinsberg's reagent to give a solid soluble in $\\mathrm{NaOH}$. Compound $\\mathrm{P}$ is:",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q46_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Reaction scheme: compound P heated with HCl, filtered into residue Q and filtrate, then NaOH gives oily liquid R"
+          }
+        ]
       },
       "options": [
         {
           "label": "A",
-          "latex": "(1)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q46_option_A.png",
+            "role": "option_figure",
+            "alt": "N-Methyl-N-phenylbenzamide"
+          }
         },
         {
           "label": "B",
-          "latex": "(3)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q46_option_B.png",
+            "role": "option_figure",
+            "alt": "4-Methylbiphenyl-3-carboxamide"
+          }
         },
         {
           "label": "C",
-          "latex": "(4)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q46_option_C.png",
+            "role": "option_figure",
+            "alt": "3-(Methylamino)benzophenone"
+          }
         },
         {
           "label": "D",
-          "latex": "(2)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-06-apr-shift-1/q46_option_D.png",
+            "role": "option_figure",
+            "alt": "4-Methyl-N-phenylbenzamide"
+          }
         }
       ],
       "marks": 4,
