@@ -1,4 +1,17 @@
 import type { NextConfig } from "next";
+import { spawnSync } from "node:child_process";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.dirname(fileURLToPath(import.meta.url));
+
+// Copy catalog packs into public/ before Next collects static assets.
+// Cloudflare builds run `opennextjs-cloudflare build`, which invokes `next build`
+// without npm lifecycle scripts.
+spawnSync(process.execPath, [path.join(ROOT, "scripts/copy-catalog-assets.mjs")], {
+  cwd: ROOT,
+  stdio: "inherit",
+});
 
 const nextConfig: NextConfig = {
   /* config options here */
@@ -23,12 +36,21 @@ const nextConfig: NextConfig = {
         source: "/seed/:path*",
         headers: [{ key: "X-Robots-Tag", value: "noindex" }],
       },
+      {
+        source: "/__catalog/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
     ];
   },
   async redirects() {
     return [
       {
         source: "/seed/:path*",
+        destination: "/404",
+        permanent: false,
+      },
+      {
+        source: "/__catalog/:path*",
         destination: "/404",
         permanent: false,
       },

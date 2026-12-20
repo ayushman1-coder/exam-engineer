@@ -2,10 +2,20 @@ import {
   getOwnedAttempt,
   mayRevealQuestionAnswer,
 } from "@/lib/attempts";
+import { catalogQuestionById, stripCatalogAnswers } from "@/lib/catalog";
+import { databaseReady, sqlOne } from "@/lib/db";
 import { getOptionalGuestId } from "@/lib/guest";
 import { boolParam, json, jsonError } from "@/lib/http";
 import { getQuestionsByIds } from "@/lib/questions";
-import { sqlOne } from "@/lib/db";
+
+async function catalogQuestionResponse(id: string, includeAnswers: boolean) {
+  const question = await catalogQuestionById(id);
+  if (!question) return jsonError("Question not found", 404);
+  return json({
+    question: stripCatalogAnswers(question, includeAnswers),
+    answersRevealed: includeAnswers,
+  });
+}
 
 export async function GET(
   req: Request,
@@ -18,9 +28,9 @@ export async function GET(
   const attemptId = sp.get("attemptId")?.trim();
 
   let includeAnswers = false;
-  if (wantReveal && guestId) {
+  if (wantReveal && guestId && (await databaseReady())) {
     if (attemptId) {
-      const attempt = await getOwnedAttempt(attemptId, guestId);
+      const attempt = await getOwnedAttempt(attemptId, guestId).catch(() => null);
       if (attempt && (await mayRevealQuestionAnswer(attempt, id))) {
         includeAnswers = true;
       }
@@ -35,17 +45,26 @@ export async function GET(
          order by ta.submitted_at desc nulls last
          limit 1`,
         [guestId, id],
-      );
+      ).catch(() => null);
       if (owned) includeAnswers = true;
     }
   }
 
-  const questions = await getQuestionsByIds([id], {
-    includeAnswers,
-    guestId: guestId ?? undefined,
-  });
-  const question = questions[0];
-  if (!question) return jsonError("Question not found", 404);
+  if (!(await databaseReady())) {
+    return catalogQuestionResponse(id, false);
+  }
 
-  return json({ question, answersRevealed: includeAnswers });
+  try {
+    const questions = await getQuestionsByIds([id], {
+      includeAnswers,
+      guestId: guestId ?? undefined,
+    });
+    const question = questions[0];
+    if (!question) return jsonError("Question not found", 404);
+
+    return json({ question, answersRevealed: includeAnswers });
+  } catch (err) {
+    console.error("questions/id", err);
+    return catalogQuestionResponse(id, false);
+  }
 }

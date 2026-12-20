@@ -62,7 +62,7 @@ Optional environment variables:
 
 | Variable | Purpose |
 |---|---|
-| `DATABASE_URL` | Postgres connection string (required in production) |
+| `DATABASE_URL` | Postgres connection string for saved history, bookmarks, and analytics |
 | `APP_URL` / `PUBLIC_APP_ORIGIN` | Canonical public origin for CSRF checks |
 | `APP_ALLOWED_ORIGINS` | Extra comma-separated allowed origins |
 | `PYQ_TESTING_MODE` | Disable guest quotas when set (any value except `0` / `false` / `off`) |

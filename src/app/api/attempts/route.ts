@@ -6,7 +6,7 @@ import {
   publicAttempt,
   publicAttempts,
 } from "@/lib/attempts";
-import { createCatalogAttempt } from "@/lib/catalog-attempts";
+import { catalogAttemptPayload, createCatalogAttempt } from "@/lib/catalog-attempts";
 import { databaseReady } from "@/lib/db";
 import { filterFromJson } from "@/lib/filters";
 import {
@@ -120,8 +120,9 @@ export async function POST(req: Request) {
         durationSeconds: data.durationSeconds,
         order: data.order,
       });
+      const payload = await catalogAttemptPayload(state);
       return json(
-        { attempt: publicAttempt(state.attempt), state },
+        { ...payload, attempt: publicAttempt(state.attempt), state },
         { status: 201 },
       );
     } catch (catalogErr) {

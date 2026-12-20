@@ -1,6 +1,7 @@
 import { nanoid } from "nanoid";
 import {
   catalogChapterQuestions,
+  catalogFilterQuestions,
   catalogPaperQuestions,
   stripCatalogAnswers,
 } from "./catalog";
@@ -85,7 +86,18 @@ export async function createCatalogAttempt(input: {
     }
     if (input.order !== "q_no") questions = shuffle(questions);
   } else {
-    throw new AttemptError("No questions matched the given filters", 400);
+    const matched = await catalogFilterQuestions({
+      chapterIds: input.filter?.chapterIds,
+      years: input.filter?.years,
+      subjectIds: input.filter?.subjectIds,
+      limit: 500,
+      order: input.order ?? "original",
+    });
+    questions = matched.questions;
+    if (!questions.length) {
+      throw new AttemptError("No questions matched the given filters", 400);
+    }
+    if (input.order !== "q_no") questions = shuffle(questions);
   }
 
   const want = Math.min(Math.max(input.count ?? (input.paperId ? 500 : 30), 1), 500);

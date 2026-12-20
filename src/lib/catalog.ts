@@ -211,19 +211,60 @@ export function catalogQuestionCount(filters: {
     .reduce((sum, p) => sum + p.question_count, 0);
 }
 
+function packFileNames(id: string) {
+  const encoded = `${encodeURIComponent(id)}.json.gz`;
+  const decoded = `${id}.json.gz`;
+  return encoded === decoded ? [encoded] : [encoded, decoded];
+}
+
+async function readLocalPack(kind: "papers" | "chapters", id: string): Promise<Buffer | null> {
+  const roots = [
+    path.join(process.cwd(), "seed", "catalog", kind),
+    path.join(process.cwd(), "public", "__catalog", kind),
+  ];
+  for (const root of roots) {
+    for (const name of packFileNames(id)) {
+      try {
+        return await readFile(path.join(root, name));
+      } catch {
+        /* try the next candidate */
+      }
+    }
+  }
+  return null;
+}
+
+async function readAssetPack(kind: "papers" | "chapters", id: string): Promise<Buffer | null> {
+  try {
+    const { getCloudflareContext } = await import("@opennextjs/cloudflare");
+    const assets = getCloudflareContext().env.ASSETS;
+    if (!assets) return null;
+    const url = `https://assets.local/__catalog/${kind}/${encodeURIComponent(id)}.json.gz`;
+    const response = await assets.fetch(url, { redirect: "manual" });
+    if (!response.ok) {
+      await response.body?.cancel();
+      return null;
+    }
+    return Buffer.from(await response.arrayBuffer());
+  } catch {
+    return null;
+  }
+}
+
+async function readPackBytes(kind: "papers" | "chapters", id: string): Promise<Buffer> {
+  const local = await readLocalPack(kind, id);
+  if (local) return local;
+  const asset = await readAssetPack(kind, id);
+  if (asset) return asset;
+  throw new Error(`Catalog pack not found: ${kind}/${id}`);
+}
+
 async function readPack(kind: "papers" | "chapters", id: string): Promise<QuestionDetail[]> {
   const key = `${kind}:${id}`;
   const cached = packCache.get(key);
   if (cached) return cached;
   const pending = (async () => {
-    const file = path.join(
-      process.cwd(),
-      "seed",
-      "catalog",
-      kind,
-      `${encodeURIComponent(id)}.json.gz`,
-    );
-    const buf = await readFile(file);
+    const buf = await readPackBytes(kind, id);
     const parsed = JSON.parse(gunzipSync(buf).toString("utf8")) as {
       questions: QuestionDetail[];
     };
@@ -254,5 +295,159 @@ export function stripCatalogAnswers(question: QuestionDetail, includeAnswers: bo
     correct_value: null,
     solution_latex: null,
     bookmarked: false,
+  };
+}
+
+export type CatalogQuestionFilters = {
+  subjectIds?: string[];
+  chapterIds?: string[];
+  years?: number[];
+  sessions?: string[];
+  examDates?: string[];
+  shifts?: number[];
+  types?: string[];
+  paperId?: string;
+  search?: string;
+  limit?: number;
+  offset?: number;
+  order?: "original" | "random" | "q_no";
+};
+
+function matchesCatalogFilters(question: QuestionDetail, filters: CatalogQuestionFilters) {
+  if (filters.paperId && question.paper_id !== filters.paperId) return false;
+  if (filters.subjectIds?.length && !filters.subjectIds.includes(question.subject_id)) return false;
+  if (filters.chapterIds?.length && (!question.chapter_id || !filters.chapterIds.includes(question.chapter_id))) {
+    return false;
+  }
+  if (filters.years?.length && (question.year == null || !filters.years.includes(question.year))) return false;
+  if (
+    filters.sessions?.length &&
+    (!question.session_label || !filters.sessions.includes(question.session_label))
+  ) {
+    return false;
+  }
+  if (filters.examDates?.length && (!question.exam_date || !filters.examDates.includes(question.exam_date))) {
+    return false;
+  }
+  if (filters.shifts?.length && (question.shift == null || !filters.shifts.includes(question.shift))) {
+    return false;
+  }
+  if (filters.types?.length && !filters.types.includes(question.type)) return false;
+  const search = filters.search?.trim().toLowerCase();
+  if (search) {
+    const haystack = [
+      question.id,
+      question.stem_latex,
+      question.chapter_name,
+      question.subject_id,
+      question.year != null ? String(question.year) : "",
+      question.paper_id,
+    ]
+      .filter(Boolean)
+      .join(" ")
+      .toLowerCase();
+    if (!haystack.includes(search)) return false;
+  }
+  return true;
+}
+
+function sortCatalogQuestions(questions: QuestionDetail[], order: CatalogQuestionFilters["order"]) {
+  const rows = [...questions];
+  if (order === "random") {
+    for (let i = rows.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [rows[i], rows[j]] = [rows[j], rows[i]];
+    }
+    return rows;
+  }
+  rows.sort((a, b) => {
+    if (order === "q_no") {
+      const rank = (subject: string) =>
+        subject === "physics" ? 1 : subject === "chemistry" ? 2 : subject === "mathematics" ? 3 : 4;
+      return rank(a.subject_id) - rank(b.subject_id) || (a.q_no ?? 0) - (b.q_no ?? 0) || a.id.localeCompare(b.id);
+    }
+    return (
+      (a.year ?? 0) - (b.year ?? 0) ||
+      String(a.paper_id || "").localeCompare(String(b.paper_id || "")) ||
+      (a.q_no ?? 0) - (b.q_no ?? 0) ||
+      a.id.localeCompare(b.id)
+    );
+  });
+  return rows;
+}
+
+async function loadCatalogQuestionPool(filters: CatalogQuestionFilters): Promise<QuestionDetail[]> {
+  if (filters.paperId) {
+    return catalogPaperQuestions(filters.paperId);
+  }
+  if (filters.chapterIds?.length) {
+    const out: QuestionDetail[] = [];
+    const seen = new Set<string>();
+    for (const chapterId of filters.chapterIds) {
+      for (const question of await catalogChapterQuestions(chapterId)) {
+        if (seen.has(question.id)) continue;
+        seen.add(question.id);
+        out.push(question);
+      }
+    }
+    return out;
+  }
+  const out: QuestionDetail[] = [];
+  const seen = new Set<string>();
+  for (const paper of index.papers) {
+    if (filters.years?.length && !filters.years.includes(paper.year)) continue;
+    if (filters.sessions?.length && (!paper.session_label || !filters.sessions.includes(paper.session_label))) {
+      continue;
+    }
+    if (filters.examDates?.length && (!paper.exam_date || !filters.examDates.includes(paper.exam_date))) {
+      continue;
+    }
+    if (filters.shifts?.length && (paper.shift == null || !filters.shifts.includes(paper.shift))) {
+      continue;
+    }
+    for (const question of await catalogPaperQuestions(paper.id)) {
+      if (seen.has(question.id)) continue;
+      seen.add(question.id);
+      out.push(question);
+    }
+  }
+  return out;
+}
+
+export async function catalogFilterQuestions(filters: CatalogQuestionFilters = {}) {
+  const matched = sortCatalogQuestions(
+    (await loadCatalogQuestionPool(filters)).filter((question) => matchesCatalogFilters(question, filters)),
+    filters.order ?? "original",
+  );
+  const limit = Math.min(Math.max(filters.limit ?? 50, 1), 500);
+  const offset = Math.max(filters.offset ?? 0, 0);
+  return {
+    total: matched.length,
+    questions: matched.slice(offset, offset + limit),
+  };
+}
+
+export async function catalogQuestionById(id: string): Promise<QuestionDetail | null> {
+  const paperMatch = id.match(/^(.*):q\d+/i);
+  if (paperMatch?.[1] && catalogPaper(paperMatch[1])) {
+    const found = (await catalogPaperQuestions(paperMatch[1])).find((question) => question.id === id);
+    if (found) return found;
+  }
+  for (const chapter of index.chapters) {
+    const found = (await catalogChapterQuestions(chapter.id)).find((question) => question.id === id);
+    if (found) return found;
+  }
+  return null;
+}
+
+export function catalogQuestionListItem(question: QuestionDetail) {
+  return {
+    id: question.id,
+    subject_id: question.subject_id,
+    chapter_id: question.chapter_id,
+    chapter_name: question.chapter_name ?? null,
+    year: question.year,
+    type: question.type,
+    q_no: question.q_no,
   };
 }

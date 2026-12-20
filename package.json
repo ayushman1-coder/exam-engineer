@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "env -u DATABASE_URL next dev --port 3850",
     "build": "node scripts/extract-assets.mjs && node scripts/build-catalog.mjs && next build && node scripts/migrate.mjs && SEED_TIME_BUDGET_MS=180000 node scripts/seed.mjs",
-    "prebuild": "node scripts/build-catalog.mjs",
+    "prebuild": "node scripts/build-catalog.mjs && node scripts/copy-catalog-assets.mjs",
     "start": "node scripts/extract-assets.mjs && next start --port 3850",
     "lint": "eslint",
     "migrate": "node scripts/migrate.mjs",

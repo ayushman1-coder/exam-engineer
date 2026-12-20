@@ -50,6 +50,8 @@ data/
 public/assets/
 public/assets
 public/assets-clean/
+public/__catalog/
+public/__catalog
 
 # Generated at build from seed/bank.json.gz. Commit the catalog so deploys
 # that only run `next build` still have year and chapter data.
