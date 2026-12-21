@@ -1082981,7 +1082981,60 @@
       "year": 2013,
       "shift": null,
       "session_label": "23 Apr"
+    },
+    {
+      "id": "jee-main-2018-15-apr:q77",
+      "q_no": 77,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let A be a matrix such that$A \\cdot \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix}$is a scalar matrix and$|3 A| = 108$. Then$A^2$equals:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\begin{bmatrix} 4 & 0 \\\\ -32 & 36 \\end{bmatrix}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\begin{bmatrix} 36 & -32 \\\\ 0 & 4 \\end{bmatrix}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\begin{bmatrix} 36 & 0 \\\\ -32 & 4 \\end{bmatrix}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\begin{bmatrix} 4 & -32 \\\\ 0 & 36 \\end{bmatrix}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\begin{bmatrix}36 & -32\\\\ 0 & 4\\end{bmatrix}$ (B).\n\nLet $A=\\begin{bmatrix}a & b\\\\ c & d\\end{bmatrix}$. Then\n$$A\\begin{bmatrix}1 & 2\\\\ 0 & 3\\end{bmatrix}=\\begin{bmatrix}a & 2a+3b\\\\ c & 2c+3d\\end{bmatrix}.$$\nFor this product to be a scalar matrix, $c=0$, $2a+3b=0$ and $a=2c+3d$, so $a=3d$ and $b=-\\dfrac{2a}{3}$.\n\nAlso $|3A|=108$, so $9|A|=108$ and $|A|=12$. With $c=0$, $ad=12$. Using $a=3d$ gives $3d^2=12$, hence $d=\\pm 2$ and $a=\\pm 6$. Taking $d=2$ gives $a=6$ and $b=-4$; the opposite signs give the negative matrix. In both cases\n$$A^2=\\begin{bmatrix}a^2 & b(a+d)\\\\ 0 & d^2\\end{bmatrix}=\\begin{bmatrix}36 & -32\\\\ 0 & 4\\end{bmatrix}.$$\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "source_url": "https://cracku.in/77-let-a-be-a-matrix-such-that-a-cdot-beginbmatrix-1--x-nta-jee-main-15-apr-2018-shift-1"
+      },
+      "source_pages": [
+        29
+      ],
+      "year": 2018,
+      "shift": 1,
+      "exam_date": "2018-04-15"
     }
   ],
-  "count": 21652
+  "count": 21653
 }
