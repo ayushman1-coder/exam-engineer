@@ -49202,7 +49202,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "N$_2$O$_5$decomposes to NO$_2$and O$_2$and follows first order kinetics. After 50 minutes, the pressure inside the vessel increases from 50 mm Hg to 87.5 mm Hg. The pressure of the gaseous mixture after 100 minutes at constant temperature will be:",
+        "latex": "inside the vessel increases from 50 mm Hgto 87.5 mm Hg. The pressure of the gaseous mixture after 100 minutes at constant temperature will be",
         "images": [
           {
             "path": "assets/chapters/chemistry/chemical-kinetics/q056_stem_text.png",
@@ -49241,9 +49241,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: 106.25 mm Hg (B).\n\nN$_{2}$O$_{5}$\n    $⇌$\n    2NO$_{2}$\n    + $\\dfrac{1}{2}$O$_{2}$\n  \n  \n    At  t = 0 \n    50\n    \n    0\n    0\n  \n  \n    At t = 50 min\n    50 $-$ P$_{1}$\n    \n    2P$_{1}$\n    $\\dfrac{P_{1}}{2}$\n  \n\nTotal pressure after 50 min, \n\n= 50 $-$ P$_{1}$ + 2P$_{1}$ + $\\dfrac{P_{1}}{2}$ = 87.5\n\n$∴$ 50 + $\\dfrac{3P_{1}}{2}$ = 87.5\n\n$\\Rightarrow$ [MATH] P$_{1}$ = 25 \n\nSo, 50 min is the Half $-$ life period of the reaction. \n\nThen 100 min is two half life \n\n  \n    \n    N$_{2}$O$_{5}$\n    $⇌$ \n    2NO$_{2}$\n    + $\\dfrac{1}{2}$O$_{2}$\n  \n  \n    At  t = 100 min\n    50 $-$ P$_{2}$\n    \n    2P$_{2}$\n    $\\dfrac{P_{2}}{2}$\n  \n\n$∴$ 50 $-$ P$_{2}$ = $\\dfrac{25}{2}$\n\nP$_{2}$ = 37.5\n\n$∴$ Total pressure at t = 100 min\n\n= 50 $-$ P$_{2}$ + 2P$_{2}$ + $\\dfrac{P_{2}}{2}$\n\n= 50 + $\\dfrac{3}{2}$ $\\times$ 37.5\n\n= 106.25 mm of Hg",
+        "status": "ready",
+        "images": [],
+        "source": "paper-copy",
+        "paper_id": "jee-main-2018-15-apr-shift-1-online:q52"
       },
       "source_pages": [
         26,
@@ -1081180,7 +1081182,61 @@
       "year": 2022,
       "shift": 1,
       "exam_date": "2022-06-29"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q055",
+      "q_no": 55,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "N$_2$O$_5$decomposes to NO$_2$and O$_2$and follows first order kinetics. After 50 minutes, the pressure inside the vessel increases from 50 mm Hg to 87.5 mm Hg. The pressure of the gaseous mixture after 100 minutes at constant temperature will be:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "136.25 mm Hg",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "106.25 mm Hg",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "175.0 mm Hg",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "116.25 mm Hg",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 106.25 mm Hg (B).\n\nN$_{2}$O$_{5}$\n    $⇌$\n    2NO$_{2}$\n    + $\\dfrac{1}{2}$O$_{2}$\n  \n  \n    At  t = 0 \n    50\n    \n    0\n    0\n  \n  \n    At t = 50 min\n    50 $-$ P$_{1}$\n    \n    2P$_{1}$\n    $\\dfrac{P_{1}}{2}$\n  \n\nTotal pressure after 50 min, \n\n= 50 $-$ P$_{1}$ + 2P$_{1}$ + $\\dfrac{P_{1}}{2}$ = 87.5\n\n$∴$ 50 + $\\dfrac{3P_{1}}{2}$ = 87.5\n\n$\\Rightarrow$ [MATH] P$_{1}$ = 25 \n\nSo, 50 min is the Half $-$ life period of the reaction. \n\nThen 100 min is two half life \n\n  \n    \n    N$_{2}$O$_{5}$\n    $⇌$ \n    2NO$_{2}$\n    + $\\dfrac{1}{2}$O$_{2}$\n  \n  \n    At  t = 100 min\n    50 $-$ P$_{2}$\n    \n    2P$_{2}$\n    $\\dfrac{P_{2}}{2}$\n  \n\n$∴$ 50 $-$ P$_{2}$ = $\\dfrac{25}{2}$\n\nP$_{2}$ = 37.5\n\n$∴$ Total pressure at t = 100 min\n\n= 50 $-$ P$_{2}$ + 2P$_{2}$ + $\\dfrac{P_{2}}{2}$\n\n= 50 + $\\dfrac{3}{2}$ $\\times$ 37.5\n\n= 106.25 mm of Hg",
+        "status": "ready",
+        "images": [],
+        "source": "paper-copy",
+        "paper_id": "jee-main-2018-15-apr-shift-1-online:q52"
+      },
+      "source_pages": [
+        25,
+        26
+      ],
+      "year": 2018,
+      "shift": null,
+      "session_label": "15Apr"
     }
   ],
-  "count": 21612
+  "count": 21613
 }
