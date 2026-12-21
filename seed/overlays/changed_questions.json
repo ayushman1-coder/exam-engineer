@@ -278814,17 +278814,18 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: Scattering (B).\n\n$\\dfrac{a}{\\lambda}=\\dfrac{1}{100}$\n\nFor reflection size of obstacle must be much larger than wavelength, for diffraction size should be order of wavelength.\n\nSince the object is of size $\\dfrac{\\lambda}{100}$, much smaller than wavelength, so scattering will occur.",
+        "status": "ready",
+        "images": [],
+        "source": "paper-copy",
+        "paper_id": "jee-main-2022-26-jun-shift-1:q16"
       },
       "source_pages": [
         61
       ],
       "year": 2022,
       "shift": 1,
-      "session_label": "26 Jun, Shift 1",
-      "solution_latex": "Correct option: Scattering (B).\n\n$\\dfrac{a}{\\lambda}=\\dfrac{1}{100}$\n\nFor reflection size of obstacle must be much larger than wavelength, for diffraction size should be order of wavelength.\n\nSince the object is of size $\\dfrac{\\lambda}{100}$, much smaller than wavelength, so scattering will occur."
+      "session_label": "26 Jun, Shift 1"
     },
     {
       "id": "physics:wave-optics:q103",
