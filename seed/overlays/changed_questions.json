@@ -402662,42 +402662,44 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\mathrm{A.}\\ \\text{Chlo roxy leno l} & \\mathrm{I.}\\ \\text{Carbylamine test}\\\\\\mathrm{B.}\\ \\text{Nore thin drone} & \\mathrm{II.}\\ \\text{Sodium hydrogen carbonate test}\\\\\\mathrm{C.}\\ \\text{Sul pha pyr i dine} & \\mathrm{III.}\\ \\text{Ferric chloride test}\\\\\\mathrm{D.}\\ \\text{Penicillin} & \\mathrm{IV.}\\ \\text{Baeyer's test}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "The correct match between Item-I and Item-II is:\n\\begin{array}{llll} \\textbf{Item-I (drug)} & & \\textbf{Item-II (test)} & \\\\ \\mathrm{A.} & \\text{Chloroxylenol} & \\mathrm{P.} & \\text{Carbylamine test} \\\\ \\mathrm{B.} & \\text{Norethindrone} & \\mathrm{Q.} & \\text{Sodium hydrogen carbonate test} \\\\ \\mathrm{C.} & \\text{Sulphapyridine} & \\mathrm{R.} & \\text{Ferric chloride test} \\\\ \\mathrm{D.} & \\text{Penicillin} & \\mathrm{S.} & \\text{Baeyer's test} \\end{array}",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "A$\\rightarrow$R, B$\\rightarrow$P, C$\\rightarrow$S, D$\\rightarrow$Q",
+          "latex": "A $\\to$ R; B $\\to$ P; C $\\to$ S; D $\\to$ Q",
           "image": null
         },
         {
           "label": "B",
-          "latex": "A$\\rightarrow$Q, B$\\rightarrow$S, C$\\rightarrow$P, D$\\rightarrow$R",
+          "latex": "A $\\to$ Q; B $\\to$ S; C $\\to$ P; D $\\to$ R",
           "image": null
         },
         {
           "label": "C",
-          "latex": "A$\\rightarrow$Q, B$\\rightarrow$P, C$\\rightarrow$S, D$\\rightarrow$R",
+          "latex": "A $\\to$ R; B $\\to$ S; C $\\to$ P; D $\\to$ Q",
           "image": null
         },
         {
           "label": "D",
-          "latex": "A$\\rightarrow$R, B$\\rightarrow$S, C$\\rightarrow$P, D$\\rightarrow$Q",
+          "latex": "A $\\to$ Q; B $\\to$ P; C $\\to$ S; D $\\to$ R",
           "image": null
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "D",
+        "correct_option": "C",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: A $\\to$ R; B $\\to$ S; C $\\to$ P; D $\\to$ Q (C).\n\nChloroxylenol is a phenol, so its phenolic $-\\mathrm{OH}$ gives the ferric chloride test: A $\\to$ R.\nNorethindrone contains an ethynyl group and a ring double bond, which respond to Baeyer's test: B $\\to$ S.\nSulphapyridine has a free aromatic $-\\mathrm{NH_2}$ group, which gives the carbylamine test: C $\\to$ P.\nPenicillin has a carboxylic acid group, which liberates $\\mathrm{CO_2}$ with $\\mathrm{NaHCO_3}$: D $\\to$ Q.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-9th-january-morning-slot/4e0uOE2k00zUIZ3eVaKLW"
       },
       "source_pages": [
         21
@@ -402766,7 +402768,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\mathrm{A.}\\ \\text{Benz aldehyde} & \\mathrm{I.}\\ \\text{Mobile phase}\\\\\\mathrm{B.}\\ \\text{Alumina} & \\mathrm{II.}\\ \\text{Adsorbent}\\\\\\mathrm{C.}\\ \\text{Acetonitrile} & \\mathrm{III.}\\ \\text{Adsorbate}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "The correct match between Item I and Item II is:\n\\begin{array}{llll} \\textbf{Item I} & & \\textbf{Item II} & \\\\ \\mathrm{(A)} & \\text{Benzaldehyde} & \\mathrm{(P)} & \\text{Mobile phase} \\\\ \\mathrm{(B)} & \\text{Alumina} & \\mathrm{(Q)} & \\text{Adsorbent} \\\\ \\mathrm{(C)} & \\text{Acetonitrile} & \\mathrm{(R)} & \\text{Adsorbate} \\end{array}",
         "images": []
       },
       "options": [
@@ -402794,14 +402796,16 @@
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "C",
+        "correct_option": "B",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: (A) $\\to$ (R); (B) $\\to$ (Q); (C) $\\to$ (P) (B).\n\nIn adsorption chromatography, benzaldehyde is the substance that is adsorbed, so it is the adsorbate: (A) $\\to$ (R).\nAlumina is the solid that adsorbs the sample, so it is the adsorbent: (B) $\\to$ (Q).\nAcetonitrile is the solvent that carries the sample, so it is the mobile phase: (C) $\\to$ (P).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-9th-january-evening-slot/dIa1d9uZ2yLupTxmYtU9q"
       },
       "source_pages": [
         18
@@ -404215,7 +404219,7 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "For coagulation of $50\\,\\mathrm{m L}$ of a sol,$10\\,\\mathrm{m L}$ of $0.5\\,\\mathrm{M}$$Cl^{-}$ ion solution is required. What is the coagulating value of $Cl^{-}$ ion solution ________. (Nearest integer)\n NOTE: NTA question has been changed because it had errors.",
+        "latex": "100 ml of $0.0018\\%$ (w/v) solution of $\\mathrm{Cl}^{-}$ ion was the minimum concentration of $\\mathrm{Cl}^{-}$ required to precipitate a negative sol in one h. The coagulating value of $\\mathrm{Cl}^{-}$ ion is _________ (Nearest integer)",
         "images": []
       },
       "options": [],
@@ -404227,9 +404231,11 @@
         "tolerance": 0
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct value: $1$.\n\nCoagulating value is the minimum concentration of the ion, in millimoles per litre, required to coagulate the sol.\nA $0.0018\\%$ (w/v) solution contains $0.0018\\,\\mathrm{g}$ of $\\mathrm{Cl}^{-}$ in $100\\,\\mathrm{mL}$, that is $0.018\\,\\mathrm{g}$ in one litre.\n$$\\text{moles per litre}=\\dfrac{0.018}{35.5}=5.07\\times 10^{-4}\\,\\mathrm{mol\\,L^{-1}}=0.507\\,\\mathrm{mmol\\,L^{-1}}.$$\nThe nearest integer is $1$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/100-ml-of-00018-wv-solution-of-clsup-sup-ion-w-jee-main-chemistry-some-basic-concepts-of-chemistry-y5tyn8kcb0274eny"
       },
       "source_pages": [
         20
@@ -426128,14 +426134,16 @@
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "D",
+        "correct_option": "C",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i) (C).\n\nFor a uniform rod, $I=ml^{2}/12$ about a perpendicular axis through the midpoint and $I=ml^{2}/3$ about a perpendicular axis through one end.\n(a) $I=ML^{2}/12$, which is (iii).\n(b) $I=(2M)L^{2}/3=2ML^{2}/3$, which is (iv).\n(c) $I=M(2L)^{2}/12=ML^{2}/3$, which is (ii).\n(d) $I=(2M)(2L)^{2}/3=8ML^{2}/3$, which is (i).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-27th-july-morning-shift/1krytnal1"
       },
       "source_pages": [
         32
@@ -1078744,36 +1078752,38 @@
       "options": [
         {
           "label": "A",
-          "latex": "$x\\in\\left[-\\dfrac{1}{2},1\\right)\\cup(2,\\infty)-\\{3\\}$",
+          "latex": "$(-\\infty,1)\\cup(2,\\infty)$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$x\\in\\left[-\\dfrac{1}{2},1\\right]\\cup(2,\\infty)-\\{3\\}$",
+          "latex": "$(2,\\infty)$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$x\\in\\left(-\\dfrac{1}{2},1\\right)\\cup[2,\\infty)-\\{3\\}$",
+          "latex": "$\\left[-\\dfrac{1}{2},1\\right)\\cup(2,\\infty)$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "$x\\in\\left[-\\dfrac{1}{2},1\\right)\\cup[2,\\infty)-\\{3\\}$",
+          "latex": "$\\left[-\\dfrac{1}{2},1\\right)\\cup(2,\\infty)-\\left\\{3,\\dfrac{3+\\sqrt{5}}{2},\\dfrac{3-\\sqrt{5}}{2}\\right\\}$",
           "image": null
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "A",
+        "correct_option": "D",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $\\left[-\\dfrac{1}{2},1\\right)\\cup(2,\\infty)-\\left\\{3,\\dfrac{3+\\sqrt{5}}{2},\\dfrac{3-\\sqrt{5}}{2}\\right\\}$ (D).\n\nThe argument of $\\cos^{-1}$ simplifies to $\\dfrac{x-2}{x+3}$ for $x\\neq\\pm 3$, and must lie in $[-1,1]$.\n$$\\dfrac{x-2}{x+3}\\le 1\\Leftrightarrow x>-3,\\qquad \\dfrac{x-2}{x+3}\\ge -1\\Leftrightarrow x<-3\\ \\text{or}\\ x\\ge -\\dfrac{1}{2}.$$\nSo the numerator requires $x\\in\\left[-\\frac12,\\infty\\right)\\setminus\\{3\\}$.\nThe logarithm requires $x^{2}-3x+2=(x-1)(x-2)>0$, so $x\\in(-\\infty,1)\\cup(2,\\infty)$, and $\\log(x^{2}-3x+2)\\neq 0$, so $x\\neq\\dfrac{3\\pm\\sqrt{5}}{2}$.\nIntersecting these conditions gives the stated domain.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-24th-june-morning-shift/1l5c1qzrq"
       },
       "source_pages": [
         25
@@ -1087353,6 +1087363,1195 @@
       "year": 2003,
       "shift": null,
       "session_label": null
+    },
+    {
+      "id": "jee-main-2011:q86",
+      "q_no": 86,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The vectors$\\vec{a}$and$\\vec{b}$are not perpendicular and$\\vec{c}$and$\\vec{d}$are two vectors satisfying:$\\vec{b} \\times \\vec{c} = \\vec{b} \\times \\vec{d}$and$\\vec{a} \\cdot \\vec{d} = 0$. Then the vector$\\vec{d}$is equal to:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\vec{c} + \\left(\\dfrac{\\vec{a} \\cdot \\vec{c}}{\\vec{a} \\cdot \\vec{b}}\\right) \\vec{b}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\vec{b} + \\left(\\dfrac{\\vec{b} \\cdot \\vec{c}}{\\vec{a} \\cdot \\vec{b}}\\right) \\vec{c}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\vec{c}-\\left(\\dfrac{\\vec{a} \\cdot \\vec{c}}{\\vec{a} \\cdot \\vec{b}}\\right) \\vec{b}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\vec{b}-\\left(\\dfrac{\\vec{b} \\cdot \\vec{c}}{\\vec{a} \\cdot \\vec{b}}\\right) \\vec{c}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\vec{c}-\\left(\\dfrac{\\vec{a}\\cdot\\vec{c}}{\\vec{a}\\cdot\\vec{b}}\\right)\\vec{b}$ (C).\n\nSince $\\vec{a}$ and $\\vec{b}$ are not perpendicular, $\\vec{a}\\cdot\\vec{b}\\neq 0$. Also $\\vec{a}\\cdot\\vec{d}=0$.\nFrom $\\vec{b}\\times\\vec{c}=\\vec{b}\\times\\vec{d}$,\n$$\\vec{a}\\times(\\vec{b}\\times\\vec{c})=\\vec{a}\\times(\\vec{b}\\times\\vec{d}).$$\nThe vector triple product gives\n$$(\\vec{a}\\cdot\\vec{c})\\vec{b}-(\\vec{a}\\cdot\\vec{b})\\vec{c}=(\\vec{a}\\cdot\\vec{d})\\vec{b}-(\\vec{a}\\cdot\\vec{b})\\vec{d}.$$\nUsing $\\vec{a}\\cdot\\vec{d}=0$,\n$$(\\vec{a}\\cdot\\vec{c})\\vec{b}-(\\vec{a}\\cdot\\vec{b})\\vec{c}=-(\\vec{a}\\cdot\\vec{b})\\vec{d},$$\nso\n$$\\vec{d}=\\vec{c}-\\left(\\dfrac{\\vec{a}\\cdot\\vec{c}}{\\vec{a}\\cdot\\vec{b}}\\right)\\vec{b}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2011/GzoMaNVU4DTaCF86"
+      },
+      "source_pages": [
+        25
+      ],
+      "year": 2011,
+      "shift": 1,
+      "exam_date": "2011-04-10"
+    },
+    {
+      "id": "jee-main-2012-26-may-online:q23",
+      "q_no": 23,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The frequency of$X$-rays;$\\gamma$-rays and ultraviolet rays are respectively$a$,$b$and$c$then",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$a < b; b > c$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$a > b; b > c$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$a < b < c$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$a = b = c$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $a<b$ and $b>c$ (A).\n\nFrequency increases along the electromagnetic spectrum from ultraviolet to X-rays to $\\gamma$-rays:\n$$\\nu_{\\mathrm{UV}}<\\nu_{X}<\\nu_{\\gamma}.$$\nThe given frequencies are $a$ for X-rays, $b$ for $\\gamma$-rays and $c$ for ultraviolet, so $c<a<b$.\nHence $a<b$ and $b>c$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2012-online-26th-may/mvkk2ixn"
+      },
+      "source_pages": [
+        14
+      ],
+      "year": 2012,
+      "shift": 1,
+      "exam_date": "2012-05-26"
+    },
+    {
+      "id": "jee-main-2012-offline:q87",
+      "q_no": 87,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let$ABCD$be a parallelogram such that$\\vec{AB} = \\vec{q}$,$\\vec{AD} = \\vec{p}$and$\\angle BAD$be an acute angle. If$\\vec{r}$is the vector that coincides with the altitude directed from the vertex$B$to the side$AD$, then$\\vec{r}$is given by",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\vec{r} = 3\\vec{q}-\\frac{3(\\vec{p} \\cdot \\vec{q})}{(\\vec{p} \\cdot \\vec{p})}\\vec{p}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\vec{r} =-\\vec{q} + \\left(\\frac{\\vec{p} \\cdot \\vec{q}}{\\vec{p} \\cdot \\vec{p}}\\right)\\vec{p}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\vec{r} = \\vec{q}-\\left(\\frac{\\vec{p} \\cdot \\vec{q}}{\\vec{p} \\cdot \\vec{p}}\\right)\\vec{p}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\vec{r} =-3\\vec{q} + \\frac{3(\\vec{p} \\cdot \\vec{q})}{(\\vec{p} \\cdot \\vec{p})}\\vec{p}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\vec{r}=-\\vec{q}+\\left(\\dfrac{\\vec{p}\\cdot\\vec{q}}{\\vec{p}\\cdot\\vec{p}}\\right)\\vec{p}$ (B).\n\nLet $X$ be the foot of the perpendicular from $B$ to $AD$. Then $\\vec{r}=\\vec{BX}$.\nThe projection of $\\vec{AB}=\\vec{q}$ on $\\vec{AD}=\\vec{p}$ is\n$$\\vec{AX}=\\left(\\dfrac{\\vec{p}\\cdot\\vec{q}}{|\\vec{p}|^{2}}\\right)\\vec{p}=\\left(\\dfrac{\\vec{p}\\cdot\\vec{q}}{\\vec{p}\\cdot\\vec{p}}\\right)\\vec{p}.$$\nTherefore\n$$\\vec{r}=\\vec{BA}+\\vec{AX}=-\\vec{q}+\\left(\\dfrac{\\vec{p}\\cdot\\vec{q}}{\\vec{p}\\cdot\\vec{p}}\\right)\\vec{p}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2012/J6fh5bJMpbtUOm1J"
+      },
+      "source_pages": [
+        29
+      ],
+      "year": 2012,
+      "shift": 1,
+      "exam_date": "2012-04-29"
+    },
+    {
+      "id": "jee-main-2014-06-apr:q56",
+      "q_no": 56,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "What is the product \"C\" after following reactions:",
+        "images": [
+          {
+            "path": "assets/full_papers/2014/jee-main-2014-06-apr/q56_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q56"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Ethylene",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Acetyl chloride",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Acetaldehyde",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Acetylene",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Ethylene (A).\n\nThe reaction sequence is acetic acid treated successively with $\\mathrm{LiAlH_4}$, $\\mathrm{PCl_5}$ and alcoholic $\\mathrm{KOH}$.\n$\\mathrm{LiAlH_4}$ reduces the carboxylic acid to the primary alcohol, so $A$ is ethanol:\n$$\\ce{CH3COOH ->[LiAlH4] CH3CH2OH}.$$\n$\\mathrm{PCl_5}$ replaces $-\\mathrm{OH}$ by $-\\mathrm{Cl}$, so $B$ is chloroethane:\n$$\\ce{CH3CH2OH + PCl5 -> CH3CH2Cl + POCl3 + HCl}.$$\nAlcoholic $\\mathrm{KOH}$ removes $\\mathrm{HCl}$ from chloroethane, so $C$ is ethylene:\n$$\\ce{CH3CH2Cl + KOH ->[alcohol] CH2=CH2 + KCl + H2O}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2014-offline/KSljIbOdOsUXiiao"
+      },
+      "source_pages": [
+        20
+      ],
+      "year": 2014,
+      "shift": 1,
+      "exam_date": "2014-04-06"
+    },
+    {
+      "id": "jee-main-2015-10-apr-online:q24",
+      "q_no": 24,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A telescope has an objective lens of focal length 150 cm and an eyepiece of focal length 5 cm. If a 50 m tall tower at a distance of 1 km is observed through this telescope in a normal setting, the angle formed by the image of the tower is$\\theta$, then$\\theta$is close to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$1^{\\circ}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$15^{\\circ}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$30^{\\circ}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$60^{\\circ}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $60^{\\circ}$ (D).\n\nThe tower subtends at the objective an angle $\\alpha$ with\n$$\\tan\\alpha=\\dfrac{50}{1000}=0.05.$$\nThe objective forms the image in its focal plane, of height\n$$h'=f_o\\tan\\alpha=150\\times 0.05=7.5\\,\\mathrm{cm}.$$\nIn normal adjustment this image lies at the focus of the eyepiece, so the final image subtends $\\theta$ with\n$$\\tan\\theta=\\dfrac{h'}{f_e}=\\dfrac{7.5}{5}=1.5.$$\nThus $\\theta=\\tan^{-1}1.5\\approx 56^{\\circ}$, which is close to $60^{\\circ}$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2015-online-10th-april-morning-slot/ZUJEJlFFdsqUgrR8wEvpW"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2015,
+      "shift": 1,
+      "exam_date": "2015-04-10"
+    },
+    {
+      "id": "jee-main-2016-09-apr-online:q82",
+      "q_no": 82,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The minimum distance of a point on the curve$y = x^2 - 4$from the origin is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{\\sqrt{19}}{2}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\sqrt{\\dfrac{15}{2}}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{\\sqrt{15}}{2}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\sqrt{\\dfrac{19}{2}}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{\\sqrt{15}}{2}$ (C).\n\nA point on $y=x^{2}-4$ is $(\\alpha,\\alpha^{2}-4)$. Its squared distance from the origin is\n$$D^{2}=\\alpha^{2}+(\\alpha^{2}-4)^{2}=\\alpha^{4}-7\\alpha^{2}+16.$$\nWith $t=\\alpha^{2}\\ge 0$,\n$$D^{2}=t^{2}-7t+16=\\left(t-\\dfrac{7}{2}\\right)^{2}+16-\\dfrac{49}{4}.$$\nThe minimum occurs at $t=7/2$, where\n$$D^{2}=\\dfrac{15}{4}\\Rightarrow D=\\dfrac{\\sqrt{15}}{2}.$$\nAt $\\alpha=0$, $D=4$, which is larger.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2016-online-9th-april-morning-slot/byueGoFmiFA0tNnAffoxb"
+      },
+      "source_pages": [
+        29
+      ],
+      "year": 2016,
+      "shift": 1,
+      "exam_date": "2016-04-09"
+    },
+    {
+      "id": "jee-main-2017-08-apr-online:q19",
+      "q_no": 19,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A magnetic dipole in a constant magnetic field has:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "maximum potential energy when the torque is maximum.",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "zero potential energy when the torque is minimum.",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "zero potential energy when the torque is maximum.",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "minimum potential energy when the torque is maximum.",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: zero potential energy when the torque is maximum (C).\n\nIn a uniform magnetic field the torque on a magnetic dipole is $\\tau=MB\\sin\\theta$, with the usual zero of potential energy along the field.\nTorque is maximum when $\\theta=90^{\\circ}$.\nThe potential energy is $U=-MB\\cos\\theta$, so at maximum torque\n$$U=-MB\\cos 90^{\\circ}=0.$$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2017-online-8th-april-morning-slot/Drlzzr2yckzbHOLvHl6fy"
+      },
+      "source_pages": [
+        10
+      ],
+      "year": 2017,
+      "shift": 1,
+      "exam_date": "2017-04-08"
+    },
+    {
+      "id": "jee-main-2018-08-apr:q36",
+      "q_no": 36,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following lines correctly show the temperature dependence of equilibrium constant K, for an exothermic reaction?",
+        "images": [
+          {
+            "path": "assets/full_papers/2018/jee-main-2018-08-apr/q36_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q36"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "A & D",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "A & B",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "B & C",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "C & D",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: A and B (B).\n\nFrom $\\Delta G^{\\circ}=\\Delta H^{\\circ}-T\\Delta S^{\\circ}$ and $\\Delta G^{\\circ}=-RT\\ln K$,\n$$\\ln K=-\\dfrac{\\Delta H^{\\circ}}{R}\\cdot\\dfrac{1}{T}+\\dfrac{\\Delta S^{\\circ}}{R}.$$\nA plot of $\\ln K$ against $1/T$ is a straight line of slope $-\\Delta H^{\\circ}/R$ and intercept $\\Delta S^{\\circ}/R$.\nFor an exothermic reaction $\\Delta H^{\\circ}<0$, so the slope is positive. Lines A and B have positive slope; C and D do not.\nThe sign of $\\Delta S^{\\circ}$ only fixes the intercept, so both A and B are possible temperature dependences for an exothermic reaction.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2018-offline/N1hsjL3hpYi1Ssfw"
+      },
+      "source_pages": [
+        17
+      ],
+      "year": 2018,
+      "shift": 1,
+      "exam_date": "2018-04-08"
+    },
+    {
+      "id": "jee-main-2018-15-apr-shift-2-online:q15",
+      "q_no": 15,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A solid ball of radius R has a charge density$\\rho$given by$\\rho = \\rho_0\\left(1 - \\frac{r}{R}\\right)$for$0 \\leq r \\leq R$. The electric field outside the ball is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{\\rho_0 R^{3}}{\\varepsilon_0 r^{2}}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{\\rho_0 R^{3}}{12\\varepsilon_0 r^{2}}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{4\\rho_0 R^{3}}{3\\varepsilon_0 r^{2}}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{3\\rho_0 R^{3}}{4\\varepsilon_0 r^{2}}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{\\rho_0 R^{3}}{12\\varepsilon_0 r^{2}}$ (B).\n\nOutside the ball, $E=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q}{r^{2}}$.\nThe total charge is\n$$q=\\int_0^{R}\\rho_0\\left(1-\\dfrac{r}{R}\\right)4\\pi r^{2}\\,dr=4\\pi\\rho_0\\left[\\dfrac{r^{3}}{3}-\\dfrac{r^{4}}{4R}\\right]_0^{R}=4\\pi\\rho_0\\cdot\\dfrac{R^{3}}{12}.$$\nHence\n$$E=\\dfrac{1}{4\\pi\\varepsilon_0}\\cdot\\dfrac{4\\pi\\rho_0 R^{3}}{12 r^{2}}=\\dfrac{\\rho_0 R^{3}}{12\\varepsilon_0 r^{2}}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2018-online-15th-april-evening-slot/hgkqbGjnZ0JRMHv42SsFg"
+      },
+      "source_pages": [
+        7
+      ],
+      "year": 2018,
+      "shift": 2,
+      "exam_date": "2018-04-15"
+    },
+    {
+      "id": "jee-main-2018-15-apr-shift-2-online:q36",
+      "q_no": 36,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Given (i) 2 Fe$_2$O$_3$(s)$\\rightarrow$4 Fe(s) + 3 O$_2$(g);$\\Delta_r G^\\circ$= +1487.0 k J mol$^{-1}$(ii) 2 CO(g) + O$_2$(g)$\\rightarrow$2 CO$_2$(g);$\\Delta_r G^\\circ$= -514.4 k J mol$^{-1}$Free energy change,$\\Delta_r G^\\circ$for the reaction 2 Fe$_2$O$_3$(s) + 6 CO(g)$\\rightarrow$4 Fe(s) + 6 CO$_2$(g) will be:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "-112.4 k J mol$^{-1}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "-56.2 k J mol$^{-1}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "-208.0 k J mol$^{-1}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "-168.2 k J mol$^{-1}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $-56.2\\,\\mathrm{kJ\\,mol^{-1}}$ (B).\n\nMultiply reaction (ii) by 3:\n$$\\ce{6CO(g) + 3O2(g) -> 6CO2(g)},\\qquad \\Delta_r G^{\\circ}=3\\times(-514.4)=-1543.2\\,\\mathrm{kJ\\,mol^{-1}}.$$\nAdd reaction (i):\n$$\\ce{2Fe2O3(s) + 6CO(g) -> 4Fe(s) + 6CO2(g)},$$\n$$\\Delta_r G^{\\circ}=1487.0-1543.2=-56.2\\,\\mathrm{kJ\\,mol^{-1}}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2018-online-15th-april-evening-slot/nF98raqXNVt1Pqygegj2P"
+      },
+      "source_pages": [
+        14
+      ],
+      "year": 2018,
+      "shift": 2,
+      "exam_date": "2018-04-15"
+    },
+    {
+      "id": "jee-main-2019-10-apr-shift-2:q19",
+      "q_no": 19,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "In free space, a particle A of charge 1 μC is held fixed at point P. Another particle B of the same charge and mass 4 μg is kept at a distance of 1 mm from P. If B is released, then its velocity at a distance of 9 mm from P is: [Take$\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9$N m$^2$C$^{-2}$]",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$1.0\\,\\mathrm{m\\,s^{-1}}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$6.32\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$2.0\\times 10^{3}\\,\\mathrm{m\\,s^{-1}}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$1.5\\times 10^{2}\\,\\mathrm{m\\,s^{-1}}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $6.32\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}$ (B).\n\nHere $q_A=q_B=1\\,\\mu\\mathrm{C}=10^{-6}\\,\\mathrm{C}$ and $m_B=4\\,\\mu\\mathrm{g}=4\\times 10^{-9}\\,\\mathrm{kg}$. The distances are $r_1=10^{-3}\\,\\mathrm{m}$ and $r_2=9\\times 10^{-3}\\,\\mathrm{m}$.\n$$\\dfrac{1}{2}m_B v^{2}=\\dfrac{1}{4\\pi\\varepsilon_0}q_A q_B\\left(\\dfrac{1}{r_1}-\\dfrac{1}{r_2}\\right)$$\n$$\\dfrac{1}{2}(4\\times 10^{-9})v^{2}=9\\times 10^{9}\\times(10^{-6})^{2}\\left(10^{3}-\\dfrac{10^{3}}{9}\\right)=8\\times 10^{3}.$$\n$$v^{2}=4\\times 10^{9},\\qquad v=6.32\\times 10^{4}\\,\\mathrm{m\\,s^{-1}}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-10th-april-evening-slot/mKDPC385uLb9zFngSX3rsa0w2w9jwzam63i"
+      },
+      "source_pages": [
+        34
+      ],
+      "year": 2019,
+      "shift": 2,
+      "exam_date": "2019-04-10"
+    },
+    {
+      "id": "jee-main-2020-03-sep-shift-2:q37",
+      "q_no": 37,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The d-electron configuration of$[Ru(en)_3]Cl_2$, and$[Fe(H_2 O)_6]Cl_2$respectively are:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$t_{2 g}^6 e_g^0$and$t_{2 g}^6 e_g^0$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$t_{2 g}^4 e_g^2$and$t_{2 g}^6 e_g^0$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$t_{2 g}^6 e_g^0$and$t_{2 g}^4 e_g^2$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$t_{2 g}^4 e_g^2$and$t_{2 g}^4 e_g^2$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $t_{2g}^{6}e_g^{0}$ and $t_{2g}^{4}e_g^{2}$ (C).\n\nIn $[\\mathrm{Ru(en)_3}]\\mathrm{Cl_2}$, ruthenium is $\\mathrm{Ru^{2+}}$ ($4d^{6}$). Ethylenediamine is a strong-field ligand for $4d$ ions, so the complex is low spin: $t_{2g}^{6}e_g^{0}$.\nIn $[\\mathrm{Fe(H_2O)_6}]\\mathrm{Cl_2}$, iron is $\\mathrm{Fe^{2+}}$ ($3d^{6}$). Water is a weak-field ligand, so the complex is high spin: $t_{2g}^{4}e_g^{2}$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2020-online-3rd-september-evening-slot/IbmQJ85JPADbQ2iTtIjgy2xukf3iy9ik"
+      },
+      "source_pages": [
+        13
+      ],
+      "year": 2020,
+      "shift": 2,
+      "exam_date": "2020-09-03"
+    },
+    {
+      "id": "jee-main-2020-07-jan-shift-2:q07",
+      "q_no": 7,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Under an adiabatic process, the volume of an ideal gas gets doubled. Consequently, the mean collision time between the gas molecules changes from$\\tau_1$to$\\tau_2$. If$\\frac{C_p}{C_v} = \\gamma$for this gas then a good estimate for$\\frac{\\tau_2}{\\tau_1}$is given by",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$(2)^{\\frac{1+\\gamma}{2}}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$2$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\left(\\dfrac{1}{2}\\right)^{\\frac{1+\\gamma}{2}}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\left(\\dfrac{1}{2}\\right)^{\\gamma}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $(2)^{(1+\\gamma)/2}$ (A).\n\nThe mean free path is $\\lambda=V/(\\sqrt{2}\\pi d^{2} N)$, so $\\lambda\\propto V$ at fixed $N$. The mean speed satisfies $\\bar v\\propto\\sqrt{T}$. The mean collision time is therefore\n$$\\tau=\\dfrac{\\lambda}{\\bar v}\\propto\\dfrac{V}{\\sqrt{T}}.$$\nFor an adiabatic process $TV^{\\gamma-1}$ is constant, so $T\\propto V^{1-\\gamma}$ and $\\sqrt{T}\\propto V^{(1-\\gamma)/2}$.\n$$\\tau\\propto V^{1-(1-\\gamma)/2}=V^{(1+\\gamma)/2}.$$\nWhen the volume doubles,\n$$\\dfrac{\\tau_2}{\\tau_1}=(2)^{(1+\\gamma)/2}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2020-online-7th-january-evening-slot/dw958HyEAv1F85NhVH7k9k2k5f77x3m"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2020,
+      "shift": 2,
+      "exam_date": "2020-01-07"
+    },
+    {
+      "id": "jee-main-2020-08-jan-shift-2:q62",
+      "q_no": 62,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let$S$, be the set of all functions$f: [0, 1] \\rightarrow R$, which are continuous on [0, 1], and differentiable on (0, 1). Then for every$f$in$S$, there exists$c \\in (0, 1)$, depending on$f$, such that.",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$|f(c)-f(1)|<|f'(c)|$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$|f(c)+f(1)|<(1+c)|f'(c)|$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$|f(c)-f(1)|<(1-c)|f'(c)|$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "None",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: None (D).\n\nTake the constant function $f(x)=k$ on $[0,1]$. It belongs to $S$, and $f'(c)=0$ for every $c\\in(0,1)$.\nOption (A) becomes $0<0$, which is false.\nOption (B) becomes $|2k|<0$, which is false.\nOption (C) becomes $0<0$, which is false.\nSo none of (A), (B) or (C) holds for every function in $S$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2020-online-8th-january-evening-slot/hdTiOWFqbqx1gGwexE7k9k2k5hiwqze"
+      },
+      "source_pages": [
+        11
+      ],
+      "year": 2020,
+      "shift": 2,
+      "exam_date": "2020-01-08"
+    },
+    {
+      "id": "jee-main-2020-09-jan-shift-2:q01",
+      "q_no": 1,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "For the four sets of three measured physical quantities as given below. Which of the following options is correct?$(i)$$A_1 = 24.36, B_1 = 0.0724, C_1 = 256.2$$(ii)$$A_2 = 24.44, B_2 = 16.082, C_2 = 240.2$$(iii)$$A_3 = 25.2, B_3 = 19.2812, C_3 = 236.183$$(iv)$$A_4 = 25, B_4 = 236.191, C_4 = 19.5$",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$A_1+B_1+C_1=A_2+B_2+C_2=A_3+B_3+C_3=A_4+B_4+C_4$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$A_4+B_4+C_4<A_1+B_1+C_1<A_3+B_3+C_3<A_2+B_2+C_2$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$A_4+B_4+C_4<A_1+B_1+C_1=A_2+B_2+C_2=A_3+B_3+C_3$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$A_4+B_4+C_4>A_3+B_3+C_3=A_2+B_2+C_2>A_1+B_1+C_1$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $A_4+B_4+C_4>A_3+B_3+C_3=A_2+B_2+C_2>A_1+B_1+C_1$ (D).\n\nA sum is reported to the least number of decimal places among the quantities added.\nSet (i): $24.36+0.0724+256.2=280.6324$, limited by $256.2$, so the sum is $280.6$.\nSet (ii): $24.44+16.082+240.2=280.722$, limited by $240.2$, so the sum is $280.7$.\nSet (iii): $25.2+19.2812+236.183=280.6642$, limited by $25.2$, so the sum is $280.7$.\nSet (iv): $25+236.191+19.5=280.691$, limited by $25$, so the sum is $281$.\nTherefore $281>280.7=280.7>280.6$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2020-online-9th-january-evening-slot/3gXwrUFQAXIKxIvf1I7k9k2k5lcx8s4"
+      },
+      "source_pages": [
+        17
+      ],
+      "year": 2020,
+      "shift": 2,
+      "exam_date": "2020-01-09"
+    },
+    {
+      "id": "jee-main-2020-09-jan-shift-2:q61",
+      "q_no": 61,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let$a - 2 b + c = 1$. If$f(x) = \\begin{vmatrix} x+a & x+2 & x+1 \\\\ x+b & x+3 & x+2 \\\\ x+c & x+4 & x+3 \\end{vmatrix}$, then:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$f(50)=1$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$f(-50)=-1$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$f(50)=-501$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$f(-50)=501$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $f(50)=1$ (A).\n\n$$f(x)=\\begin{vmatrix} x+a & x+2 & x+1 \\\\ x+b & x+3 & x+2 \\\\ x+c & x+4 & x+3 \\end{vmatrix}.$$\nReplace $C_2$ by $C_2-C_3$ and then $R_2$ by $R_2-R_1$, $R_3$ by $R_3-R_1$:\n$$f(x)=\\begin{vmatrix} x+a & 1 & x+1 \\\\ b-a & 0 & 1 \\\\ c-a & 0 & 2 \\end{vmatrix}.$$\nExpanding along the second column,\n$$f(x)=-\\bigl(2(b-a)-(c-a)\\bigr)= -2b+2a+c-a=a-2b+c.$$\nGiven $a-2b+c=1$, the determinant is $1$ for every $x$. In particular $f(50)=1$ and $f(-50)=1$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/jee-main"
+      },
+      "source_pages": [
+        24
+      ],
+      "year": 2020,
+      "shift": 2,
+      "exam_date": "2020-01-09"
+    },
+    {
+      "id": "jee-main-2021-16-mar-shift-1:q85",
+      "q_no": 85,
+      "subject": "mathematics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "Let $P=\\begin{bmatrix}-30 & 20 & 56\\\\ 90 & 140 & 112\\\\ 120 & 60 & 14\\end{bmatrix}$ and $A=\\begin{bmatrix}2 & 7 & \\omega^{2}\\\\ -1 & -\\omega & 1\\\\ 0 & -\\omega & -\\omega+1\\end{bmatrix}$ where $\\omega=\\dfrac{-1+i\\sqrt{3}}{2}$, and $I_3$ be the identity matrix of order $3$. If the determinant of the matrix $(P^{-1}AP-I_3)^{2}$ is $\\alpha\\omega^{2}$, then the value of $\\alpha$ is equal to",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 36,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct value: $36$.\n\nSince $I_3=P^{-1}I_3 P$,\n$$P^{-1}AP-I_3=P^{-1}(A-I_3)P.$$\n$P$ is invertible, so\n$$\\bigl|(P^{-1}AP-I_3)^{2}\\bigr|=|A-I_3|^{2}.$$\n$$A-I_3=\\begin{bmatrix}1 & 7 & \\omega^{2}\\\\ -1 & -\\omega-1 & 1\\\\ 0 & -\\omega & -\\omega\\end{bmatrix},$$\n$$|A-I_3|=1\\bigl(\\omega(\\omega+1)+\\omega\\bigr)-7(\\omega)+\\omega^{2}(\\omega)=\\omega^{2}+2\\omega-7\\omega+\\omega^{3}=\\omega^{2}-5\\omega+1.$$\nUsing $1+\\omega+\\omega^{2}=0$ and $\\omega^{3}=1$,\n$$\\omega^{2}-5\\omega+1=-6\\omega.$$\nHence $|A-I_3|^{2}=36\\omega^{2}=\\alpha\\omega^{2}$, so $\\alpha=36$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/let-p--left-matrix--30--20--56-cr-jee-main-mathematics-trigonometric-functions-and-equations-zautv1ri5wsa56p9"
+      },
+      "source_pages": [
+        30
+      ],
+      "year": 2021,
+      "shift": 1,
+      "exam_date": "2021-03-16"
+    },
+    {
+      "id": "jee-main-2021-25-jul-shift-1:q47",
+      "q_no": 47,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which one of the following compounds will liberate CO$_2$, when treated with Na HCO$_3$?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$(\\mathrm{CH_3})_3\\mathrm{NH}^{+}\\mathrm{Cl}^{-}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$(\\mathrm{CH_3})_4\\mathrm{N}^{+}\\mathrm{OH}^{-}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\mathrm{CH_3CONH_2}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\mathrm{CH_3NH_2}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $(\\mathrm{CH_3})_3\\mathrm{NH}^{+}\\mathrm{Cl}^{-}$ (A).\n\n$\\mathrm{NaHCO_3}$ releases $\\mathrm{CO_2}$ only with a proton donor, which converts $\\mathrm{HCO_3}^{-}$ into $\\mathrm{H_2CO_3}$.\nTrimethylammonium chloride is the salt of a weak base with $\\mathrm{HCl}$, so its cation donates a proton:\n$$\\ce{(CH3)3NH+Cl- + NaHCO3 -> (CH3)3N + NaCl + H2O + CO2}.$$\nTetramethylammonium hydroxide is a strong base, acetamide is essentially neutral, and methylamine is a base, so none of them liberates $\\mathrm{CO_2}$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-25th-july-morning-shift/1krut6bj9"
+      },
+      "source_pages": [
+        15
+      ],
+      "year": 2021,
+      "shift": 1,
+      "exam_date": "2021-07-25"
+    },
+    {
+      "id": "jee-main-2021-25-jul-shift-2:q39",
+      "q_no": 39,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which among the following is the strongest acid?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\mathrm{CH_3CH_2CH_2CH_3}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "toluene",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "cyclopropene",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "cyclopentadiene",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: cyclopentadiene (D).\n\nAcid strength follows the stability of the conjugate base formed by loss of a C–H proton.\nButane gives a localized alkyl carbanion, so it is an extremely weak acid.\nToluene gives the resonance-stabilized benzyl anion, more acidic than butane but still weak.\nCyclopropene loses the $\\mathrm{CH_2}$ proton to give the cyclopropenyl anion, a $4\\pi$ antiaromatic system, so cyclopropene is a very weak acid.\nCyclopentadiene loses the $\\mathrm{CH_2}$ proton to give the cyclopentadienyl anion, a $6\\pi$ aromatic system. That conjugate base is strongly stabilized, so cyclopentadiene is the strongest acid among the four.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-25th-july-evening-shift/1krxbaywt"
+      },
+      "source_pages": [
+        13
+      ],
+      "year": 2021,
+      "shift": 2,
+      "exam_date": "2021-07-25"
+    },
+    {
+      "id": "jee-main-2021-27-jul-shift-1:q83",
+      "q_no": 83,
+      "subject": "mathematics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "Let$f(x) = \\begin{vmatrix} \\sin^2 x & -2 + \\cos^2 x & \\cos 2 x \\\\ 2 + \\sin^2 x & \\cos^2 x & \\cos 2 x \\\\ \\sin^2 x & \\cos^2 x & 1 + \\cos 2 x \\end{vmatrix}$,$x \\in [0, \\pi]$. Then the maximum value of$f(x)$is equal to _________.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 6,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct value: $6$.\n\nApply $R_1\\to R_1-R_2$ and $R_2\\to R_2-R_3$:\n$$f(x)=\\begin{vmatrix}-2 & -2 & 0\\\\ 2 & 0 & -1\\\\ \\sin^{2}x & \\cos^{2}x & 1+\\cos 2x\\end{vmatrix}.$$\nExpanding,\n$$f(x)=-2(\\cos^{2}x)+2(2+2\\cos 2x+\\sin^{2}x)$$\nafter using the cofactors of the first row. Simplifying with $\\cos 2x=\\cos^{2}x-\\sin^{2}x$ gives\n$$f(x)=4+2\\cos 2x.$$\nOn $[0,\\pi]$ the maximum of $\\cos 2x$ is $1$, so the maximum of $f(x)$ is $6$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-27th-july-morning-shift/1ks0ch3dj"
+      },
+      "source_pages": [
+        30
+      ],
+      "year": 2021,
+      "shift": 1,
+      "exam_date": "2021-07-27"
+    },
+    {
+      "id": "jee-main-2021-31-aug-shift-2:q11",
+      "q_no": 11,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "For a body executing S.H.M.:\n(1) Potential energy is always equal to its K.E.\n(2) Average potential and kinetic energy over any given time interval are always equal.\n(3) Sum of the kinetic and potential energy at any point of time is constant.\n(4) Average K.E. in one time period is equal to average potential energy in one time period.\nChoose the most appropriate option from the options given below:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "(3) and (4)",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "only (3)",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "(2) and (3)",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "only (2)",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (3) and (4) (A).\n\nFor SHM, $K=\\frac12 kA^{2}\\cos^{2}\\omega t$ and $U=\\frac12 kA^{2}\\sin^{2}\\omega t$.\n(1) $K=U$ only at $x=\\pm A/\\sqrt{2}$, not always. False.\n(2) Over an arbitrary interval the averages of $\\cos^{2}\\omega t$ and $\\sin^{2}\\omega t$ need not be equal. False.\n(3) $K+U=\\frac12 kA^{2}$ at every instant. True.\n(4) Over one full period the average of both $\\cos^{2}\\omega t$ and $\\sin^{2}\\omega t$ is $1/2$, so $\\langle K\\rangle=\\langle U\\rangle$. True.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-31st-august-evening-shift/1ktjpuusx"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2021,
+      "shift": 2,
+      "exam_date": "2021-08-31"
+    },
+    {
+      "id": "jee-main-2023-11-apr-shift-2:q65",
+      "q_no": 65,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If the $1011^{\\mathrm{th}}$ term from the end in the binomial expansion of $\\left(\\dfrac{4x}{5}-\\dfrac{5}{2x}\\right)^{2022}$ is $1024$ times the $1011^{\\mathrm{th}}$ term from the beginning, then $|x|$ is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{5}{16}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$8$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$12$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$15$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{5}{16}$ (A).\n\nThe $1011^{\\mathrm{th}}$ term from the beginning is\n$$T_{1011}={}^{2022}C_{1010}\\left(\\dfrac{4x}{5}\\right)^{1012}\\left(-\\dfrac{5}{2x}\\right)^{1010}.$$\nThe $1011^{\\mathrm{th}}$ term from the end is\n$${}^{2022}C_{1010}\\left(-\\dfrac{5}{2x}\\right)^{1012}\\left(\\dfrac{4x}{5}\\right)^{1010}.$$\nThe given condition becomes\n$$\\left(-\\dfrac{5}{2x}\\right)^{2}=2^{10}\\left(\\dfrac{4x}{5}\\right)^{2},$$\nso\n$$x^{4}=\\dfrac{5^{4}}{2^{16}}\\qquad\\Rightarrow\\qquad |x|=\\dfrac{5}{16}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-11th-april-evening-shift/1lgsvbm4o"
+      },
+      "source_pages": [
+        23
+      ],
+      "year": 2023,
+      "shift": 2,
+      "exam_date": "2023-04-11"
+    },
+    {
+      "id": "jee-main-2023-29-jan-shift-1:q80",
+      "q_no": 80,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Fifteen football players of a club-team are given $15$ T-shirts with their names written on the backside. If the players pick up the T-shirts randomly, then the probability that at least $3$ players pick the correct T-shirt is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{1}{6}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{2}{15}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{5}{24}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$0.08$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $0.08$ (D).\n\nThe number of derangements of $n$ objects is\n$$D_n=n!\\sum_{k=0}^{n}\\dfrac{(-1)^{k}}{k!}.$$\nExactly $r$ players receive their own T-shirts in $\\binom{15}{r}D_{15-r}$ ways, out of $15!$ equally likely distributions.\n$$P(\\text{at least }3)=1-\\dfrac{D_{15}}{15!}-\\dfrac{15\\,D_{14}}{15!}-\\dfrac{\\binom{15}{2}D_{13}}{15!}.$$\nFor these large indices, $D_n\\approx n!/e$, so\n$$P(\\text{at least }3)\\approx 1-\\dfrac{1}{e}-\\dfrac{1}{e}-\\dfrac{1}{2e}=1-\\dfrac{5}{2e}\\approx 0.080.$$\nThe exact value is about $0.0803$, which matches $0.08$. The other options are about $0.167$, $0.133$ and $0.208$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-29th-january-morning-shift/1ldsuemqy"
+      },
+      "source_pages": [
+        29
+      ],
+      "year": 2023,
+      "shift": 1,
+      "exam_date": "2023-01-29"
     }
   ],
   "count": 21735
