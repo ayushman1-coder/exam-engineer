@@ -1080350,7 +1080350,272 @@
       "year": 2022,
       "shift": 2,
       "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-28-jun-shift-1:q20",
+      "q_no": 20,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Match List-I with List-II.\nList-I (Signal Type): (A) Television signal, (B) Radio signal, (C) High Quality Music, (D) Human speech.\nList-II (Bandwidth): (I) 3 kHz, (II) 20 kHz, (III) 2 MHz, (IV) 6 MHz.\nChoose the correct answer from the options given below:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "A-I, B-II, C-III, D-IV",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "A-IV, B-III, C-I, D-II",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "A-IV, B-III, C-II, D-I",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "A-I, B-II, C-IV, D-III",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: A-IV, B-III, C-II, D-I (C).\n\nThe standard bandwidths used for these signals are:\n- a television signal needs about $6\\,\\mathrm{MHz}$, so A matches IV;\n- a radio signal is allotted about $2\\,\\mathrm{MHz}$, so B matches III;\n- high quality music occupies the audible range up to about $20\\,\\mathrm{kHz}$, so C matches II;\n- human speech is adequately carried by about $3\\,\\mathrm{kHz}$, so D matches I.\n\nThis is the matching A-IV, B-III, C-II, D-I. The official answer is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "byjus",
+        "sarthaks_url": "https://byjus.com/jee/jee-main-2022-question-paper-physics-june-28-shift-1/"
+      },
+      "source_pages": [
+        9
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-28"
+    },
+    {
+      "id": "jee-main-2022-28-jun-shift-2:q32",
+      "q_no": 32,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Consider the following statements:\n(A) The principal quantum number $n$ is a positive integer with values of $n=1,2,3,\\ldots$\n(B) The azimuthal quantum number $l$ for a given $n$ can have values $l=0,1,2,\\ldots,n$ and has $(2n+1)$ values.\n(C) Magnetic orbital quantum number $m_l$ for a particular $l$ has $(2l+1)$ values.\n(D) $\\pm 1/2$ are the two possible orientations of electron spin.\n(E) For $l=5$, there will be a total of 9 orbitals.\nWhich of the above statements are correct?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "(A), (B) and (C)",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "(A), (C), (D) and (E)",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "(A), (C) and (D)",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "(A), (B), (C) and (D)",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (A), (C) and (D) (C).\n\n(A) is correct: the principal quantum number takes the positive integer values $1,2,3,\\ldots$.\n\n(B) is incorrect: for a given $n$, the azimuthal quantum number runs only from $0$ to $n-1$, so it has $n$ values, not $2n+1$.\n\n(C) is correct: for a given $l$, $m_l$ runs from $-l$ to $+l$ and therefore has $2l+1$ values.\n\n(D) is correct: the spin magnetic quantum number has the two values $+1/2$ and $-1/2$.\n\n(E) is incorrect: the number of orbitals for a given $l$ is $2l+1$. For $l=5$ that is $11$, not $9$.\n\nHence only (A), (C) and (D) are correct. The official answer is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "myrankers+nta-key",
+        "sarthaks_url": "https://myrankers.com/wp-content/uploads/2022/07/28-06-Chemistry-Paper-With-Solution-S-02.pdf"
+      },
+      "source_pages": [
+        14
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-28"
+    },
+    {
+      "id": "jee-main-2022-28-jun-shift-2:q33",
+      "q_no": 33,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Match List-I with List-II.\nList-I (Oxide): (A) $\\mathrm{Cl_2O_7}$, (B) $\\mathrm{Na_2O}$, (C) $\\mathrm{Al_2O_3}$, (D) $\\mathrm{N_2O}$.\nList-II (Nature): (I) Amphoteric, (II) Basic, (III) Neutral, (IV) Acidic.\nChoose the correct answer from the options given below:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "(A)-(IV), (B)-(III), (C)-(I), (D)-(II)",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "(A)-(IV), (B)-(II), (C)-(I), (D)-(III)",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "(A)-(II), (B)-(IV), (C)-(III), (D)-(I)",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (A)-(IV), (B)-(II), (C)-(I), (D)-(III) (B).\n\n$\\mathrm{Cl_2O_7}$ is the anhydride of perchloric acid, so it is an acidic oxide and matches (IV).\n\n$\\mathrm{Na_2O}$ reacts with water to give $\\mathrm{NaOH}$, so it is a basic oxide and matches (II).\n\n$\\mathrm{Al_2O_3}$ reacts with both acids and bases, so it is amphoteric and matches (I).\n\n$\\mathrm{N_2O}$ does not form a salt with acids or bases, so it is a neutral oxide and matches (III).\n\nThe official answer is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku+collegedekho",
+        "sarthaks_url": "https://cracku.in/33-match-list-i-with-list-ii-list-i-list-ii-a-cl2o7-i-x-nta-jee-main-28-june-2022-shift-2"
+      },
+      "source_pages": [
+        14
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-28"
+    },
+    {
+      "id": "jee-main-2022-29-jun-shift-1:q62",
+      "q_no": 62,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let $\\{a_n\\}_{n=0}^{\\infty}$ be a sequence such that $a_0=a_1=0$ and $a_{n+2}=2a_{n+1}-a_n+1$ for all $n\\ge 0$. Then $\\displaystyle\\sum_{n=2}^{\\infty}\\dfrac{a_n}{7^n}$ is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{6}{343}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{7}{216}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{8}{343}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{49}{216}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $7/216$ (B).\n\nThe first terms from the recurrence are $a_2=1$, $a_3=3$, $a_4=6$, $a_5=10$. In general $a_n=n(n-1)/2$, which satisfies $a_0=a_1=0$ and the recurrence.\n\nTherefore\n$$S=\\sum_{n=2}^{\\infty}\\dfrac{a_n}{7^n}=\\dfrac{1}{2}\\sum_{n=2}^{\\infty}n(n-1)\\left(\\dfrac{1}{7}\\right)^n.$$\nDifferentiating the geometric series twice gives\n$$\\sum_{n=2}^{\\infty}n(n-1)x^n=\\dfrac{2x^2}{(1-x)^3},\\qquad |x|<1.$$\nWith $x=1/7$,\n$$\\sum_{n=2}^{\\infty}n(n-1)\\left(\\dfrac{1}{7}\\right)^n=\\dfrac{2/49}{(6/7)^3}=\\dfrac{7}{108}.$$\nHence $S=7/216$.\n\nThe official answer is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku+byjus",
+        "sarthaks_url": "https://cracku.in/62-let-ann0infty-be-a-sequence-such-that-a0-a1-0-and--x-nta-jee-main-29-june-2022-shift-1"
+      },
+      "source_pages": [
+        20
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-29"
+    },
+    {
+      "id": "jee-main-2022-29-jun-shift-1:q70",
+      "q_no": 70,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let $A=[a_{ij}]$ be a square matrix of order 3 such that $a_{ij}=2^{j-i}$ for all $i,j=1,2,3$. Then the matrix $A^{2}+A^{3}+\\cdots+A^{10}$ is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\left(\\dfrac{3^{10}-1}{2}\\right)A$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\left(\\dfrac{3^{10}+1}{2}\\right)A$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\left(\\dfrac{3^{10}+3}{2}\\right)A$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\left(\\dfrac{3^{10}-3}{2}\\right)A$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\left(\\dfrac{3^{10}-3}{2}\\right)A$ (D).\n\nThe entries are $a_{ij}=2^{j-i}$, so\n$$A=\\begin{bmatrix}1&2&4\\\\1/2&1&2\\\\1/4&1/2&1\\end{bmatrix}.$$\nDirect multiplication gives $A^{2}=3A$. Multiplying repeatedly by $A$ then gives $A^{n}=3^{n-1}A$ for $n\\ge 1$.\n\nTherefore\n$$A^{2}+A^{3}+\\cdots+A^{10}=(3+3^{2}+\\cdots+3^{9})A=3\\dfrac{3^{9}-1}{3-1}A=\\dfrac{3^{10}-3}{2}A.$$\n\nOn this paper that expression is option (D), and the printed answer is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "collegedekho+official-paper",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2023/01/17/2906-maths-paper-with-solution-morning.pdf"
+      },
+      "source_pages": [
+        22
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-29"
     }
   ],
-  "count": 21594
+  "count": 21599
 }
