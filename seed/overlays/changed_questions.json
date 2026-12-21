@@ -406918,28 +406918,28 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match the following correctly\n\n(i) Zymase\n(ii) Urease\n(iii) Diastase\n(iv) Pepsin\n\n(a) Stomach\n(b) Yeast\n(c) Malt\n(d) Soyabean",
+        "latex": "Match the following correctly.\n\n(i) Zymase — (a) Stomach\n(ii) Urease — (b) Yeast\n(iii) Diastase — (c) Malt\n(iv) Pepsin — (d) Soyabean",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "$(i)-B; (ii)-D; (iii)-C; (iv)-A$",
+          "latex": "(i)-B; (ii)-D; (iii)-C; (iv)-A",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$(i)-B; (ii)-A; (iii)-C; (iv)-D$",
+          "latex": "(i)-B; (ii)-A; (iii)-C; (iv)-D",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$(i)-A; (ii)-B; (iii)-C; (iv)-D$",
+          "latex": "(i)-A; (ii)-B; (iii)-C; (iv)-D",
           "image": null
         },
         {
           "label": "D",
-          "latex": "$(i)-D; (ii)-C; (iii)-B; (iv)-A$",
+          "latex": "(i)-D; (ii)-C; (iii)-B; (iv)-A",
           "image": null
         }
       ],
@@ -406951,9 +406951,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: (i)-B; (ii)-D; (iii)-C; (iv)-A (A).\n\nOn this paper the lists are (i) Zymase, (ii) Urease, (iii) Diastase, (iv) Pepsin and (a) Stomach, (b) Yeast, (c) Malt, (d) Soyabean.\n\n- Zymase is the enzyme complex of yeast that ferments sugar to ethanol, so (i) matches (b).\n- Urease, which hydrolyses urea, is obtained from soyabean, so (ii) matches (d).\n- Diastase occurs in malt and converts starch to maltose, so (iii) matches (c).\n- Pepsin is the protein-digesting enzyme of the stomach, so (iv) matches (a).\n\nThe matching (i)-B, (ii)-D, (iii)-C, (iv)-A is option (A).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://www.canvasclasses.in/the-crucible/q/92776ed3-e035-4f6c-94ff-fabd8a87319a"
       },
       "source_pages": [
         19
@@ -1078456,7 +1078458,217 @@
       "year": 2023,
       "shift": 2,
       "exam_date": "2023-04-06"
+    },
+    {
+      "id": "jee-main-2022-24-jun-shift-2:q44",
+      "q_no": 44,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "$PCl_{5}$is well known but$NCl_{5}$is not. Because,",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$N$does not have vacant$d$-orbital",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$P$does not have$2 d$orbitals",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Back bonding in$NCl_{5}$is not possible",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$N$atom is more electronegative so does not form$5$bonds",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $N$ does not have vacant $d$-orbital (A).\n\nTo form $\\mathrm{PCl_5}$, phosphorus must make five covalent bonds, so it has to expand its octet. Phosphorus is in the third period and has vacant $3d$ orbitals, so it can use $sp^3d$ hybridisation and form $\\mathrm{PCl_5}$.\n\nNitrogen is in the second period. Its valence shell has only $2s$ and $2p$ orbitals and no $d$ orbitals, so nitrogen cannot expand its octet beyond four bonds. $\\mathrm{NCl_5}$ therefore does not exist.\n\nOption (B) is wrong because phosphorus, not nitrogen, is the atom that uses $d$ orbitals, and the missing orbitals for nitrogen are not described as \"$2d$ orbitals of phosphorus\". Options (C) and (D) do not explain why nitrogen cannot form five bonds.\n\nHence the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://pyqside.com/pyq/q/Q53CD00F07787469-pcl5-is-well-known-but-ncl5-is-not-because"
+      },
+      "source_pages": [
+        13
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-24"
+    },
+    {
+      "id": "jee-main-2022-24-jun-shift-2:q50",
+      "q_no": 50,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "In the flame test of a mixture of salts, a green flame with blue centre was observed. Which one of the following cations may be present?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Calcium",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Copper",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Barium",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Strontium",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Copper (B).\n\nIn a flame test the cation is identified by the colour it gives to the flame.\n\n- $\\mathrm{Cu^{2+}}$ salts give a green flame with a blue centre.\n- $\\mathrm{Ba^{2+}}$ gives an apple-green flame, but not a green flame with a blue centre.\n- $\\mathrm{Ca^{2+}}$ gives a brick-red flame.\n- $\\mathrm{Sr^{2+}}$ gives a crimson-red flame.\n\nThe observed green flame with a blue centre is therefore due to copper. On this paper copper is option (B).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/pin-the-flame-test-of-a-mixture-of-salts-a-green-flame-wi-jee-main-chemistry-some-basic-concepts-of-chemistry-dyanobbmghe9hzec"
+      },
+      "source_pages": [
+        15
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-24"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-1:q79",
+      "q_no": 79,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let $X$ be a random variable having binomial distribution $B(7,p)$. If $P(X=3)=5P(X=4)$, then the sum of the mean and the variance of $X$ is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{105}{16}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{77}{36}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{31}{36}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{35}{36}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{77}{36}$ (B).\n\nFor $X\\sim B(7,p)$,\n$$P(X=3)=\\binom{7}{3}p^3(1-p)^4,\\qquad P(X=4)=\\binom{7}{4}p^4(1-p)^3.$$\nThe given condition $P(X=3)=5P(X=4)$ becomes\n$$\\binom{7}{3}p^3(1-p)^4=5\\binom{7}{4}p^4(1-p)^3.$$\nSince $\\binom{7}{3}=\\binom{7}{4}=35$ and $p\\ne 0$, $1-p\\ne 0$,\n$$1-p=5p\\Rightarrow 6p=1\\Rightarrow p=\\dfrac16,\\qquad 1-p=\\dfrac56.$$\n\nThe mean is $np=7\\cdot\\dfrac16=\\dfrac76$.\nThe variance is $np(1-p)=7\\cdot\\dfrac16\\cdot\\dfrac56=\\dfrac{35}{36}$.\n\nTheir sum is\n$$\\dfrac76+\\dfrac{35}{36}=\\dfrac{42}{36}+\\dfrac{35}{36}=\\dfrac{77}{36}.$$\nOn this paper that value is option (B).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/plet-x-be-a-random-variable-having-binomial-distribution-b-jee-main-mathematics-trigonometric-functions-and-equations-0r1r7vgyxozvddki"
+      },
+      "source_pages": [
+        27
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-24-jun-shift-1:q72",
+      "q_no": 72,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The domain of$f(x) = \\dfrac{\\cos^{-1}\\left(\\dfrac{x^{2}-5 x+6}{x^{2}-9}\\right)}{\\log(x^{2}-3 x+2)}$is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$x\\in\\left[-\\dfrac{1}{2},1\\right)\\cup(2,\\infty)-\\{3\\}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$x\\in\\left[-\\dfrac{1}{2},1\\right]\\cup(2,\\infty)-\\{3\\}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$x\\in\\left(-\\dfrac{1}{2},1\\right)\\cup[2,\\infty)-\\{3\\}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$x\\in\\left[-\\dfrac{1}{2},1\\right)\\cup[2,\\infty)-\\{3\\}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": null,
+        "status": "pending_separate_upload",
+        "images": []
+      },
+      "source_pages": [
+        25
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-24"
     }
   ],
-  "count": 21559
+  "count": 21563
 }
