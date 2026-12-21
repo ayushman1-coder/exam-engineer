@@ -412718,34 +412718,34 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match Row-I (Haworth structures shown in the figure) with Row-II (names). Choose the correct match from the options given below:\nROW-I (HAWORTH STRUCTURES) ROW-II (NAMES)\nA. see figure\\ni.\n𝛼\nα-D-(−)-Fru ct of uranos e\nB. see figure\nii.\n𝛽\nβ-D-(−)-Fru ct of uranos e\nC. see figure\niii.\n𝛼\nα-D-(−)-G lu copy ra nose\nD. see figure\niv.\n𝛽\nβ-D-(−)-G lu copy ra nose",
+        "latex": "Match items of Row I with those of Row II. The correct match is:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-25-jan-shift-1/q48_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Figure for Q48"
+            "alt": "Haworth structures P, Q, R and S with names i to iv"
           }
         ]
       },
       "options": [
         {
           "label": "A",
-          "latex": "-i, B-ii, C-iv, D-iii",
+          "latex": "$\\mathrm{P}\\rightarrow\\mathrm{iv}$, $\\mathrm{Q}\\rightarrow\\mathrm{iii}$, $\\mathrm{R}\\rightarrow\\mathrm{i}$, $\\mathrm{S}\\rightarrow\\mathrm{ii}$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "A-iv, B-iii, C-i, D-ii",
+          "latex": "$\\mathrm{P}\\rightarrow\\mathrm{i}$, $\\mathrm{Q}\\rightarrow\\mathrm{ii}$, $\\mathrm{R}\\rightarrow\\mathrm{iii}$, $\\mathrm{S}\\rightarrow\\mathrm{iv}$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "A-iii, B-ii, C-i, D-i",
+          "latex": "$\\mathrm{P}\\rightarrow\\mathrm{iii}$, $\\mathrm{Q}\\rightarrow\\mathrm{iv}$, $\\mathrm{R}\\rightarrow\\mathrm{ii}$, $\\mathrm{S}\\rightarrow\\mathrm{i}$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "A-iii, B-iv, C-i, D-ii",
+          "latex": "$\\mathrm{P}\\rightarrow\\mathrm{iii}$, $\\mathrm{Q}\\rightarrow\\mathrm{iv}$, $\\mathrm{R}\\rightarrow\\mathrm{i}$, $\\mathrm{S}\\rightarrow\\mathrm{ii}$",
           "image": null
         }
       ],
@@ -412757,9 +412757,9 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "status": "ready",
+        "images": [],
+        "latex": "Correct option: (D).\n\nA six-membered ring containing oxygen is a pyranose, and a five-membered ring containing oxygen is a furanose.\n\n$P$ and $Q$ are six-membered rings with $\\mathrm{CH}_{2}\\mathrm{OH}$ on the ring carbon next to oxygen, so both are glucopyranoses. In $P$ the anomeric $\\mathrm{OH}$ is below the ring, which is the $\\alpha$ anomer drawn as the first glucopyranose, (iii). In $Q$ the anomeric $\\mathrm{OH}$ is above the ring, the $\\beta$ anomer, (iv).\n\n$R$ and $S$ are five-membered rings with two $\\mathrm{CH}_{2}\\mathrm{OH}$ groups, so both are fructofuranoses. In $R$ the anomeric $\\mathrm{CH}_{2}\\mathrm{OH}$ and the neighbouring arrangement match the first fructofuranose, (i). In $S$ the anomeric hydroxyl and $\\mathrm{CH}_{2}\\mathrm{OH}$ are reversed relative to $R$, which matches (ii).\n\nThe match is therefore $\\mathrm{P}\\rightarrow\\mathrm{iii}$, $\\mathrm{Q}\\rightarrow\\mathrm{iv}$, $\\mathrm{R}\\rightarrow\\mathrm{i}$, $\\mathrm{S}\\rightarrow\\mathrm{ii}$.\n\nHence, the correct option is (D)."
       },
       "source_pages": [
         20
@@ -423602,28 +423602,28 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The vector\n𝑎⃗=−𝑖^+2𝑗^+𝑘^a\n=−\\ni^\n+2\nj^​+k^\nis rotated through a right angle, passing through the\n𝑦\ny-axis in its way and the resulting vector is\n𝑏⃗b. Then the projection of\n3𝑎⃗+2𝑏⃗3 a+2​b\non\n𝑐⃗=5𝑖^+4𝑗^+3𝑘^c\n=5\\ni^\n+4\nj^​\n+3\nk^\nis:",
+        "latex": "The vector $\\vec{a}=-\\hat{i}+2\\hat{j}+\\hat{k}$ is rotated through a right angle, passing through the $y$-axis in its way, and the resulting vector is $\\vec{b}$. Then the projection of $3\\vec{a}+\\sqrt{2}\\,\\vec{b}$ on $\\vec{c}=5\\hat{i}+4\\hat{j}+3\\hat{k}$ is:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "2323​",
+          "latex": "$3\\sqrt{2}$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "11",
+          "latex": "$1$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "3232​",
+          "latex": "$\\sqrt{6}$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "66​",
+          "latex": "$2\\sqrt{3}$",
           "image": null
         }
       ],
@@ -423635,9 +423635,9 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "status": "ready",
+        "images": [],
+        "latex": "Correct option: $3\\sqrt{2}$ (A).\n\nThe rotation keeps $\\vec{b}$ in the plane of $\\vec{a}$ and $\\hat{j}$, with $\\vec{b}\\perp\\vec{a}$ and $|\\vec{b}|=|\\vec{a}|=\\sqrt{6}$. So $\\vec{b}=\\lambda\\vec{a}+\\mu\\hat{j}$.\n\n$\\vec{b}\\cdot\\vec{a}=0$ gives $6\\lambda+2\\mu=0$, so $\\mu=-3\\lambda$ and $\\vec{b}=\\lambda(-\\hat{i}-\\hat{j}+\\hat{k})$.\n\n$|\\vec{b}|=\\sqrt{3}|\\lambda|=\\sqrt{6}$ gives $|\\lambda|=\\sqrt{2}$. The rotation passes through the $y$-axis, which fixes the sign $\\lambda=-\\sqrt{2}$, so $\\vec{b}=\\sqrt{2}\\,\\hat{i}+\\sqrt{2}\\,\\hat{j}-\\sqrt{2}\\,\\hat{k}$.\n\nThen $3\\vec{a}+\\sqrt{2}\\,\\vec{b}=-\\hat{i}+8\\hat{j}+\\hat{k}$.\n\nIts projection on $\\vec{c}$ is\n\n$\\dfrac{(-\\hat{i}+8\\hat{j}+\\hat{k})\\cdot(5\\hat{i}+4\\hat{j}+3\\hat{k})}{|\\vec{c}|}=\\dfrac{30}{\\sqrt{50}}=3\\sqrt{2}$.\n\nHence, the correct option is (A)."
       },
       "source_pages": [
         29
