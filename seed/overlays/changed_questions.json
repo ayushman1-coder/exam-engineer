@@ -1887,9 +1887,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "No Solution Available",
-        "status": "missing",
-        "images": []
+        "latex": "Correct option: inter-molecular hydrogen bonding in alcohols (C).\n\nDue to inter-molecular hydrogen bonding in alcohols,the boiling point of alcohols is much higher than that of ethers. Because ethers do not form inter-molecular hydrogen bonds,they have weaker intermolecular forces,making them more volatile.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
       },
       "source_pages": [
         1
@@ -2197,9 +2199,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "No Solution Available",
-        "status": "missing",
-        "images": []
+        "latex": "Correct option: a mixture of benzene and Mg(OMe)Br (B).\n\nGrignard reagents $(RMgX)$ are strong bases and react with compounds containing active hydrogen atoms (like alcohols) to form alkanes. $C_{6}H_{5}MgBr + CH_{3}OH \\longrightarrow C_{6}H_{6} + CH_{3}OMgBr$ Here,phenyl magnesium bromide reacts with methanol to produce benzene and methoxymagnesium bromide $(Mg(OMe)Br)$.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
       },
       "source_pages": [
         3
@@ -13143,9 +13147,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "No Solution Available",
-        "status": "missing",
-        "images": []
+        "latex": "Correct option: Butan-2-one (B).\n\nButan-$2$-one is a ketone. It undergoes Clemmensen reduction when treated with zinc amalgam and hydrochloric acid $(Zn-Hg/HCl)$ to give the corresponding hydrocarbon,butane. $CH_3-CO-CH_2-CH_3 \\xrightarrow{Zn-Hg/HCl} CH_3-CH_2-CH_2-CH_3$ Amides,carboxylic acids,and esters are not reduced to hydrocarbons by this reagent.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
       },
       "source_pages": [
         1
@@ -36464,7 +36470,7 @@
         },
         {
           "label": "D",
-          "latex": "isomers of glucose that differ in configuration at carbon one (C -1)",
+          "latex": "isomers of glucose that differ in configuration at carbon one (C-1)",
           "image": null
         }
       ],
@@ -36476,9 +36482,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "No Solution Available",
-        "status": "missing",
-        "images": []
+        "latex": "Correct option: isomers of glucose that differ in configuration at carbon one (C-1) (D).\n\nAnomers of glucose are cyclic diastereomers (epimers) that differ in configuration at the anomeric carbon,which is $C-1$. They exist in two forms,$\\alpha-$ and $\\beta-$form,depending on the orientation of the hydroxyl group at $C-1$ relative to the $CH_2OH$ group.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
       },
       "source_pages": [
         3
@@ -36527,9 +36535,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "No Solution Available",
-        "status": "missing",
-        "images": []
+        "latex": "Correct option: cytosine and thymine (C).\n\n$DNA$ contains two types of nitrogenous bases: purines and pyrimidines. The purines are adenine $(A)$ and guanine $(G)$. The pyrimidines present in $DNA$ are cytosine $(C)$ and thymine $(T)$. In $RNA$,thymine is replaced by uracil $(U)$. Therefore,the pyrimidine bases in $DNA$ are cytosine and thymine.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
       },
       "source_pages": [
         3
@@ -49806,7 +49816,7 @@
       "section": null,
       "type": "numerical",
       "stem": {
-        "latex": "N 2 O 5(g)$\\rightarrow$2 NO 2(g) 2 In the above first order reaction the initial concentration of N 2 Osis 2.40$\\times$10-²mol L-1 at 318 K. The concentration of N 2 Osafter 1 hour was 1.60$\\times$10-²mol L-1.The rate constant of the reaction at 318 Kisx 10-² min$^{-1}$(Nearest integer): [Given:log 3=0.477,log 5=0.699]",
+        "latex": "N$_2$O$_{5(g)} \\to$2 NO$_{2(g)}$+$\\frac{1}{2}$O$_{2(g)}$In the above first order reaction the initial concentration of N$_2$O$_5$is$2.40 \\times 10^{-2}$mol L$^{-1}$at 318 K. The concentration of N$_2$O$_5$after 1 hour was$1.60 \\times 10^{-2}$mol L$^{-1}$. The rate constant of the reaction at 318 K is ___$\\times 10^{-3}$min$^{-1}$(Nearest integer): [Given: log 3 = 0.477, log 5 = 0.699]",
         "images": []
       },
       "options": [],
@@ -49818,9 +49828,11 @@
         "tolerance": 0
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Answer: $7$.\n\nFor a first order reaction,\n\n$k=\\dfrac{2.303}{t}log⁡\\dfrac{[N_{2}O_{5}]_{0}}{[N_{2}O_{5}]_{t}}$\n\nHere $t=1=60$ and\n\n$\\dfrac{[N_{2}O_{5}]_{0}}{[N_{2}O_{5}]_{t}}=\\dfrac{2.40\\times10^{-2}}{1.60\\times10^{-2}}=\\dfrac{3}{2}$\n\nFrom the given data, $log⁡2=log⁡\\dfrac{10}{5}=1-0.699=0.301$, so\n\n$log⁡\\dfrac{3}{2}=0.477-0.301=0.176$\n\n$k=\\dfrac{2.303\\times0.176}{60}=\\dfrac{0.4053}{60}=6.76\\times10^{-3}^{-1}$\n\nTo the nearest integer, $k\\approx7\\times10^{-3}^{-1}$.\n\nHence, the answer is 7.",
+        "status": "ready",
+        "images": [],
+        "source": "paper-copy",
+        "source_url": "jee-main-2021-22-jul-shift-1:q59"
       },
       "source_pages": [
         56
@@ -249054,9 +249066,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $0.126\\, \\mathrm{g}$ (C).\n\nAccording to Faraday's law of electrolysis,the mass deposited or dissolved is given by $m = ZIt$. Since the current $I$ and time $t$ are constant for both electrodes in the series circuit,we have the ratio: $\\frac{m_{Cu}}{m_{Zn}} = \\frac{Z_{Cu}}{Z_{Zn}}$. Given $m_{Zn} = 0.13 \\ g$,$Z_{Zn} = 32.5$,and $Z_{Cu} = 31.5$. Substituting the values: $m_{Cu} = m_{Zn} \\times \\frac{Z_{Cu}}{Z_{Zn}} = 0.13 \\times \\frac{31.5}{32.5} = 0.126 \\ g$. Therefore,the increase in the mass of the $Cu$ pole is $0.126 \\ g$.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
       },
       "source_pages": [
         3
@@ -249129,22 +249143,22 @@
       "options": [
         {
           "label": "A",
-          "latex": "$0.03\\,\\Omega$",
+          "latex": "$0.03\\, Omega$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$0.3\\,\\Omega$",
+          "latex": "$0.3\\, Omega$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$0.9\\,\\Omega$",
+          "latex": "$0.9\\, Omega$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "$0.09\\,\\Omega$",
+          "latex": "$0.09\\, Omega$",
           "image": null
         }
       ],
@@ -249156,9 +249170,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $0.09\\, Omega$ (D).\n\nGiven: Full-scale current of the ammeter,$I_g = 1\\, A$. Internal resistance of the ammeter,$G = 0.81\\, \\Omega$. Desired range of the ammeter,$I = 10\\, A$. Let $S$ be the required shunt resistance. The formula for the shunt resistance required to increase the range of an ammeter is given by: $S = \\frac{I_g \\cdot G}{I - I_g}$ Substituting the given values: $S = \\frac{1 \\cdot 0.81}{10 - 1}$ $S = \\frac{0.81}{9}$ $S = 0.09\\, \\Omega$. Therefore,the required shunt resistance is $0.09\\, \\Omega$.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
       },
       "source_pages": [
         3
@@ -423183,42 +423199,44 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "In which of the following species the interatomic bond angle is $109^{\\circ}28'$?",
+        "latex": "In which of the following species is the interatomic bond angle $109^{\\circ}28'$?",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "$\\mathrm{NH}_{3}, (\\mathrm{BF}_{4})^{-}$",
+          "latex": "$\\mathrm{NH_3},\\ (\\mathrm{BF_4})^{-}$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$(\\mathrm{NH}_{4})^{+}, \\mathrm{BF}_{3}$",
+          "latex": "$(\\mathrm{NH_4})^{+},\\ (\\mathrm{BF_4})^{-}$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$\\mathrm{NH}_{3}, \\mathrm{BF}_{4}$",
+          "latex": "$\\mathrm{NH_3},\\ \\mathrm{BF_4}$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "$(\\mathrm{NH}_{2})^{-}, \\mathrm{BF}_{3}$",
+          "latex": "$(\\mathrm{NH_2})^{-},\\ \\mathrm{BF_3}$",
           "image": null
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "A",
+        "correct_option": "B",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $(\\mathrm{NH_4})^{+},\\ (\\mathrm{BF_4})^{-}$ (B).\n\nThe bond angle $109^{\\circ}28'$ is the tetrahedral angle of an $sp^3$ central atom with no lone pair. In $(\\mathrm{NH_4})^{+}$, nitrogen is $sp^3$ and bonded to four hydrogen atoms, so the H-N-H angle is $109^{\\circ}28'$. In $(\\mathrm{BF_4})^{-}$, boron is likewise $sp^3$ with four B-F bonds and the same angle. $\\mathrm{NH_3}$ has a lone pair, so its angle is smaller than $109^{\\circ}28'$. $\\mathrm{BF_3}$ is trigonal planar.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2002-chemistry-question-paper-with-answer-and-solution-in-english"
       },
       "source_pages": [
         1
@@ -469968,9 +469986,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: Both the scales read$M\\, \\mathrm{kg}$each (A).\n\nSince the spring balances are considered massless,they do not contribute to the weight measured by the system. When a block of mass $M$ is hung from the lower spring balance,it measures the tension in the spring,which is equal to the weight of the block,$Mg$. Thus,the lower scale reads $M \\, kg$. The upper spring balance supports the entire system,including the lower spring balance and the block. Since the lower spring balance is massless,the tension in the upper spring balance is also equal to the weight of the block,$Mg$. Thus,the upper scale also reads $M \\, kg$. Therefore,both scales read $M \\, kg$ each.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
       },
       "source_pages": [
         5
@@ -1083091,7 +1083111,3982 @@
       "year": 2002,
       "shift": null,
       "session_label": null
+    },
+    {
+      "id": "chemistry:carboxylic-acid-derivatives:q008",
+      "q_no": 8,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Among the following acids which has the lowest p Kvalue",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "CHCOOH",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "HCOOH",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "(CHs)COOH",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "CH:CHCOOH",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: HCOOH (B).\n\nThe $pK_a$ value is inversely proportional to the acid dissociation constant $(K_a)$,i.e.,$pK_a = -\\log(K_a)$. Therefore,the acid with the highest $K_a$ value will have the lowest $pK_a$ value. Among the given carboxylic acids,formic acid $(HCOOH)$ is the strongest acid because the hydrogen atom attached to the carboxyl group exerts no electron-donating inductive effect ($+I$ effect),whereas alkyl groups in other options ($CH_3-$,$CH_3CH_2-$,$(CH_3)_2CH-$) exert a $+I$ effect,which destabilizes the carboxylate anion and decreases acidity. Thus,$HCOOH$ has the highest $K_a$ and the lowest $pK_a$ value.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2005,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-bonding-and-molecular-structure:q003",
+      "q_no": 3,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following statements is true?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\mathrm{HF}$ is less polar than $\\mathrm{HBr}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "absolutely pure water does not contain any ions",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "chemical bond formation take place when forces of attraction overcome the forces of repulsion",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "in covalency transference of electron takes place",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: chemical bond formation take place when forces of attraction overcome the forces of repulsion (C).\n\n$A.$ The polarity increases in the order $HI < HBr < HCl < HF$ due to electronegativity differences. $HF$ is more polar than $HBr$,so option $A$ is incorrect. $B.$ The statement that absolutely pure water does not contain any ions is false. Pure water undergoes auto-ionization $(2H_2O \\rightleftharpoons H_3O^+ + OH^-)$,resulting in a small concentration of ions. $C.$ Chemical bond formation occurs when the forces of attraction between atoms or ions overcome the forces of repulsion,leading to a stable,lower-energy state. This is true. $D.$ In covalency,electrons are shared between atoms,not transferred. The transference of electrons is characteristic of ionic bond formation. Thus,option $D$ is incorrect.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-bonding-and-molecular-structure:q006",
+      "q_no": 6,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which one of the following substances has the highest proton affinity?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\mathrm{H}_{2}\\mathrm{S}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\mathrm{NH}_{3}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\mathrm{PH}_{3}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\mathrm{H}_{2}\\mathrm{O}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\mathrm{NH}_{3}$ (B).\n\nProton affinity is directly related to the basicity of a substance. Among the given compounds,$NH_3$ is the strongest Lewis base because the lone pair on the nitrogen atom is more available for donation compared to the lone pairs on $O$,$S$,or $P$. Therefore,$NH_3$ has the highest affinity for hydrogen ions $(H^+)$.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-bonding-and-molecular-structure:q017",
+      "q_no": 17,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Lattice energy of an ionic compounds depends upon",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Charge on the ion only",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Size of the ion only",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Packing of ions only",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Charge on the ion and size of the ion",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Charge on the ion and size of the ion (D).\n\nThe lattice energy $(U)$ of an ionic compound is directly proportional to the product of the charges on the ions $(q_1, q_2)$ and inversely proportional to the distance between them $(r_0)$,expressed as $U \\propto \\frac{|q_1 q_2|}{r_0}$. Thus,it depends on both the magnitude of the charges on the ions and the ionic radii (size of the ions).\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2005,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-bonding-and-molecular-structure:q019",
+      "q_no": 19,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following molecules/ions does not contain unpaired electrons?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\mathrm{O}_{2}^{2-}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\mathrm{B}_{2}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\mathrm{N}_{2}^{+}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\mathrm{O}_{2}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\mathrm{O}_{2}^{2-}$ (A).\n\nAccording to Molecular Orbital Theory $(MOT)$,we determine the presence of unpaired electrons by filling the molecular orbitals: $1$. For $N_2^+$ ($13$ electrons): $\\sigma_{1s}^2 \\sigma_{1s}^{*2} \\sigma_{2s}^2 \\sigma_{2s}^{*2} \\pi_{2p_x}^2 \\pi_{2p_y}^2 \\sigma_{2p_z}^1$. It has $1$ unpaired electron. $2$. For $O_2$ ($16$ electrons): $\\sigma_{1s}^2 \\sigma_{1s}^{*2} \\sigma_{2s}^2 \\sigma_{2s}^{*2} \\sigma_{2p_z}^2 \\pi_{2p_x}^2 \\pi_{2p_y}^2 \\pi_{2p_x}^{*1} \\pi_{2p_y}^{*1}$. It has $2$ unpaired electrons. $3$. For $O_2^{2-}$ ($18$ electrons): $\\sigma_{1s}^2 \\sigma_{1s}^{*2} \\sigma_{2s}^2 \\sigma_{2s}^{*2} \\sigma_{2p_z}^2 \\pi_{2p_x}^2 \\pi_{2p_y}^2 \\pi_{2p_x}^{*2} \\pi_{2p_y}^{*2}$. All electrons are paired. $4$. For $B_2$ ($10$ electrons): $\\sigma_{1s}^2 \\sigma_{1s}^{*2} \\sigma_{2s}^2 \\sigma_{2s}^{*2} \\pi_{2p_x}^1 \\pi_{2p_y}^1$. It has $2$ unpaired electrons. Therefore,$O_2^{2-}$ is the only species without unpaired electrons.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2006,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-bonding-and-molecular-structure:q020",
+      "q_no": 20,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A metal, M forms chlorides in its$+2$and$+4$oxidation states. Which of the following statements about these chlorides is correct?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\mathrm{MCl}_{2}$is more volatile than$\\mathrm{MCl}_{4}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\mathrm{MCl}_{2}$is more soluble in anhydrous ethanol than$\\mathrm{MCl}_{4}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\mathrm{MCl}_{2}$is more ionic than$\\mathrm{MCl}_{4}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\mathrm{MCl}_{2}$is more easily hydrolysed than$\\mathrm{MCl}_{4}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\mathrm{MCl}_{2}$is more ionic than$\\mathrm{MCl}_{4}$ (C).\n\nAccording to Fajan's rule,the covalent character of a compound increases with an increase in the oxidation state of the metal cation. In the $+4$ oxidation state,the metal ion has a smaller size and a higher charge density,which leads to greater polarizing power. Consequently,$MCl_4$ exhibits more covalent character,whereas $MCl_2$ exhibits more ionic character. Therefore,$MCl_2$ is more ionic than $MCl_4$.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2006,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-bonding-and-molecular-structure:q021",
+      "q_no": 21,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Among the following mixtures, dipole-dipole as the major interaction, is present in",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "benzene and ethanol",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "acetonitrile and acetone",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "KCl and water",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "benzene and carbon tetrachloride",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: acetonitrile and acetone (B).\n\nDipole-dipole interactions occur between polar molecules that possess permanent dipoles. In this interaction,the positive end of one polar molecule is attracted to the negative end of another polar molecule. $KCl$ and water involve ion-dipole interactions. Benzene and carbon tetrachloride are non-polar,involving London dispersion forces. Benzene and ethanol involve dipole-induced dipole interactions. Acetonitrile $(CH_{3}CN)$ and acetone $(CH_{3})_{2}CO$ are both polar molecules,and therefore,the major interaction between them is dipole-dipole interaction.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2006,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q006",
+      "q_no": 6,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The formation of gas at the surface of tungsten due to adsorption is the reaction of order",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "0",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "1",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "2",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "insufficient data",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 0 (A).\n\nThe adsorption of gases on solid surfaces,such as the decomposition of $NH_3$ on a tungsten surface at high pressure,follows zero-order kinetics. This is because the surface of the catalyst becomes completely covered with gas molecules,and the rate of reaction becomes independent of the concentration of the reactant. Therefore,the order of reaction is $0$.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q010",
+      "q_no": 10,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "In respect of the equation$k=Ae^{-E_a/RT}$in chemical kinetics, which one of the following statements is correct?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$A$is adsorption factor",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$E_a$is energy of activation",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$R$is Rydberg's constant",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$k$is equilibrium constant",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $E_a$is energy of activation (B).\n\nThe given equation $k = A e^{-E_a/RT}$ is known as the Arrhenius equation. In this equation: $k$ is the rate constant. $A$ is the Arrhenius factor or frequency factor. $E_a$ is the activation energy. $R$ is the universal gas constant. $T$ is the temperature in Kelvin. Therefore,the statement '$E_a$ is energy of activation' is correct.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q011",
+      "q_no": 11,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The rate equation for the reaction$2 A+B\\rightarrow C$is found to be:$\\mathrm{rate}=k[A][B]$. The correct statement in relation to this reaction is that the",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "unit of$k$must be$\\mathrm{s}^{-1}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "value of$k$is independent of the initial concentration of$A$and$B$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "rate of formation of$C$is twice the rate of disappearance of$A$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$t_{1/2}$is a constant",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: value of$k$is independent of the initial concentration of$A$and$B$ (B).\n\nFor the reaction $2A + B \\to C$,the rate law is given as $\\text{rate} = k[A][B]$. According to the Arrhenius equation,$k = Ae^{-E_a/RT}$. This shows that the rate constant $k$ depends only on temperature and the activation energy $(E_a)$,not on the initial concentrations of the reactants $A$ and $B$. Therefore,the value of $k$ is independent of the initial concentrations of $A$ and $B$.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q023",
+      "q_no": 23,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "For a reaction$\\frac{1}{2}A\\rightarrow 2 B$, rate of disappearance of 'A' is related to the rate of appearance of 'B' by the expression",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$-\\dfrac{d[A]}{dt}=\\dfrac{1}{2}\\dfrac{d[B]}{dt}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$-\\dfrac{d[A]}{dt}=\\dfrac{1}{4}\\dfrac{d[B]}{dt}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$-\\dfrac{d[A]}{dt}=\\dfrac{d[B]}{dt}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$-\\dfrac{d[A]}{dt}=4\\dfrac{d[B]}{dt}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $-\\dfrac{d[A]}{dt}=\\dfrac{1}{4}\\dfrac{d[B]}{dt}$ (B).\n\nFor a general reaction $aA \\rightarrow bB$,the rate of reaction is given by: Rate $= -\\frac{1}{a} \\frac{d[A]}{dt} = \\frac{1}{b} \\frac{d[B]}{dt}$ Given the reaction $\\frac{1}{2} A \\rightarrow 2B$,we have $a = \\frac{1}{2}$ and $b = 2$. Substituting these values into the rate expression: $-\\frac{1}{1/2} \\frac{d[A]}{dt} = \\frac{1}{2} \\frac{d[B]}{dt}$ $-2 \\frac{d[A]}{dt} = \\frac{1}{2} \\frac{d[B]}{dt}$ Dividing both sides by $2$: $-\\frac{d[A]}{dt} = \\frac{1}{4} \\frac{d[B]}{dt}$\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        7
+      ],
+      "year": 2008,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:classification-of-elements-and-periodicity-in-properties:q010",
+      "q_no": 10,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Following statements regarding the periodic trends of chemical reactivity of the alkali metals and the halogens are given. Which of these statements gives the correct picture?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "The reactivity decreases in the alkali metals but",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "In both the alkali metals and the halogens the increases in the halogens with increase in chemical reactivity decreases with increase in atomic number down the group atomic number down the group",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Chemical reactivity increases with increase in",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "In alkali metals the reactivity increases but in atomic number down the group in both the thehalogens it decreases with increase in alkali metals and halogens atomic number down the group",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: In alkali metals the reactivity increases but in atomic number down the group in both the thehalogens it decreases with increase in alkali metals and halogens atomic number down the group (D).\n\nFor alkali metals $(Group \\ 1)$,reactivity increases down the group because the ionization enthalpy decreases,making it easier to lose the valence electron. For halogens $(Group \\ 17)$,reactivity decreases down the group because the electron gain enthalpy becomes less negative,making it harder to gain an electron. Therefore,in alkali metals,reactivity increases,and in halogens,it decreases with an increase in atomic number down the group.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2006,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:coordination-compounds:q009",
+      "q_no": 9,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The correct order of magnetic moments(spin only values in B.M.)among is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "[Mn CL 4]²->[Co CL]-2>[Fe(CN)6] 4",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "[Fe(CN)]-4 > [Co Cl 4]> [Mn Cl 4]²",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "[Fe(CN)]\\pm >[Mn CL 4]²->[Co CL]²",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "[Mn CIL 4]² > [Fe(CN)6]-> [Co CL 4] (Atomic numbers: Mn=25;Fe=26, Co=27）",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: [Mn CL 4]²->[Co CL]-2>[Fe(CN)6] 4 (A).\n\nThe magnetic moment is calculated using the formula $\\mu = \\sqrt{n(n+2)} \\ B.M.$,where $n$ is the number of unpaired electrons. $1$. For $[MnCl_4]^{2-}$: $Mn^{2+}$ is $3d^5$. Since $Cl^-$ is a weak field ligand,electrons do not pair up. $n = 5$. $2$. For $[CoCl_4]^{2-}$: $Co^{2+}$ is $3d^7$. Since $Cl^-$ is a weak field ligand,electrons do not pair up. $n = 3$. $3$. For $[Fe(CN)_6]^{4-}$: $Fe^{2+}$ is $3d^6$. Since $CN^-$ is a strong field ligand,electrons pair up. $n = 0$. Comparing the number of unpaired electrons: $5 > 3 > 0$. Therefore,the order of magnetic moments is $[MnCl_4]^{2-} > [CoCl_4]^{2-} > [Fe(CN)_6]^{4-}$.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:coordination-compounds:q020",
+      "q_no": 20,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "In Fe(CO)s, the Fe - C bond possesses",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "π-character only",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "both o and π characters",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "ionic character",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "g-character only",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: both o and π characters (B).\n\nIn $Fe(CO)_5$,the $Fe-C$ bond is formed by the donation of a lone pair of electrons from the $CO$ ligand into the empty $d$-orbitals of the $Fe$ atom,which creates a $\\sigma$-bond. Additionally,there is back-bonding where electrons from the filled $d$-orbitals of the $Fe$ atom are donated into the empty antibonding $\\pi^*$-orbitals of the $CO$ ligand,which creates a $\\pi$-bond. Therefore,the $Fe-C$ bond possesses both $\\sigma$ and $\\pi$ characters.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        5
+      ],
+      "year": 2006,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:d-and-f-block-elements:q019",
+      "q_no": 19,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Lanthanoid contraction is caused due to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "the appreciable shielding on outer electrons by",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "the appreciable shielding on outer electrons by 4 f electrons from the nuclear charge 5 d electrons from the nuclear charge",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "the same effective nuclear charge from Ceto",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "the imperfect shielding on outer electrons by 4 f Lu electrons from the nuclear charge",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: the imperfect shielding on outer electrons by 4 f Lu electrons from the nuclear charge (D).\n\nThe main reason for lanthanoid contraction is the poor shielding of the outer shell electrons by $4f$ electrons. Because the $4f$ orbitals have a diffuse shape,their shielding effect is imperfect. Consequently,the effective nuclear charge experienced by the outer electrons increases,causing the nucleus to attract the outer shell electrons more strongly,which leads to a decrease in atomic and ionic radii across the lanthanoid series.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2006,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:electrochemistry:q006",
+      "q_no": 6,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Conductivity (unit Siemen's S) is directly proportional to area of the vessel and the concentration of the solution in it and is inversely proportional to the length of the vessel then the unit of the constant of proportionality is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\mathrm{S\\, m\\, mol}^{-1}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\mathrm{S\\, m}^{2}\\mathrm{mol}^{-1}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\mathrm{S}^{-2}\\mathrm{m}^{2}\\mathrm{mol}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\mathrm{S}^{2}\\mathrm{m}^{2}\\mathrm{mol}^{-2}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\mathrm{S\\, m}^{2}\\mathrm{mol}^{-1}$ (B).\n\nThe given relationship is $K \\propto \\frac{A \\times C}{l}$,where $K$ is the constant of proportionality. Thus,$K = \\frac{K_{cond} \\times l}{A \\times C}$,where $K_{cond}$ is conductivity $(S)$,$l$ is length $(m)$,$A$ is area $(m^2)$,and $C$ is concentration $(mol \\, m^{-3})$. Substituting the units: $\\text{Unit of } K = \\frac{S \\times m}{m^2 \\times (mol \\, m^{-3})} = \\frac{S \\times m}{mol \\times m^{-1}} = S \\, m^2 \\, mol^{-1}$.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:electrochemistry:q012",
+      "q_no": 12,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The$E^{\\circ}_{\\mathrm{M}^{3+}/\\mathrm{M}^{2+}}$values for Cr, Mn, Fe and Co are$-0.41$,$+1.57$,$+0.77$and$+1.97\\,\\mathrm{V}$respectively. For which one of these metals the change in oxidation state from$+2$to$+3$is easiest?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Cr",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Co",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Fe",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Mn",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Cr (A).\n\nThe change $\\mathrm{M}^{2+}\\rightarrow\\mathrm{M}^{3+}$ is oxidation, so it is easiest for the metal with the most negative $E^{\\circ}_{\\mathrm{M}^{3+}/\\mathrm{M}^{2+}}$. The given values are\n\n$E^{\\circ}(\\mathrm{Cr}^{3+}/\\mathrm{Cr}^{2+})=-0.41\\,\\mathrm{V}$,\n$E^{\\circ}(\\mathrm{Mn}^{3+}/\\mathrm{Mn}^{2+})=+1.57\\,\\mathrm{V}$,\n$E^{\\circ}(\\mathrm{Fe}^{3+}/\\mathrm{Fe}^{2+})=+0.77\\,\\mathrm{V}$,\n$E^{\\circ}(\\mathrm{Co}^{3+}/\\mathrm{Co}^{2+})=+1.97\\,\\mathrm{V}$.\n\nThe most negative value is $-0.41\\,\\mathrm{V}$ for chromium. Chromium(II) is therefore the strongest reducing agent among the four and is oxidised to chromium(III) most easily.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:electrochemistry:q015",
+      "q_no": 15,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "In a cell that utilises the reaction$\\mathrm{Zn}(s)+2\\mathrm{H}^{+}(aq)\\rightarrow\\mathrm{Zn}^{2+}(aq)+\\mathrm{H}_{2}(g)$addition of$\\mathrm{H}_{2}\\mathrm{SO}_{4}$to cathode compartment, will",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "lower the$E$and shift equilibrium to the left",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "increase the$E$and shift equilibrium to the left",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "increase the$E$and shift equilibrium to the right",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "lower the$E$and shift equilibrium to the right",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: increase the$E$and shift equilibrium to the right (C).\n\nThe cell reaction is $Zn_{(s)} + 2H^{+}_{(aq)} \\rightleftharpoons Zn^{2+}_{(aq)} + H_{2_{(g)}}$. According to the Nernst equation: $E_{cell} = E^0_{cell} - \\frac{0.059}{2} \\log \\frac{[Zn^{2+}]}{[H^{+}]^2}$. When $H_2SO_4$ is added to the cathode compartment,the concentration of $H^{+}$ ions increases. As $[H^{+}]$ increases,the term $\\log \\frac{[Zn^{2+}]}{[H^{+}]^2}$ decreases,which causes the $E_{cell}$ to increase. According to Le Chatelier's principle,an increase in the concentration of reactants $(H^{+})$ shifts the equilibrium to the right.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:electrochemistry:q018",
+      "q_no": 18,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "For a spontaneous reaction the$\\Delta G$, equilibrium constant ($K$) and$E^{\\circ}_{\\mathrm{cell}}$will be respectively",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$-\\mathrm{ve}, >1, +\\mathrm{ve}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$+\\mathrm{ve}, >1,-\\mathrm{ve}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$-\\mathrm{ve}, <1,-\\mathrm{ve}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$-\\mathrm{ve}, >1,-\\mathrm{ve}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $-\\mathrm{ve}, >1, +\\mathrm{ve}$ (A).\n\nFor a spontaneous reaction,the Gibbs free energy change $\\Delta G$ must be negative $(\\Delta G < 0)$. The relationship between $\\Delta G$ and the equilibrium constant $K$ is given by $\\Delta G = -RT \\ln K$. Since $\\Delta G < 0$,we have $-RT \\ln K < 0$,which implies $\\ln K > 0$,so $K > 1$. The relationship between $\\Delta G$ and the standard cell potential $E_{Cell}^{o}$ is given by $\\Delta G = -nF E_{Cell}^{o}$. Since $\\Delta G < 0$,we have $-nF E_{Cell}^{o} < 0$,which implies $E_{Cell}^{o} > 0$ (positive). Therefore,the values are $\\Delta G < 0$ $(- ve)$,$K > 1$,and $E_{Cell}^{o} > 0$ $(+ ve)$.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2005,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:general-organic-chemistry:q006",
+      "q_no": 6,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A similarity between optical and geometrical isomer is mis that",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "each forms equal number of isomers fora given",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "If ina compound one is present then so is the compound other",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "both are included in stereoisomer is m",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "they have no similarity",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: both are included in stereoisomer is m (C).\n\nOptical isomerism and geometrical isomerism are both types of stereoisomerism,where the atoms have the same connectivity but differ in their spatial arrangement.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:general-principles-and-processes-of-isolation-of-metals:q004",
+      "q_no": 4,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Whichone of the following ores is best concentrated by froth-floatation method?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Magnetite",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Malachite",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Galena",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Cassiterite",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Galena (C).\n\nGalena is the sulphide ore. Froth-flotation is a process specifically used for the concentration of sulphide ores. Galena $(PbS)$ is a sulphide ore. Cassiterite $(SnO_2)$ is an oxide ore. Magnetite $(Fe_3O_4)$ is an oxide ore. Malachite $(Cu(OH)_2 \\cdot CuCO_3)$ is a carbonate ore. Therefore,only Galena is concentrated by the froth-flotation method,which relies on the preferential wetting of sulphide particles by oil (frothing agent) and gangue particles by water.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:haloalkanes-and-haloarenes:q008",
+      "q_no": 8,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Tertiary alkyl halides are practically inert to substitution by S² mechanism because of",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "insolubility",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "instability",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "inductive effect",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "steric hindrance",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: steric hindrance (D).\n\n$S_N2$ reactions involve the attack of a nucleophile from the backside of the carbon atom bonded to the leaving group. In tertiary alkyl halides,the central carbon atom is surrounded by three bulky alkyl groups. These bulky groups create significant steric hindrance,which prevents the nucleophile from approaching the electrophilic carbon center. Therefore,tertiary alkyl halides are practically inert to $S_N2$ substitution.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2005,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:hydrocarbons:q003",
+      "q_no": 3,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Butene-1 may be converted to butane byreaction with",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Sn-HCI",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Zn-Hg",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "pd/H 2",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Zn-HCI",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: pd/H 2 (C).\n\nThe conversion of an alkene to an alkane is a hydrogenation reaction. $But-1-ene$ $(CH_3CH_2CH=CH_2)$ reacts with hydrogen gas in the presence of a metal catalyst like $Pd$,$Pt$,or $Ni$ to form $butane$ $(CH_3CH_2CH_2CH_3)$. This process is known as catalytic hydrogenation. Therefore,the correct reagent is $Pd / H_2$.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:hydrogen:q002",
+      "q_no": 2,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Hydrogen bomb is based on the principle of",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Nuclear fission",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Natural radioactivity",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Nuclear fusion (D）Artificial radioactivity",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/chemistry/hydrogen/q002_option_D.png",
+            "role": "option_figure",
+            "alt": "option D for Q2"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Nuclear fusion (D）Artificial radioactivity (C).\n\nhydrogen bomb operates on the principle of uncontrolled nuclear fusion. In this process,light nuclei,typically isotopes of hydrogen like deuterium $(^2H)$ and tritium $(^3H)$,fuse together at extremely high temperatures to form a heavier nucleus,such as helium $(^4He)$,releasing a tremendous amount of energy.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2005,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:ionic-equilibrium:q013",
+      "q_no": 13,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following statements is true?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Hs POs is a stronger acid than HSOs",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "In aqueous medium $\\mathrm{HF}$ is a stronger acid than",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "HCIO is a weaker acid than HCIOs",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "HNO is a stronger acid than HNO 2",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: HNO is a stronger acid than HNO 2 (D).\n\nThe acidity of oxoacids depends on the stability of their conjugate bases. $HNO_3$ (nitric acid) forms the nitrate ion $(NO_3^-)$ as its conjugate base,which is stabilized by resonance. $HNO_2$ (nitrous acid) forms the nitrite ion $(NO_2^-)$ as its conjugate base. Since the conjugate base of $HNO_3$ is more resonance-stabilized than that of $HNO_2$,$HNO_3$ is a stronger acid than $HNO_2$. Other options are incorrect because: $HClO_4$ is a stronger acid than $HClO_3$ due to higher oxidation state of $Cl$. $H_2SO_3$ is a stronger acid than $H_3PO_3$. $HCl$ is a stronger acid than $HF$ in aqueous medium due to the high bond dissociation energy of $H-F$.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2006,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:p-block-elements-group-13-14:q005",
+      "q_no": 5,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The soldiers of Napolean armywhile at Alps during freezing winter suffered a serious problem as regards to the tin buttons of their uniforms. White metallic tin buttons got converted to grey powder. This transformation is related to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "an interaction with nitrogen of the air at very",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "an interaction with water vapour contained in low temperatures thehumid air",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "a change in the partial pressure ofoxygen in",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "a change in the crystalline structure of tin theair",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: a change in the crystalline structure of tin theair (D).\n\nThe transformation is a change of crystal structure. Grey tin ($\\alpha$-tin) is very brittle and easily crumbles into a powder in very cold climates. The transformation is: $\\text{Grey tin (Cubic)} \\rightleftharpoons \\text{White tin (Tetragonal)}$. The change of white tin to grey tin is accompanied by an increase in volume,which causes the buttons to crumble. This phenomenon is known as $\\text{tin disease}$ or $\\text{tin plague}$.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:p-block-elements-group-15-16-17-18:q002",
+      "q_no": 2,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Number of sigma bonds in P 4 O 1 o is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "6",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "7",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "17",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "16",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 16 (D).\n\nThe structure of $P_4O_{10}$ consists of a $P_4$ tetrahedron where each edge is bridged by an oxygen atom ($P-O-P$ bonds). There are $6$ such $P-O-P$ bridges,contributing $12$ sigma bonds. Additionally,each of the $4$ phosphorus atoms is bonded to a terminal oxygen atom via a double bond $(P=O)$. Each $P=O$ bond consists of $1$ sigma bond and $1$ pi bond. Thus,there are $4$ sigma bonds from the $P=O$ groups. Total number of sigma bonds = $12$ (from $P-O-P$ bridges) + $4$ (from $P=O$ bonds) = $16$ sigma bonds.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:p-block-elements-group-15-16-17-18:q013",
+      "q_no": 13,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following chemical reactions depicts the oxidizing behaviour of H,SO 4?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "2 HI + $\\mathrm{H_2SO_4}$-\\rightarrow I 2 + SO 2 + 2 $\\mathrm{H_2O}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Ca(OH)2 + $\\mathrm{H_2SO_4}$ \\rightarrow Ca SO 4 + 2 HO",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Na CI + $\\mathrm{H_2SO_4}$ > Na HSO 4 + $\\mathrm{HCl}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "2 PCIs + HSO 4 —\\rightarrow 2 POCls + 2 HC 1 + SO 2 Cl 2",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 2 HI + $\\mathrm{H_2SO_4}$-\\rightarrow I 2 + SO 2 + 2 $\\mathrm{H_2O}$ (A).\n\nIn the reaction $2HI + H_2SO_4 \\rightarrow I_2 + SO_2 + 2H_2O$,the oxidation state of sulfur $(S)$ decreases from $+6$ in $H_2SO_4$ to $+4$ in $SO_2$,indicating reduction. Simultaneously,the oxidation state of iodine $(I)$ increases from $-1$ in $HI$ to $0$ in $I_2$,indicating oxidation. Since $H_2SO_4$ causes the oxidation of $HI$ while being reduced itself,it acts as an oxidizing agent.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2006,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:polymers:q001",
+      "q_no": 1,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Polymer formation from monomers starts by",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "condensation reaction between monomers",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "coordinate reaction between monomers",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "conversion ofmonomer tomonomer ionsby",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "hydrolysis of monomers protons",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: condensation reaction between monomers (A).\n\nPolymer formation from monomers starts by condensation reaction between monomers by removal of small molecules like $H_2O$,$HCl$,etc.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:polymers:q003",
+      "q_no": 3,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following is fully flu or in a ted polymer?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Neoprene",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Teflon",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Thiokol",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "PFC",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Teflon (B).\n\nTeflon (polytetrafluoroethylene) is a fully fluorinated polymer. Its monomer is tetrafluoroethylene,$F_2C = CF_2$. Neoprene is made from the monomer chloroprene ($2$-chlorobuta-$1,3$-diene). The structure of Neoprene is $[ -CH_2-C(Cl)=CH-CH_2 -]_n$. Thiokol is an organic polysulfide polymer. $PVC$ (polyvinyl chloride) is made from the monomer vinyl chloride. The structure of $PVC$ is $[ -CH_2-CH(Cl) -]_n$.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2005,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:practical-chemistry:q002",
+      "q_no": 2,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The compound formed in the positive test for nitrogen with the Lassa ign e solution of an organic compound is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Fe [Fe(CN)6]3",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Na [Fe(CN)NOS]",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Fe(CN)3",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Nas [Fe(CN)6]",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Fe [Fe(CN)6]3 (A).\n\nIn the Lassaigne test for nitrogen,the organic compound is fused with sodium metal to form sodium cyanide $(NaCN)$. This $NaCN$ is then treated with ferrous sulfate $(FeSO_4)$ and ferric chloride $(FeCl_3)$. The final product formed is ferric ferrocyanide,which is $Fe_4[Fe(CN)_6]_3$,also known as Prussian blue.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:s-block-elements:q005",
+      "q_no": 5,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Beryllium and aluminium exhibit many properties which are similar. But the two elements differ in",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "exhibiting maximum covalency in compound",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "exhibiting amp hot eric nature in their oxides",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "forming covalent halides",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "forming polymeric hydrides",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: exhibiting maximum covalency in compound (A).\n\nBeryllium $(Be)$ and aluminium $(Al)$ show a diagonal relationship due to similar ionic potential. However,they differ in their maximum covalency. Beryllium has a maximum covalency of $4$ because it has only $2s$ and $2p$ orbitals available for bonding. Aluminium has a maximum covalency of $6$ because it has vacant $3d$ orbitals available for bonding.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:s-block-elements:q007",
+      "q_no": 7,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The ionic mobility of alkali metal ions in aqueous solution ismaximum for",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "K+",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Rb+",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Li+",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Na+",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Rb+ (B).\n\nIn aqueous solution,alkali metal ions are hydrated. The extent of hydration is inversely proportional to the ionic size. Smaller ions have higher charge density and thus get more hydrated,resulting in a larger hydrated radius. Since ionic mobility is inversely proportional to the size of the hydrated ion,the hydrated radius order is $Li^{+} > Na^{+} > K^{+} > Rb^{+}$. Therefore,the ionic mobility order is $Li^{+} < Na^{+} < K^{+} < Rb^{+}$. Thus,the ionic mobility is maximum for $Rb^{+}$.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2006,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:solid-state:q004",
+      "q_no": 4,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "What type of crystal defect is indicated in the diagram below? Na*Cl-NatCl Nat Cl- Cl-OCl- ONatONa* Na*Cl OCI Na* Cl” Cl-Na*Cl-Na*ONa*",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Frenkel defect",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Frenkel and Schottky defects",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Interstitial defect",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Schottky defect",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Schottky defect (D).\n\nIn the provided diagram,an equal number of cations $(Na^{+})$ and anions $(Cl^{-})$ are missing from their respective lattice sites,creating vacancies $(Box)$. This is the characteristic feature of a Schottky defect,which is a type of stoichiometric point defect in ionic crystals.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:solutions:q010",
+      "q_no": 10,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Von't Hoffs factor (i) for Na SO is maximum i.e.3(maximum no of particles) Na SO\\rightarrow 2 Na++SO 10.Equimolar solutions in the same solvent have",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Same oi ing pont but different freezing point",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "a me freezing point but different boiling pint",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Same boiling and same freezing points",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Different boiling and different freezing points",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Same boiling and same freezing points (C).\n\nThe elevation in the boiling point $(\\Delta T_b = K_b \\times m)$ and the depression in the freezing point $(\\Delta T_f = K_f \\times m)$ are colligative properties. These properties depend on the molality $(m)$ of the solute particles. Since the solutions are equimolar (same $m$) and in the same solvent (same $K_b$ and $K_f$),the change in boiling point and freezing point will be identical. Therefore,equimolar solutions of non-electrolytes in the same solvent exhibit the same boiling point and the same freezing point.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2005,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:some-basic-concepts-of-chemistry:q007",
+      "q_no": 7,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "An organic compound having molecular mass 60 is found to contain C= 20%,H = 6.67% and N=46.67%while rest is oxygen. On heating it gives NH alongwith a solid residue. The solid residue give violet colour with alkaline copper sulphate solution. The compound is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "CHNCO",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "CHCONH 2",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "(NH 2), CO",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "CHCHCONH 2",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (NH 2), CO (C).\n\nThe percentage of oxygen is $100 - (20 + 6.67 + 46.67) = 26.66\\%$. The ratio of the number of gram atoms among $C$,$H$,$N$,and $O$ is: $C : H : N : O = \\frac{20}{12} : \\frac{6.67}{1} : \\frac{46.67}{14} : \\frac{26.66}{16} = 1.66 : 6.67 : 3.33 : 1.66$. Dividing by the smallest value $(1.66)$: $C : H : N : O = 1 : 4 : 2 : 1$. The empirical formula is $CH_4N_2O$. The empirical formula weight is $12 + 4 + 28 + 16 = 60 \\ g/mol$. Since the molecular mass is $60$,the molecular formula is also $CH_4N_2O$,which is urea,$(NH_2)_2CO$. Urea on heating gives biuret as a solid residue,which gives a violet color with alkaline copper sulphate (biuret test).\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2005,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:structure-of-atom:q007",
+      "q_no": 7,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Whichone the following sets of ions represents the collection of iso electronic species?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "K+, Ca 2+, Sc 3+, Cl-",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Na+, Mg 2+, A 13+, C 1-",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "K+, CI-, Mg 2+, Sc 3+",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Na+, Ca 2+, Sc²+, F-",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: K+, Ca 2+, Sc 3+, Cl- (A).\n\nIsoelectronic species are those which have the same number of electrons. For option $C$: $K^{+} = 19 - 1 = 18 \\text{ electrons}$ $Ca^{2+} = 20 - 2 = 18 \\text{ electrons}$ $Sc^{3+} = 21 - 3 = 18 \\text{ electrons}$ $Cl^{-} = 17 + 1 = 18 \\text{ electrons}$ Since all these ions have $18$ electrons,they are isoelectronic.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:structure-of-atom:q014",
+      "q_no": 14,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which one of the following sets of ions represents a collection of iso electronic species?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "K+, Cl-, Ca 2+, Sc 3+",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Ba 2+, Sr 2+, K+, S 2-",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "N 3-, O 2-, F-, S 2-",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Li+, Na+, Mg 2+, Ca 2+",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: K+, Cl-, Ca 2+, Sc 3+ (A).\n\nIsoelectronic species are those that have the same number of electrons. For $K^{+}$ (atomic number $19$): Number of electrons $= 19 - 1 = 18$. For $Cl^{-}$ (atomic number $17$): Number of electrons $= 17 + 1 = 18$. For $Ca^{2+}$ (atomic number $20$): Number of electrons $= 20 - 2 = 18$. For $Sc^{3+}$ (atomic number $21$): Number of electrons $= 21 - 3 = 18$. Since all these ions have $18$ electrons,they are isoelectronic.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2006,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:surface-chemistry:q001",
+      "q_no": 1,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Alum helps in purifying water by",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "forming Si complex with clay particles",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "sulphate part which combines with the dirt and removesit",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "coagulating the mud particles",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "making mud water soluble",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: coagulating the mud particles (C).\n\nAlum $(K_2SO_4 \\cdot Al_2(SO_4)_3 \\cdot 24H_2O)$ dissociates in water to provide $Al^{3+}$ ions. These $Al^{3+}$ ions neutralize the charge on the negatively charged colloidal mud particles. This process is known as coagulation or flocculation,which causes the mud particles to settle down,thereby purifying the water.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:surface-chemistry:q003",
+      "q_no": 3,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The disperse phase in colloidal iron(lll) hydroxide and colloidal gold ispositively and negatively charged, respectively, whichofthefollowingstatementsisNoTcorrect?",
+        "images": [
+          {
+            "path": "assets/chapters/chemistry/surface-chemistry/q003_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "stem for Q3"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "magnesium chloride solution coagulates, the",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "sodium sulphate solution causes coagulation in goldsol more readily than their on(Il) both sols hydroxide sol.",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "mixing the sols has no effect",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "coagulation in both sols can be brought about by electrophoresis",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: mixing the sols has no effect (C).\n\nThe iron $(III)$ hydroxide sol is positively charged,while the gold sol is negatively charged. $(A)$ According to the Hardy-Schulze rule,the coagulating power of an ion is directly proportional to its charge. For the negatively charged gold sol,the coagulating power of cations $(Mg^{2+} > Na^+)$ is significant. For the positively charged iron $(III)$ hydroxide sol,the coagulating power of anions $(SO_4^{2-} > Cl^-)$ is significant. Magnesium chloride contains $Mg^{2+}$ ions,which are effective for the gold sol,but not for the iron $(III)$ hydroxide sol. Thus,the statement is correct. $(B)$ Sodium sulphate $(Na_2SO_4)$ provides $Na^+$ ions (which coagulate the gold sol) and $SO_4^{2-}$ ions (which coagulate the iron $(III)$ hydroxide sol). Thus,the statement is correct. $(C)$ When two oppositely charged sols are mixed,they neutralize each other's charges,leading to mutual coagulation. Therefore,saying that mixing has no effect is incorrect. $(D)$ Electrophoresis involves the movement of charged colloidal particles under an electric field,which leads to their discharge and subsequent coagulation at the electrodes. Thus,the statement is correct.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2005,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:thermodynamics-c:q001",
+      "q_no": 1,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The heat required to raise the temperature of body by 1 K is called",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "specific heat",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "thermal capacity",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "water equivalent",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "none of these",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: thermal capacity (B).\n\nThe heat required to raise the temperature of a body by $1 \\, K$ is defined as the thermal capacity of the body.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:thermodynamics-c:q005",
+      "q_no": 5,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The enthalpy change for a reaction does not depend upon",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "use of different reactants for the same product",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "the nature of intermediate reaction steps",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "the differences in initial or final temperatures of",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "the physical states of reactants and products involved substances",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: the nature of intermediate reaction steps (B).\n\nAccording to Hess's Law,the enthalpy change for a chemical reaction is a state function. This means it depends only on the initial and final states of the system and is independent of the path taken or the nature of intermediate reaction steps.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "mathematics:straight-lines:q003",
+      "q_no": 3,
+      "subject": "mathematics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If the pair of lines $ax^{2}+2hxy+by^{2}+2gx+2fy+c=0$ intersect on the $y$-axis then",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "2 fgh=bg²+ ch²",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "bg²≠ ch² (C）abc=2 fgh",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/mathematics/straight-lines/q003_option_C.png",
+            "role": "option_figure",
+            "alt": "option C for Q3"
+          }
+        },
+        {
+          "label": "D",
+          "latex": "none of these",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 2 fgh=bg²+ ch² (A).\n\nThe given equation of the pair of lines is $f(x, y) = ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0$. To find the point of intersection,we take partial derivatives with respect to $x$ and $y$: $\\frac{\\partial f}{\\partial x} = 2ax + 2hy + 2g = 0 \\implies ax + hy + g = 0$ $\\frac{\\partial f}{\\partial y} = 2hx + 2by + 2f = 0 \\implies hx + by + f = 0$ Since the lines intersect on the $y$-axis,the $x$-coordinate of the point of intersection is $x = 0$. Substituting $x = 0$ into the first partial derivative equation: $h(y) + g = 0 \\implies y = -g/h$. Now,substitute $(0, -g/h)$ into the original equation $f(x, y) = 0$: $a(0)^2 + 2h(0)(-g/h) + b(-g/h)^2 + 2g(0) + 2f(-g/h) + c = 0$ $b(g^2/h^2) - 2fg/h + c = 0$ Multiplying by $h^2$,we get $bg^2 - 2fgh + ch^2 = 0$,which simplifies to $bg^2 + ch^2 = 2fgh$.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:alternating-current:q001",
+      "q_no": 1,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The power factor of an$AC$circuit having resistance ($R$) and inductance ($L$) connected in series and an angular velocity$\\omega$is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$R/\\omega L$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$R/(R^{2}+\\omega^{2}L^{2})^{1/2}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\omega L/R$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$R/(R^{2}-\\omega^{2}L^{2})^{1/2}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $R/(R^{2}+\\omega^{2}L^{2})^{1/2}$ (B).\n\nIn an $ac$ series $LR$ circuit,the impedance $(Z)$ is given by $Z = \\sqrt{R^2 + X_L^2}$. Here,$X_L = \\omega L$ is the inductive reactance. So,$Z = \\sqrt{R^2 + (\\omega L)^2} = \\sqrt{R^2 + \\omega^2 L^2}$. The power factor $(\\cos \\phi)$ is defined as the ratio of resistance to impedance: $\\cos \\phi = \\frac{R}{Z} = \\frac{R}{\\sqrt{R^2 + \\omega^2 L^2}}$.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:alternating-current:q005",
+      "q_no": 5,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The core of any transformer is laminated so as to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "reduce the energy loss due to eddy currents",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "make it light weight",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "make it robust and strong",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "increase the secondary voltage",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: reduce the energy loss due to eddy currents (A).\n\nThe core of a transformer is laminated to minimize the energy losses due to eddy currents. When a time-varying magnetic flux passes through the metallic core,it induces eddy currents in the core,which lead to heating and energy dissipation. By using thin,insulated laminated sheets,the path for these eddy currents is restricted,significantly reducing the magnitude of the currents and thus minimizing energy loss.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:alternating-current:q008",
+      "q_no": 8,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Alternating current can not be measured by D.C. ammeter because",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "A.C. cannot pass through D.C. ammeter",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "A.C. changes direction",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "average value of current for complete cycle is zero",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "D.C. ammeter will get damaged",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: average value of current for complete cycle is zero (C).\n\nIn a $DC$ ammeter,a coil is free to rotate in the magnetic field of a fixed magnet. If an alternating current is passed through such a coil,the torque will reverse its direction each time the current changes direction. Since the frequency of $AC$ is typically high,the coil cannot follow the rapid changes in torque due to its inertia. Consequently,the average value of the torque over a complete cycle is zero,and the pointer remains at the zero position.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:atomic-physics:q003",
+      "q_no": 3,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following atoms has the lowest ionization potential?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$^{14}_{7}\\mathrm{N}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$^{133}_{55}\\mathrm{Cs}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$^{40}_{18}\\mathrm{Ar}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$^{16}_{8}\\mathrm{O}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $^{133}_{55}\\mathrm{Cs}$ (B).\n\nIonization potential is the energy required to remove the most loosely bound electron from an isolated gaseous atom. As we move down a group in the periodic table,the atomic size increases due to the addition of new shells. As the atomic size increases,the distance between the nucleus and the valence electron increases,resulting in a weaker electrostatic force of attraction. Therefore,it becomes easier to remove the valence electron,leading to a decrease in ionization potential. Among the given elements,$_7^{14}N$ (Nitrogen),$_8^{16}O$ (Oxygen),and $_{18}^{40}Ar$ (Argon) are non-metals or noble gases with relatively small atomic radii. $_{55}^{133}Cs$ (Cesium) is an alkali metal located at the bottom of the periodic table (Group $1$,Period $6$),which has the largest atomic radius among the options. Thus,$_{55}^{133}Cs$ has the lowest ionization potential.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:atomic-physics:q004",
+      "q_no": 4,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The wavelengths involved in the spectrum of deuterium ($^{2}_{1}\\mathrm{D}$) are slightly different from that of hydrogen spectrum, because",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "the size of the two nuclei are different",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "the nuclear forces are different in the two cases",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "the masses of the two nuclei are different",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "the attraction between the electron and the nucleus is different in the two cases",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: the masses of the two nuclei are different (C).\n\nThe wavelength of the spectral lines is given by the Rydberg formula: $\\frac{1}{\\lambda} = R_M \\left( \\frac{1}{n_1^2} - \\frac{1}{n_2^2} \\right)$ where $R_M = \\frac{R_{\\infty}}{1 + \\frac{m}{M}}$,$m$ is the mass of the electron,and $M$ is the mass of the nucleus. Since the mass of the deuterium nucleus $(M_D \\approx 2M_H)$ is different from the mass of the hydrogen nucleus $(M_H)$,the Rydberg constant $R_M$ for deuterium is slightly different from that of hydrogen. Consequently,the wavelengths of the spectral lines for deuterium differ from those of hydrogen. Therefore,the correct option is (C).\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:electromagnetic-induction:q001",
+      "q_no": 1,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A conducting square loop of side$L$and resistance$R$moves in its plane with a uniform velocity$v$perpendicular to one of its sides. A magnetic induction$B$constant in time and space, pointing perpendicular and into the plane of the loop exists everywhere with half the loop outside the field, as shown in figure. The induced emf is",
+        "images": [
+          {
+            "path": "assets/chapters/physics/electromagnetic-induction/q001_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "q001_stem_figure.png"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "zero",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$Rv B$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$VBL/R$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$VBL$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $VBL$ (D).\n\nThe induced $emf$ $(e)$ in a moving conductor is given by the motional $emf$ formula $e = Blv$,where $l$ is the length of the conductor moving perpendicular to the magnetic field. In this case,only the side of the loop that is inside the magnetic field and perpendicular to the velocity vector contributes to the induced $emf$. The length of the side of the loop is $L$. As the loop moves with velocity $v$,the side of length $L$ cuts the magnetic field lines. Therefore,the induced $emf$ is $e = B L v$. The magnitude of the induced $emf$ is $vBL$.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:electromagnetic-induction:q004",
+      "q_no": 4,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Two coils are placed close to each other. The mutual inductance of the pair of coils depends upon",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "the rates at which currents are changing in the two coils",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "relative position and orientation of the two coils",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "the materials of the wires of the coils",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "the currents in the two coils",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: relative position and orientation of the two coils (B).\n\nThe mutual inductance $(M)$ of a pair of coils is a geometric property that depends on the physical configuration of the coils. It is determined by the number of turns in each coil,their cross-sectional areas,the distance between them,and their relative orientation. It does not depend on the current flowing through the coils or the rate of change of current. Therefore,the correct option is (B).\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:electromagnetic-waves:q001",
+      "q_no": 1,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Electromagnetic waves are transverse in nature is evident by",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "polarization",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "interference",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "reflection",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "diffraction",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: polarization (A).\n\nThe transverse nature of electromagnetic waves is confirmed by the phenomenon of polarization. Polarization is a property that is exclusive to transverse waves,as it involves the restriction of the oscillation of the electric field vector to a specific plane perpendicular to the direction of wave propagation. Longitudinal waves,such as sound waves,cannot be polarized because their oscillations occur along the direction of propagation. Therefore,the correct option is $A$.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:electromagnetic-waves:q003",
+      "q_no": 3,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Infra red radiation is detected by",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "spectrometer",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "pyrometer",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "nanometer",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "photometer",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: pyrometer (B).\n\nInfrared radiation is electromagnetic radiation with wavelengths longer than those of visible light. Because these radiations are associated with heat,they are commonly detected using a pyrometer,which measures the intensity of thermal radiation emitted by an object.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:kinetic-theory-of-gases:q005",
+      "q_no": 5,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Two thermally insulated vessels 1 and 2 are filled with air at temperatures$(T_1,T_2)$, volume$(V_1,V_2)$and pressure$(P_1,P_2)$respectively. If the valve joining two vessels is opened, the temperature inside the vessel at equilibrium will be",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$T_1+T_2$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$(T_1+T_2)/2$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{T_1 T_2(P_1 V_1+P_2 V_2)}{P_1 V_1 T_2+P_2 V_2 T_1}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{T_1 T_2(P_1 V_1+P_2 V_2)}{P_1 V_1 T_1+P_2 V_2 T_2}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{T_1 T_2(P_1 V_1+P_2 V_2)}{P_1 V_1 T_2+P_2 V_2 T_1}$ (C).\n\nThe total number of moles $n$ is conserved when the valve is opened. $n = n_1 + n_2$ Using the ideal gas law $PV = nRT$,we have $n = \\frac{PV}{RT}$. So,$\\frac{P_1 V_1}{R T_1} + \\frac{P_2 V_2}{R T_2} = \\frac{P(V_1 + V_2)}{R T}$ Since the system is thermally insulated,the total internal energy is conserved. For an ideal gas,$U = \\frac{f}{2} nRT$. Thus,$n_1 T_1 + n_2 T_2 = (n_1 + n_2) T$. Substituting $n = \\frac{PV}{RT}$,we get $\\frac{P_1 V_1}{R T_1} T_1 + \\frac{P_2 V_2}{R T_2} T_2 = (n_1 + n_2) T$. $n_1 + n_2 = \\frac{P_1 V_1}{R T_1} + \\frac{P_2 V_2}{R T_2} = \\frac{P_1 V_1 T_2 + P_2 V_2 T_1}{R T_1 T_2}$. Also,the final pressure $P$ is given by $P = \\frac{(n_1 + n_2)RT}{V_1 + V_2}$. Substituting the values into the energy conservation equation: $P_1 V_1 + P_2 V_2 = (n_1 + n_2) RT$. Therefore,$T = \\frac{P_1 V_1 + P_2 V_2}{n_1 + n_2} = \\frac{(P_1 V_1 + P_2 V_2) T_1 T_2}{P_1 V_1 T_2 + P_2 V_2 T_1}$.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:laws-of-motion:q007",
+      "q_no": 7,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A solid sphere, a hollow sphere and a ring are released from top of an inclined plane (friction less) so that they slide down the plane. Then maximum acceleration down the plane is for (no rolling)",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "solid sphere",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "hollow sphere",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "ring",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "all same",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: all same (D).\n\nSince the inclined plane is frictionless,there is no rolling motion,and the objects will only slide down the plane. For an object sliding down a frictionless inclined plane,the only force acting along the plane is the component of gravitational force,$F = mg \\sin \\theta$. According to Newton's second law,$F = ma$,so $mg \\sin \\theta = ma$. Therefore,the acceleration is $a = g \\sin \\theta$. Since this acceleration depends only on the acceleration due to gravity $g$ and the angle of inclination $\\theta$,it is independent of the shape or mass of the object. Hence,the acceleration is the same for the solid sphere,the hollow sphere,and the ring.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:magnetic-effects-of-current:q001",
+      "q_no": 1,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Wires 1 and 2 carrying currents$i_1$and$i_2$respectively are inclined at an angle$\\theta$to each other. What is the force on a small element$dl$of wire 2 at a distance of$r$from wire 1 (as shown in the figure) due to the magnetic field of wire 1?",
+        "images": [
+          {
+            "path": "assets/chapters/physics/magnetic-effects-of-current/q001_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "q001_stem_figure.png"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{\\mu_0}{2\\pi r} i_1 i_2 dl \\tan\\theta$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{\\mu_0}{2\\pi r} i_1 i_2 dl \\sin\\theta$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{\\mu_0}{2\\pi r} i_1 i_2 dl \\cos\\theta$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{\\mu_0}{4\\pi r} i_1 i_2 dl \\sin\\theta$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{\\mu_0}{2\\pi r} i_1 i_2 dl \\cos\\theta$ (C).\n\nThe magnetic field $B$ produced by wire $1$ at a distance $r$ is given by $B = \\frac{\\mu_0 i_1}{2\\pi r}$. This magnetic field is directed perpendicular to the plane containing the wires. The force $dF$ on a current element $i_2 dl$ in a magnetic field $B$ is given by $dF = i_2 (dl \\times B)$. The magnitude of the force is $dF = i_2 B dl \\sin \\phi$,where $\\phi$ is the angle between the current element $dl$ and the magnetic field $B$. Since the magnetic field $B$ is perpendicular to the plane of the wires,it is perpendicular to the current element $dl$ as well. Thus,$\\phi = 90^\\circ$ and $\\sin \\phi = 1$. However,the force between two current-carrying wires is specifically due to the component of the current element that is parallel to the other wire. The component of $dl$ parallel to wire $1$ is $dl \\cos \\theta$. The force on this component is $dF = B \\cdot i_2 \\cdot (dl \\cos \\theta) = \\left( \\frac{\\mu_0 i_1}{2\\pi r} \\right) i_2 dl \\cos \\theta = \\frac{\\mu_0 i_1 i_2 dl \\cos \\theta}{2\\pi r}$.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:magnetic-properties-of-matter:q004",
+      "q_no": 4,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Curie temperature is the temperature above which",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "a ferromagnetic material becomes",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "a para magnetic material becomes diamagnetic para magnetic",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "a ferromagnetic material becomes diamagnetic",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "a para magnetic material becomes ferromagnetic",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: a ferromagnetic material becomes (A).\n\nThe Curie temperature $(T_{C})$ is the temperature at which certain materials lose their permanent magnetic properties and transition to induced magnetism. Specifically,when a ferromagnetic material is heated above its Curie temperature,the thermal agitation overcomes the alignment of magnetic dipoles. As a result,the material loses its spontaneous magnetization and behaves as a paramagnetic material. Therefore,above the Curie temperature,a ferromagnetic material becomes paramagnetic.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:ray-optics:q003",
+      "q_no": 3,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "An astronomical telescope has a large aperture to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "reduce spherical aberration",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "have high resolution",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "increase span of observation",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "have low dispersion",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: have high resolution (B).\n\nThe resolving power of a telescope is defined as the ability to distinguish between two closely spaced objects. The angular resolution limit is given by $\\theta = 1.22 \\frac{\\lambda}{D}$,where $\\lambda$ is the wavelength of light and $D$ is the diameter (aperture) of the objective lens. As the aperture $D$ increases,the angular resolution $\\theta$ decreases,which means the telescope can resolve finer details. Therefore,a large aperture is used to achieve high resolution.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:rotational-motion:q005",
+      "q_no": 5,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let$\\vec{F}$be the force acting on a particle having position vector$\\vec{r}$and$\\vec{\\tau}$be the torque of this force about the origin. Then",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\vec{r}\\cdot\\vec{\\tau}=0$and$\\vec{F}\\cdot\\vec{\\tau}\\neq 0$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\vec{r}\\cdot\\vec{\\tau}\\neq 0$and$\\vec{F}\\cdot\\vec{\\tau}=0$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\vec{r}\\cdot\\vec{\\tau}\\neq 0$and$\\vec{F}\\cdot\\vec{\\tau}\\neq 0$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\vec{r}\\cdot\\vec{\\tau}=0$and$\\vec{F}\\cdot\\vec{\\tau}=0$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\vec{r}\\cdot\\vec{\\tau}=0$and$\\vec{F}\\cdot\\vec{\\tau}=0$ (D).\n\nThe torque $\\vec{\\tau}$ is defined as the cross product of the position vector $\\vec{r}$ and the force vector $\\vec{F}$,given by $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$. By the definition of the cross product,the resulting vector $\\vec{\\tau}$ is always perpendicular to both the vectors $\\vec{r}$ and $\\vec{F}$ that form it. Since the dot product of two perpendicular vectors is always zero,we have $\\vec{r} \\cdot \\vec{\\tau} = 0$ and $\\vec{F} \\cdot \\vec{\\tau} = 0$.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:semiconductors:q002",
+      "q_no": 2,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "At absolute zero,Siacts as",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "non metal",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "metal",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "insulator",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "none of these",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: insulator (C).\n\nAt absolute zero $(0 \\ K)$,all valence electrons in pure silicon $(Si)$ are tightly bound in covalent bonds. There is no thermal energy available to excite electrons from the valence band to the conduction band. Consequently,the conduction band remains empty and there are no free charge carriers (electrons or holes) available for conduction. Therefore,pure silicon behaves as an insulator at absolute zero.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:semiconductors:q004",
+      "q_no": 4,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The difference in the variation of resistance with temperature in a metal anda semiconductor arises essentially due to the difference in the",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "crystal structure",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "variation of the number of charge carriers with temperature",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "type of bonding",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "variation of scattering mechanism with temperature",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: variation of the number of charge carriers with temperature (B).\n\nIn metals,the number of free charge carriers (electrons) is essentially constant with temperature. As temperature increases,the scattering of electrons by lattice vibrations increases,leading to an increase in resistance. In semiconductors,the number of charge carriers (electrons and holes) increases exponentially with temperature due to the thermal excitation of electrons from the valence band to the conduction band. This increase in the number of charge carriers dominates over the scattering effect,causing the resistance to decrease as temperature increases. Therefore,the fundamental difference arises due to the variation of the number of charge carriers with temperature.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:semiconductors:q007",
+      "q_no": 7,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The manifestation of band structure in solids is due to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Heisenberg's uncertainty principle",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Pauli'sexclusion principle",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Bohr's correspondence principle",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Boltzmann’s law",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Pauli'sexclusion principle (B).\n\nThe formation of energy bands in solids is a direct consequence of $Pauli's$ exclusion principle. According to this principle,no two electrons in an atom can have the same set of four quantum numbers. When atoms are brought together to form a solid,their discrete energy levels split into closely spaced energy bands due to the interaction between electrons and the requirement that each electron must occupy a unique quantum state.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:thermal-properties-of-matter:q005",
+      "q_no": 5,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The earth radiates in theinfra-red region of thespectrum. Thespectrum is correctly given by",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Rayleigh Jeans law",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Planck'slaw of radiation",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Stefan's law of radiation",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Wien's law",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Wien's law (D).\n\nThe Earth acts as a black body at a relatively low temperature (approximately $288 \\ K$). According to Wien's displacement law,the wavelength $\\lambda_{max}$ corresponding to the maximum spectral emissive power is inversely proportional to the absolute temperature $T$,given by the relation $\\lambda_{max} T = b$,where $b$ is Wien's constant $(2.898 \\times 10^{-3} \\ m \\cdot K)$. For the Earth's temperature,this wavelength falls in the infra-red region of the electromagnetic spectrum. Therefore,Wien's law correctly describes the shift in the peak of the radiation spectrum.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:thermodynamics:q002",
+      "q_no": 2,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which statement is incorrect?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "all reversible cycles have same efficiency",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "reversible cycle has more efficiency than an irreversible one",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Carnot cycle is a reversible one",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Carnot cycle has the maximum efficiency in all cycles",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: all reversible cycles have same efficiency (A).\n\nThe efficiency of a reversible cycle is given by $\\eta = 1 - \\frac{T_2}{T_1}$,where $T_1$ is the temperature of the source and $T_2$ is the temperature of the sink. Since different reversible cycles can operate between different source and sink temperatures,they do not necessarily have the same efficiency. Therefore,the statement that all reversible cycles have the same efficiency is incorrect.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:thermodynamics:q003",
+      "q_no": 3,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following parameters does not characterize the thermodynamic state of matter?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "temperature",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Pressure",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Work",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Volume",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Work (C).\n\nThe thermodynamic state of a system is defined by state functions such as Pressure $(P)$,Volume $(V)$,Temperature $(T)$,and Internal Energy $(U)$. These depend only on the current state of the system,not on the path taken to reach that state. Work $(W)$ is a path function,not a state function. It represents the energy transferred between the system and its surroundings due to a process,and its value depends on the specific path taken during the thermodynamic process. Therefore,work does not characterize the thermodynamic state of matter.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:thermodynamics:q006",
+      "q_no": 6,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following statements is correct for any thermodynamic system?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "The internal energy changes in all processes.",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Internal energy andentropy are state functions.",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "The change in entropy can never bezero. (D）The work done in an adiabatic process is alwayszero.",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/physics/thermodynamics/q006_option_D.png",
+            "role": "option_figure",
+            "alt": "option D for Q6"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Internal energy andentropy are state functions. (B).\n\nIn thermodynamics,a state function is a property whose value depends only on the current state of the system and not on the path taken to reach that state. Internal energy $(U)$ and entropy $(S)$ are both state functions because they are defined by the macroscopic variables of the system (such as pressure,volume,and temperature) at a given equilibrium state. Therefore,the statement that internal energy and entropy are state functions is correct.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:wave-optics:q002",
+      "q_no": 2,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "To demonstrate the phenomenon of interference,we require two sources which emit radiation",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "of nearly the same frequency",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "of the same frequency",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "of different wavelengths",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "of the same frequency and having a definite phase relationship",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: of the same frequency and having a definite phase relationship (D).\n\nFor the phenomenon of interference to be observed,the two sources of light must be coherent. Coherent sources are defined as sources that emit radiation of the same frequency and maintain a constant phase difference over time. If the phase difference changes randomly,the interference pattern will not be stable and will not be observable. Therefore,the correct requirement is that the sources must have the same frequency and a definite (constant) phase relationship.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:waves-and-sound:q001",
+      "q_no": 1,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "When temperature increases,the frequency of a tuning fork",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "increases",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "decreases",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "remains same",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "increases or decreases depending on the material",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: decreases (B).\n\nThe frequency of a tuning fork is given by the relation $n = \\frac{1}{2l} \\sqrt{\\frac{Y}{\\rho}}$,where $Y$ is Young's modulus and $\\rho$ is the density of the material. As the temperature increases,the Young's modulus $Y$ of the material decreases,and the length $l$ of the prongs increases due to thermal expansion. Both these factors contribute to a decrease in the frequency of the tuning fork. The relationship is given by $n_t = n_0(1 - \\alpha t)$,where $n_t$ is the frequency at $t^\\circ C$,$n_0$ is the frequency at $0^\\circ C$,and $\\alpha$ is a constant related to the material properties. Therefore,the correct option is $B$.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:p-block-elements-group-15-16-17-18:q010",
+      "q_no": 10,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which one of the following statements regarding helium is incorrect?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "It is used to produce and sustain powerful superconducting magnets.",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "It is used as a cryogenic agent for carrying out experiments at low temperatures.",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "It is used to fill gas balloons instead of hydrogen because it is lighter and non-inflammable.",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "It is used in gas-cooled nuclear reactors.",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: helium is lighter than hydrogen (C).\n\nHelium is non-inflammable, but it is about twice as heavy as hydrogen, so the statement that it is lighter than hydrogen is incorrect. Liquid helium is used as a cryogenic coolant and in superconducting magnets, and helium is used in gas-cooled nuclear reactors.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2004-chemistry-question-paper-with-answer-and-solution-in-english"
+      },
+      "source_pages": [
+        3
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:coordination-compounds:q008",
+      "q_no": 8,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which one of the following has the largest number of isomers? ($R$ = alkyl group; $en$ = ethylenediamine)",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$[\\mathrm{Ir}(\\mathrm{PPh_3})_2\\mathrm{H}(\\mathrm{CO})]^{2+}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$[\\mathrm{Co}(\\mathrm{NH_3})_5\\mathrm{Cl}]^{2+}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$[\\mathrm{Ru}(\\mathrm{NH_3})_4\\mathrm{Cl_2}]^{+}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$[\\mathrm{Co}(en)_2\\mathrm{Cl_2}]^{+}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $[\\mathrm{Co}(en)_2\\mathrm{Cl_2}]^{+}$ (D).\n\n$[\\mathrm{Co}(en)_2\\mathrm{Cl_2}]^{+}$ shows geometrical isomerism. The cis isomer is optically active and exists as a pair of enantiomers, so this complex has three isomers. The other listed complexes have fewer isomers.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2004-chemistry-question-paper-with-answer-and-solution-in-english"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2004,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:coordination-compounds:q014",
+      "q_no": 14,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following compounds shows optical isomerism?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$[\\mathrm{Cu}(\\mathrm{NH_3})_4]^{2+}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$[\\mathrm{ZnCl_4}]^{2-}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$[\\mathrm{Cr}(\\mathrm{C_2O_4})_3]^{3-}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$[\\mathrm{Co}(\\mathrm{CN})_6]^{3-}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $[\\mathrm{Cr}(\\mathrm{C_2O_4})_3]^{3-}$ (C).\n\n$[\\mathrm{Cu}(\\mathrm{NH_3})_4]^{2+}$ is square planar and achiral. $[\\mathrm{ZnCl_4}]^{2-}$ is tetrahedral with identical ligands and achiral. $[\\mathrm{Co}(\\mathrm{CN})_6]^{3-}$ is octahedral with identical ligands and achiral. $[\\mathrm{Cr}(\\mathrm{C_2O_4})_3]^{3-}$ is octahedral with three bidentate oxalate ligands and exists as non-superimposable mirror images, so it shows optical isomerism.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2005-chemistry-question-paper-with-answer-and-solution-in-english"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2005,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q002",
+      "q_no": 2,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The differential rate law for the reaction $\\mathrm{H_2}+\\mathrm{I_2}\\rightarrow 2\\mathrm{HI}$ is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$-\\dfrac{d[\\mathrm{H_2}]}{dt}=-\\dfrac{d[\\mathrm{I_2}]}{dt}=2\\dfrac{d[\\mathrm{HI}]}{dt}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$-2\\dfrac{d[\\mathrm{H_2}]}{dt}=-2\\dfrac{d[\\mathrm{I_2}]}{dt}=\\dfrac{d[\\mathrm{HI}]}{dt}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$-\\dfrac{d[\\mathrm{H_2}]}{dt}=-\\dfrac{d[\\mathrm{I_2}]}{dt}=\\dfrac{d[\\mathrm{HI}]}{dt}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$-\\dfrac{d[\\mathrm{H_2}]}{2\\,dt}=-\\dfrac{d[\\mathrm{I_2}]}{2\\,dt}=\\dfrac{d[\\mathrm{HI}]}{dt}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $-2\\dfrac{d[\\mathrm{H_2}]}{dt}=-2\\dfrac{d[\\mathrm{I_2}]}{dt}=\\dfrac{d[\\mathrm{HI}]}{dt}$ (B).\n\nFor $\\mathrm{H_2}+\\mathrm{I_2}\\rightarrow 2\\mathrm{HI}$, the rate is the rate of disappearance of either reactant, or half the rate of appearance of HI:\n$$\\mathrm{rate}=-\\dfrac{d[\\mathrm{H_2}]}{dt}=-\\dfrac{d[\\mathrm{I_2}]}{dt}=\\dfrac{1}{2}\\dfrac{d[\\mathrm{HI}]}{dt}.$$\nMultiplying through by 2 gives\n$$-2\\dfrac{d[\\mathrm{H_2}]}{dt}=-2\\dfrac{d[\\mathrm{I_2}]}{dt}=\\dfrac{d[\\mathrm{HI}]}{dt}.$$\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "studyadda",
+        "source_url": "https://www.studyadda.com/solved-papers/aieee-solved-paper-2002_q8/57/87740"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "jee-main-2020-08-jan-shift-1:q67",
+      "q_no": 67,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let$y = y(x)$be a solution of the differential equation,$\\sqrt{1 - x^2}\\frac{dy}{dx} + \\sqrt{1 - y^2} = 0$,$|x| < 1$. If$y\\left(\\frac{1}{2}\\right) = \\frac{\\sqrt{3}}{2}$, then$y\\left(\\frac{-1}{\\sqrt{2}}\\right)$is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\frac{\\sqrt{3}}{2}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$-\\frac{1}{\\sqrt{2}}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\frac{1}{\\sqrt{2}}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$-\\frac{\\sqrt{3}}{2}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{1}{\\sqrt{2}}$ (C).\n\nThe equation $\\sqrt{1-x^2}\\,\\dfrac{dy}{dx}+\\sqrt{1-y^2}=0$ separates as\n$$\\dfrac{dy}{\\sqrt{1-y^2}}=-\\dfrac{dx}{\\sqrt{1-x^2}}.$$\nIntegrating gives $\\sin^{-1}y+\\sin^{-1}x=C$. The condition $y(1/2)=\\sqrt{3}/2$ gives\n$$\\sin^{-1}\\!\\left(\\dfrac{\\sqrt{3}}{2}\\right)+\\sin^{-1}\\!\\left(\\dfrac{1}{2}\\right)=\\dfrac{\\pi}{3}+\\dfrac{\\pi}{6}=\\dfrac{\\pi}{2},$$\nso $C=\\pi/2$ and $y=\\sqrt{1-x^2}$. Therefore\n$$y\\!\\left(-\\dfrac{1}{\\sqrt{2}}\\right)=\\sqrt{1-\\dfrac{1}{2}}=\\dfrac{1}{\\sqrt{2}}.$$\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "testbook",
+        "source_url": "https://testbook.com/question-answer/let-y-yxbe-a-solution-of-the-differential--6859509c43278baa74e36219"
+      },
+      "source_pages": [
+        22
+      ],
+      "year": 2020,
+      "shift": 1,
+      "exam_date": "2020-01-08"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q120",
+      "q_no": 120,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "At$345\\,\\mathrm{K}$, the half life for the decomposition of a sample of a gaseous compound initially at$55.5\\,\\mathrm{k Pa}$was$340\\,\\mathrm{s}$. When the pressure was$27.8\\,\\mathrm{k Pa}$, the half life was found to be$170\\,\\mathrm{s}$. The order of the reaction is ________. [integer answer]",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 0,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $0$.\n\nFor a reaction of order $n$, the half-life depends on the initial pressure of the gaseous reactant as\n\n$t_{1/2}\\propto\\dfrac{1}{P^{n-1}_{0}}=P^{1-n}_{0}$\n\nAt $P_{0}=55.5$ the half-life is $340$ and at $P_{0}=27.8$ it is $170$.\n\n$\\dfrac{340}{170}=\\dfrac{55.5}{27.8}^{1-n}$\n\n$2=(2)^{1-n}\\Rightarrow1-n=1\\Rightarrow n=0$\n\nThe half-life is directly proportional to the initial pressure, $t_{1/2}=\\dfrac{P_{0}}{2k}$, which is the behaviour of a zero-order reaction.\n\nHence, the answer is 0.",
+        "status": "ready",
+        "images": [],
+        "source": "paper-copy",
+        "source_url": "jee-main-2022-25-jun-shift-2:q56"
+      },
+      "source_pages": [
+        65
+      ],
+      "year": 2022,
+      "shift": 2,
+      "session_label": "25 Jun, Shift 2"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q175",
+      "q_no": 175,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "Consider the following transformation involving first order elementary reaction in each step at constant temperature as shown below.$A+B\\xrightarrow{\\text{Step 1}}C\\xrightarrow{\\text{Step 2}}P$with Step 3 reverse/branch. Step rate constants$k_{1},k_{2},k_{3}$have activation energies$300,\\ 200,\\ E_{a 3}\\ \\mathrm{k J\\,mol}^{-1}$. If overall rate constant$k=\\dfrac{k_{1}k_{2}}{k_{3}}$and overall activation energy$E_{a}=400\\ \\mathrm{k J\\,mol}^{-1}$, then the value of$E_{a 3}$is ______$\\mathrm{k J\\,mol}^{-1}$(nearest integer).",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 100,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $100$.\n\n$k=\\dfrac{k_{1}k_{2}}{k_{3}}E_{a_{eff}}=E_{a_{1}}+E_{a_{2}}-E_{a_{3}}$\n\n$400=300+200-E_{a_{3}}400=500-E_{a_{3}}E_{a_{3}}=100kJmole^{-1}$",
+        "status": "ready",
+        "images": [],
+        "source": "paper-copy",
+        "source_url": "jee-main-2024-04-apr-shift-1:q57"
+      },
+      "source_pages": [
+        100
+      ],
+      "year": 2024,
+      "shift": 1,
+      "session_label": "04 Apr, Shift 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q214",
+      "q_no": 214,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "Consider$\\mathrm{A}\\xrightarrow{k_{1}}\\mathrm{B}$and$\\mathrm{C}\\xrightarrow{k_{2}}\\mathrm{D}$are two reactions. If the rate constant ($k_{1}$) of the$\\mathrm{A}\\rightarrow\\mathrm{B}$reaction can be expressed by the following equation$\\log_{10}k=14.34-\\dfrac{1.5\\times 10^{4}}{T/\\mathrm{K}}$and activation energy of$\\mathrm{C}\\rightarrow\\mathrm{D}$reaction ($E_{a 2}$) is$\\dfrac{1}{5}$th of the$\\mathrm{A}\\rightarrow\\mathrm{B}$reaction ($E_{a 1}$), then the value of ($E_{a 2}$) is _____$\\mathrm{k J\\,mol}^{-1}$. (Nearest Integer)",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 57,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $57$.\n\nGiven: $log^{10}⁡k=14.34-1.5\\times 104T/K$\n\nFrom the Arrhenius equation in base-10 form, we write:\n\n$log^{10}⁡𝑘=log^{10}⁡𝐴-𝐸𝑎2.303𝑅𝑇$\n\nOn comparing this with $log^{10}⁡k=14.34-1.5\\times 104T/K$, the coefficient of $1𝑇$ gives:\n\n$Ea^{12}.303R=1.5\\times 104$\n\nNow substitute $R=8.314Jmol^{-1}K^{-1}$:\n\n$Ea^{1}=1.5\\times 104\\times 2.303\\times 8.314$\n\n$Ea^{1}=28.7207\\times 104J$\n\nConvert joules to kilojoules ($1kJ=103J$):\n\n$Ea^{1}=287.207kJ$\n\nGiven $Ea^{2}=15Ea^{1}$, so:\n\n$Ea^{2}=Ea^{15}=287.2075=57.44kJ$",
+        "status": "ready",
+        "images": [],
+        "source": "paper-copy",
+        "source_url": "jee-main-2026-22-january-shift-2:q48"
+      },
+      "source_pages": [
+        122,
+        123
+      ],
+      "year": 2026,
+      "shift": 2,
+      "session_label": "22 Jan, Shift 2"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q233",
+      "q_no": 233,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "Sucrose hydrolyses in acidic medium into glucose and fructose by first order rate law with$t_{1/2} = 3$hour. The percentage of sucrose remaining after$6$hours is ________. (Nearest integer) (Given:$\\log 2 = 0.3010$and$\\log 3 = 0.4771$)",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 25,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $25$.\n\nSucrose $+H^{2}O\\to$ glucose + fructose\n\nThe reaction is of the first order.\n\nThe half-life of the reaction, $𝑡1/2$, is 3 hours.\n\nWe need to find the percentage of sucrose remaining after a total time, $𝑡$, of 6 hours.\n\nLet's begin.\n\nStep 1: Understand the concept of half-life ($𝑡1/2$)\n\nFor a chemical reaction, the half-life is the time it takes for the concentration of a reactant to reduce to exactly half of its initial value.\n\nIn this case, it means that every 3 hours, the amount of sucrose will become half of what it was at the start of that 3-hour period.\n\nStep 2: Determine the number of half-lives passed\n\nWe are given a total time of 6 hours and a half-life of 3 hours. We can find the number of half-lives that have occurred, which we can call 'n'.\n\n$𝑛==𝑡𝑡1/2$\n\nSubstituting the given values:\n\n$𝑛=63=2$\n\nSo, a total of 2 half-lives have passed.\n\nStep 3: Calculate the amount of sucrose remaining\n\nLet's assume the initial percentage of sucrose is 100%.\n\nAfter the first half-life (at t = 3 hours):\n\nThe amount of sucrose remaining will be half of the initial amount.\n\n$=12\\times 100%=50%$\n\nAfter the second half-life (at t = 6 hours):\n\nThe amount of sucrose will be half of the amount that was present at the end of the first half-life (which was 50%).\n\n$=12\\times 50%=25%$\n\nWe can also use a general formula for the fraction of reactant remaining after 'n' half-lives:\n\n$=(12)𝑛$\n\nIn our case, $𝑛=2$, so:\n\n$=(12)2=14$\n\nTo find the percentage remaining, we multiply this fraction by 100:\n\n$=14\\times 100=25%$\n\nThe question asks for the answer as the nearest integer.\n\nTherefore, the percentage of sucrose remaining after 6 hours is 25.",
+        "status": "ready",
+        "images": [],
+        "source": "paper-copy",
+        "source_url": "jee-main-2026-06-april-shift-1:q50"
+      },
+      "source_pages": [
+        138
+      ],
+      "year": 2026,
+      "shift": null,
+      "session_label": null
     }
   ],
-  "count": 21654
+  "count": 21730
 }
