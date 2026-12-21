@@ -224928,28 +224928,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Let the foot of the perpendicular from the point (1, 2, 4) on the line $\\frac{x+2}{4}=\\frac{y-1}{2}=\\frac{z+1}{3}$ be P, Then the distance of P from the plane 3 x + 4 y + 12 z + 23 = 0 is",
+        "latex": "Let the foot of the perpendicular from the point $(1,2,4)$ on the line $\\dfrac{x+2}{4}=\\dfrac{y-1}{2}=\\dfrac{z+1}{3}$ be $P$. Then the distance of $P$ from the plane $3x+4y+12z+23=0$ is",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "1",
+          "latex": "$\\dfrac{50}{13}$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "5 6 16",
+          "latex": "$\\dfrac{63}{13}$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "2",
+          "latex": "$\\dfrac{65}{13}$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "6 3 I 7",
+          "latex": "$4$",
           "image": null
         }
       ],
@@ -224961,9 +224961,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $\\dfrac{65}{13}$ (C).\n\nA general point on the line is $(-2+4t,\\,1+2t,\\,-1+3t)$. The vector from $(1,2,4)$ to this point is $(4t-3,\\,2t-1,\\,3t-5)$. At the foot $P$ this vector is perpendicular to the direction $(4,2,3)$:\n$$4(4t-3)+2(2t-1)+3(3t-5)=0,$$\n$$16t-12+4t-2+9t-15=0,$$\n$$29t=29,\\qquad t=1.$$\nSo $P=(2,3,2)$.\n\nThe distance from $P$ to the plane $3x+4y+12z+23=0$ is\n$$\\frac{|3\\cdot 2+4\\cdot 3+12\\cdot 2+23|}{\\sqrt{9+16+144}}=\\frac{|6+12+24+23|}{13}=\\frac{65}{13}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "worked",
+        "sarthaks_url": null
       },
       "source_pages": [
         60
@@ -1078981,7 +1078983,198 @@
       "year": 2022,
       "shift": 1,
       "session_label": "26 Jul, Shift 1"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-2:q79",
+      "q_no": 79,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let the foot of the perpendicular from the point $(1,2,4)$ on the line $\\dfrac{x+2}{4}=\\dfrac{y-1}{2}=\\dfrac{z+1}{3}$ be $P$. Then the distance of $P$ from the plane $3x+4y+12z+23=0$ is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{50}{13}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{63}{13}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{65}{13}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$4$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{65}{13}$ (C).\n\nA general point on the line is $(-2+4t,\\,1+2t,\\,-1+3t)$. The vector from $(1,2,4)$ to this point is $(4t-3,\\,2t-1,\\,3t-5)$. At the foot $P$ this vector is perpendicular to the direction $(4,2,3)$:\n$$4(4t-3)+2(2t-1)+3(3t-5)=0,$$\n$$16t-12+4t-2+9t-15=0,$$\n$$29t=29,\\qquad t=1.$$\nSo $P=(2,3,2)$.\n\nThe distance from $P$ to the plane $3x+4y+12z+23=0$ is\n$$\\frac{|3\\cdot 2+4\\cdot 3+12\\cdot 2+23|}{\\sqrt{9+16+144}}=\\frac{|6+12+24+23|}{13}=\\frac{65}{13}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "worked",
+        "sarthaks_url": null
+      },
+      "source_pages": [
+        30
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-28-jul-shift-1:q80",
+      "q_no": 80,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Out of 60 female and 40 male candidates appearing in an exam, 60 candidates qualify it. The number of females qualifying the exam is twice the number of males qualifying it. A candidate is randomly chosen from the qualified candidates. The probability that the chosen candidate is a female, is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{2}{3}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{11}{16}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{23}{32}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{13}{16}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{2}{3}$ (A).\n\nThere are 60 female candidates and 40 male candidates, and 60 candidates qualify. Let $m$ be the number of males who qualify. Then the number of females who qualify is $2m$, and\n$$2m+m=60,\\qquad m=20.$$\nSo 40 females and 20 males qualify.\n\nA candidate chosen at random from the qualified candidates is female with probability\n$$\\frac{40}{60}=\\frac{2}{3}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "worked",
+        "sarthaks_url": null
+      },
+      "source_pages": [
+        26
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-07-28"
+    },
+    {
+      "id": "jee-main-2022-27-jul-shift-2:q29",
+      "q_no": 29,
+      "subject": "physics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "A conducting circular loop is placed in the $X$-$Y$ plane in the presence of magnetic field $\\overrightarrow{B}=\\left(3t^{3}\\hat{j}+3t^{2}\\hat{k}\\right)$ in SI units. If the radius of the loop is $1\\,\\mathrm{m}$, the induced emf in the loop at time $t=2\\,\\mathrm{s}$ is $n\\pi\\,\\mathrm{V}$. The value of $n$ is",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 12,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Answer: $12$.\n\nThe loop lies in the $X$-$Y$ plane, so its area vector is along $\\hat{k}$ and only the $z$-component of $\\overrightarrow{B}$ contributes to the flux. The radius is $1\\,\\mathrm{m}$, so the area is $\\pi\\,\\mathrm{m^{2}}$.\n$$\\Phi=B_{z}A=3t^{2}\\cdot\\pi=3\\pi t^{2}.$$\nThe induced emf is the magnitude of the rate of change of flux:\n$$\\mathcal{E}=\\left|\\frac{d\\Phi}{dt}\\right|=6\\pi t.$$\nAt $t=2\\,\\mathrm{s}$,\n$$\\mathcal{E}=12\\pi\\,\\mathrm{V}.$$\nHence $n=12$.",
+        "status": "ready",
+        "images": [],
+        "source": "worked",
+        "sarthaks_url": null
+      },
+      "source_pages": [
+        12
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-07-27"
+    },
+    {
+      "id": "jee-main-2022-29-jun-shift-1:q01",
+      "q_no": 1,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Two vectors $\\vec{A}$ and $\\vec{B}$ have equal magnitudes. If the magnitude of $\\vec{A}+\\vec{B}$ is equal to two times the magnitude of $\\vec{A}-\\vec{B}$, then the angle between $\\vec{A}$ and $\\vec{B}$ will be",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\cos^{-1}\\left(\\dfrac{3}{5}\\right)$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\cos^{-1}\\left(\\dfrac{1}{3}\\right)$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\sin^{-1}\\left(\\dfrac{1}{3}\\right)$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\sin^{-1}\\left(\\dfrac{3}{5}\\right)$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\cos^{-1}\\left(\\dfrac{3}{5}\\right)$ (A).\n\nLet $|\\vec{A}|=|\\vec{B}|=a$ and let $\\theta$ be the angle between them. The given condition is $|\\vec{A}+\\vec{B}|=2|\\vec{A}-\\vec{B}|$. Squaring both sides,\n$$a^{2}+a^{2}+2a^{2}\\cos\\theta=4\\bigl(a^{2}+a^{2}-2a^{2}\\cos\\theta\\bigr).$$\nSince $a\\neq 0$,\n$$2+2\\cos\\theta=8-8\\cos\\theta,$$\n$$10\\cos\\theta=6,\\qquad \\cos\\theta=\\frac{3}{5}.$$\nTherefore\n$$\\theta=\\cos^{-1}\\left(\\frac{3}{5}\\right).$$",
+        "status": "ready",
+        "images": [],
+        "source": "worked",
+        "sarthaks_url": null
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-29"
     }
   ],
-  "count": 21568
+  "count": 21572
 }
