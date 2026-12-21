@@ -1080683,7 +1080683,504 @@
       "year": 2022,
       "shift": 1,
       "exam_date": "2022-06-29"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-2:q30",
+      "q_no": 30,
+      "subject": "physics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "The cut-off voltage of the diodes (shown in figure) in forward bias is $0.6\\,\\mathrm{V}$. The current through the resistor of $40\\,\\Omega$ is ____ $\\mathrm{mA}$.",
+        "images": [
+          {
+            "path": "assets/full_papers/2022/jee-main-2022-27-jun-shift-2/q30_stem.png",
+            "role": "stem_figure",
+            "alt": "Diode circuit with 60 ohm resistors, D1, D2, 1 V cell and 40 ohm resistor"
+          }
+        ]
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "4",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Printed answer: $4$.\n\nIn the official circuit, $D_1$ is conducting and $D_2$ is an open circuit.\n\n$$i=\\dfrac{1-0.6}{60+40}\\,\\mathrm{A}=\\dfrac{0.4}{100}\\,\\mathrm{A}=4\\,\\mathrm{mA}.$$\n\nThe current through the $40\\,\\Omega$ resistor is therefore $4\\,\\mathrm{mA}$.",
+        "status": "ready",
+        "images": [],
+        "source": "byjus",
+        "source_url": "https://byjus.com/jee/jee-main-2022-question-paper-physics-june-27-shift-2/"
+      },
+      "source_pages": [
+        12
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-2:q52",
+      "q_no": 52,
+      "subject": "chemistry",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "Consider the following set of quantum numbers.\n\n$$\\begin{array}{c|ccc} & n & l & m_l \\\\ \\hline A & 3 & 3 & -3 \\\\ B & 3 & 2 & -2 \\\\ C & 2 & 1 & +1 \\\\ D & 2 & 2 & +2 \\end{array}$$\n\nThe number of correct sets of quantum numbers is ____.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "2",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Printed answer: $2$.\n\nFor a given $n$, the azimuthal quantum number satisfies $l=0,1,\\ldots,n-1$, and $m_l$ takes the $2l+1$ values from $-l$ to $+l$.\n\n- Set A has $n=3$ and $l=3$. Since $l$ cannot equal $n$, this set is not possible.\n- Set B has $n=3$, $l=2$ and $m_l=-2$. Here $l<n$ and $|m_l|\\le l$, so the set is allowed.\n- Set C has $n=2$, $l=1$ and $m_l=+1$. This set is allowed.\n- Set D has $n=2$ and $l=2$. Again $l$ cannot equal $n$, so this set is not possible.\n\nThe correct sets are B and C, so the number of correct sets is $2$.",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+sarthaks",
+        "source_url": "https://byjus.com/jee/jee-main-2022-question-paper-chemistry-june-27-shift-2/"
+      },
+      "source_pages": [
+        22
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-28-jun-shift-1:q19",
+      "q_no": 19,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "In the following circuit, the correct relation between output $(Y)$ and inputs $A$ and $B$ will be:",
+        "images": [
+          {
+            "path": "assets/full_papers/2022/jee-main-2022-28-jun-shift-1/q19_stem.png",
+            "role": "stem_figure",
+            "alt": "Diode and npn transistor circuit with inputs A, B and output Y"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$Y=A\\cdot B$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$Y=A+B$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$Y=\\overline{A\\cdot B}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$Y=\\overline{A+B}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $Y=\\overline{A\\cdot B}$ (C).\n\nThe two diodes feed node $X$, which is pulled up through $R$. If either $A$ or $B$ is low, the corresponding diode conducts and clamps $X$ low. $X$ is high only when both $A$ and $B$ are high, so the diode stage gives $X=A\\cdot B$.\n\nThe npn transistor is a common-emitter inverter. When $X$ is low the transistor is cut off and $Y$ is high. When $X$ is high the transistor saturates and $Y$ is low. Thus $Y=\\overline{X}=\\overline{A\\cdot B}$.\n\nThe shown circuit is a combination of an AND gate and a NOT gate, so the printed answer is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+pyqvault",
+        "source_url": "https://byjus.com/jee/jee-main-2022-question-paper-physics-june-28-shift-1/"
+      },
+      "source_pages": [
+        8
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-28"
+    },
+    {
+      "id": "jee-main-2022-28-jun-shift-2:q40",
+      "q_no": 40,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Match List-I with List-II.\n\n$$\\begin{array}{ll} \\textbf{List-I (Type / Example)} & \\textbf{List-II (Colloid / Example)} \\\\ \\text{(A) Negatively charged sol} & \\text{(I) }\\mathrm{Fe_2O_3\\cdot xH_2O} \\\\ \\text{(B) Macromolecular colloid} & \\text{(II) CdS sol} \\\\ \\text{(C) Positively charged sol} & \\text{(III) Starch} \\\\ \\text{(D) Cheese} & \\text{(IV) a gel} \\end{array}$$\n\nChoose the correct answer from the options given below.",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (C).\n\n- Negatively charged sol: CdS sol. Metal sulphide sols preferentially adsorb sulphide ions, so (A)-(II).\n- Macromolecular colloid: starch, so (B)-(III).\n- Positively charged sol: $\\mathrm{Fe_2O_3\\cdot xH_2O}$, so (C)-(I).\n- Cheese is a gel, so (D)-(IV).\n\nThe matching is (A)-(II), (B)-(III), (C)-(I), (D)-(IV), which is option (C).",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+allen",
+        "source_url": "https://byjus.com/jee/jee-main-2022-question-paper-chemistry-june-28-shift-2/"
+      },
+      "source_pages": [
+        17
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-28"
+    },
+    {
+      "id": "jee-main-2022-28-jun-shift-2:q49",
+      "q_no": 49,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Given below are two statements, one is Assertion (A) and other is Reason (R).\n\nAssertion (A): Natural rubber is a linear polymer of isoprene called cis-polyisoprene with elastic properties.\n\nReason (R): The cis-polyisoprene molecules consist of various chains held together by strong polar interactions with coiled structure.\n\nIn the light of the above statements, choose the correct one from the options given below.",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "(A) is true but (R) is false.",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "(A) is false but (R) is true.",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (C).\n\nNatural rubber is a linear polymer of isoprene (2-methyl-1,3-butadiene) and is also called cis-1,4-polyisoprene. It has elastic properties, so Assertion (A) is true.\n\nThe cis-polyisoprene molecules consist of various chains held together by weak van der Waals interactions and have a coiled structure. Reason (R) says that the chains are held by strong polar interactions, which is false.\n\nHence Assertion is true but Reason is false, and the printed answer is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+allen",
+        "source_url": "https://byjus.com/jee/jee-main-2022-question-paper-chemistry-june-28-shift-2/"
+      },
+      "source_pages": [
+        21
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-28"
+    },
+    {
+      "id": "jee-main-2022-28-jun-shift-2:q85",
+      "q_no": 85,
+      "subject": "mathematics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "The maximum number of compound propositions, out of $p\\vee r\\vee s$, $p\\vee r\\vee\\sim s$, $p\\vee\\sim q\\vee s$, $\\sim p\\vee\\sim r\\vee s$, $\\sim p\\vee\\sim r\\vee\\sim s$, $\\sim p\\vee q\\vee\\sim s$, $q\\vee r\\vee\\sim s$, $q\\vee\\sim r\\vee\\sim s$, $\\sim p\\vee\\sim q\\vee\\sim s$ that can be made simultaneously true by an assignment of the truth values to $p$, $q$, $r$ and $s$, is equal to ____.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "9",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Printed answer: $9$.\n\nThere are $9$ compound propositions, of which $6$ contain $\\sim s$. Assigning $s$ as false makes those $6$ propositions true.\n\nIn the remaining $3$ propositions, two contain $p$ and the third contains $\\sim r$. Assigning $p$ true and $r$ false makes those $3$ propositions true as well.\n\nThus all $9$ propositions can be true together. One explicit assignment is $p=\\mathrm{F}$, $q=\\mathrm{F}$, $r=\\mathrm{T}$, $s=\\mathrm{F}$, under which every listed disjunction is true. The maximum number is therefore $9$.",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+allen",
+        "source_url": "https://byjus.com/jee/jee-main-2022-question-paper-maths-june-28-shift-2/"
+      },
+      "source_pages": [
+        31
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-28"
+    },
+    {
+      "id": "jee-main-2022-28-jun-shift-2:q89",
+      "q_no": 89,
+      "subject": "mathematics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "Let $S=\\{1,2,3,4\\}$. Then the number of elements in the set $\\{f:S\\times S\\to S:\\,f\\text{ is onto and }f(a,b)=f(b,a)\\ge a\\ \\forall\\,(a,b)\\in S\\times S\\}$ is ____.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "37",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Printed answer: $37$.\n\nBecause $f(a,b)=f(b,a)$ and $f(a,b)\\ge a$, every value also satisfies $f(a,b)\\ge b$, so $f(a,b)\\ge\\max(a,b)$. Any pair whose larger element is $4$ must map to $4$, and the value $4$ is then already attained.\n\nThe value $1$ can come only from $(1,1)$, so onto-ness forces $f(1,1)=1$.\n\nThe remaining free values are:\n- $f(1,2)$ and $f(2,2)$, each in $\\{2,3,4\\}$;\n- $f(1,3)$, $f(2,3)$ and $f(3,3)$, each in $\\{3,4\\}$.\n\nWithout requiring $2$ and $3$ in the range there are $3^2\\times 2^3=72$ assignments. There are $2^2\\times 2^3=32$ assignments missing $2$, and $2^2\\times 1^3=4$ assignments missing $3$. The single assignment missing both is added back. Inclusion-exclusion gives\n$$72-32-4+1=37.$$\nHence the number of such onto functions is $37$.",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "source_url": "https://cracku.in/89-let-s-1-2-3-4-then-the-number-of-elements-in-the-s-x-nta-jee-main-28-june-2022-shift-2"
+      },
+      "source_pages": [
+        32
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-28"
+    },
+    {
+      "id": "jee-main-2022-29-jun-shift-1:q25",
+      "q_no": 25,
+      "subject": "physics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "The variation of applied potential and current flowing through a given wire is shown in figure. The length of wire is $31.4\\,\\mathrm{cm}$. The diameter of wire is measured as $2.4\\,\\mathrm{cm}$. The resistivity of the given wire is measured as $x\\times 10^{-3}\\,\\Omega\\,\\mathrm{cm}$. The value of $x$ is ____. [Take $\\pi=3.14$]",
+        "images": [
+          {
+            "path": "assets/full_papers/2022/jee-main-2022-29-jun-shift-1/q25_stem.png",
+            "role": "stem_figure",
+            "alt": "Potential versus current graph making a 45 degree angle"
+          }
+        ]
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "144",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Printed answer: $144$.\n\nThe $V$-$I$ graph makes $45^\\circ$ with the current axis, so the resistance is\n$$R=\\tan 45^\\circ=1\\,\\Omega.$$\nThe radius is $1.2\\,\\mathrm{cm}$, so\n$$A=\\pi(1.2)^2=3.14\\times 1.44=4.5216\\,\\mathrm{cm}^2.$$\nFrom $R=\\rho l/A$,\n$$\\rho=\\dfrac{RA}{l}=\\dfrac{1\\times 4.5216}{31.4}=0.144\\,\\Omega\\,\\mathrm{cm}=144\\times 10^{-3}\\,\\Omega\\,\\mathrm{cm}.$$\nTherefore $x=144$.",
+        "status": "ready",
+        "images": [],
+        "source": "byjus",
+        "source_url": "https://byjus.com/jee/jee-main-2022-question-paper-physics-june-29-shift-1/"
+      },
+      "source_pages": [
+        9
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-29"
+    },
+    {
+      "id": "jee-main-2022-29-jun-shift-1:q38",
+      "q_no": 38,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Match List-I with List-II.\n\n$$\\begin{array}{ll} \\textbf{List-I (Metal / Metalloid)} & \\textbf{List-II (Application)} \\\\ \\text{(A) Cs} & \\text{(I) High temperature thermometer} \\\\ \\text{(B) Ga} & \\text{(II) Water repellent sprays} \\\\ \\text{(C) B} & \\text{(III) Photoelectric cells} \\\\ \\text{(D) Si} & \\text{(IV) Bullet proof vest} \\end{array}$$\n\nChoose the most appropriate answer from the options given below.",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "(A)-(I), (B)-(IV), (C)-(II), (D)-(III)",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (A).\n\n- Caesium has a very low ionisation enthalpy and is used in photoelectric cells, so (A)-(III).\n- Gallium has a wide liquid range and is used in high-temperature thermometers, so (B)-(I).\n- Boron fibres are used in bullet-proof vests, so (C)-(IV).\n- Silicones, obtained from silicon, are water-repellent and are used in water-repellent sprays, so (D)-(II).\n\nThe matching is (A)-(III), (B)-(I), (C)-(IV), (D)-(II), which is option (A).",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+allen",
+        "source_url": "https://byjus.com/jee/jee-main-2022-question-paper-chemistry-june-29-shift-1/"
+      },
+      "source_pages": [
+        13
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-29"
+    },
+    {
+      "id": "jee-main-2022-29-jun-shift-1:q45",
+      "q_no": 45,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "In the given conversion the compound $A$ is:",
+        "images": [
+          {
+            "path": "assets/full_papers/2022/jee-main-2022-29-jun-shift-1/q45_stem.png",
+            "role": "stem_figure",
+            "alt": "2-Bromophenol treated with tert-butyllithium to give A, then CO2 and H3O+ to give salicylic acid"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-29-jun-shift-1/q45_option_A.png",
+            "role": "option_figure",
+            "alt": "2-Lithiophenol"
+          }
+        },
+        {
+          "label": "B",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-29-jun-shift-1/q45_option_B.png",
+            "role": "option_figure",
+            "alt": "Lithium 2-lithiophenoxide"
+          }
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-29-jun-shift-1/q45_option_C.png",
+            "role": "option_figure",
+            "alt": "2-Bromophenyl tert-butyl ether"
+          }
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-29-jun-shift-1/q45_option_D.png",
+            "role": "option_figure",
+            "alt": "2-tert-Butylphenol"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (B).\n\nThe starting material is 2-bromophenol. tert-Butyllithium is a very strong base, so the first equivalent removes the acidic phenolic hydrogen and gives the lithium phenoxide. A second equivalent performs lithium-halogen exchange at the C-Br bond. Compound $A$ therefore has both $\\mathrm{OLi}$ and $\\mathrm{Li}$ at the ortho positions, which is the structure in option (B).\n\nThe C-Li carbon then adds to $\\mathrm{CO_2}$, and acid work-up protonates the carboxylate and the phenoxide to give salicylic acid, matching the product shown in the conversion.\n\nOption (A) still has a free OH, which cannot survive tert-butyllithium. Options (C) and (D) introduce a tert-butyl group and cannot give salicylic acid with $\\mathrm{CO_2}$.",
+        "status": "ready",
+        "images": [],
+        "source": "molsynapse+official-paper",
+        "source_url": "https://www.molsynapse.com/pyq/jee-main/alcohols-phenols-ethers/q/main-alcohols-phenols-ethers-101/"
+      },
+      "source_pages": [
+        15
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-29"
+    },
+    {
+      "id": "jee-main-2022-29-jun-shift-1:q58",
+      "q_no": 58,
+      "subject": "chemistry",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "An acidified manganate solution undergoes disproportionation reaction. The spin-only magnetic moment value of the product having manganese in higher oxidation state is ____ B.M. (Nearest integer)",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "0",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Printed answer: $0$.\n\nManganate ion is $\\mathrm{MnO_4^{2-}}$, with manganese in the $+6$ oxidation state. In acid it disproportionates:\n$$3\\mathrm{MnO_4^{2-}}+4\\mathrm{H^+}\\rightarrow 2\\mathrm{MnO_4^-}+\\mathrm{MnO_2}+2\\mathrm{H_2O}.$$\nThe product with the higher manganese oxidation state is permanganate, $\\mathrm{MnO_4^-}$, in which Mn is $+7$.\n\n$\\mathrm{Mn^{7+}}$ has configuration $[\\mathrm{Ar}]\\,3d^0$, so the number of unpaired electrons is $n=0$. The spin-only magnetic moment is\n$$\\mu=\\sqrt{n(n+2)}=\\sqrt{0}=0\\,\\mathrm{B.M.}$$",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+allen",
+        "source_url": "https://byjus.com/jee/jee-main-2022-question-paper-chemistry-june-29-shift-1/"
+      },
+      "source_pages": [
+        19
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-29"
     }
   ],
-  "count": 21601
+  "count": 21612
 }
