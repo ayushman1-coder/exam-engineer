@@ -424163,7 +424163,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\mathrm{A.}\\ \\text{High density polythene} & \\mathrm{I.}\\ \\text{Peroxide catalyst}\\\\\\mathrm{B.}\\ \\text{Poly acrylonitrile} & \\mathrm{II.}\\ \\text{Condensation at high temperature & pressure}\\\\\\mathrm{C.}\\ \\text{Novolac} & \\mathrm{III.}\\ \\text{Ziegler-Natta catalyst}\\\\\\mathrm{D.}\\ \\text{Nylon 6} & \\mathrm{IV.}\\ \\text{Acid or base catalyst}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\mathrm{(a)}\\ \\text{High density polythene} & \\mathrm{(I)}\\ \\text{Peroxide catalyst}\\\\\\mathrm{(b)}\\ \\text{Polyacrylonitrile} & \\mathrm{(II)}\\ \\text{Condensation at high temperature and pressure}\\\\\\mathrm{(c)}\\ \\text{Novolac} & \\mathrm{(III)}\\ \\text{Ziegler-Natta catalyst}\\\\\\mathrm{(d)}\\ \\text{Nylon 6} & \\mathrm{(IV)}\\ \\text{Acid or base catalyst}\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -424191,14 +424191,16 @@
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "C",
+        "correct_option": "B",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "High density polythene is prepared by coordination polymerisation of ethene with a Ziegler-Natta catalyst, so (a) matches (III).\n\nPolyacrylonitrile is an addition polymer formed by free-radical polymerisation initiated by a peroxide, so (b) matches (I).\n\nNovolac is a phenol-formaldehyde resin prepared with an acid or base catalyst, so (c) matches (IV).\n\nNylon 6 is obtained from caprolactam by condensation at high temperature and pressure, so (d) matches (II).\n\nThe match is (a)$\\rightarrow$(III), (b)$\\rightarrow$(I), (c)$\\rightarrow$(IV), (d)$\\rightarrow$(II).\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://dronacharya.ai/exams/jee-main/2019/10-april/shift-2/chemistry/q35"
       },
       "source_pages": [
         26
@@ -425740,7 +425742,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Electronic configuration)} & \\textbf{List-II ($\\Delta_i H $in k J mol$^{-1}$)}\\\\\\mathrm{A.}\\ 1 s^2 2 s^2 & \\mathrm{I.}\\ \\text{801}\\\\\\mathrm{B.}\\ 1 s^2 2 s^2 2 p^4 & \\mathrm{II.}\\ \\text{899}\\\\\\mathrm{C.}\\ 1 s^2 2 s^2 2 p^3 & \\mathrm{III.}\\ \\text{1314}\\\\\\mathrm{D.}\\ 1 s^2 2 s^2 2 p^1 & \\mathrm{IV.}\\ \\text{1402}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Electronic configuration)} & \\textbf{List-II ($\\Delta_i H$ in kJ mol$^{-1}$)}\\\\\\mathrm{(a)}\\ 1s^2\\,2s^2 & \\mathrm{(p)}\\ 801\\\\\\mathrm{(b)}\\ 1s^2\\,2s^2\\,2p^4 & \\mathrm{(q)}\\ 899\\\\\\mathrm{(c)}\\ 1s^2\\,2s^2\\,2p^3 & \\mathrm{(r)}\\ 1314\\\\\\mathrm{(d)}\\ 1s^2\\,2s^2\\,2p^1 & \\mathrm{(s)}\\ 1402\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -425773,9 +425775,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "(a) $1s^2 2s^2$ is beryllium. Its filled $2s$ subshell makes the first ionisation enthalpy higher than that of boron, so Be matches $899$, which is (q).\n\n(b) $1s^2 2s^2 2p^4$ is oxygen, matching $1314$, which is (r).\n\n(c) $1s^2 2s^2 2p^3$ is nitrogen. The half-filled $2p$ subshell makes nitrogen's ionisation enthalpy higher than oxygen's, so N matches $1402$, which is (s).\n\n(d) $1s^2 2s^2 2p^1$ is boron, matching $801$, which is (p).\n\nThe match is (a)$\\rightarrow$(q), (b)$\\rightarrow$(r), (c)$\\rightarrow$(s), (d)$\\rightarrow$(p).\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/27/2602-chemistry-morning-2021.pdf"
       },
       "source_pages": [
         15
@@ -1088534,6 +1088538,617 @@
       "year": 2023,
       "shift": 1,
       "exam_date": "2023-01-29"
+    },
+    {
+      "id": "jee-main-2015-10-apr-online:q59",
+      "q_no": 59,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The compound shown is used as:",
+        "images": [
+          {
+            "path": "assets/full_papers/2015/jee-main-2015-10-apr-online/q59_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q59"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Antacid",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Insecticide",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Antihistamine",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Analgesic",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "The structure is 2-acetoxybenzoic acid, also called acetylsalicylic acid or aspirin.\n\nAspirin inhibits the synthesis of prostaglandins, which cause pain and inflammation. It is therefore a non-narcotic analgesic, and it is also an antipyretic.\n\nIt is not an antacid, an insecticide, or an antihistamine.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/-jee-main-chemistry-some-basic-concepts-of-chemistry-upjjbx0ruuq6wpbg"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2015,
+      "shift": 1,
+      "exam_date": "2015-04-10"
+    },
+    {
+      "id": "jee-main-2015-11-apr-online:q90",
+      "q_no": 90,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If the lengths of the sides of a triangle are decided by the three throws of a single fair die, then the probability that the triangle is of maximum area given that it is an isosceles triangle, is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\frac{1}{27}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\frac{1}{26}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\frac{1}{21}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\frac{1}{15}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": null,
+        "status": "pending_separate_upload",
+        "images": []
+      },
+      "source_pages": [
+        33
+      ],
+      "year": 2015,
+      "shift": 1,
+      "exam_date": "2015-04-11"
+    },
+    {
+      "id": "jee-main-2018-15-apr-shift-2-online:q29",
+      "q_no": 29,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Truth table for the given circuit will be:",
+        "images": [
+          {
+            "path": "assets/full_papers/2018/jee-main-2018-15-apr-shift-2-online/q29_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q29"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "",
+          "image": "assets/full_papers/2018/jee-main-2018-15-apr-shift-2-online/q29_option_A.png"
+        },
+        {
+          "label": "B",
+          "latex": "",
+          "image": "assets/full_papers/2018/jee-main-2018-15-apr-shift-2-online/q29_option_B.png"
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": "assets/full_papers/2018/jee-main-2018-15-apr-shift-2-online/q29_option_C.png"
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": "assets/full_papers/2018/jee-main-2018-15-apr-shift-2-online/q29_option_D.png"
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "In the stored circuit, the upper AND gate receives $x$ and $\\bar{x}$, so its output is $x\\cdot\\bar{x}=0$ for every input.\n\nThe lower AND gate receives $y$ on both inputs, so its output is $y\\cdot y=y$.\n\nThe output gate is a NAND gate:\n$$z=\\overline{0\\cdot y}=\\overline{0}=1.$$\nThus $z=1$ for $(x,y)=(0,0)$, $(0,1)$, $(1,0)$ and $(1,1)$.\n\nThat truth table is option (C).\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://cracku.in/29-truth-table-for-the-given-circuit-will-be-x-nta-jee-main-15-apr-2018-shift-2"
+      },
+      "source_pages": [
+        12
+      ],
+      "year": 2018,
+      "shift": 2,
+      "exam_date": "2018-04-15"
+    },
+    {
+      "id": "jee-main-2019-10-apr-shift-2:q41",
+      "q_no": 41,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The increasing order of nucleophilicity of the following nucleophiles is:\n(i) $\\mathrm{CH_3COO^-}$  (ii) $\\mathrm{H_2O}$  (iii) $\\mathrm{CH_3SO_3^-}$  (iv) $\\mathrm{OH^-}$",
+        "images": [
+          {
+            "path": "assets/full_papers/2019/jee-main-2019-10-apr-shift-2/q41_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q41"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "(i) < (iv) < (iii) < (ii)",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "(ii) < (iii) < (iv) < (i)",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "iv < i < iii < ii",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "(ii) < (iii) < (i) < (iv)",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "A more stable nucleophile is less nucleophilic.\n\n$\\mathrm{H_2O}$ is neutral and holds its lone pair tightly, so it is the weakest nucleophile. $\\mathrm{CH_3SO_3^-}$ is stabilised because the negative charge is delocalised over the sulphonate oxygens, and the sulphonic acid is stronger than acetic acid. $\\mathrm{CH_3COO^-}$ is less stabilised than the sulphonate, so acetate is more nucleophilic than mesylate. $\\mathrm{OH^-}$ has a localised negative charge and is the strongest nucleophile of the four.\n\nStability: $\\mathrm{H_2O}>\\mathrm{CH_3SO_3^-}>\\mathrm{CH_3COO^-}>\\mathrm{OH^-}$.\nNucleophilicity: (ii) $<$ (iii) $<$ (i) $<$ (iv).\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/the-increasing-order-of-nucleophilicity-of-the-following-nuc-jee-main-chemistry-basics-of-organic-chemistry-gcl5u23tuvuilkre"
+      },
+      "source_pages": [
+        18
+      ],
+      "year": 2019,
+      "shift": 2,
+      "exam_date": "2019-04-10"
+    },
+    {
+      "id": "jee-main-2019-10-jan-shift-1:q58",
+      "q_no": 58,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which dicarboxylic acid in presence of a dehydrating agent is least reactive to give an anhydride?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "",
+          "image": "assets/full_papers/2019/jee-main-2019-10-jan-shift-1/q58_option_A.png"
+        },
+        {
+          "label": "B",
+          "latex": "",
+          "image": "assets/full_papers/2019/jee-main-2019-10-jan-shift-1/q58_option_B.png"
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": "assets/full_papers/2019/jee-main-2019-10-jan-shift-1/q58_option_C.png"
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": "assets/full_papers/2019/jee-main-2019-10-jan-shift-1/q58_option_D.png"
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "A dicarboxylic acid forms a cyclic anhydride readily when the ring is five- or six-membered.\n\nOption (A) is phthalic acid, which gives a stable five-membered anhydride. Option (B) is cis-cyclopentane-1,2-dicarboxylic acid, which also closes to a five-membered anhydride. Option (C) is succinic acid, which likewise gives a five-membered anhydride.\n\nOption (D) is adipic acid, $\\mathrm{HOOC-(CH_2)_4-COOH}$. Intramolecular dehydration would have to form a seven-membered cyclic anhydride, which is much less stable. Adipic acid is therefore the least reactive toward anhydride formation.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://shineitsolutions.in/study-material/jee-mains-january-2019/JEE-Mains-2019-January-Chemistry-Morning-With-Solution-10-01-19-ConceptsMadeEasy.pdf"
+      },
+      "source_pages": [
+        27
+      ],
+      "year": 2019,
+      "shift": 1,
+      "exam_date": "2019-01-10"
+    },
+    {
+      "id": "jee-main-2019-12-jan-shift-2:q55",
+      "q_no": 55,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The aldehydes which will not form Grignard product with one equivalent of Grignard reagents are:",
+        "images": [
+          {
+            "path": "assets/full_papers/2019/jee-main-2019-12-jan-shift-2/q55_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q55"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "(B), (C)",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "(B), (C), (D)",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "(C), (D)",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "(B), (D)",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "A Grignard reagent is a strong base as well as a nucleophile. An acidic $\\mathrm{O-H}$ proton reacts with it first.\n\nWith only one equivalent of Grignard reagent, that acid-base reaction consumes the reagent, so no reagent remains to add to the aldehyde.\n\n(A) Benzaldehyde has no acidic $\\mathrm{O-H}$, so it gives the normal addition product.\n(B) $p$-Carboxybenzaldehyde has a carboxylic acid proton, so the single equivalent is consumed and the aldehyde is not converted to the Grignard product.\n(C) $p$-Methoxybenzaldehyde has an ether, which does not react with $\\mathrm{RMgX}$, so the aldehyde group does react.\n(D) $p$-(Hydroxymethyl)benzaldehyde has an alcohol proton, so the single equivalent is consumed in the same way.\n\nThe aldehydes that do not give the Grignard product are (B) and (D).\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/the-aldehydes-which-will-not-form-grignard-product-with-one-jee-main-chemistry-some-basic-concepts-of-chemistry-0rkmu5wgjw4tdmdx"
+      },
+      "source_pages": [
+        22
+      ],
+      "year": 2019,
+      "shift": 2,
+      "exam_date": "2019-01-12"
+    },
+    {
+      "id": "jee-main-2020-03-sep-shift-1:q30",
+      "q_no": 30,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which one of the following compounds possesses the most acidic hydrogen?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-03-sep-shift-1/q30_option_A.png"
+        },
+        {
+          "label": "B",
+          "latex": "$H_3 C-C \\equiv C-H$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-03-sep-shift-1/q30_option_C.png"
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-03-sep-shift-1/q30_option_D.png"
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "The most acidic hydrogen is the one whose removal gives the most stable carbanion.\n\n(A) $\\mathrm{NC-CH_2-CN}$: the carbanion is stabilised by two nitrile groups.\n(B) $\\mathrm{CH_3-C\\equiv C-H}$: the acetylide ion is stabilised only by the $sp$ carbon, with no resonance.\n(C) Acetone: the enolate is stabilised by one carbonyl group.\n(D) $\\mathrm{HC(COOCH_3)_3}$: the negative charge on the central carbon is delocalised onto all three ester carbonyl oxygens. Three $-M$ groups stabilise this carbanion more than the two nitrile groups in (A).\n\nAcidity order: (D) $>$ (A) $>$ (C) $>$ (B).\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/which-one-of-the-following-compounds-possesses-the-most-acid-jee-main-chemistry-basics-of-organic-chemistry-mch4t8wcippccd5l"
+      },
+      "source_pages": [
+        12
+      ],
+      "year": 2020,
+      "shift": 1,
+      "exam_date": "2020-09-03"
+    },
+    {
+      "id": "jee-main-2020-03-sep-shift-2:q42",
+      "q_no": 42,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The compound A in the following reactions is:\n$\\mathrm{A}\\xrightarrow[\\text{(ii) conc. }\\mathrm{H_2SO_4}/\\Delta]{\\text{(i) }\\mathrm{CH_3MgBr}/\\mathrm{H_2O}}\\mathrm{B}\\xrightarrow[\\text{(ii) }\\mathrm{Zn}/\\mathrm{H_2O}]{\\text{(i) }\\mathrm{O_3}}\\mathrm{C}+\\mathrm{D}$\nC gives benzoate and benzyl alcohol with concentrated KOH, and D gives mesityl oxide with $\\mathrm{Ba(OH)_2}$.",
+        "images": [
+          {
+            "path": "assets/full_papers/2020/jee-main-2020-03-sep-shift-2/q42_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q42"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-03-sep-shift-2/q42_option_A.png"
+        },
+        {
+          "label": "B",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-03-sep-shift-2/q42_option_B.png"
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-03-sep-shift-2/q42_option_C.png"
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-03-sep-shift-2/q42_option_D.png"
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Work backwards from the given products.\n\nC undergoes the Cannizzaro reaction to potassium benzoate and benzyl alcohol, so C is benzaldehyde, $\\mathrm{C_6H_5CHO}$.\n\nD gives mesityl oxide, $\\mathrm{H_3C-C(CH_3)=CH-CO-CH_3}$, with $\\mathrm{Ba(OH)_2}$, so D is acetone.\n\nReductive ozonolysis of B therefore gives benzaldehyde and acetone, so B is $\\mathrm{C_6H_5CH=C(CH_3)_2}$.\n\nB is formed by dehydration of the tertiary alcohol $\\mathrm{C_6H_5CH_2C(OH)(CH_3)_2}$. That alcohol is the product of adding $\\mathrm{CH_3MgBr}$ to phenylacetone, $\\mathrm{C_6H_5CH_2COCH_3}$.\n\nOption (C) is phenylacetone.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://www.allen.ac.in/answer-keys/pdf/jeemain/september/chemistry/paper-with-solutions/0309_Chemistry_Paper-With-Solution_Evening.pdf"
+      },
+      "source_pages": [
+        14
+      ],
+      "year": 2020,
+      "shift": 2,
+      "exam_date": "2020-09-03"
+    },
+    {
+      "id": "jee-main-2020-03-sep-shift-2:q44",
+      "q_no": 44,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "An ionic micelle is formed on the addition of:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "liquid diethyl ether to aqueous Na Cl solution",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-03-sep-shift-2/q44_option_B.png"
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-03-sep-shift-2/q44_option_C.png"
+        },
+        {
+          "label": "D",
+          "latex": "Sodium stearate to pure toluene",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "An ionic micelle forms when an ionic surfactant is dispersed in water above its critical micelle concentration. The surfactant ion needs a long hydrophobic tail and a charged head.\n\nOption (C) is excess water added to 1,3-dimethylimidazolium octyl sulphate. The octyl sulphate anion has an eight-carbon tail and a sulphate head, so in water the anions aggregate into ionic micelles.\n\nOption (B) is the hexafluorophosphate salt, which has no long chain. Option (A) has no surfactant. Option (D) puts sodium stearate in toluene, a non-polar solvent, so normal ionic micelles do not form.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://www.allen.ac.in/answer-keys/pdf/jeemain/september/chemistry/paper-with-solutions/0309_Chemistry_Paper-With-Solution_Evening.pdf"
+      },
+      "source_pages": [
+        18
+      ],
+      "year": 2020,
+      "shift": 2,
+      "exam_date": "2020-09-03"
+    },
+    {
+      "id": "jee-main-2020-05-sep-shift-1:q41",
+      "q_no": 41,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following derivatives of alcohols is unstable in an aqueous base?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-05-sep-shift-1/q41_option_A.png"
+        },
+        {
+          "label": "B",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-05-sep-shift-1/q41_option_B.png"
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-05-sep-shift-1/q41_option_C.png"
+        },
+        {
+          "label": "D",
+          "latex": "$\\text{RO}-\\text{CMe}_3$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Option (A) is the acetate ester $\\mathrm{ROCOCH_3}$. Aqueous base attacks the carbonyl carbon and hydrolyses the ester to the alcohol and acetate. This saponification makes the ester unstable in aqueous base.\n\nOption (B) is a benzyl ether, option (C) is a tetrahydropyranyl acetal, and option (D) is a tert-butyl ether. Ethers and the THP acetal are stable to aqueous base; the acetal is cleaved by acid, not by base.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://tabbyprep.in/jee/questions/which-of-the-following-derivatives-of-alcohols-is-unstable-in-an-aqueous-jee-main-2020/"
+      },
+      "source_pages": [
+        15
+      ],
+      "year": 2020,
+      "shift": 1,
+      "exam_date": "2020-09-05"
+    },
+    {
+      "id": "jee-main-2020-06-sep-shift-2:q43",
+      "q_no": 43,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following compounds can be prepared in good yield by Gabriel phthalimide synthesis?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-06-sep-shift-2/q43_option_A.png"
+        },
+        {
+          "label": "B",
+          "latex": "$\\text{CH}_3-\\text{CH}_2-\\text{NHCH}_3$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-06-sep-shift-2/q43_option_C.png"
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": "assets/full_papers/2020/jee-main-2020-06-sep-shift-2/q43_option_D.png"
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Gabriel phthalimide synthesis is used for the preparation of a primary aliphatic amine. Potassium phthalimide undergoes $\\mathrm{S_N2}$ alkylation, and the alkyl phthalimide is then hydrolysed or treated with hydrazine.\n\nOption (A) is benzylamine, $\\mathrm{C_6H_5CH_2NH_2}$, a primary aliphatic amine, and benzyl halides undergo this $\\mathrm{S_N2}$ reaction in good yield.\n\nOption (B) is $\\mathrm{CH_3CH_2NHCH_3}$, a secondary amine. Option (C) is phenylacetamide, not an amine prepared by this route. Aryl amines are not prepared by Gabriel synthesis because aryl halides do not undergo the required $\\mathrm{S_N2}$ substitution.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "sarthaks",
+        "sarthaks_url": "https://www.sarthaks.com/901979/which-of-the-following-compounds-can-prepared-good-yield-gabriel-phthalimide-synthesis"
+      },
+      "source_pages": [
+        16
+      ],
+      "year": 2020,
+      "shift": 2,
+      "exam_date": "2020-09-06"
     }
   ],
   "count": 21758
