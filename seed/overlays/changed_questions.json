@@ -243648,9 +243648,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "No Solution Available",
-        "status": "missing",
-        "images": []
+        "latex": "Correct option: zero (D).\n\nThe capacitor is charged to potential $V$, so the initial charge is $Q=CV$. After charging, removing and reinserting the slab returns the capacitor to its initial capacitance $C$ and initial charge. The electrostatic energy depends only on the initial and final state. Because the system returns to the same charge and the same capacitance, the initial and final energies are equal:\n$$U_i=U_f=\\dfrac{Q^2}{2C}.$$\nThe net work done by the system over the complete removal and reinsertion is therefore zero.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2007-physics-question-paper-with-answer-and-solution-in-english"
       },
       "source_pages": [
         3
@@ -1087086,7 +1087088,272 @@
       "year": 2026,
       "shift": null,
       "session_label": null
+    },
+    {
+      "id": "physics:capacitance:q003",
+      "q_no": 3,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A sheet of aluminium foil of negligible thickness is introduced between the plates of a capacitor. The capacitance of the capacitor",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "decreases",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "remains unchanged",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "becomes infinite",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "increases",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: remains unchanged (B).\n\nA parallel-plate capacitor has $C=\\dfrac{A\\epsilon_0}{d}$. A conducting sheet of thickness $t$ behaves as a dielectric with $K\\to\\infty$, so\n$$C'=\\dfrac{A\\epsilon_0}{(d-t)+t/K}=\\dfrac{A\\epsilon_0}{d-t}.$$\nIf the foil has negligible thickness, $t\\approx 0$, and $C'=A\\epsilon_0/d$. The capacitance therefore remains unchanged.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2003-physics-question-paper-with-answer-and-solution-in-english"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:electrostatics:q018",
+      "q_no": 18,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If$g_{E}$and$g_{m}$are the accelerations due to gravity on the surfaces of the earth and the moon respectively and if Millikan's oil drop experiment could be performed on the two surfaces, one will find the ratio$\\dfrac{\\text{electronic charge on the moon}}{\\text{electronic charge on the earth}}$to be",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$1$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$0$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$g_{E}/g_{m}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$g_{m}/g_{E}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $1$ (A).\n\nThe electronic charge is a fundamental constant. Millikan's oil-drop experiment measures that elementary charge, and its value does not depend on the local acceleration due to gravity. The charge of an electron on the moon is the same as on the earth, so the ratio is $1$.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2007-physics-question-paper-with-answer-and-solution-in-english"
+      },
+      "source_pages": [
+        6
+      ],
+      "year": 2007,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:rotational-motion:q015",
+      "q_no": 15,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Angular momentum of the particle rotating with a central force is constant due to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "constant force",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "constant linear momentum",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "zero torque",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "constant torque",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: zero torque (C).\n\nTorque is the rate of change of angular momentum, $\\vec{\\tau}=d\\vec{L}/dt$. A central force acts along the line from the centre of force to the particle, so $\\vec{r}$ and $\\vec{F}$ are parallel and $\\vec{\\tau}=\\vec{r}\\times\\vec{F}=0$. With zero torque, $d\\vec{L}/dt=0$ and the angular momentum stays constant.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2007-physics-question-paper-with-answer-and-solution-in-english"
+      },
+      "source_pages": [
+        6
+      ],
+      "year": 2007,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:experimental-physics:q003",
+      "q_no": 3,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "An experiment is performed to find the refractive index of glass using a travelling microscope. In this experiment distance are measured by",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "a vernier scale provided on the microscope",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "a standard laboratory scale",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "a meter scale provided on the microscope",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "a screw gauge provided on the microscope",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: a vernier scale provided on the microscope (A).\n\nA travelling microscope measures small distances with a main scale and an attached vernier scale. In the refractive-index experiment the microscope is focused on a mark, then on the mark seen through the glass, and the vertical displacement is read with that vernier scale.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2008-physics-question-paper-with-answer-and-solution-in-english"
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2008,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:communication-system:q001",
+      "q_no": 1,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Consider telecommunication through optical fibres. Which of the following statements is not true?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Optical fibres can be of graded refractive index",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Optical fibres are subjective to electromagnetic interference from outside",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Optical fibres have extremely low transmission loss",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Optical fibres may have homogeneous core with a suitable cladding",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Optical fibres are subject to electromagnetic interference from outside (B).\n\nOptical fibres carry signals as light pulses in a dielectric medium, so they are immune to electromagnetic interference from outside. The statements that fibres may have a graded refractive index, may have a homogeneous core with cladding, and have very low transmission loss are true. The statement that they are subject to electromagnetic interference is therefore the one that is not true.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2003-physics-question-paper-with-answer-and-solution-in-english"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2003,
+      "shift": null,
+      "session_label": null
     }
   ],
-  "count": 21730
+  "count": 21735
 }
