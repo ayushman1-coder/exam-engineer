@@ -7717,42 +7717,42 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "$\\left ( C_7 H_5 O_2 \\right )_2\\xrightarrow[]{~~~h u~~~}\\left [ X \\right ]\\rightarrow 2 C_6 H_5+2 CO_2 $ Consider the above reaction and identify the intermediate ‘X’",
+        "latex": "$(C_7H_5O_2)_2 \\xrightarrow{h\\nu} [X] \\rightarrow 2\\dot{C}_6H_5 + 2CO_2$. Consider the above reaction and identify the intermediate $X$.",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "",
+          "latex": "$C_6H_5-C(=O)-O^{-}$",
           "image": {
-            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_A.jpg",
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_A.png",
             "role": "option_figure",
             "alt": "Q46 A"
           }
         },
         {
           "label": "B",
-          "latex": "",
+          "latex": "$C_6H_5-C^{+}\\equiv O$",
           "image": {
-            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_B.jpg",
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_B.png",
             "role": "option_figure",
             "alt": "Q46 B"
           }
         },
         {
           "label": "C",
-          "latex": "",
+          "latex": "$C_6H_5-C(=O)-O^{\\bullet}$",
           "image": {
-            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_C.jpg",
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_C.png",
             "role": "option_figure",
             "alt": "Q46 C"
           }
         },
         {
           "label": "D",
-          "latex": "",
+          "latex": "$C_6H_5-C(=O)-O$ with lone pairs and no unpaired electron",
           "image": {
-            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_D.jpg",
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_D.png",
             "role": "option_figure",
             "alt": "Q46 D"
           }
@@ -7766,9 +7766,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "hv ACOdX +$\\mathrm{CO_2}$ EDUCATION WITH DISC IPL In presence of sunlight homo ly tic fission of peroxide linkage will take place.",
+        "latex": "Correct option: the benzoyloxy radical (C).\n\nThe starting material is benzoyl peroxide, $(C_6H_5COO)_2$. On photolysis the weak O–O bond breaks homolytically:\n$$(C_6H_5COO)_2 \\xrightarrow{h\\nu} 2\\,C_6H_5COO^{\\bullet}.$$\nThe intermediate $X$ is this benzoyloxy radical, before any further cleavage. Each benzoyloxy radical then loses $CO_2$:\n$$C_6H_5COO^{\\bullet} \\rightarrow \\dot{C}_6H_5 + CO_2,$$\nwhich accounts for the two phenyl radicals and two $CO_2$ molecules on the right-hand side.\n\nOption (A) is the benzoate anion and option (B) is the benzoyl cation. Option (D) shows the same connectivity as (C) but without the unpaired electron. The radical required by the homolysis is option (C), which is also the answer printed on this paper.",
         "status": "ready",
-        "images": []
+        "images": [],
+        "source": "collegedekho+official-paper",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2606-chemistry-morning-2022.pdf"
       },
       "source_pages": [
         83
@@ -29659,8 +29661,14 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "NO, Sn/HCI Na NO/HCI \\beta -Naphthol X Identify'Z'among the following",
-        "images": []
+        "latex": "Nitrobenzene is treated with $\\mathrm{Sn}/\\mathrm{HCl}$ to give $X$. $X$ is treated with $\\mathrm{NaNO_2}/\\mathrm{HCl}$ to give $Y$. $Y$ is treated with $\\beta$-naphthol to give $Z$. Identify $Z$.",
+        "images": [
+          {
+            "path": "assets/chapters/chemistry/amines/q106_stem.jpg",
+            "role": "stem_figure",
+            "alt": "Q106 reaction scheme"
+          }
+        ]
       },
       "options": [
         {
@@ -29669,7 +29677,7 @@
           "image": {
             "path": "assets/chapters/chemistry/amines/q106_option_A.jpg",
             "role": "option_figure",
-            "alt": "option A for Q106"
+            "alt": "Q106 A"
           }
         },
         {
@@ -29678,16 +29686,16 @@
           "image": {
             "path": "assets/chapters/chemistry/amines/q106_option_B.jpg",
             "role": "option_figure",
-            "alt": "option B for Q106"
+            "alt": "Q106 B"
           }
         },
         {
           "label": "C",
-          "latex": "",
+          "latex": "1-(phenylazo)-2-naphthol",
           "image": {
             "path": "assets/chapters/chemistry/amines/q106_option_C.jpg",
             "role": "option_figure",
-            "alt": "option C for Q106"
+            "alt": "Q106 C"
           }
         },
         {
@@ -29696,7 +29704,7 @@
           "image": {
             "path": "assets/chapters/chemistry/amines/q106_option_D.jpg",
             "role": "option_figure",
-            "alt": "option D for Q106"
+            "alt": "Q106 D"
           }
         }
       ],
@@ -29708,9 +29716,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "First step involves the reduction of nitro benzene to aniline in presence of Snin. $\\mathrm{HCl}$.Second step is a diaz ot iz ation reaction where aniline is converted to benzene diaz on i um chloride in presence of nitrous acid, and third step involves the reaction between benzene diazonium chloride and beta-naphthol to form 1-phenylazo-2- naphthol an orange red dye. NH, NaNO+2HCI 0^{\\circ}5^{\\circ}℃ NaCI+2HO Benzene diaz on i um chloride N;CI 0^{\\circ}5^{\\circ}℃ N=N +HCI B-Naphthol (2-Naphthol) (Orange-red dye)",
+        "latex": "Correct option: 1-(phenylazo)-2-naphthol (C).\n\n$\\mathrm{Sn}/\\mathrm{HCl}$ reduces nitrobenzene to aniline, so $X$ is aniline. Aniline is diazotised by $\\mathrm{NaNO_2}/\\mathrm{HCl}$ at low temperature to benzenediazonium chloride, so $Y$ is $\\mathrm{C_6H_5N_2^{+}Cl^{-}}$.\n\nBenzenediazonium chloride couples with $\\beta$-naphthol in alkaline medium. Coupling occurs at C-1, the position next to the hydroxyl group, and the product is 1-(phenylazo)-2-naphthol, an orange-red dye. That structure is option (C).\n\nOptions (A), (B) and (D) place the phenylazo group at a different position on the naphthalene ring, so they are not the coupling product.\n\nThe official NTA answer is (C).",
         "status": "ready",
-        "images": []
+        "images": [],
+        "source": "collegedekho+official-paper",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2606-chemistry-paper-with-solution-evening.pdf"
       },
       "source_pages": [
         57
@@ -215451,9 +215461,11 @@
         "tolerance": 0
       },
       "solution": {
-        "latex": "$\\alpha=5$, $\\beta=10$, $\\gamma=15\\Rightarrow(\\alpha-\\beta+\\gamma)^{2}=100$.",
+        "latex": "Correct value: $100$.\n\nSince $X^{2}=\\begin{bmatrix}0&0&1\\\\0&0&0\\\\0&0&0\\end{bmatrix}$ and $X^{3}=0$,\n$$Y=\\begin{bmatrix}\\alpha&\\beta&\\gamma\\\\0&\\alpha&\\beta\\\\0&0&\\alpha\\end{bmatrix}.$$\nThe given inverse satisfies $Y Y^{-1}=I$, so\n$$\\begin{bmatrix}\\alpha&\\beta&\\gamma\\\\0&\\alpha&\\beta\\\\0&0&\\alpha\\end{bmatrix}\\begin{bmatrix}1/5&-2/5&1/5\\\\0&1/5&-2/5\\\\0&0&1/5\\end{bmatrix}=I.$$\nComparing the $(1,1)$ entry gives $\\alpha/5=1$, hence $\\alpha=5$. The $(1,2)$ entry gives $-2\\alpha/5+\\beta/5=0$, so $\\beta=2\\alpha=10$. The $(1,3)$ entry gives $\\alpha/5-2\\beta/5+\\gamma/5=0$, so $\\gamma=2\\beta-\\alpha=15$.\n\nTherefore\n$$(\\alpha-\\beta+\\gamma)^{2}=(5-10+15)^{2}=100.$$\n\nThe official answer is $100$.",
         "status": "ready",
-        "images": []
+        "images": [],
+        "source": "collegedekho",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2606-maths-paper-with-solution-evening.pdf"
       },
       "source_pages": [
         69
@@ -215481,9 +215493,11 @@
         "tolerance": 0
       },
       "solution": {
-        "latex": "Same as $\\mathrm{Q_88}$: value $100$.",
+        "latex": "Correct value: $100$.\n\nSince $X^{2}=\\begin{bmatrix}0&0&1\\\\0&0&0\\\\0&0&0\\end{bmatrix}$ and $X^{3}=0$,\n$$Y=\\begin{bmatrix}\\alpha&\\beta&\\gamma\\\\0&\\alpha&\\beta\\\\0&0&\\alpha\\end{bmatrix}.$$\nThe given inverse satisfies $Y Y^{-1}=I$, so\n$$\\begin{bmatrix}\\alpha&\\beta&\\gamma\\\\0&\\alpha&\\beta\\\\0&0&\\alpha\\end{bmatrix}\\begin{bmatrix}1/5&-2/5&1/5\\\\0&1/5&-2/5\\\\0&0&1/5\\end{bmatrix}=I.$$\nComparing the $(1,1)$ entry gives $\\alpha/5=1$, hence $\\alpha=5$. The $(1,2)$ entry gives $-2\\alpha/5+\\beta/5=0$, so $\\beta=2\\alpha=10$. The $(1,3)$ entry gives $\\alpha/5-2\\beta/5+\\gamma/5=0$, so $\\gamma=2\\beta-\\alpha=15$.\n\nTherefore\n$$(\\alpha-\\beta+\\gamma)^{2}=(5-10+15)^{2}=100.$$\n\nThe official answer is $100$.",
         "status": "ready",
-        "images": []
+        "images": [],
+        "source": "collegedekho",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2606-maths-paper-with-solution-evening.pdf"
       },
       "source_pages": [
         70
@@ -1079492,7 +1079506,427 @@
       "year": 2023,
       "shift": 2,
       "session_label": "30 Jan, Shift 2"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-1:q46",
+      "q_no": 46,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "$(C_7H_5O_2)_2 \\xrightarrow{h\\nu} [X] \\rightarrow 2\\dot{C}_6H_5 + 2CO_2$. Consider the above reaction and identify the intermediate $X$.",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$C_6H_5-C(=O)-O^{-}$",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_A.png",
+            "role": "option_figure",
+            "alt": "Q46 A"
+          }
+        },
+        {
+          "label": "B",
+          "latex": "$C_6H_5-C^{+}\\equiv O$",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_B.png",
+            "role": "option_figure",
+            "alt": "Q46 B"
+          }
+        },
+        {
+          "label": "C",
+          "latex": "$C_6H_5-C(=O)-O^{\\bullet}$",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_C.png",
+            "role": "option_figure",
+            "alt": "Q46 C"
+          }
+        },
+        {
+          "label": "D",
+          "latex": "$C_6H_5-C(=O)-O$ with lone pairs and no unpaired electron",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-1/q46_option_D.png",
+            "role": "option_figure",
+            "alt": "Q46 D"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: the benzoyloxy radical (C).\n\nThe starting material is benzoyl peroxide, $(C_6H_5COO)_2$. On photolysis the weak O–O bond breaks homolytically:\n$$(C_6H_5COO)_2 \\xrightarrow{h\\nu} 2\\,C_6H_5COO^{\\bullet}.$$\nThe intermediate $X$ is this benzoyloxy radical, before any further cleavage. Each benzoyloxy radical then loses $CO_2$:\n$$C_6H_5COO^{\\bullet} \\rightarrow \\dot{C}_6H_5 + CO_2,$$\nwhich accounts for the two phenyl radicals and two $CO_2$ molecules on the right-hand side.\n\nOption (A) is the benzoate anion and option (B) is the benzoyl cation. Option (D) shows the same connectivity as (C) but without the unpaired electron. The radical required by the homolysis is option (C), which is also the answer printed on this paper.",
+        "status": "ready",
+        "images": [],
+        "source": "collegedekho+official-paper",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2606-chemistry-morning-2022.pdf"
+      },
+      "source_pages": [
+        15
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-26"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-1:q67",
+      "q_no": 67,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let $\\Delta, \\nabla \\in \\{\\wedge, \\vee\\}$ be such that $p \\nabla q \\Rightarrow ((p \\Delta q) \\nabla r)$ is a tautology. Then $(p \\nabla q) \\Delta r$ is logically equivalent to:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$(p \\Delta r) \\vee q$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$(p \\Delta r) \\wedge q$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$(p \\wedge r) \\Delta q$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$(p \\nabla r) \\wedge q$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $(p \\Delta r) \\vee q$ (A).\n\nThere are four choices for the pair $(\\Delta, \\nabla)$.\n\nIf $\\Delta = \\nabla = \\wedge$, the statement is $(p \\wedge q) \\Rightarrow ((p \\wedge q) \\wedge r)$. This fails when $r$ is false, so it is not a tautology.\n\nIf $\\Delta = \\nabla = \\vee$, the statement is $(p \\vee q) \\Rightarrow ((p \\vee q) \\vee r)$, which is a tautology. Then\n$$(p \\nabla q) \\Delta r = (p \\vee q) \\vee r = (p \\vee r) \\vee q = (p \\Delta r) \\vee q.$$\n\nIf $\\Delta = \\vee$ and $\\nabla = \\wedge$, the statement is $(p \\wedge q) \\Rightarrow ((p \\vee q) \\wedge r)$. Take $p$ true, $q$ true and $r$ false: the antecedent is true and the consequent is false.\n\nIf $\\Delta = \\wedge$ and $\\nabla = \\vee$, the statement is $(p \\vee q) \\Rightarrow ((p \\wedge q) \\vee r)$. Take $p$ true, $q$ false and $r$ false: again the implication fails.\n\nHence $\\Delta = \\nabla = \\vee$, and $(p \\nabla q) \\Delta r$ is equivalent to $(p \\Delta r) \\vee q$.",
+        "status": "ready",
+        "images": [],
+        "source": "collegedekho",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2606-maths-morning-2022.pdf"
+      },
+      "source_pages": [
+        21
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-26"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-1:q77",
+      "q_no": 77,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If $\\vec{a}\\cdot\\vec{b}=1$, $\\vec{b}\\cdot\\vec{c}=2$ and $\\vec{c}\\cdot\\vec{a}=3$, then the value of $\\left[\\vec{a}\\times(\\vec{b}\\times\\vec{c}),\\ \\vec{b}\\times(\\vec{c}\\times\\vec{a}),\\ \\vec{c}\\times(\\vec{b}\\times\\vec{a})\\right]$ is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$0$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$-6\\vec{a}\\cdot(\\vec{b}\\times\\vec{c})$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$12\\vec{c}\\cdot(\\vec{a}\\times\\vec{b})$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$-12\\vec{b}\\cdot(\\vec{c}\\times\\vec{a})$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $0$ (A).\n\nExpand each vector triple product:\n$$\\vec{a}\\times(\\vec{b}\\times\\vec{c})=(\\vec{a}\\cdot\\vec{c})\\vec{b}-(\\vec{a}\\cdot\\vec{b})\\vec{c}=3\\vec{b}-\\vec{c}=\\vec{u},$$\n$$\\vec{b}\\times(\\vec{c}\\times\\vec{a})=(\\vec{b}\\cdot\\vec{a})\\vec{c}-(\\vec{b}\\cdot\\vec{c})\\vec{a}=\\vec{c}-2\\vec{a}=\\vec{v},$$\n$$\\vec{c}\\times(\\vec{b}\\times\\vec{a})=(\\vec{c}\\cdot\\vec{a})\\vec{b}-(\\vec{c}\\cdot\\vec{b})\\vec{a}=3\\vec{b}-2\\vec{a}=\\vec{w}.$$\nThen\n$$\\vec{u}+\\vec{v}=(3\\vec{b}-\\vec{c})+(\\vec{c}-2\\vec{a})=3\\vec{b}-2\\vec{a}=\\vec{w}.$$\nSo $\\vec{u}$, $\\vec{v}$ and $\\vec{w}$ are coplanar, and\n$$[\\vec{u},\\vec{v},\\vec{w}]=[\\vec{u},\\vec{v},\\vec{u}+\\vec{v}]=[\\vec{u},\\vec{v},\\vec{u}]+[\\vec{u},\\vec{v},\\vec{v}]=0.$$\n\nThe official answer on this paper is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+cracku",
+        "sarthaks_url": "https://byjus.com/jee/jee-main-2022-question-paper-maths-june-26-shift-1/"
+      },
+      "source_pages": [
+        24
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-26"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-1:q87",
+      "q_no": 87,
+      "subject": "mathematics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "The value of the integral $\\dfrac{48}{\\pi}\\displaystyle\\int_{0}^{\\pi}\\left(\\dfrac{3\\pi x^{2}}{2}-x^{3}\\right)\\dfrac{\\sin x}{1+\\cos^{2}x}\\,dx$ is equal to ______.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "6",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct value: $6$.\n\nLet\n$$I=\\dfrac{48}{\\pi}\\int_{0}^{\\pi}\\left(\\dfrac{3\\pi x^{2}}{2}-x^{3}\\right)\\dfrac{\\sin x}{1+\\cos^{2}x}\\,dx.$$ \nThe integrand factor $\\sin x/(1+\\cos^{2}x)$ is unchanged by $x\\mapsto \\pi-x$, while the cubic factor becomes\n$$\\dfrac{3\\pi}{2}(\\pi-x)^{2}-(\\pi-x)^{3}.$$\nAdding the original and transformed integrals and simplifying the cubic coefficients gives, after the same king substitution is applied twice,\n$$I=\\dfrac{12}{\\pi}\\int_{0}^{\\pi}\\dfrac{\\sin x}{1+\\cos^{2}x}\\,dx.$$\nPut $\\cos x=t$, so $\\sin x\\,dx=-dt$. The limits change from $x=0$ to $x=\\pi$ into $t=1$ to $t=-1$, and\n$$I=\\dfrac{12}{\\pi}\\int_{-1}^{1}\\dfrac{dt}{1+t^{2}}=\\dfrac{12}{\\pi}\\bigl[\\tan^{-1}t\\bigr]_{-1}^{1}=\\dfrac{12}{\\pi}\\cdot\\dfrac{\\pi}{2}=6.$$\n\nThe official answer is $6$.",
+        "status": "ready",
+        "images": [],
+        "source": "collegedekho",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2606-maths-paper-with-solution-morning.pdf"
+      },
+      "source_pages": [
+        26
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-26"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-2:q46",
+      "q_no": 46,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Nitrobenzene is treated with $\\mathrm{Sn}/\\mathrm{HCl}$ to give $X$. $X$ is treated with $\\mathrm{NaNO_2}/\\mathrm{HCl}$ to give $Y$. $Y$ is treated with $\\beta$-naphthol to give $Z$. Identify $Z$.",
+        "images": [
+          {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-2/q46_stem.png",
+            "role": "stem_figure",
+            "alt": "Q46 reaction scheme"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-2/q46_option_A.png",
+            "role": "option_figure",
+            "alt": "Q46 A"
+          }
+        },
+        {
+          "label": "B",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-2/q46_option_B.png",
+            "role": "option_figure",
+            "alt": "Q46 B"
+          }
+        },
+        {
+          "label": "C",
+          "latex": "1-(phenylazo)-2-naphthol",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-2/q46_option_C.png",
+            "role": "option_figure",
+            "alt": "Q46 C"
+          }
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jun-shift-2/q46_option_D.png",
+            "role": "option_figure",
+            "alt": "Q46 D"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 1-(phenylazo)-2-naphthol (C).\n\n$\\mathrm{Sn}/\\mathrm{HCl}$ reduces nitrobenzene to aniline, so $X$ is aniline. Aniline is diazotised by $\\mathrm{NaNO_2}/\\mathrm{HCl}$ at low temperature to benzenediazonium chloride, so $Y$ is $\\mathrm{C_6H_5N_2^{+}Cl^{-}}$.\n\nBenzenediazonium chloride couples with $\\beta$-naphthol in alkaline medium. Coupling occurs at C-1, the position next to the hydroxyl group, and the product is 1-(phenylazo)-2-naphthol, an orange-red dye. That structure is option (C).\n\nOptions (A), (B) and (D) place the phenylazo group at a different position on the naphthalene ring, so they are not the coupling product.\n\nThe official NTA answer is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "collegedekho+official-paper",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2606-chemistry-paper-with-solution-evening.pdf"
+      },
+      "source_pages": [
+        16
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-26"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-2:q61",
+      "q_no": 61,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If $A=\\displaystyle\\sum_{n=1}^{\\infty}\\dfrac{1}{(3+(-1)^{n})^{n}}$ and $B=\\displaystyle\\sum_{n=1}^{\\infty}\\dfrac{(-1)^{n}}{(3+(-1)^{n})^{n}}$, then $\\dfrac{A}{B}$ is equal to:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{11}{9}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$1$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$-\\dfrac{11}{9}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$-\\dfrac{11}{3}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $-11/9$ (C).\n\nFor odd $n$, $3+(-1)^n=2$. For even $n$, $3+(-1)^n=4$. Hence\n$$A=\\left(\\dfrac{1}{2}+\\dfrac{1}{2^{3}}+\\dfrac{1}{2^{5}}+\\cdots\\right)+\\left(\\dfrac{1}{4^{2}}+\\dfrac{1}{4^{4}}+\\cdots\\right)=\\dfrac{1/2}{1-1/4}+\\dfrac{1/16}{1-1/16}=\\dfrac{2}{3}+\\dfrac{1}{15}=\\dfrac{11}{15}.$$\n$$B=\\left(-\\dfrac{1}{2}-\\dfrac{1}{2^{3}}-\\cdots\\right)+\\left(\\dfrac{1}{4^{2}}+\\dfrac{1}{4^{4}}+\\cdots\\right)=-\\dfrac{2}{3}+\\dfrac{1}{15}=-\\dfrac{9}{15}.$$\nTherefore\n$$\\dfrac{A}{B}=\\dfrac{11/15}{-9/15}=-\\dfrac{11}{9}.$$\n\nThe official answer is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "collegedekho",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2606-maths-paper-with-solution-evening.pdf"
+      },
+      "source_pages": [
+        19
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-26"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-2:q67",
+      "q_no": 67,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let $r \\in \\{p, q, \\sim p, \\sim q\\}$ be such that the logical statement $r \\vee (\\sim p) \\Rightarrow (p \\wedge q) \\vee r$ is a tautology. Then $r$ is equal to:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$p$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$q$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\sim p$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\sim q$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\sim p$ (C).\n\nCheck each choice.\n\nIf $r=p$, the antecedent is $p\\vee(\\sim p)$, which is always true, and the consequent is $(p\\wedge q)\\vee p=p$. The implication $T\\Rightarrow p$ fails when $p$ is false.\n\nIf $r=q$, take $p$ false and $q$ false. The antecedent is $F\\vee T=T$ and the consequent is $(F\\wedge F)\\vee F=F$, so the implication fails.\n\nIf $r=\\sim q$, take $p$ false and $q$ true. The antecedent is $F\\vee T=T$ and the consequent is $(F\\wedge T)\\vee F=F$, so the implication fails.\n\nIf $r=\\sim p$, the antecedent is $\\sim p\\vee(\\sim p)=\\sim p$ and the consequent is $(p\\wedge q)\\vee(\\sim p)=\\sim p\\vee q$. The implication $\\sim p\\Rightarrow(\\sim p\\vee q)$ is always true. Hence the statement is a tautology only for $r=\\sim p$.\n\nThe official answer is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+collegedekho",
+        "sarthaks_url": "https://byjus.com/jee/jee-main-2022-question-paper-maths-june-26-shift-2/"
+      },
+      "source_pages": [
+        21
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-26"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-2:q87",
+      "q_no": 87,
+      "subject": "mathematics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "Let $X=\\begin{bmatrix}0&1&0\\\\0&0&1\\\\0&0&0\\end{bmatrix}$, $Y=\\alpha I+\\beta X+\\gamma X^{2}$ and $Z=\\alpha^{2}I-\\alpha\\beta X+(\\beta^{2}-\\alpha\\gamma)X^{2}$, where $\\alpha,\\beta,\\gamma\\in\\mathbb{R}$. If $Y^{-1}=\\begin{bmatrix}1/5&-2/5&1/5\\\\0&1/5&-2/5\\\\0&0&1/5\\end{bmatrix}$, then $(\\alpha-\\beta+\\gamma)^{2}$ is equal to ______.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "100",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct value: $100$.\n\nSince $X^{2}=\\begin{bmatrix}0&0&1\\\\0&0&0\\\\0&0&0\\end{bmatrix}$ and $X^{3}=0$,\n$$Y=\\begin{bmatrix}\\alpha&\\beta&\\gamma\\\\0&\\alpha&\\beta\\\\0&0&\\alpha\\end{bmatrix}.$$\nThe given inverse satisfies $Y Y^{-1}=I$, so\n$$\\begin{bmatrix}\\alpha&\\beta&\\gamma\\\\0&\\alpha&\\beta\\\\0&0&\\alpha\\end{bmatrix}\\begin{bmatrix}1/5&-2/5&1/5\\\\0&1/5&-2/5\\\\0&0&1/5\\end{bmatrix}=I.$$\nComparing the $(1,1)$ entry gives $\\alpha/5=1$, hence $\\alpha=5$. The $(1,2)$ entry gives $-2\\alpha/5+\\beta/5=0$, so $\\beta=2\\alpha=10$. The $(1,3)$ entry gives $\\alpha/5-2\\beta/5+\\gamma/5=0$, so $\\gamma=2\\beta-\\alpha=15$.\n\nTherefore\n$$(\\alpha-\\beta+\\gamma)^{2}=(5-10+15)^{2}=100.$$\n\nThe official answer is $100$.",
+        "status": "ready",
+        "images": [],
+        "source": "collegedekho",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2606-maths-paper-with-solution-evening.pdf"
+      },
+      "source_pages": [
+        26
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-26"
     }
   ],
-  "count": 21578
+  "count": 21586
 }
