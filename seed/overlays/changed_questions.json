@@ -1088611,36 +1088611,37 @@
       "options": [
         {
           "label": "A",
-          "latex": "$\\frac{1}{27}$",
+          "latex": "$\\dfrac{1}{69}$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$\\frac{1}{26}$",
+          "latex": "$\\dfrac{1}{26}$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$\\frac{1}{21}$",
+          "latex": "$\\dfrac{1}{21}$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "$\\frac{1}{15}$",
+          "latex": "$\\dfrac{1}{15}$",
           "image": null
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "D",
+        "correct_option": "A",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $\\dfrac{1}{69}$ (A).\n\nThe three throws are ordered, so there are $6^3=216$ outcomes.\n\nAn outcome $(a,b,c)$ forms a triangle when $a+b>c$, $b+c>a$ and $c+a>b$. It is isosceles when at least two sides are equal.\n\nCounting those ordered triples gives $69$ isosceles triangles.\n\nAmong them the area is largest for the equilateral triangle of side $6$. Only $(6,6,6)$ attains that area.\n\nThe conditional probability is therefore $\\dfrac{1}{69}$. The printed option $1/27$ on some reconstructions is not the official option; the official paper lists $1/69$, and the official key marks that option.",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
       },
       "source_pages": [
         33
@@ -1089149,7 +1089150,551 @@
       "year": 2020,
       "shift": 2,
       "exam_date": "2020-09-06"
+    },
+    {
+      "id": "jee-main-2009:q19",
+      "q_no": 19,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A hollow cylinder has infinite length and carries a uniform current per unit length $\\lambda$ along the circumference, as shown. The magnetic field inside the cylinder is",
+        "images": [
+          {
+            "path": "assets/full_papers/2009/jee-main-2009/q19_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Infinite hollow cylinder with circumferential current"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Zero",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{\\mu_0\\lambda}{2}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\mu_0\\lambda$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$2\\mu_0\\lambda$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\mu_0\\lambda$ (C).\n\nThe current runs around the circumference, so the cylinder behaves as a solenoid. The current per unit length along the axis equals the given surface current $\\lambda$.\n\nFor a long solenoid, $B=\\mu_0 n I$. Here $nI=\\lambda$, so the field inside is uniform and equal to $\\mu_0\\lambda$, directed along the axis. Outside the cylinder the field is zero.\n\nThe stored key $\\mu_0\\lambda/2$ does not match this solenoid result. The official options include $\\mu_0\\lambda$, which is the calculated field.",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
+      },
+      "source_pages": [
+        10
+      ],
+      "year": 2009,
+      "shift": 1,
+      "exam_date": "2009-04-26"
+    },
+    {
+      "id": "jee-main-2009:q20",
+      "q_no": 20,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A long straight metal rod of radius $b$ has a very long hole of radius $a$ drilled parallel to the rod axis, as shown. If the rod carries a current $i$, the magnetic induction on the axis of the hole, where $OC=c$, is",
+        "images": [
+          {
+            "path": "assets/full_papers/2009/jee-main-2009/q20_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Rod of radius b with an off-axis hole of radius a"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{\\mu_0 i c}{\\pi(b^2-a^2)}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{\\mu_0 i c}{2\\pi(b^2-a^2)}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{\\mu_0 i(b^2-a^2)}{2\\pi c}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{\\mu_0 i c}{2\\pi a b}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{\\mu_0 i c}{2\\pi(b^2-a^2)}$ (B).\n\nTreat the conductor as a complete rod of radius $b$ carrying uniform current density, minus a rod of radius $a$ carrying the same current density in the hole.\n\nCurrent density $J=\\dfrac{i}{\\pi(b^2-a^2)}$.\n\nOn the axis of the hole, the field of the complete rod at distance $c$ from its axis is $\\dfrac{\\mu_0 J c}{2}$. The field of the missing cylinder on its own axis is zero.\n\nHence $B=\\dfrac{\\mu_0 i c}{2\\pi(b^2-a^2)}$, which is option B.",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
+      },
+      "source_pages": [
+        11
+      ],
+      "year": 2009,
+      "shift": 1,
+      "exam_date": "2009-04-26"
+    },
+    {
+      "id": "jee-main-2012-19-may-online:q24",
+      "q_no": 24,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "In Young's double slit experiment, the two slits act as coherent sources of equal amplitude A and wavelength$\\lambda$. In another experiment with the same setup the two slits are sources of equal amplitude A and wavelength$\\lambda$but are incoherent. The ratio of the intensity of light at the midpoint of the screen in the first case to that in the second case is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "1:1",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "2:1",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "4:1",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "1:4",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $2:1$ (B).\n\nAt the midpoint the path difference is zero.\n\nWith coherent slits of amplitude $A$, the amplitudes add: resultant amplitude $2A$, intensity $4A^2$.\n\nWith incoherent slits the intensities add: intensity $A^2+A^2=2A^2$.\n\nThe required ratio is $4A^2:2A^2=2:1$. The stored key $4:1$ compared the coherent intensity with the intensity of one slit alone, not with the incoherent two-slit intensity.",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
+      },
+      "source_pages": [
+        20
+      ],
+      "year": 2012,
+      "shift": 1,
+      "exam_date": "2012-05-19"
+    },
+    {
+      "id": "jee-main-2014-19-apr-online:q28",
+      "q_no": 28,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Given, $A$ and $B$ are input terminals. Logic $1$ is $>5\\,\\mathrm{V}$ and logic $0$ is $<1\\,\\mathrm{V}$. Which logic-gate operation does the following circuit perform?",
+        "images": [
+          {
+            "path": "assets/full_papers/2014/jee-main-2014-19-apr-online/q28_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Diode circuit with inputs A and B, Vcc = 6 V and output Vout"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "AND gate",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "OR gate",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "XOR gate",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "NOR gate",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Official result: Bonus. The question was awarded to every candidate, and option C was later changed.\n\nThe official 19 April 2014 paper listed the options AND, OR, XOR and NOR.\n\nIn the printed circuit, $V_{\\mathrm{out}}$ is tied to the same node as $V_{cc}=6\\,\\mathrm{V}$. A voltage above $5\\,\\mathrm{V}$ is logic 1, so the printed output stays at logic 1 for every input pair. That constant output is not AND, OR, XOR or NOR.\n\nIf the intended drawing had placed the $6\\,\\mathrm{V}$ supply only on the resistor network, the diodes would give an AND operation: the output is high only when both inputs are high. The printed figure does not match that intended circuit, which is why the official outcome is bonus rather than a single gate.",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
+      },
+      "source_pages": [
+        13
+      ],
+      "year": 2014,
+      "shift": 1,
+      "exam_date": "2014-04-19"
+    },
+    {
+      "id": "jee-main-2015-11-apr-online:q61",
+      "q_no": 61,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The term independent of $x$ in the binomial expansion of $\\left(1-\\dfrac{1}{x}+3x^5\\right)\\left(2x^2-\\dfrac{1}{x}\\right)^8$ is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$496$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$-496$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$400$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$-400$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $400$ (C).\n\nThe general term of $\\left(2x^2-\\dfrac{1}{x}\\right)^8$ is\n$T_{r+1}=\\binom{8}{r}(2x^2)^{8-r}\\left(-\\dfrac{1}{x}\\right)^r=\\binom{8}{r}2^{8-r}(-1)^r x^{16-3r}$.\n\nMultiply by $1-\\dfrac{1}{x}+3x^5$ and collect the power $x^0$.\n\nThe factor $1$ needs $16-3r=0$, which is impossible for integer $r$.\n\nThe factor $-\\dfrac{1}{x}$ needs $15-3r=0$, so $r=5$:\n$\\binom{8}{5}2^{3}(-1)^5 x= -448x$, and $\\left(-\\dfrac{1}{x}\\right)(-448x)=448$.\n\nThe factor $3x^5$ needs $21-3r=0$, so $r=7$:\n$\\binom{8}{7}2^{1}(-1)^7 x^{-5}=-16x^{-5}$, and $3x^5(-16x^{-5})=-48$.\n\nThe independent term is $448-48=400$.",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2015,
+      "shift": 1,
+      "exam_date": "2015-04-11"
+    },
+    {
+      "id": "jee-main-2016-03-apr:q25",
+      "q_no": 25,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "For a common-emitter configuration, if $\\alpha$ and $\\beta$ have their usual meanings, the incorrect relationship between $\\alpha$ and $\\beta$ is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{1}{\\alpha}=\\dfrac{1}{\\beta}+1$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\alpha=\\dfrac{\\beta}{1-\\beta}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\alpha=\\dfrac{\\beta}{1+\\beta}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\alpha=\\dfrac{\\beta^2}{1+\\beta^2}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Official result: both (B) and (D) are incorrect relationships. The official key accepted option 2 or option 4.\n\nThe defining relations are $I_E=I_C+I_B$, $\\alpha=I_C/I_E$ and $\\beta=I_C/I_B$.\n\nThen $\\dfrac{1}{\\alpha}=\\dfrac{I_E}{I_C}=1+\\dfrac{I_B}{I_C}=1+\\dfrac{1}{\\beta}$, so (A) is correct and $\\alpha=\\dfrac{\\beta}{1+\\beta}$, so (C) is correct.\n\n(B) has $1-\\beta$ in the denominator and is not equal to $\\dfrac{\\beta}{1+\\beta}$.\n\n(D) squares the currents and is not the current-gain relation.\n\nThe official question asks for an incorrect relationship, and both (B) and (D) fail. The official key therefore records both.",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
+      },
+      "source_pages": [
+        8
+      ],
+      "year": 2016,
+      "shift": 1,
+      "exam_date": "2016-04-03"
+    },
+    {
+      "id": "jee-main-2019-10-apr-shift-2:q46",
+      "q_no": 46,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The noble gas that does not occur in the atmosphere is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Ne",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "He",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Kr",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Ra",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Official result: Dropped. The NTA final key for 10 April 2019 Shift 2 dropped one chemistry question and awarded full marks.\n\nThe official paper printed the options Ne, He, Kr and Ra.\n\nHelium, neon and krypton all occur in the atmosphere. The noble gas that does not occur as a normal atmospheric constituent is radon, Rn. The printed option Ra is radium, an alkaline-earth metal, not a noble gas. None of the printed options is a noble gas absent from the atmosphere.\n\nBecause the printed question has no correct noble-gas option, the official outcome is the dropped question, not a single option.",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
+      },
+      "source_pages": [
+        19
+      ],
+      "year": 2019,
+      "shift": 2,
+      "exam_date": "2019-04-10"
+    },
+    {
+      "id": "jee-main-2019-11-jan-shift-1:q40",
+      "q_no": 40,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which compound(s) out of the following is/are not aromatic? (A) cyclopropenyl cation, (B) cyclopentadienyl cation, (C) cycloheptatrienyl anion, (D) cycloheptatriene.",
+        "images": [
+          {
+            "path": "assets/full_papers/2019/jee-main-2019-11-jan-shift-1/q40_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Structures A cyclopropenyl cation, B cyclopentadienyl cation, C cycloheptatrienyl anion, D cycloheptatriene"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "(B), (C) and (D)",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "(C) and (D)",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "(B)",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "(A) and (C)",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (B), (C) and (D) (A).\n\nA species is aromatic only if it is cyclic, planar, fully conjugated, and has $4n+2$ $\\pi$ electrons.\n\n(A) The cyclopropenyl cation has $2$ $\\pi$ electrons, so it is aromatic.\n\n(B) The cyclopentadienyl cation has $4$ $\\pi$ electrons, so it is antiaromatic, not aromatic.\n\n(C) The cycloheptatrienyl anion has $8$ $\\pi$ electrons, so it is antiaromatic, not aromatic.\n\n(D) Cycloheptatriene has an $sp^3$ $\\mathrm{CH_2}$ that breaks conjugation, so it is non-aromatic.\n\nThe compounds that are not aromatic are (B), (C) and (D).",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
+      },
+      "source_pages": [
+        18
+      ],
+      "year": 2019,
+      "shift": 1,
+      "exam_date": "2019-01-11"
+    },
+    {
+      "id": "jee-main-2019-11-jan-shift-1:q89",
+      "q_no": 89,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The direction ratios of the normal to the plane through the points $(0,-1,0)$ and $(0,0,1)$ and making an angle $\\dfrac{\\pi}{4}$ with the plane $y-z+5=0$ are",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$2,-1,1$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$2,\\sqrt{2},-\\sqrt{2}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\sqrt{2},1,-1$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$2\\sqrt{3},1,-1$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Official calculation: both (B) $2,\\sqrt{2},-\\sqrt{2}$ and (C) $\\sqrt{2},1,-1$ are direction ratios of a valid normal. More than one printed option satisfies the question.\n\nLet the normal be $(a,b,c)$. The plane passes through $(0,-1,0)$ and $(0,0,1)$, so it is perpendicular to $(0,1,1)$. Hence $b+c=0$, and the normal is $(a,b,-b)$.\n\nThe given plane has normal $(0,1,-1)$. The angle between the planes is $\\pi/4$:\n$\\dfrac{|b-(-b)|}{\\sqrt{a^2+2b^2}\\sqrt{2}}=\\dfrac{1}{\\sqrt{2}}$.\nThis gives $a^2=2b^2$, so $a=\\pm\\sqrt{2}\\,b$.\n\nThe normals are proportional to $(\\sqrt{2},1,-1)$ and $(-\\sqrt{2},1,-1)$. The second is proportional to $(2,-\\sqrt{2},\\sqrt{2})$, and also to $(2,\\sqrt{2},-\\sqrt{2})$ after reversing the sign of the whole normal.\n\nThus both printed options (B) and (C) are correct direction ratios. Options (A) and (D) do not satisfy $a^2=2b^2$ with $c=-b$.",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
+      },
+      "source_pages": [
+        33
+      ],
+      "year": 2019,
+      "shift": 1,
+      "exam_date": "2019-01-11"
+    },
+    {
+      "id": "jee-main-2019-12-apr-shift-2:q69",
+      "q_no": 69,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A straight line L at a distance of 4 units from the origin makes positive intercepts on the coordinate axes and the perpendicular from the origin to this line makes an angle of 60° with the line x + y = 0. Then an equation of the line L is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$x+\\sqrt{3}y=8$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\sqrt{3}x+y=8$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$(\\sqrt{3}+1)x+(\\sqrt{3}-1)y=8\\sqrt{2}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$(\\sqrt{3}-1)x+(\\sqrt{3}+1)y=8\\sqrt{2}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Official calculation: both (C) and (D) are equations of such a line. The NTA final key for 12 April 2019 Shift 2 did not drop this question, and the printed conditions are satisfied by two of the official options.\n\nA line at distance $4$ from the origin with positive intercepts has normal form $x\\cos\\theta+y\\sin\\theta=4$ with $0<\\theta<\\pi/2$.\n\nThe perpendicular from the origin makes an angle $60^\\circ$ with the line $x+y=0$, whose inclination is $135^\\circ$. The angle between the normal direction $\\theta$ and the line $x+y=0$ is $60^\\circ$ for both $\\theta=15^\\circ$ and $\\theta=75^\\circ$.\n\nFor $\\theta=15^\\circ$: $x\\cos 15^\\circ+y\\sin 15^\\circ=4$, which rearranges to $(\\sqrt{3}+1)x+(\\sqrt{3}-1)y=8\\sqrt{2}$. This is option (C).\n\nFor $\\theta=75^\\circ$: $x\\cos 75^\\circ+y\\sin 75^\\circ=4$, which rearranges to $(\\sqrt{3}-1)x+(\\sqrt{3}+1)y=8\\sqrt{2}$. This is option (D).\n\nOptions (A) and (B) are the normals at $60^\\circ$ and $30^\\circ$, and those normals do not make $60^\\circ$ with $x+y=0$. Both officially printed options (C) and (D) are correct.",
+        "status": "ready",
+        "images": [],
+        "source": "official-paper"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2019,
+      "shift": 2,
+      "exam_date": "2019-04-12"
     }
   ],
-  "count": 21758
+  "count": 21779
 }
