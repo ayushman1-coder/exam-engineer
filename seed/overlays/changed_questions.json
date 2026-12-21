@@ -412978,28 +412978,28 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match items of Column I (Mixture of compounds) with Column II (Separation Technique).\nCOLUMN I (MIXTURE OF COMPOUNDS) COLUMN II (SEPARATION TECHNIQUE)\nA.\n𝐻2𝑂H 2​\nO /\n𝐶𝐻2𝐶𝑙2\nCH2​\nCl\n2​\\ni.\nCrystallization\nB.\n1-Tetralone / 4-Nitrophenol\nii.\nDifferential solvent extraction\nC. Kerosene / Naphthalene\niii.\nColumn chromatography\nD.\n𝐶6𝐻\n12\n𝑂6 C 6​H\n12\n​O 6​\n/ Na Cl\niv.\nFractional distillation",
+        "latex": "Match items of Column I and II.\n\nColumn I (Mixture of compounds): (A) $\\mathrm{H_2O/CH_2Cl_2}$ (B) 1-Tetralone / 4-Nitrophenol (C) Kerosene/Naphthalene (D) $\\mathrm{C_6H_{12}O_6/NaCl}$\n\nColumn II (Separation Technique): (i) Crystallization (ii) Differential solvent extraction (iii) Column chromatography (iv) Fractional Distillation",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "-(ii), B-(iii), C-(iv), D-(i)",
+          "latex": "$A$-(iii), $B$-(iv), $C$-(ii), $D$-(i)",
           "image": null
         },
         {
           "label": "B",
-          "latex": "A-(i), B-(iii), C-(ii), D-(iv)",
+          "latex": "$A$-(ii), $B$-(iii), $C$-(iv), $D$-(i)",
           "image": null
         },
         {
           "label": "C",
-          "latex": "A-(ii), B-(i), C-(iv), D-(iii)",
+          "latex": "$A$-(i), $B$-(iii), $C$-(ii), $D$-(iv)",
           "image": null
         },
         {
           "label": "D",
-          "latex": "A-(iii), B-(ii), C-(i), D-(iv)",
+          "latex": "$A$-(ii), $B$-(iv), $C$-(i), $D$-(iii)",
           "image": null
         }
       ],
@@ -413011,9 +413011,9 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "status": "ready",
+        "images": [],
+        "latex": "Correct option: $A$-(ii), $B$-(iii), $C$-(iv), $D$-(i) (B).\n\n$\\mathrm{H_2O}$ and $\\mathrm{CH_2Cl_2}$ are immiscible and differ in density, so they are separated by differential solvent extraction. Thus $A$ matches (ii).\n\n1-Tetralone and 4-nitrophenol are separated by column chromatography, because 4-nitrophenol is held more strongly through hydrogen bonding. Thus $B$ matches (iii).\n\nKerosene and naphthalene have different boiling points and are separated by fractional distillation. Thus $C$ matches (iv).\n\nGlucose and sodium chloride are separated by crystallization, using the much lower solubility of sodium chloride in a suitable solvent. Thus $D$ matches (i).\n\nHence, the correct option is (B)."
       },
       "source_pages": [
         12,
