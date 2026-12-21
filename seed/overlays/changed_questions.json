@@ -413030,28 +413030,28 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The complex number\n𝑧=𝑖−1\ncos\n⁡𝜋3+𝑖\nsin\n⁡𝜋3\nz=\ncos\n3π​\n+isin\n3π​\\ni−1\n​\nis equal to:",
+        "latex": "The complex number $z=\\dfrac{i-1}{\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}}$ is equal to:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "2𝑖( cos ⁡5𝜋 12 −𝑖 sin ⁡5𝜋 12 )2​ i(cos 12 5π ​ −isin 12 5π ​)",
+          "latex": "$\\sqrt{2}i\\left(\\cos\\dfrac{5\\pi}{12}-i\\sin\\dfrac{5\\pi}{12}\\right)$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "2( cos ⁡𝜋 12 +𝑖 sin ⁡𝜋 12 )2​ (cos 12 π​ +isin 12 π​)",
+          "latex": "$\\cos\\dfrac{\\pi}{12}-i\\sin\\dfrac{\\pi}{12}$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "2( cos ⁡5𝜋 12 +𝑖 sin ⁡5𝜋 12 )2​ (cos 12 5π ​ +isin 12 5π ​)",
+          "latex": "$\\sqrt{2}\\left(\\cos\\dfrac{\\pi}{12}+i\\sin\\dfrac{\\pi}{12}\\right)$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "cos ⁡𝜋 12 −𝑖 sin ⁡𝜋 12 cos 12 π​ −isin 12 π​",
+          "latex": "$\\sqrt{2}\\left(\\cos\\dfrac{5\\pi}{12}+i\\sin\\dfrac{5\\pi}{12}\\right)$",
           "image": null
         }
       ],
@@ -413063,9 +413063,9 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "status": "ready",
+        "images": [],
+        "latex": "Correct option: $\\sqrt{2}\\left(\\cos\\dfrac{5\\pi}{12}+i\\sin\\dfrac{5\\pi}{12}\\right)$ (D).\n\n$i-1=\\sqrt{2}\\left(\\cos\\dfrac{3\\pi}{4}+i\\sin\\dfrac{3\\pi}{4}\\right)$, and the denominator is $\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}$.\n\nThe quotient has modulus $\\sqrt{2}$ and argument $\\dfrac{3\\pi}{4}-\\dfrac{\\pi}{3}=\\dfrac{5\\pi}{12}$.\n\nTherefore $z=\\sqrt{2}\\left(\\cos\\dfrac{5\\pi}{12}+i\\sin\\dfrac{5\\pi}{12}\\right)$.\n\nHence, the correct option is (D)."
       },
       "source_pages": [
         19
@@ -428920,28 +428920,28 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (adsorption-related terms)} & \\textbf{List-II}\\\\\\mathrm{A.}\\ \\text{Ph ys i sorption} & \\mathrm{I.}\\ \\text{Single Layer Adsorption}\\\\\\mathrm{B.}\\ \\text{Che mi sorption} & \\mathrm{II.}\\ \\text{20–40 k J mol −1 −1}\\\\\\mathrm{C.}\\ 𝑁2(𝑔)+3𝐻2(𝑔)→𝐹𝑒(𝑠)2𝑁𝐻3(𝑔)N 2​ (g)+3 H 2​ (g) Fe(s) ​ 2 \\mathrm{NH_3}​ (g) & \\mathrm{III.}\\ \\text{Chromatography}\\\\\\mathrm{D.}\\ \\text{Analytical Application of Adsorption} & \\mathrm{IV.}\\ \\text{Heterogeneous catalysis}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match List-I with List-II.\n\nList-I: (A) Physisorption (B) Chemisorption (C) $\\mathrm{N_2(g)+3H_2(g)\\xrightarrow{Fe(s)}2NH_3(g)}$ (D) Analytical Application of Adsorption\n\nList-II: (I) Single Layer Adsorption (II) $20$–$40\\,\\mathrm{kJ\\,mol^{-1}}$ (III) Chromatography (IV) Heterogeneous catalysis\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "-II, B-III, C-I, D-IV",
+          "latex": "$A$-III, $B$-IV, $C$-I, $D$-II",
           "image": null
         },
         {
           "label": "B",
-          "latex": "A-III, B-IV, C-I, D-II",
+          "latex": "$A$-II, $B$-III, $C$-I, $D$-IV",
           "image": null
         },
         {
           "label": "C",
-          "latex": "A-IV, B-II, C-III, D-I",
+          "latex": "$A$-II, $B$-I, $C$-IV, $D$-III",
           "image": null
         },
         {
           "label": "D",
-          "latex": "A-II, B-I, C-IV, D-III",
+          "latex": "$A$-IV, $B$-II, $C$-III, $D$-I",
           "image": null
         }
       ],
@@ -428953,9 +428953,9 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "status": "ready",
+        "images": [],
+        "latex": "Correct option: $A$-II, $B$-I, $C$-IV, $D$-III (C).\n\nThe enthalpy of physisorption is about $20$–$40\\,\\mathrm{kJ\\,mol^{-1}}$, so $A$ matches II.\n\nChemisorption forms a single adsorbed layer, so $B$ matches I.\n\nThe Haber synthesis of ammonia on solid iron is heterogeneous catalysis, so $C$ matches IV.\n\nChromatography is an analytical application of adsorption, so $D$ matches III.\n\nHence, the correct option is (C)."
       },
       "source_pages": [
         13
