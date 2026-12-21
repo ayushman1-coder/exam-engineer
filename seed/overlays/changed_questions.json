@@ -44613,7 +44613,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\mathrm{B.}\\ \\alpha -Glucose and \\beta -Glucose\\ & \\mathrm{I.}\\ Functional isomers\\\\\\\\mathrm{C.}\\ \\alpha -Glucose and \\alpha -Fructose\\ & \\mathrm{II.}\\ Homologous\\\\\\\\mathrm{D.}\\ \\alpha -Glucose and \\alpha -Ribose\\ \\ & \\mathrm{III.}\\ Anomers\\\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\mathrm{A.}\\ \\alpha-Glucose and\\alpha-Galactose\\ & \\mathrm{I.}\\ Functional isomers\\\\\\\\mathrm{B.}\\ \\alpha-Glucose and\\beta-Glucose\\ & \\mathrm{II.}\\ Homologous\\\\\\\\mathrm{C.}\\ \\alpha-Glucose and\\alpha-Fructose\\ & \\mathrm{III.}\\ Anomers\\\\\\\\mathrm{D.}\\ \\alpha-Glucose and\\alpha-Ribose\\ \\ & \\mathrm{IV.}\\ Epimers\\ \\\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -44646,9 +44646,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: A-IV, B-III, C-I, D-II (A).\n\n$\\alpha$-Glucose and $\\alpha$-galactose are both aldohexoses that differ only in the configuration at C-4, so they are epimers: A–IV.\n\n$\\alpha$-Glucose and $\\beta$-glucose differ only in the configuration at the anomeric carbon C-1, so they are anomers: B–III.\n\n$\\alpha$-Glucose (an aldohexose, $-CHO$) and $\\alpha$-fructose (a ketohexose, $>C=O$) have the same formula $C_{6}H_{12}O_{6}$ but different functional groups, so they are functional isomers: C–I.\n\n$\\alpha$-Glucose ($C_{6}H_{12}O_{6}$, aldohexose) and $\\alpha$-ribose ($C_{5}H_{10}O_{5}$, aldopentose) belong to the same aldose series and differ by one $CHOH$ unit, so they are homologous: D–II.\n\nThe matching is A–IV, B–III, C–I, D–II.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-4th-april-evening-shift/lv2eryxe"
       },
       "source_pages": [
         101
@@ -49424,8 +49426,19 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "reactions (i)and(ii).The respective orders of the reaction are(i) In[R] (i) [R] time time",
-        "images": []
+        "latex": "The given plots represent the variation of the concentration of a reactant R with time for two different reactions (i) and (ii). The respective orders of the reaction are:",
+        "images": [
+          {
+            "path": "assets/full_papers/2019/jee-main-2019-09-apr-shift-1/q47_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q47"
+          },
+          {
+            "path": "assets/full_papers/2019/jee-main-2019-09-apr-shift-1/q47_stem_figure_1.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q47"
+          }
+        ]
       },
       "options": [
         {
@@ -49457,9 +49470,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: 1, 0 (C).\n\nFor 1$^{st}$ order reaction, we know\n\n$ln⁡\\dfrac{R_{0}}{R_{T}}=kt$\n\n$\\Rightarrow$ $ln⁡R_{0}$ - $ln⁡R_{t}$ = kt\n\n$\\Rightarrow$ $ln⁡R_{t}$ = - kt + $ln⁡R_{0}$\n\nSo,  $ln⁡R_{t}$ vs t is a straight line with negative slope.\n\n$∴$ First graph represent 1$^{st}$ order reaction.\n\nFor zero order reaction, we know\n\nR$_{0}$ - R$_{t}$ = kt\n\n$∴$  R$_{t}$ = - kt + R$_{0}$\n\nSo,  $R_{t}$ vs t is a straight line with negative slope.\n\n$∴$ Second graph represent zero order reaction.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-9th-april-morning-slot/zU2AiVMxnmOkmvtID63AW"
       },
       "source_pages": [
         38
@@ -49934,7 +49949,7 @@
       "section": null,
       "type": "numerical",
       "stem": {
-        "latex": "The following data was obtained for chemical reaction given below at 975 K. [NO] [H 2] Rate mol L-1 mol L-1 mol L-1 s$^{-1}$2 NO(g) + 2 H 2(g)$\\rightarrow$N 2(g) + 2 $\\mathrm{H_2O}$(g)(A) 8$\\times$10-5 8$\\times$10-5 7$\\times$10-9 Theorder of the",
+        "latex": "The following data was obtained for chemical reaction given below at 975 K.$2 NO_{(g)} + 2 H_{2(g)} \\rightarrow N_{2(g)} + 2 H_2 O_{(g)}$[NO] = 8$\\times 10^{-5}$, [H$_2$] = 8$\\times 10^{-5}$, Rate = 7$\\times 10^{-9}$[NO] = 24$\\times 10^{-5}$, [H$_2$] = 8$\\times 10^{-5}$, Rate = 2.1$\\times 10^{-8}$[NO] = 24$\\times 10^{-5}$, [H$_2$] = 32$\\times 10^{-5}$, Rate = 8.4$\\times 10^{-8}$The order of the reaction with respect to NO is _________ [Integer answer]",
         "images": []
       },
       "options": [],
@@ -49946,9 +49961,11 @@
         "tolerance": 0
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Answer: $1$.\n\nLet the rate law be $=k[NO]^{x}[H_{2}]^{y}$.\n\nIn experiments (A) and (B) the concentration of $H_{2}$ is the same, $8\\times10^{-5}^{-1}$, while $[NO]$ changes from $8\\times10^{-5}$ to $24\\times10^{-5}^{-1}$.\n\n$7\\times10^{-9}=k(8\\times10^{-5})^{x}(8\\times10^{-5})^{y}$\n\n$2.1\\times10^{-8}=k(24\\times10^{-5})^{x}(8\\times10^{-5})^{y}$\n\nDividing the second equation by the first,\n\n$\\dfrac{2.1\\times10^{-8}}{7\\times10^{-9}}=\\dfrac{24\\times10^{-5}}{8\\times10^{-5}}^{x}\\Rightarrow3=3^{x}\\Rightarrow x=1$\n\nThe rate triples when $[NO]$ is tripled, so the reaction is of first order with respect to NO.\n\nHence, the answer is 1.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-26th-august-morning-shift/1ktb72496"
       },
       "source_pages": [
         59
@@ -50178,7 +50195,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Al /mol L- min For a given reaction R $\\rightarrow $ P,t 1/2 is related to [A]o as 100 200 025 100 given in table. Given:log 2=0.30 Which of the following is true？A.Theorder of the reaction is 1/2 B.If[A]is 1 M,thent 1/2 is 200√10 min C.Theorder of the reaction changes to 1 if the\n\nChoose the correct answer from the options given below:Options",
+        "latex": "For a given reaction $ R \\rightarrow P$,$t_{1/2}$ is related to$[A]_0$ as given in table.\n$\\begin{array}{c|c} [A]_0/\\mathrm{mol\\,L^{-1}} & t_{1/2}/\\mathrm{min}\\\\\\hline 0.100 & 200\\\\0.025 & 100 \\end{array}$\nGiven:$\\log 2 = 0.30$. Which of the following is true?\nA. The order of the reaction is $1/2$.\nB. If$[A]_0$ is $1\\,\\mathrm{M}$, then $t_{1/2}$ is $200\\sqrt{10}\\,\\mathrm{min}$.\nC. The order of the reaction changes to $1$ if the concentration of reactant changes from $0.100\\,\\mathrm{M}$ to $0.500\\,\\mathrm{M}$.\nD.$t_{1/2}$ is $800\\,\\mathrm{min}$ for$[A]_0 = 1.6\\,\\mathrm{M}$.\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -50194,7 +50211,7 @@
         },
         {
           "label": "C",
-          "latex": "Can d D Only",
+          "latex": "C and D Only",
           "image": null
         },
         {
@@ -50211,9 +50228,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: A, B and D Only (B).\n\n$t_{1/2}\\propto[A]_{0}^{1-n}$: $2=4^{1-n}\\Rightarrow n=1/2$. Statements A,B,D follow.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2025-online-28th-january-morning-shift/m6w9ofov"
       },
       "source_pages": [
         109
@@ -50314,9 +50333,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: (A).\n\nSlow endothermic $A\\to B$ (highest barrier, $B>A$); then fast exothermic $B\\to C\\to D$ with $D<A$ (net heat evolved). Profile (A).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2025-online-2nd-april-evening-shift/m9e5j4wt"
       },
       "source_pages": [
         114
@@ -62010,9 +62031,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Answer: \\(4\\).\n\nHighest \\(\\Delta_{a}H\\) among \\(\\mathrm{Sc,Mn,Co,Cu}\\) is Co. \\(\\mathrm{Co}^{2+}\\) (\\(d^{7}\\)): \\(n=3\\) unpaired \\(\\Rightarrow\\mu=\\sqrt{15}\\approx 3.87\\approx 4\\,\\mathrm{BM}\\).",
+        "status": "ready",
+        "images": [],
+        "source": "sarthaks",
+        "sarthaks_url": null
       },
       "source_pages": [
         66,
@@ -80068,9 +80091,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: A-I, B-II, C-III, D-IV (B).\n\nA. Simple distillation\nSimple distillation is used to separate two liquids with a large difference in boiling points.\n\nSo,\n\n$𝐴\\to 𝐼𝐼$\n\nB. Fractional distillation\nFractional distillation is used to separate two liquids with close boiling points.\n\nSo,\n\n$𝐵\\to 𝐼𝑉$\n\nC. Steam distillation\nSteam distillation is used for separating a steam volatile compound.\n\nSo,\n\n$𝐶\\to 𝐼$\n\nD. Distillation under reduced pressure\nThis method is used for a liquid that decomposes at its boiling point. By reducing pressure, the boiling point decreases and decomposition is avoided.\n\nSo,\n\n$𝐷\\to 𝐼𝐼𝐼$\n\nThus, the correct matching is:\n\n$𝐴-𝐼𝐼,𝐵-𝐼𝑉,𝐶-𝐼,𝐷-𝐼𝐼𝐼$\n\nTherefore, the correct option is:\n\n[MATH]",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2026-online-5th-april-evening-shift/mnswhyfs"
       },
       "source_pages": [
         67
@@ -103479,9 +103504,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $24\\,\\Omega$ (B).\n\nIn breakdown the Zener diode holds $V_Z=4\\,\\mathrm{V}$. Its maximum power rating is $1\\,\\mathrm{W}$, so the largest allowed current is\n$$I_{\\max}=\\dfrac{P_{\\max}}{V_Z}=\\dfrac{1}{4}=0.25\\,\\mathrm{A}.$$\nThe series resistor and the diode share the $10\\,\\mathrm{V}$ battery, so the resistor drops\n$$V_R=10-4=6\\,\\mathrm{V}.$$\nThe same current flows through $R$ and the diode, therefore\n$$R=\\dfrac{V_R}{I_{\\max}}=\\dfrac{6}{0.25}=24\\,\\Omega.$$\nThis is the resistance that makes the diode dissipate exactly its maximum rated power.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "source_url": "https://cracku.in/28-a-zener-diode-with-a-breakdown-voltage-of-4-v-is-c-x-nta-jee-main-9-apr-2016-online"
       },
       "source_pages": [
         10
@@ -146646,9 +146673,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $4+\\sqrt{15}$ (A).\n\nIn parallel, $C_p=C_1+C_2$. In series, $C_s=\\dfrac{C_1 C_2}{C_1+C_2}$. The given condition is $C_p=10 C_s$:\n$$C_1+C_2=10\\dfrac{C_1 C_2}{C_1+C_2}\\implies (C_1+C_2)^2=10 C_1 C_2.$$\nLet $r=C_2/C_1$. Dividing by $C_1^2$ gives\n$$(1+r)^2=10r\\implies r^2-8r+1=0\\implies r=4\\pm\\sqrt{15}.$$\nSince $C_2>C_1$, $r>1$, so\n$$\\dfrac{C_2}{C_1}=4+\\sqrt{15}.$$\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "pitheory",
+        "source_url": "https://pitheory.in/physics/electrostatic-potential-and-capacitance/12-02-138/"
       },
       "source_pages": [
         6
@@ -201704,9 +201733,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $\\begin{bmatrix}51 & 63\\\\ 84 & 72\\end{bmatrix}$ (B).\n\nGiven $A=\\begin{bmatrix}2 & -3\\\\ -4 & 1\\end{bmatrix}$,\n$$A^2=\\begin{bmatrix}2 & -3\\\\ -4 & 1\\end{bmatrix}\\begin{bmatrix}2 & -3\\\\ -4 & 1\\end{bmatrix}=\\begin{bmatrix}16 & -9\\\\ -12 & 13\\end{bmatrix}.$$\nThen\n$$3A^2=\\begin{bmatrix}48 & -27\\\\ -36 & 39\\end{bmatrix},\\qquad 12A=\\begin{bmatrix}24 & -36\\\\ -48 & 12\\end{bmatrix},$$\nso\n$$3A^2+12A=\\begin{bmatrix}72 & -63\\\\ -84 & 51\\end{bmatrix}.$$\nFor a $2\\times 2$ matrix $\\begin{bmatrix}a & b\\\\ c & d\\end{bmatrix}$ the adjoint is $\\begin{bmatrix}d & -b\\\\ -c & a\\end{bmatrix}$, hence\n$$\\operatorname{adj}(3A^2+12A)=\\begin{bmatrix}51 & 63\\\\ 84 & 72\\end{bmatrix}.$$\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "sathee",
+        "source_url": "https://sathee.iitk.ac.in/jee-pyq-chapterwise/mathematics/matrices-and-determinants/matrices-and-determinants_ques_81/"
       },
       "source_pages": [
         30
@@ -244215,28 +244246,34 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "dielectric slab(dielectric constant K)that fits exactly between the plates is held near the edge of the plates. It is pulled into the capacitor by a force F = -o awhere U is the energy of the capacitor when dielectric is inside the capacitor up to distance c(see figure).If the charge on the capacitor is Q then Tx\\rightarrow the force on the dielectric when it is near the edge is:",
-        "images": []
+        "latex": "A parallel plate capacitor is made of two plates of length l, width w and separated by a distance d. A dielectric slab (dielectric constant K) that fits exactly between the plates is held near the edge of the plates. It is pulled into the capacitor by a force$F = -\\frac{\\partial U}{\\partial x}$, where U is the energy of the capacitor when dielectric is inside the capacitor up to distance x (see the figure). If the charge on the capacitor is Q then the force on the dielectric when it is near the edge is:",
+        "images": [
+          {
+            "path": "assets/full_papers/2014/jee-main-2014-11-apr-online/q17_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q17"
+          }
+        ]
       },
       "options": [
         {
           "label": "A",
-          "latex": "QK",
+          "latex": "$\\frac{Q^2 d}{2 wl^2\\varepsilon_0}K$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "QW(K - 1) 2 w 12 Eo 2 dl 2 E 0",
+          "latex": "$\\frac{Q^2 w}{2 dl^2\\varepsilon_0}(K-1)$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "(K - 1)",
+          "latex": "$\\frac{Q^2 d}{2 wl^2\\varepsilon_0}(K-1)$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "K 2 wl²Eo 2 dl Eo",
+          "latex": "$\\frac{Q^2 w}{2 dl^2\\varepsilon_0}K$",
           "image": null
         }
       ],
@@ -244248,9 +244285,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "No Solution Available",
-        "status": "missing",
-        "images": []
+        "latex": "Correct option: $\\frac{Q^2 d}{2 wl^2\\varepsilon_0}(K-1)$ (C).\n\nWith the slab inside up to $x$: $C(x)=\\dfrac{\\varepsilon_{0}w}{d}[Kx+(l-x)]=\\dfrac{\\varepsilon_{0}w}{d}[l+(K-1)x]$\n\nAt constant charge $U=\\dfrac{Q^{2}}{2C}$, so $F=-\\dfrac{\\partial U}{\\partial x}=\\dfrac{Q^{2}}{2C^{2}}\\dfrac{dC}{dx}$\n\n$\\dfrac{dC}{dx}=\\dfrac{\\varepsilon_{0}w(K-1)}{d}$\n\nNear the edge $x\\approx0$, $C=\\dfrac{\\varepsilon_{0}wl}{d}$, so $F=\\dfrac{Q^{2}d^{2}}{2\\varepsilon^{2}_{0}w^{2}l^{2}}\\cdot\\dfrac{\\varepsilon_{0}w(K-1)}{d}$\n\nSo the force is $F=\\dfrac{Q^{2}d}{2wl^{2}\\varepsilon_{0}}(K-1)$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2014-online-11th-april-morning-slot/86leXUx6IitpVOMUEAb5V"
       },
       "source_pages": [
         14
@@ -245766,9 +245805,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $4+\\sqrt{15}$ (A).\n\nIn parallel, $C_p=C_1+C_2$. In series, $C_s=\\dfrac{C_1 C_2}{C_1+C_2}$. The given condition is $C_p=10 C_s$:\n$$C_1+C_2=10\\dfrac{C_1 C_2}{C_1+C_2}\\implies (C_1+C_2)^2=10 C_1 C_2.$$\nLet $r=C_2/C_1$. Dividing by $C_1^2$ gives\n$$(1+r)^2=10r\\implies r^2-8r+1=0\\implies r=4\\pm\\sqrt{15}.$$\nSince $C_2>C_1$, $r>1$, so\n$$\\dfrac{C_2}{C_1}=4+\\sqrt{15}.$$\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "pitheory",
+        "source_url": "https://pitheory.in/physics/electrostatic-potential-and-capacitance/12-02-138/"
       },
       "source_pages": [
         57
@@ -271862,9 +271903,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $24\\,\\Omega$ (B).\n\nIn breakdown the Zener diode holds $V_Z=4\\,\\mathrm{V}$. Its maximum power rating is $1\\,\\mathrm{W}$, so the largest allowed current is\n$$I_{\\max}=\\dfrac{P_{\\max}}{V_Z}=\\dfrac{1}{4}=0.25\\,\\mathrm{A}.$$\nThe series resistor and the diode share the $10\\,\\mathrm{V}$ battery, so the resistor drops\n$$V_R=10-4=6\\,\\mathrm{V}.$$\nThe same current flows through $R$ and the diode, therefore\n$$R=\\dfrac{V_R}{I_{\\max}}=\\dfrac{6}{0.25}=24\\,\\Omega.$$\nThis is the resistance that makes the diode dissipate exactly its maximum rated power.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "source_url": "https://cracku.in/28-a-zener-diode-with-a-breakdown-voltage-of-4-v-is-c-x-nta-jee-main-9-apr-2016-online"
       },
       "source_pages": [
         20
@@ -349808,7 +349851,7 @@
       "section": null,
       "type": "numerical",
       "stem": {
-        "latex": "A $\\rightarrow $ B The molecule A changes into its i some ric for m B by following a first order kinetics at a temperature of 1000 K.lf the energy barrier with respect to reactant energy for such i some ric transformation is 48 k. Jmol-and the frequency factor is 1020,the time required for 50%molecules of A to become B is picoseconds(nearest integer).[R=8.314 J K-mol-]",
+        "latex": "$A\\rightarrow B$\n The molecule $A$ changes into its isomeric form $B$ by following a first order kinetics at a temperature of $1000\\,\\mathrm{K}$. If the energy barrier with respect to reactant energy for such isomeric transformation is $191.48\\,\\mathrm{k J\\,mol^{-1}}$ and the frequency factor is $10^{20}$, the time required for $50\\%$ molecules of $A$ to become $B$ is ____ picoseconds (nearest integer). [$ R=8.314\\,\\mathrm{J\\,K^{-1}\\,mol^{-1}}$]",
         "images": []
       },
       "options": [],
@@ -349820,9 +349863,11 @@
         "tolerance": 0
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Answer: $69$.\n\n$\\dfrac{E_{a}}{2.303RT}\\approx 10$, $\\log A=20\\Rightarrow\\log k=10$, $k=10^{10}\\,\\mathrm{s^{-1}}$.\n$t_{1/2}=0.693/k=6.93\\times 10^{-11}\\,\\mathrm{s}=69.3\\,\\mathrm{ps}\\approx 69\\,\\mathrm{ps}$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2025-online-22nd-january-morning-shift/m6qvb0y6"
       },
       "source_pages": [
         104
@@ -349850,9 +349895,11 @@
         "tolerance": 0
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Answer: $897$.\n\n$2\\mathrm{N_{2}O_{5}}\\to2\\mathrm{N_{2}O_{4}}+\\mathrm{O_{2}}$ is first order in $\\mathrm{N_{2}O_{5}}$ with $k=4.606\\times10^{-2}\\,\\mathrm{s^{-1}}$.\nAt $t=100\\,\\mathrm{s}$: $e^{-kt}=e^{-4.606}=0.01$, so $p_{\\mathrm{N_{2}O_{5}}}=0.6\\cdot0.01=0.006\\,\\mathrm{atm}$.\n$\\mathrm{O_{2}}$ formed has pressure $\\tfrac12(0.6-0.006)=0.297\\,\\mathrm{atm}$, hence\n$P_{\\mathrm{total}}=0.6+0.297=0.897\\,\\mathrm{atm}=897\\times10^{-3}\\,\\mathrm{atm}$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2025-online-23rd-january-morning-shift/m6srmy5i"
       },
       "source_pages": [
         105
@@ -350027,8 +350074,14 @@
       "section": null,
       "type": "numerical",
       "stem": {
-        "latex": "For the reaction A $\\rightarrow $ products. t 1/2 Slope = 76.92 min (appropriate units) [A]o/mol L-1 The concentration of A at 10 minutes is x 10-3 mol L-1(nearest integer). The reaction was started with 2.5 mol L-1 of A.",
-        "images": []
+        "latex": "For the reaction $\\mathrm{A\\rightarrow}$ products.\nThe plot of $t_{1/2}/\\mathrm{min}$ versus $[\\mathrm{A}]_{0}/\\mathrm{mol\\,L^{-1}}$ is a straight line through origin with slope $=76.92$ (appropriate units).\nThe concentration of A at $10$ minutes is $\\_\\_\\_\\_\\_\\_\\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}}$ (nearest integer). The reaction was started with $2.5\\ \\mathrm{mol\\,L^{-1}}$ of A.",
+        "images": [
+          {
+            "path": "assets/full_papers/2025/jee-main-2025-2-apr-shift-1/q49_stem_figure_v9.png",
+            "role": "stem_figure",
+            "alt": "Linear plot of t1/2 vs [A]0 through origin with slope 76.92 (appropriate units)"
+          }
+        ]
       },
       "options": [],
       "marks": 4,
@@ -350039,9 +350092,11 @@
         "tolerance": 0
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct answer: $2435$.\n\nZero-order: slope $=1/(2k)=76.92$.\n$[A]_{10}=2.5-10/(153.84)=2.435=2435\\times 10^{-3}\\,\\mathrm{mol\\,L^{-1}}$.",
+        "status": "ready",
+        "images": [],
+        "source": "allen",
+        "sarthaks_url": "https://www.sarthaks.com/3783802/for-the-reaction-products-the-concentration-of-at-10-minutes-mol-nearest-integer"
       },
       "source_pages": [
         112
@@ -384183,9 +384238,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "No Solution Available",
-        "status": "missing",
-        "images": []
+        "latex": "Correct option: $\\frac{E_0}{C}\\left(\\frac{\\hat{i}-\\hat{j}}{\\sqrt{2}}\\right) \\cos\\left[10^4\\left(\\frac{\\hat{i}+\\hat{j}}{\\sqrt{2}}\\righ... (A).\n\nAngular frequency: $\\omega=2\\pi f=2\\pi\\times\\dfrac{3}{2\\pi}\\times10^{12}=3\\times10^{12}^{-1}$.\n\nMagnitude of the wave vector: $k=\\dfrac{\\omega}{c}=\\dfrac{3\\times10^{12}}{3\\times10^{8}}=10^{4}^{-1}$, directed along $\\hat{n}=\\dfrac{\\hat{i}+\\hat{j}}{\\sqrt{2}}$. A wave moving along $+\\hat{n}$ has the phase $(\\vec{k}\\cdot \\vec{r}-\\omega t)$.\n\nThe electric field is along $\\hat{k}$, and $\\vec{B}$ is along $\\hat{n}\\times \\hat{E}$:\n\n$\\dfrac{\\hat{i}+\\hat{j}}{\\sqrt{2}}\\times \\hat{k}=\\dfrac{-\\hat{j}+\\hat{i}}{\\sqrt{2}}=\\dfrac{\\hat{i}-\\hat{j}}{\\sqrt{2}}$\n\nwith magnitude $B_{0}=E_{0}/c$. Hence\n\n$\\vec{B}=\\dfrac{E_{0}}{c}\\dfrac{\\hat{i}-\\hat{j}}{\\sqrt{2}}cos⁡10^{4}\\dfrac{\\hat{i}+\\hat{j}}{\\sqrt{2}}\\cdot \\vec{r}-(3\\times10^{12})t$\n\nOption (B) propagates along $(\\hat{i}-\\hat{j})$, option (C) has $\\vec{B}$ parallel to $\\vec{E}$, and option (D) has $\\vec{B}$ not perpendicular to the propagation direction.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2018-online-15th-april-morning-slot/9rtzfmbrvwaNUyK78Dx2u"
       },
       "source_pages": [
         21
@@ -435396,7 +435453,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Ore)} & \\textbf{List-II (Element Present)}\\\\\\mathrm{A.}\\ \\text{Kernite} & \\mathrm{I.}\\ \\text{Tin}\\\\\\mathrm{B.}\\ \\text{Cassiterite} & \\mathrm{II.}\\ \\text{Boron}\\\\\\mathrm{C.}\\ \\text{Calamine} & \\mathrm{III.}\\ \\text{Fluorine}\\\\\\mathrm{D.}\\ \\text{Cryolite} & \\mathrm{IV.}\\ \\text{Zinc}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Ore)} & \\textbf{List-II (Element Present)}\\\\\\mathrm{(a)}\\ \\text{Kernite} & \\mathrm{(p)}\\ \\text{Tin}\\\\\\mathrm{(b)}\\ \\text{Cassiterite} & \\mathrm{(q)}\\ \\text{Boron}\\\\\\mathrm{(c)}\\ \\text{Calamine} & \\mathrm{(r)}\\ \\text{Fluorine}\\\\\\mathrm{(d)}\\ \\text{Cryolite} & \\mathrm{(s)}\\ \\text{Zinc}\\end{array}\n\nChoose the most appropriate answer from the options given below:",
         "images": []
       },
       "options": [
@@ -435429,9 +435486,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $(a)\\rightarrow(q)$, $(b)\\rightarrow(p)$, $(c)\\rightarrow(s)$, $(d)\\rightarrow(r)$ (D).\n\nKernite is $\\mathrm{Na_2B_4O_7\\cdot 4H_2O}$, an ore of boron, so $(a)\\rightarrow(q)$.\nCassiterite is $\\mathrm{SnO_2}$, the chief ore of tin, so $(b)\\rightarrow(p)$.\nCalamine is $\\mathrm{ZnCO_3}$, an ore of zinc, so $(c)\\rightarrow(s)$.\nCryolite is $\\mathrm{Na_3AlF_6}$, which contains fluorine, so $(d)\\rightarrow(r)$.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "testbook",
+        "source_url": "https://testbook.com/question-answer/match-list-i-with-list-iilist-inb--6847e919885b3a280613dc52"
       },
       "source_pages": [
         15
@@ -1081395,7 +1081454,1534 @@
       "year": 2019,
       "shift": 2,
       "exam_date": "2019-04-12"
+    },
+    {
+      "id": "jee-main-2016-10-apr-online:q76",
+      "q_no": 76,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The mean of 5 observations is 5 and their variance is 12.4. If three of the observations are 1, 2 & 6; then the value of the remaining two is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "1, 11",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "5, 5",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "5, 11",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "None of these",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $5,\\ 11$ (C).\n\nLet the two unknown observations be $x$ and $y$. The mean of the five observations $1,2,6,x,y$ is $5$, so\n$$\\dfrac{1+2+6+x+y}{5}=5\\implies x+y=16.$$\n\nThe variance is $12.4$, so the sum of squared deviations from the mean is\n$$\\sum (x_i-5)^2=5\\times 12.4=62.$$\nThe known observations contribute $(1-5)^2+(2-5)^2+(6-5)^2=16+9+1=26$, hence\n$$(x-5)^2+(y-5)^2=36.$$\nExpanding and using $x+y=16$ gives $x^2+y^2=146$. Then\n$$(x+y)^2=x^2+y^2+2xy\\implies 256=146+2xy\\implies xy=55.$$\nThus $x$ and $y$ are the roots of $t^2-16t+55=0$:\n$$t=\\dfrac{16\\pm 6}{2},$$\nso the remaining observations are $5$ and $11$.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "source_url": "https://cracku.in/76-the-mean-of-5-observations-is-5-and-their-variance-x-nta-jee-main-10-apr-2016-online"
+      },
+      "source_pages": [
+        28
+      ],
+      "year": 2016,
+      "shift": 1,
+      "exam_date": "2016-04-10"
+    },
+    {
+      "id": "jee-main-2016-09-apr-online:q36",
+      "q_no": 36,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which intermolecular force is most responsible in allowing xenon gas to liquefy?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "London forces",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Ion-dipole",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Ionic",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Dipole-dipole",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: London forces (A).\n\nXenon is a noble-gas atom. It is electrically neutral and has no permanent dipole moment, so ionic, ion-dipole and dipole-dipole forces are absent.\n\nThe only attraction available is the London dispersion force: a momentary unevenness of the electron cloud creates an instantaneous dipole, which induces a dipole in a neighbouring atom, and the two attract. Xenon has a large, easily polarised electron cloud, so these forces are strong enough to hold the atoms together in the liquid state when the gas is cooled.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "source_url": "https://cracku.in/36-which-intermolecular-force-is-most-responsible-in--x-nta-jee-main-9-apr-2016-online"
+      },
+      "source_pages": [
+        14
+      ],
+      "year": 2016,
+      "shift": 1,
+      "exam_date": "2016-04-09"
+    },
+    {
+      "id": "jee-main-2017-02-apr:q47",
+      "q_no": 47,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The Tyndall effect is observed only when the following conditions are satisfied, i. The diameter of the dispersed particles is much smaller than the wavelength of the light used. ii. The diameter of the dispersed particle is not much smaller than the wavelength of the light used. iii. The refractive indices of the dispersed phase and dispersion medium are almost similar in magnitude. iv. The refractive indices of the dispersed phase and dispersion medium differ greatly in magnitude.",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "ii and iv",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "i and iii",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "ii and iii",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "i and iv",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (ii) and (iv) (A).\n\nThe Tyndall effect is the scattering of light by colloidal particles. Scattering is appreciable only when the dispersed particles are not much smaller than the wavelength of the light used, which is statement (ii). Statement (i) describes particles that are much smaller than the wavelength, for which scattering is negligible.\n\nScattering is also appreciable only when the refractive index of the dispersed phase differs greatly from that of the dispersion medium, which is statement (iv). If the two refractive indices are almost equal, as in statement (iii), the beam is not scattered enough to be seen.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "source_url": "https://questions.examside.com/past-years/jee/question/the-tyndall-effect-is-observed-only-when-following-condition-2017-marks-4-frcyhch2z1clxq2a.htm"
+      },
+      "source_pages": [
+        18
+      ],
+      "year": 2017,
+      "shift": 1,
+      "exam_date": "2017-04-02"
+    },
+    {
+      "id": "jee-main-2017-02-apr:q75",
+      "q_no": 75,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If$A = \\begin{pmatrix} 2 & -3 \\\\ -4 & 1 \\end{pmatrix}$, then Adj$(3 A^{2} + 12 A)$is equal to:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\begin{bmatrix} 72 & -84 \\\\ -63 & 51 \\end{bmatrix}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\begin{bmatrix} 51 & 63 \\\\ 84 & 72 \\end{bmatrix}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\begin{bmatrix} 51 & 84 \\\\ 63 & 72 \\end{bmatrix}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\begin{bmatrix} 72 & -63 \\\\ -84 & 51 \\end{bmatrix}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\begin{bmatrix}51 & 63\\\\ 84 & 72\\end{bmatrix}$ (B).\n\nGiven $A=\\begin{bmatrix}2 & -3\\\\ -4 & 1\\end{bmatrix}$,\n$$A^2=\\begin{bmatrix}2 & -3\\\\ -4 & 1\\end{bmatrix}\\begin{bmatrix}2 & -3\\\\ -4 & 1\\end{bmatrix}=\\begin{bmatrix}16 & -9\\\\ -12 & 13\\end{bmatrix}.$$\nThen\n$$3A^2=\\begin{bmatrix}48 & -27\\\\ -36 & 39\\end{bmatrix},\\qquad 12A=\\begin{bmatrix}24 & -36\\\\ -48 & 12\\end{bmatrix},$$\nso\n$$3A^2+12A=\\begin{bmatrix}72 & -63\\\\ -84 & 51\\end{bmatrix}.$$\nFor a $2\\times 2$ matrix $\\begin{bmatrix}a & b\\\\ c & d\\end{bmatrix}$ the adjoint is $\\begin{bmatrix}d & -b\\\\ -c & a\\end{bmatrix}$, hence\n$$\\operatorname{adj}(3A^2+12A)=\\begin{bmatrix}51 & 63\\\\ 84 & 72\\end{bmatrix}.$$\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "sathee",
+        "source_url": "https://sathee.iitk.ac.in/jee-pyq-chapterwise/mathematics/matrices-and-determinants/matrices-and-determinants_ques_81/"
+      },
+      "source_pages": [
+        30
+      ],
+      "year": 2017,
+      "shift": 1,
+      "exam_date": "2017-04-02"
+    },
+    {
+      "id": "jee-main-2021-18-mar-shift-1:q19",
+      "q_no": 19,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A radioactive sample disintegrates via two independent decay processes having half lives$T_{1/2}^{(1)}$and$T_{1/2}^{(2)}$respectively. The effective half-life$T_{1/2}$of the nuclei is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$T_{1/2} = \\frac{T_{1/2}^{(1)} \\cdot T_{1/2}^{(2)}}{T_{1/2}^{(1)}-T_{1/2}^{(2)}}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$T_{1/2} = T_{1/2}^{(1)} + T_{1/2}^{(2)}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$T_{1/2} = \\frac{T_{1/2}^{(1)} T_{1/2}^{(2)}}{T_{1/2}^{(1)} + T_{1/2}^{(2)}}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "None of the above",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $T_{1/2}=\\dfrac{T_{1/2}^{(1)}T_{1/2}^{(2)}}{T_{1/2}^{(1)}+T_{1/2}^{(2)}}$ (C).\n\nThe two decay channels are independent, so the decay constants add:\n$$\\lambda=\\lambda_1+\\lambda_2.$$\nSince $\\lambda=\\dfrac{\\ln 2}{T_{1/2}}$,\n$$\\dfrac{1}{T_{1/2}}=\\dfrac{1}{T_{1/2}^{(1)}}+\\dfrac{1}{T_{1/2}^{(2)}}.$$\nTherefore\n$$T_{1/2}=\\dfrac{T_{1/2}^{(1)}T_{1/2}^{(2)}}{T_{1/2}^{(1)}+T_{1/2}^{(2)}}.$$\nThe effective half-life is shorter than either individual half-life, as expected when two decay paths act together.\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "testbook",
+        "source_url": "https://testbook.com/question-answer/a-radioactive-sample-disintegrates-via-two-indepen--684bce87f932d44c4e27edd2"
+      },
+      "source_pages": [
+        8
+      ],
+      "year": 2021,
+      "shift": 1,
+      "exam_date": "2021-03-18"
+    },
+    {
+      "id": "jee-main-2021-27-aug-shift-2:q86",
+      "q_no": 86,
+      "subject": "mathematics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "Let$P(a\\sec\\theta, b\\tan\\theta)$and$Q(a\\sec\\phi, b\\tan\\phi)$where$\\theta + \\phi = \\frac{\\pi}{2}$, be two points on the hyperbola$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$. If the ordinate of the point of intersection of normals at$P$and$Q$is$-k\\left(\\frac{a^2+b^2}{2 b}\\right)$, then$k$is equal to _________.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "2",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Answer: $2$.\n\nThe normal to $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ at $(a\\sec\\theta,\\,b\\tan\\theta)$ is\n$$ax\\cos\\theta+by\\cot\\theta=a^2+b^2.$$\nSince $\\phi=\\pi/2-\\theta$, the normal at $Q$ is\n$$ax\\sin\\theta+by\\tan\\theta=a^2+b^2.$$\nMultiplying the first equation by $\\sin\\theta$ and the second by $\\cos\\theta$ and subtracting gives\n$$by(\\cos\\theta-\\sin\\theta)=(a^2+b^2)(\\sin\\theta-\\cos\\theta),$$\nso\n$$y=-\\dfrac{a^2+b^2}{b}=-2\\left(\\dfrac{a^2+b^2}{2b}\\right).$$\nThe given ordinate is $-k\\left(\\dfrac{a^2+b^2}{2b}\\right)$, therefore $k=2$.\n\nHence, the answer is $2$.",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "source_url": "https://cracku.in/86-let-pasectheta-btantheta-and-qasecphi-btanphi-wher-x-nta-jee-main-27-aug-2021-shift-2"
+      },
+      "source_pages": [
+        31
+      ],
+      "year": 2021,
+      "shift": 2,
+      "exam_date": "2021-08-27"
+    },
+    {
+      "id": "jee-main-2012-offline:q76",
+      "q_no": 76,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let$A = \\begin{pmatrix} 1 & 0 & 0 \\\\ 2 & 1 & 0 \\\\ 3 & 2 & 1 \\end{pmatrix}$. If$u_1$and$u_2$are column matrices such that$Au_1 = \\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}$and$Au_2 = \\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$, then$u_1 + u_2$is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\begin{pmatrix} -1 \\\\ 1 \\\\ 0 \\end{pmatrix}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\begin{pmatrix} -1 \\\\ 1 \\\\ -1 \\end{pmatrix}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\begin{pmatrix} -1 \\\\ -1 \\\\ 0 \\end{pmatrix}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\begin{pmatrix} 1 \\\\ -1 \\\\ -1 \\end{pmatrix}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\begin{pmatrix}1\\\\ -1\\\\ -1\\end{pmatrix}$ (D).\n\nLet $u_1=\\begin{pmatrix}a\\\\ b\\\\ c\\end{pmatrix}$. Then $Au_1=\\begin{pmatrix}1\\\\ 0\\\\ 0\\end{pmatrix}$ gives\n$$a=1,\\qquad 2a+b=0\\implies b=-2,\\qquad 3a+2b+c=0\\implies c=1.$$\nSo $u_1=\\begin{pmatrix}1\\\\ -2\\\\ 1\\end{pmatrix}$.\n\nLet $u_2=\\begin{pmatrix}d\\\\ e\\\\ f\\end{pmatrix}$. Then $Au_2=\\begin{pmatrix}0\\\\ 1\\\\ 0\\end{pmatrix}$ gives\n$$d=0,\\qquad e=1,\\qquad 2e+f=0\\implies f=-2.$$\nSo $u_2=\\begin{pmatrix}0\\\\ 1\\\\ -2\\end{pmatrix}$.\n\nAdding,\n$$u_1+u_2=\\begin{pmatrix}1\\\\ -1\\\\ -1\\end{pmatrix}.$$\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "source_url": "https://cracku.in/76-let-a-beginpmatrix-1-amp-0-amp-0-2-amp-1-amp-0-3-a-x-nta-jee-main-2012-offline"
+      },
+      "source_pages": [
+        26
+      ],
+      "year": 2012,
+      "shift": 1,
+      "exam_date": "2012-04-29"
+    },
+    {
+      "id": "physics:circular-motion:q008",
+      "q_no": 8,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A body of mass 'm' is tied to one end of a spring and whirled round in a horizontal plane with a constant angular velocity. The elongation in the spring is 1 cm. If the angular velocity is doubled, the elongation in the spring is 5 cm. The original length of the spring is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "15 cm",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "12 cm",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "16 cm",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "10 cm",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 15 cm (A).\n\nThe spring force provides the centripetal force: $kx=m\\omega^{2}(l+x)$.\n\nCase 1: $k(1)=m\\omega^{2}(l+1)$.\n\nCase 2: $k(5)=m(2\\omega)^{2}(l+5)=4m\\omega^{2}(l+5)$.\n\nDividing: $5=\\dfrac{4(l+5)}{l+1}\\Rightarrow5l+5=4l+20\\Rightarrow l=15cm$.\n\nOriginal length $=15cm$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2013-online-23th-april-morning-slot/mvjkdapn"
+      },
+      "source_pages": [
+        3,
+        4
+      ],
+      "year": 2013,
+      "shift": null,
+      "session_label": "23 Apr"
+    },
+    {
+      "id": "physics:mechanical-properties-of-fluids:q033",
+      "q_no": 33,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Two soap bubbles coalesce to form a single bubble. If V is the subsequent change in volume of contained air and S change in total surface area, T is the surface tension and P atmospheric pressure, then which of the following relation is correct?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "4 PV+3 ST=0",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "3 PV+4 ST=0",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "2 PV+3 ST=0",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "3 PV+2 ST=0",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 3 PV + 4 ST = 0 (B).\n\nExcess pressure inside a bubble of radius $r$ is $\\dfrac{4T}{r}$, so the air inside is at pressure $P+\\dfrac{4T}{r}$.\n\nThe amount of air is conserved (isothermal), so $\\sum P+\\dfrac{4T}{r}\\dfrac{4}{3}\\pi r^{3}$ is the same before and after.\n\nSince $\\dfrac{4T}{r}\\cdot\\dfrac{4}{3}\\pi r^{3}=\\dfrac{4}{3}T(4\\pi r^{2})$, with $S_{i}=4\\pi r^{2}_{i}$: $P(V_{1}+V_{2})+\\dfrac{4}{3}T(S_{1}+S_{2})=PV_{3}+\\dfrac{4}{3}TS_{3}$.\n\nWith $V=V_{3}-(V_{1}+V_{2})$ and $S=S_{3}-(S_{1}+S_{2})$: $PV+\\dfrac{4}{3}TS=0$.\n\nSo the correct relation is $3PV+4ST=0$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2014-online-12th-april-morning-slot/mQcPUiDoxjg6D26RA20DA"
+      },
+      "source_pages": [
+        15
+      ],
+      "year": 2014,
+      "shift": null,
+      "session_label": "12 Apr"
+    },
+    {
+      "id": "chemistry:hydrocarbons:q036",
+      "q_no": 36,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Which of the following wil most readily give the de hydro halogen ation product?",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/chemistry/hydrocarbons/q036_option_A.png",
+            "role": "option_figure",
+            "alt": "option A for Q36"
+          }
+        },
+        {
+          "label": "B",
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/chemistry/hydrocarbons/q036_option_B.png",
+            "role": "option_figure",
+            "alt": "option B for Q36"
+          }
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/chemistry/hydrocarbons/q036_option_C.png",
+            "role": "option_figure",
+            "alt": "option C for Q36"
+          }
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": {
+            "path": "assets/chapters/chemistry/hydrocarbons/q036_option_D.png",
+            "role": "option_figure",
+            "alt": "option D for Q36"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (A).\n\nEach compound is a vinyl or aryl bromide, so dehydrohalogenation removes HBr from two adjacent $sp^{2}$ carbons and forms a triple bond. The ease of elimination depends on how acidic the $\\beta$-H is (the base pulls it off with carbanion character in the transition state) and on how stable the product is.\n\nIn (D), $CH_{2}=CH-C(Br)=CH-C_{6}H_{5}$, the $\\beta$-H is on the carbon carrying the phenyl group. The electron-withdrawing $sp^{2}$ phenyl ring stabilises the developing negative charge, and the product $CH_{2}=CH-C\\equiv C-C_{6}H_{5}$ is conjugated with both the vinyl group and the benzene ring.\n\nIn (A), $CH_{2}=CH-C(Br)=CH-CH_{3}$, the $\\beta$-H is on a carbon carrying the electron-donating $CH_{3}$ group, which destabilises the carbanion, and the product is less conjugated, so it eliminates more slowly than (D).\n\nIn (B), bromobenzene, elimination would give benzyne, and in (C), 1-bromocyclohexene, it would give the highly strained cyclohexyne; neither forms readily.\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2018-online-15th-april-morning-slot/R0L4qEX7aSusn775g0IW5"
+      },
+      "source_pages": [
+        14
+      ],
+      "year": 2018,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "physics:dual-nature-of-matter:q096",
+      "q_no": 96,
+      "subject": "physics",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "A certain metallic surface is illuminated by monochromatic radiation of wavelength$\\lambda$. The stopping potential for photoelectric current for this radiation is$3 V_{0}$. If the same surface is illuminated with a radiation of wavelength$2\\lambda$, the stopping potential is$V_{0}$. The threshold wavelength of this surface for photoelectric effect is ______$\\lambda$.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 4,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $4$.\n\n$KE=\\dfrac{hc}{\\lambda}-\\phi$\n\n$e(3V_{0})=\\dfrac{hc}{\\lambda}-\\phi$ ..... (i)\n\n$eV_{0}=\\dfrac{hc}{2\\lambda}-\\phi$ ..... (ii)\n\nUsing (i) & (ii)\n\n$\\phi=\\dfrac{hc}{4\\lambda}=\\dfrac{hc}{\\lambda_{t}}$\n\n$\\lambda_{t}=4\\lambda$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-20th-july-evening-shift/1krqfixlw"
+      },
+      "source_pages": [
+        52
+      ],
+      "year": 2021,
+      "shift": 2,
+      "session_label": "20 Jul, Shift 2"
+    },
+    {
+      "id": "physics:dual-nature-of-matter:q122",
+      "q_no": 122,
+      "subject": "physics",
+      "section": null,
+      "type": "assert_reason",
+      "stem": {
+        "latex": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. Assertion A: The photoelectric effect does not takes place, if the energy of the incident radiation is less than the work function of a metal. Reason R: Kinetic energy of the photoelectrons is zero, if the energy of the incident radiation is equal to the work function of a metal. In the light of the above statements, choose the most appropriate answer from the options given below.",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Both A and R are correct and R is the correct explanation of A",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Both A and R are correct but R is not the correct explanation of A",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "A is correct but R is not correct",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "A is not correct but R is correct",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Both A and R are correct but R is not the correct explanation of A (B).\n\nWhen energy of incident radiation is equal to the work function of the metal, then the KE of photoelectrons would be zero. But this statement does not comment on the situation when energy is less than the work function.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-29th-june-morning-shift/1l5474aqk"
+      },
+      "source_pages": [
+        63
+      ],
+      "year": 2022,
+      "shift": 1,
+      "session_label": "29 Jun, Shift 1"
+    },
+    {
+      "id": "physics:dual-nature-of-matter:q205",
+      "q_no": 205,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If the work function of a metal is $110\\times 10^{-20}\\,\\mathrm{J}$ and photoelectrons have zero kinetic energy then the angular frequency of the incident light is ______ $\\mathrm{rad/s}$. ($h=6.63\\times 10^{-34}\\,\\mathrm{J\\cdot s}$)",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$1.04\\times 10^{13}$",
+          "images": []
+        },
+        {
+          "label": "B",
+          "latex": "$1.04\\times 10^{16}$",
+          "images": []
+        },
+        {
+          "label": "C",
+          "latex": "$1.66\\times 10^{16}$",
+          "images": []
+        },
+        {
+          "label": "D",
+          "latex": "$1.66\\times 10^{15}$",
+          "images": []
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $1.04\\times 10^{16}$ (B).\n\nFor photoelectrons to have zero kinetic energy, the incident light must have the threshold frequency.\n\nUsing Einstein’s photoelectric equation:\n\n$ℎ𝜈=𝜙$\n\nwhere  \n\n$𝜙=110\\times 10-20=1.10\\times 10-18$\n\nand\n\n$𝜈=𝜙ℎ=1.10\\times 10-186.63\\times 10-34$\n\n$𝜈\\approx 1.66\\times 1015$\n\nNow angular frequency is:\n\n$𝜔=2𝜋𝜈$\n\n$𝜔=2𝜋\\times 1.66\\times 1015\\approx 10.43\\times 1015=1.04\\times 1016$\n\nSo, the correct answer is:\n\n$1.04\\times 1016$\n\nHence, Option B is correct.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2026-online-22nd-january-evening-shift/ml8t8lqt"
+      },
+      "source_pages": [
+        104,
+        105
+      ],
+      "year": 2026,
+      "shift": 1,
+      "session_label": "23 Jan, Shift 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q065",
+      "q_no": 65,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The reaction$2 X \\to B$is a zeroth order reaction. If the initial concentration of X is 0.2 M, the half-life is 6 h. When the initial concentration of X is 0.5 M, the time required to reach its final concentration of 0.2 M will be",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "9.0 h",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "12.0 h",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "18.0 h",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "7.2 h",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 18.0 h (C).\n\nFor zero order reaction,\n\nt$_{1/2}$ = $\\dfrac{a_{0}}{2k}$\n\n$\\Rightarrow$ k = $\\dfrac{a_{0}}{2t_{1/2}}$ = $\\dfrac{0.2}{2\\times6}$ = 1.67 $\\times$ 10$^{-2}$ mol L$^{–1}$h$^{–1}$\n\nFor zero order reaction,\n\nA$_{0}$ - A$_{t}$ = kt\n\n$\\Rightarrow$ 0.5 - 0.2 = 1.67 $\\times$ 10$^{-2}$ t\n\n$\\Rightarrow$ t = $\\dfrac{0.3}{1.67\\times10^{-2}}$ = 18 h",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-11th-january-evening-slot/Ft8kB9UjMuylZgY1AeiLm"
+      },
+      "source_pages": [
+        33,
+        34
+      ],
+      "year": 2019,
+      "shift": 2,
+      "session_label": "11Jan,Shift 2"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q068",
+      "q_no": 68,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "For the reaction 2 A + B$\\rightarrow$C, the values of initial rate at different reactant concentrations are given in the table below. [A] (mol L$^{-1}$) [B] (mol L$^{-1}$) Initial Rate (mol L$^{-1}$s$^{-1}$) 0.05 0.05 0.045 0.10 0.05 0.090 0.20 0.10 0.72 The rate law for the reactions is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Rate = k[A]$^{2}$[B]",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Rate = k[A]$^{2}$[B]$^{2}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Rate = k[A][B]",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Rate = k[A][B]$^{2}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Rate = k[A][B]$^{2}$ (D).\n\nRate law for the reaction,\n\n2A + B $\\to$ C\n\nRate law (R) = k[A]$^{x}$[B]$^{y}$\n\nFrom experiment 1 :\n\nR$_{1}$ = 0.045 = k[0.05]$^{x}$ [0.05]$^{y}$ ............(i)\n\nFrom experiment 2 :\n\nR$_{2}$ = 0.090 = k[0.1]$^{x}$ [0.05]$^{y}$  ...............(ii)\n\nFrom experiment 3 :\n\nR$_{3}$ = 0.72 = k[0.2]$^{x}$ [0.1]$^{y}$  ...................(iii)\n\nDivide equation (ii) by equation (i),\n\n$\\dfrac{R_{2}}{R_{1}}=\\dfrac{0.09}{0.045}=\\dfrac{k[0.1]^{x}[0.05]^{y}}{k[0.05]^{x}[0.05]^{y}}$\n\n$\\Rightarrow$ 2 = (2)$^{x}$\n\n$\\Rightarrow$ x = 1\n\nDivide equation (iii) by equation (ii),\n\n$\\dfrac{R_{3}}{R_{2}}=\\dfrac{0.72}{0.09}=\\dfrac{k[0.2]^{x}[0.1]^{y}}{k[0.1]^{x}[0.05]^{y}}$\n\n$\\Rightarrow$ 8 = 2$^{x}$ 2$^{y}$\n\n$\\Rightarrow$ 8 = 2$^{1}$ 2$^{y}$ [as x = 1]\n\n$\\Rightarrow$ 2$^{y}$ = 4\n\n$\\Rightarrow$ y = 2\n\n$∴$ Rate law (R) = k[A]$^{1}$[B]$^{2}$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-8th-april-morning-slot/Sda0nfjcRYSDjjEV8p9xO"
+      },
+      "source_pages": [
+        36
+      ],
+      "year": 2019,
+      "shift": 1,
+      "session_label": "08 Apr, Shift 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q096",
+      "q_no": 96,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "If the activation energy of a reaction is 80.9 k J mol$^{-1}$, the fraction of molecules at 700 K, having enough energy to react to form products is$e^{-x}$. The value of$x$is (Rounded off to the nearest integer) [Use R = 8.31 J K$^{-1}$mol$^{-1}$]",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 14,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $14$.\n\nE$_{a}$ = 80.9 kJ/mol\n\nFraction of molecules able to cross energy barrier = e$^{$-$E$_{a}$/RT}$ = e$^{$-$x}$\n\nx = $\\dfrac{E_{a}}{RT}=\\dfrac{80.9\\times1000}{8.31\\times700}=13.91$\n\n$\\Rightarrow$ x $≃$ 14",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-26th-february-evening-slot/HXZFGfb5kBzyaCYlJH1klust3lg"
+      },
+      "source_pages": [
+        52
+      ],
+      "year": 2021,
+      "shift": 2,
+      "session_label": "26Feb, Shift 2"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q101",
+      "q_no": 101,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "$2 NO(g) + Cl_2(g) \\rightleftharpoons 2 NOCl(s)$This reaction was studied at -10°C and the following data was obtained:$[NO]_{\\circ}$and$[Cl_{2}]_{\\circ}$are the initial concentrations and$r_{\\circ}$is the initial reaction rate. The overall order of the reaction is ________. (Round off to the Nearest Integer).",
+        "images": [
+          {
+            "path": "assets/full_papers/2021/jee-main-2021-18-mar-shift-1/q58_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q58"
+          }
+        ]
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 3,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $3$.\n\nLet the rate law be $r_{0}=k[NO]^{x}_{0}[Cl_{2}]^{y}_{0}$.\n\nIn runs 2 and 3, $[Cl_{2}]_{0}$ is the same and $[NO]_{0}$ is doubled:\n\n$\\dfrac{1.40}{0.35}=\\dfrac{0.20}{0.10}^{x}\\Rightarrow4=2^{x}\\Rightarrow x=2$\n\nIn runs 1 and 2, $[NO]_{0}$ is the same and $[Cl_{2}]_{0}$ is doubled:\n\n$\\dfrac{0.35}{0.18}=\\dfrac{0.20}{0.10}^{y}\\Rightarrow1.94=2^{y}$\n\n$y=\\dfrac{log⁡1.94}{log⁡2}=\\dfrac{0.288}{0.301}=0.96\\approx1$\n\nThe overall order is $x+y=2+0.96=2.96$, which rounds off to 3.\n\nHence, the answer is 3.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-18th-march-morning-shift/rqUi1nvV2ikJPPT59x1kmlnqym8"
+      },
+      "source_pages": [
+        54
+      ],
+      "year": 2021,
+      "shift": 1,
+      "session_label": "18 Mar, Shift 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q103",
+      "q_no": 103,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "The in activation rate of a viral preparation is proportional to the amount of virus. In the first minute after preparation, 10% of the virus is inactivated. The rate constant for viral in activation is ___$\\times 10^{-3}$min$^{-1}$. (Nearest integer) [Use: ln 10 = 2.303;$\\log_{10} 3 = 0.477$property of logarithm:$\\log x^y = y \\log x$]",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 106,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $106$.\n\nUnit of rate constant is min$^{$-$1}$, so it must be a first order reaction. For first order reaction,\n\nk $\\times$ t = 2.303 log$\\dfrac{A_{0}}{A_{t}}$\n\nk is the rate constant\n\n t is the time\n\n A$_{0}$ is the initial conc. \n\nA$_{t}$ is the conc. at time, t\n\nUsing formula,\n\nA$_{0}$ = 100, A$_{t}$ = 90 in 1 min\n\nSo, K $\\times$ 1 = 2.303 $\\times$ log$\\dfrac{100}{90}$\n\n= 2.303 $\\times$ (log 10 $-$ 2 log 3)\n\n= 2.303 $\\times$ (1 $-$ 2 $\\times$ 0.477)\n\n= 0.10593\n\n= 105.93 $\\times$ 10$^{$-$3}$\n\n$\\approx$ 106\n\nHence, the rate constant for viral inactivation is 106.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-20th-july-morning-shift/1krq6wwao"
+      },
+      "source_pages": [
+        55
+      ],
+      "year": 2021,
+      "shift": 1,
+      "session_label": "20 Jul, Shift 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q124",
+      "q_no": 124,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "It has been found that for a chemical reaction with rise in temperature by 9 K the rate constant gets doubled. Assuming a reaction to be occurring at 300 K, the value of activation energy is found to be _________k J mol^{-1}. [nearest integer] (Given ln 10 = 2.3, R = 8.3 J K^{-1} mol^{-1}, log 2 = 0.30)",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 59,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $59$.\n\n$T_{1}=300K$\n\n(Rate constant)\n\n$K_{2}=2K_{1}$, on increase temperature by $9K$\n\n$T_{2}=309K$\n\n$Ea=?$\n\n$log⁡\\dfrac{K_{2}}{K_{1}}=\\dfrac{Ea}{2.3R}[\\dfrac{T_{2}-T_{1}}{T_{2}\\cdot T_{1}}]$\n\n$log⁡2=\\dfrac{Ea}{2.3\\times8.3}[\\dfrac{9}{309\\times300}]$\n\n$Ea=\\dfrac{0.3\\times309\\times300\\times2.3\\times8.3}{9}$\n\n$=58988.1J/mole$\n\n$≃59kJ/mole$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-june-evening-shift/1l56yzq2n"
+      },
+      "source_pages": [
+        66,
+        67
+      ],
+      "year": 2022,
+      "shift": 2,
+      "session_label": "27Jun,Shift 2"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q126",
+      "q_no": 126,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "A radioactive element has a half life of 200 days. The percentage of original activity remaining after 83 days is ________. (Nearest integer) (Given: antilog 0.125 = 1.333, antilog 0.693 = 4.93)",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 75,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $75$.\n\n$\\lambda=\\dfrac{2.303}{t}log⁡\\dfrac{A_{0}}{A}$\n\n$\\dfrac{0.693}{200}=\\dfrac{2.303}{83}log⁡\\dfrac{A_{0}}{A}\\dfrac{A}{A_{0}}=0.75$\n\nHence, percentage of original activity remaining after 83 days is $75\\%$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-28th-june-evening-shift/1l55o22wj"
+      },
+      "source_pages": [
+        67,
+        68
+      ],
+      "year": 2022,
+      "shift": 2,
+      "session_label": "28 Jun, Shift 2"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q133",
+      "q_no": 133,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "2 NO + 2 H_{2} → N_{2} + 2 H_{2}O The above reaction has been studied at 800 °C. The related data is given in the table below. Reaction serial number Initial Pressure of H_{2}/k Pa Initial Pressure of NO/k Pa Initial rate (-dp/dt_ /(k Pa/s) 1 65.6 40.0 0.135 2 65.6 20.1 0.033 3 38.6 65.6 0.214 4 19.2 65.6 0.106 The order of the reaction with respect to NO is ___.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 2,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $2$.\n\nLet the rate of reaction ( $r$ ) is as\n\n$r=K[NO]^{n}[H_{2}]^{m}$\n\nFrom $1$ data\n\n$0.135=K[40]^{n}\\cdot(65.6)^{m}...(1)$\n\nFrom $2$ data\n\n$0.033=K(20.1)^{n}\\cdot(65.6)^{m}...(2)$\n\nOn dividing equation (1) by equation (2)\n\n$\\dfrac{0.135}{0.033}=\\dfrac{40}{20.1}^{n}4=(2)^{n}∴n=2∴2.$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-july-morning-shift/1l6jmrjx0"
+      },
+      "source_pages": [
+        72
+      ],
+      "year": 2022,
+      "shift": 1,
+      "session_label": "27 Jul, Shift 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q134",
+      "q_no": 134,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "[A] → [B] Reactant Product If formation of compound [B] follows the first order of kinetics and after 70 minutes the concentration of [A] was found to be half of its initial concentration. Then the rate constant of the reaction is x × 10^{–6} s^{–1}. The value of x is _________. (Nearest Integer)",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 165,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $165$.\n\nThe concentration of A falls to half of its initial value in 70 minutes, so the half life is\n\n$t_{1/2}=70=70\\times60=4200$\n\nThe rate constant is asked in $^{-1}$, which is why the time is taken in seconds.\n\nFor a first order reaction,\n\n$k=\\dfrac{0.693}{t_{1/2}}=\\dfrac{0.693}{4200}=1.65\\times10^{-4}^{-1}=165\\times10^{-6}^{-1}$\n\nSo $x=165$.\n\nHence, the answer is 165.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-july-evening-shift/1l6kurge0"
+      },
+      "source_pages": [
+        72
+      ],
+      "year": 2022,
+      "shift": 2,
+      "session_label": "27 Jul, Shift 2"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q139",
+      "q_no": 139,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "The number of correct statement/s from the following is ____.\nA. Larger the activation energy, smaller is the value of the rate constant.\nB. The higher is the activation energy, higher is the value of the temperature coefficient.\nC. At lower temperatures, increase in temperature causes more change in the value of $k $than at higher temperature.\nD. A plot of $\\ln k $vs $\\dfrac{1}{T}$ is a straight line with slope equal to$-\\dfrac{E_a}{R}$.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 3,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $3$.\n\nThe Arrhenius equation is $k=Ae^{-E_{a}/RT}$, or $ln⁡k=ln⁡A-\\dfrac{E_{a}}{RT}$.\n\nStatement A: at a given temperature and $A$, a larger $E_{a}$ makes $e^{-E_{a}/RT}$ smaller, so $k$ is smaller. Correct.\n\nStatement B: the temperature coefficient is $\\dfrac{k_{T+10}}{k_{T}}$, and $ln⁡\\dfrac{k_{T+10}}{k_{T}}=\\dfrac{E_{a}}{R}\\cdot\\dfrac{10}{T(T+10)}$, which increases with $E_{a}$. Correct.\n\nStatement C: the change in the value of $k$ per unit rise in temperature is\n\n$\\dfrac{dk}{dT}=k\\dfrac{E_{a}}{RT^{2}}=\\dfrac{AE_{a}}{RT^{2}}e^{-E_{a}/RT}$\n\nBecause $k$ rises exponentially with $T$, this slope increases with temperature as long as $TStatement D: $ln⁡k=ln⁡A-\\dfrac{E_{a}}{R}\\cdot\\dfrac{1}{T}$ is a straight line in $\\dfrac{1}{T}$ with slope $-\\dfrac{E_{a}}{R}$. Correct.\n\nThe correct statements are A, B and D, three in all.\n\nHence, the answer is 3.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-24th-january-morning-shift/1ldyho7ej"
+      },
+      "source_pages": [
+        77
+      ],
+      "year": 2023,
+      "shift": 1,
+      "session_label": "24 Jan, Shift 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q142",
+      "q_no": 142,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "A first order reaction has the rate constant,\n𝑘=\n4.6\n×\n10\n−3\nk=4.6×10\n−3\ns−1\n−1. The number of correct statement/s from the following is/are\nGiven:\nlog\n⁡3=\n0.48\nlog 3=0.48\nA. Reaction completes in 1000 s.\nB. The reaction has a half-life of 500 s.\nC. The time required for 10% completion is 25 times the time required for 90% completion.\nD. The degree of dissociation is equal to\n(1−𝑒−𝑘𝑡)\n(1−e\n−kt\n).\nE. The rate and the rate constant have the same unit.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 1,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $1$.\n\nFor a first order reaction, $t=\\dfrac{2.303}{k}log⁡\\dfrac{[A]_{0}}{[A]}$ with $k=4.6\\times10^{-3}^{-1}$.\n\nA is incorrect: $[A]=[A]_{0}e^{-kt}$ becomes zero only as $t\\to\\infty$, so a first order reaction is never complete in a finite time.\n\nB is incorrect: $t_{1/2}=\\dfrac{0.693}{k}=\\dfrac{0.693}{4.6\\times10^{-3}}=150.7$, not 500 s.\n\nC is incorrect. For 10% completion, $\\dfrac{[A]_{0}}{[A]}=\\dfrac{10}{9}$ and $log⁡\\dfrac{10}{9}=1-2log⁡3=1-0.96=0.04$; for 90% completion, $log⁡10=1$. So\n\n$\\dfrac{t_{90\\%}}{t_{10\\%}}=\\dfrac{1}{0.04}=25$\n\nThe time for 90% completion is 25 times the time for 10% completion, and not the other way round as the statement says.\n\nD is correct: the fraction left is $\\dfrac{[A]}{[A]_{0}}=e^{-kt}$, so the fraction reacted (degree of dissociation) is $\\alpha=1-e^{-kt}$.\n\nE is incorrect: the rate has the unit $^{-1}^{-1}$, while the first order rate constant has the unit $^{-1}$.\n\nOnly statement D is correct.\n\nHence, the answer is 1.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-25th-january-evening-shift/1ldu3leo3"
+      },
+      "source_pages": [
+        79
+      ],
+      "year": 2023,
+      "shift": 2,
+      "session_label": "25Jan,Shift 2"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q158",
+      "q_no": 158,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "The number of incorrect statement/s from the following is _______. A. The successive half lives of a zero order reaction decrease with time. B. A substance appearing as a reactant in the chemical equation may not affect the rate of reaction. C. Order and molecular it y of a chemical reaction can be a fractional number. D. The rate constant units of zero and second order reactions are mol L$^{-1}$s$^{-1}$and mol$^{-1}$L s$^{-1}$respectively.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 1,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $1$.\n\nThe question asks for the number of incorrect statements.\n\nA is correct: for a zero order reaction $t_{1/2}=\\dfrac{[A]_{0}}{2k}$, and each successive half life starts from half the previous concentration, so it is half as long as the one before; the successive half lives decrease with time.\n\nB is correct: a reactant whose order is zero does not appear in the rate law. For example, in the iodination of acetone in acid, $I_{2}$ is a reactant but the rate does not depend on its concentration.\n\nC is incorrect: the order is found by experiment and can be fractional, but the molecularity is the number of species colliding in an elementary step and is always a whole number.\n\nD is correct: the unit of $k$ is $(^{-1})^{1-n}^{-1}$, which gives $^{-1}^{-1}$ for $n=0$ and $^{-1}^{-1}$ for $n=2$.\n\nOnly statement C is incorrect.\n\nHence, the answer is 1.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-10th-april-evening-shift/1lgvv9smd"
+      },
+      "source_pages": [
+        89
+      ],
+      "year": 2023,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q161",
+      "q_no": 161,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "The reaction $2 NO+Br_{2}\\rightarrow 2 NOBr $takes place through the mechanism given below:\n$NO+Br_{2}\\rightleftharpoons NOBr_{2}$(fast)\n$NOBr_{2}+NO\\rightarrow 2 NOBr$(slow)\n The overall order of the reaction is ____.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 3,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $3$.\n\nThe overall order of a reaction is determined by the slow (rate-determining) step. \n\nHere, the slow step is:\n$_{2}+\\to2$\n\nThis is a second-order reaction: first-order with respect to $_{2}$ and first-order with respect to NO.\n\nHowever, $_{2}$ is not a reactant in the overall reaction. It's an intermediate. So, we need to express it in terms of the initial reactants.\n\nFrom the first (fast) step, we get: \n$+_{2}⇌_{2}$\n\nIn the steady state approximation, the rate of formation of $_{2}$ equals the rate of its consumption. We can write this as:\n\n$k_{1}[][_{2}]=k_{-1}[_{2}]+k_{2}[_{2}][]$\n\nSince the second reaction (slow step) is much slower than the first one, $k_{2}[_{2}][]$ term is negligible in comparison to $k_{-1}[_{2}]$. \n\nSo, we can simplify to:\n\n$k_{1}[][_{2}]\\approx k_{-1}[_{2}]$\n\nSolving for $[_{2}]$, we get:\n$[_{2}]\\approx\\dfrac{k_{1}}{k_{-1}}[][_{2}]$\n\nSubstitute $[_{2}]$ into the rate equation for the slow step:\n\n$=k_{2}[][_{2}]$\n\n$=k_{2}[](\\dfrac{k_{1}}{k_{-1}}[][_{2}])$\n\nSo the overall reaction order is 3 (2 with respect to NO and 1 with respect to $_{2}$).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-12th-april-morning-shift/1lgrlo6dq"
+      },
+      "source_pages": [
+        92
+      ],
+      "year": 2023,
+      "shift": 1,
+      "session_label": "12Apr,Shift 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q162",
+      "q_no": 162,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "$t_{87.5}$is the time required for the reaction to undergo$87.5\\%$completion and$t_{50}$is the time required for the reaction to undergo$50\\%$completion. The relation between$t_{87.5}$and$t_{50}$for a first order reaction is$t_{87.5}=x\\times t_{50}$. The value of$x$is ____. (Nearest integer)",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 3,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $3$.\n\nFor a first-order reaction, the relation between the reaction rate constant (k) and time (t) for a given percentage of completion (p) is:\n\n$ln⁡(\\dfrac{1}{1-p})=kt$\n\nFor t₅₀ (50% completion), p = 0.5:\n\n$ln⁡(\\dfrac{1}{1-0.5})=k\\cdot t_{50}$\n\n$ln⁡(\\dfrac{1}{0.5})=k\\cdot t_{50}$\n\n$ln⁡(2)=k\\cdot t_{50}$\n\nFor t₈₇.₅ (87.5% completion), p = 0.875:\n\n$ln⁡(\\dfrac{1}{1-0.875})=k\\cdot t_{87.5}$\n\n$ln⁡(\\dfrac{1}{0.125})=k\\cdot t_{87.5}$\n$ln⁡(8)=k\\cdot t_{87.5}$\n\nNow, we need to find the relationship between t₈₇.₅ and t₅₀:\n\n$\\dfrac{k\\cdot t_{87.5}}{k\\cdot t_{50}}=\\dfrac{ln⁡(8)}{ln⁡(2)}$\n\nSince the k's cancel out, we have:\n\n$\\dfrac{t_{87.5}}{t_{50}}=\\dfrac{ln⁡(8)}{ln⁡(2)}$\n\nUsing the property of logarithms, we get:\n\n$\\dfrac{t_{87.5}}{t_{50}}=\\dfrac{ln⁡(2^{3})}{ln⁡(2)}$\n\n$\\dfrac{t_{87.5}}{t_{50}}=3$\n\nSo, the value of x is 3.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-13th-april-morning-shift/1lgq4vy18"
+      },
+      "source_pages": [
+        92
+      ],
+      "year": 2023,
+      "shift": 1,
+      "session_label": "13 Apr, Shift 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q169",
+      "q_no": 169,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "The rate of first order reaction is$0.04\\,\\mathrm{mol\\,L}^{-1}\\mathrm{s}^{-1}$at$10$minutes and$0.03\\,\\mathrm{mol\\,L}^{-1}\\mathrm{s}^{-1}$at$20$minutes after initiation. Half life of the reaction is ______ minutes. (Given$\\log 2=0.3010$,$\\log 3=0.4771$) Round off your answer to the nearest integer.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 24,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $24$.\n\nThe given values are rates (unit $^{-1}^{-1}$), not rate constants. For a first order reaction, rate $=k[A]$, so the ratio of rates equals the ratio of concentrations:\n\n$\\dfrac{[A]_{10}}{[A]_{20}}=\\dfrac{0.04}{0.03}=\\dfrac{4}{3}$\n\nOver the interval from 10 min to 20 min ($\\Delta t=10$ min), the first order rate law gives\n\n$k=\\dfrac{2.303}{10}log⁡\\dfrac{4}{3}^{-1}$\n\n$log⁡\\dfrac{4}{3}=2log⁡2-log⁡3=0.6020-0.4771=0.1249$\n\n$t_{1/2}=\\dfrac{2.303log⁡2}{k}=\\dfrac{10log⁡2}{log⁡(4/3)}=\\dfrac{10\\times0.3010}{0.1249}\\approx24.1$\n\nHence, the answer is 24.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-30th-january-morning-shift/1lsgz859k"
+      },
+      "source_pages": [
+        97
+      ],
+      "year": 2024,
+      "shift": null,
+      "session_label": "30 Jan, Shif 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q170",
+      "q_no": 170,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "$NO_{2}$required for a reaction is produced by decomposition of$N_{2}O_{5}$in$CCl_{4}$as by equation$2 N_{2}O_{5(g)}\\rightarrow 4 NO_{2(g)}+O_{2(g)}$The initial concentration of$N_{2}O_{5}$is$3\\,\\mathrm{mol\\,L}^{-1}$and it is$2.75\\,\\mathrm{mol\\,L}^{-1}$after$30$minutes. The rate of formation of$NO_{2}$is$x\\times 10^{-3}\\,\\mathrm{mol\\,L}^{-1}\\mathrm{min}^{-1}$, value of$x$is ______.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 17,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $17$.\n\nRate of reaction (ROR)\n\n$=-12\\Delta [N^{2}O^{5}]\\Delta t=14\\Delta [NO^{2}]\\Delta t=\\Delta [O^{2}]\\Delta tROR=-12\\Delta [N^{2}O^{5}]\\Delta t=-12(2.75-3)30molL^{-1}min^{-1}ROR=-12(-0.25)30molL^{-1}min^{-1}=1240molL^{-1}min^{-1}$\n\nRate of formation of $NO^{2}=\\Delta [NO^{2}]\\Delta t=4\\times ROR$\n\n$=4240=16.66\\times 10-3molL^{-1}min^{-1}≃17\\times 10-3$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-30th-january-evening-shift/1lsg8mpo4"
+      },
+      "source_pages": [
+        97
+      ],
+      "year": 2024,
+      "shift": 2,
+      "session_label": "30 Jan, Shift 2"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q183",
+      "q_no": 183,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "Given below are two statements: Statement I: The rate law for the reaction$A+B\\to C$is rate$(r)=k[A]^{2}[B]$. When the concentration of both A and B is doubled, the reaction rate is increased \\\"$x$\\\" times. Statement II: The figure is showing the variation in concentration against time plot for a \\\"$y$\\\" order reaction. The value of$x+y$is ______.",
+        "images": [
+          {
+            "path": "assets/full_papers/2024/jee-main-2024-09-apr-shift-1/q57_stem_figure_v9.png",
+            "role": "stem_figure",
+            "alt": "Linear concentration vs time plot with slope -K for reactant R"
+          }
+        ]
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 8,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $8$.\n\n$x=8,y=0\\dfrac{r_{2}}{r_{1}}=\\dfrac{C_{A_{2}}}{C_{A_{1}}}^{2}\\dfrac{C_{B_{2}}}{C_{B_{1}}}\\dfrac{r_{2}}{r_{1}}=\\dfrac{2C_{A_{1}}}{C_{A_{1}}}^{2}\\dfrac{2C_{B_{1}}}{C_{B_{1}}}r_{2}=8r_{1}x=8$\n\n$\\Rightarrow y=0$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-9th-april-morning-shift/luz2v4fx"
+      },
+      "source_pages": [
+        103
+      ],
+      "year": 2024,
+      "shift": 1,
+      "session_label": "09Apr, Shift 1"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q191",
+      "q_no": 191,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "Consider a complex reaction taking place in three steps with rate constants $k_{1}$,$k_{2}$ and $k_{3}$ respectively. The overall rate constant $k$ is given by the expression $ k = \\sqrt{\\dfrac{k_{1}k_{3}}{k_{2}}}$. If the activation energies of the three steps are $60$,$30$ and $10\\,\\mathrm{k J\\,mol}^{-1}$ respectively, then the overall energy of activation in $\\mathrm{k J\\,mol}^{-1}$ is ______ (Nearest integer).",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 20,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Correct answer: $20$.\n\n$k=\\sqrt{k_{1}k_{3}/k_{2}}\\Rightarrow E_{a}=\\tfrac12(E_{1}+E_{3}-E_{2})$\n$=\\tfrac12(60+20-40)=20\\,\\mathrm{kJ\\,mol}^{-1}$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2025-online-24th-january-evening-shift/m6v42lb6"
+      },
+      "source_pages": [
+        108
+      ],
+      "year": 2025,
+      "shift": null,
+      "session_label": null
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q224",
+      "q_no": 224,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "For reaction $ A\\rightarrow P $, rate constant $ k=1.5\\times 10^{3}$ s $^{-1}$ at $27^{\\circ}$ C. If activation energy for the above reaction is $60 $ k J mol $^{-1}$, then the temperature (in $^{\\circ}$ C) at which rate constant, $ k=4.5\\times 10^{3}$ s $^{-1}$ is ______. (Nearest integer)\n Given: $\\log 2=0.30,\\ \\log 3=0.48,\\ R=8.3 $ J K $^{-1}$ mol $^{-1}$, $\\ln 10=2.3 $",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 41,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $41$.\n\nUse the Arrhenius equation in its two-temperature form:\n\n$ln⁡(𝑘2𝑘1)=𝐸𝑎𝑅(1𝑇1-1𝑇2)$\n\nGiven:\n\n$𝑘1=1.5\\times 103s^{-1},𝑇1=27∘C=300K$\n\n$𝑘2=4.5\\times 103s^{-1}$\n\n$𝐸𝑎=60kJmol^{-1}=60000Jmol^{-1}$\n\n$𝑅=8.3JK^{-1}mol^{-1}$\n\nFirst, find the ratio:\n\n$𝑘2𝑘1=4.5\\times 1031.5\\times 103=3$\n\nSo,\n\n$ln⁡3=600008.3(1300-1𝑇2)$\n\nNow convert $ln⁡3$ using the given values:\n\n$ln⁡3=2.3log⁡3=2.3\\times 0.48=1.104$\n\nAlso,\n\n$600008.3\\approx 7229$\n\nHence,\n\n$1.104=7229(1300-1𝑇2)$\n\nTherefore,\n\n$1300-1𝑇2=1.1047229$\n\n$1.1047229\\approx 1.53\\times 10-4$\n\nSo,\n\n$1𝑇2=1300-1.53\\times 10-4$\n\n$1300=3.33\\times 10-3$\n\nThus,\n\n$1𝑇2=3.33\\times 10-3-0.153\\times 10-3=3.18\\times 10-3$\n\n$𝑇2\\approx 13.18\\times 10-3\\approx 314K$\n\nNow convert into Celsius:\n\n$𝑡=314-273=41∘C$\n\nHence, the required temperature is\n\n$41∘C$",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2026-online-2nd-april-morning-shift/mnrmru4s"
+      },
+      "source_pages": [
+        129
+      ],
+      "year": 2026,
+      "shift": 1,
+      "session_label": "02 Apr,Shift 1"
+    },
+    {
+      "id": "physics:mathematics-in-physics:q100",
+      "q_no": 100,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "For an experimental expression $ y = \\dfrac{32.3 \\times 1125}{27.4}$, where all the digits are significant. Then to report the value of $y$ we should write",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$y = 1326.19$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$y = 1330$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$y = 1326.186$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$y = 1326.2$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $y=1330$ (B).\n\nIn multiplication/division the result keeps the fewest significant figures among the factors.\n$32.3$ and $27.4$ each have $3$ significant figures, so $y$ must be reported with $3$ figures.\n$y=\\dfrac{32.3\\times 1125}{27.4}=1326.186\\ldots=1.326\\ldots\\times 10^{3}$.\nRounding to $3$ significant figures gives $1.33\\times 10^{3}=1330$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2025-online-24th-january-morning-shift/m6ulvdno"
+      },
+      "source_pages": [
+        40
+      ],
+      "year": 2025,
+      "shift": 2,
+      "session_label": "23 Jan, Shift 2"
+    },
+    {
+      "id": "chemistry:some-basic-concepts-of-chemistry:q015",
+      "q_no": 15,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The ratio of number of oxygen atoms (O) in 16.0 g ozone ($\\text{O}_3$), 28.0 g carbon monoxide (CO) and 16.0 g oxygen ($\\text{O}_2$) is (Atomic mass: C = 12, O = 16 and Avogadro's constant$N_A = 6.0 \\times 10^{23}\\ \\text{mol}^{-1}$)",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "3: 2: 2",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "1: 1: 2",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "3: 1: 1",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "1: 1: 1",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 1: 1: 1 (D).\n\n$O_{3}$: $\\dfrac{16.0}{48}=\\dfrac{1}{3}mol$ of molecules, so $3\\times\\dfrac{1}{3}=1mol$ of $O$ atoms.\n\n$CO$: $\\dfrac{28.0}{28}=1mol$ of molecules, so $1mol$ of $O$ atoms.\n\n$O_{2}$: $\\dfrac{16.0}{32}=\\dfrac{1}{2}mol$ of molecules, so $2\\times\\dfrac{1}{2}=1mol$ of $O$ atoms.\n\nCheck: each sample contains $16g$ of oxygen, i.e. the same mass of $O$ atoms.\n\nSo the ratio of oxygen atoms is $1:1:1$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2012-online-7th-may/mvkk1jkw"
+      },
+      "source_pages": [
+        4
+      ],
+      "year": 2012,
+      "shift": null,
+      "session_label": "07 May"
+    },
+    {
+      "id": "chemistry:chemical-equilibrium:q076",
+      "q_no": 76,
+      "subject": "chemistry",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "When 5.1 g of solid NH$_4$HS is introduced into a two litre evacuated flask at 27°C, 20% of the solid decomposes into gaseous ammonia and hydrogen sulphide. The K$_p$for the reaction at 27°C is$x \\times 10^{-2}$. The value of x is _________. (Integer answer) [Given 1 R = 0.082 L atm K$^{-1}$mol$^{-1}$]",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 6,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $6$.\n\nMolar mass of $NH_{4}HS$ is $51^{-1}$, so the amount taken is $\\dfrac{5.1}{51}=0.1$.\n\nThe decomposition is $NH_{4}HS(s)NH_{3}(g)+H_{2}S(g)$. With 20% decomposed, the amount reacted is $0.1\\times0.20=0.02$, giving $0.02$ each of $NH_{3}$ and $H_{2}S$.\n\nPartial pressure of each gas in the $2$ flask at $300$:\n\n$p=\\dfrac{nRT}{V}=\\dfrac{0.02\\times0.082\\times300}{2}=0.246$\n\nThe solid does not appear in the expression, so\n\n$K_{p}=p_{NH_{3}}\\times p_{H_{2}S}=(0.246)^{2}=0.0605=6.05\\times10^{-2}$\n\nThus $x=6.05$, which is 6 as an integer.\n\nHence, the answer is 6.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-27th-august-evening-shift/1ktfupc62"
+      },
+      "source_pages": [
+        29
+      ],
+      "year": 2021,
+      "shift": 2,
+      "session_label": "27 Aug. Shift 2"
+    },
+    {
+      "id": "physics:magnetic-effects-of-current:q042",
+      "q_no": 42,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A rectangular loop of wire, supporting a mass m, hangs with one end in a uniform magnetic field$\\vec{B}$pointing out of the plane of the paper. A clockwise current is set up such that$i > mg/Ba$, where a is the width of the loop. Then:",
+        "images": [
+          {
+            "path": "assets/full_papers/2013/jee-main-2013-23-apr-online/q19_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Figure for Q19"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "The weight rises due to a vertical force caused by the magnetic field and work is done on the system.",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "The weight do not rise due to vertical for caused by the magnetic field and work is done on the system.",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "The weight rises due to a vertical force caused by the magnetic field but no work is done on the system.",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "The weight rises due to a vertical force caused by the magnetic field and work is extracted from the magnetic field.",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: The weight rises due to a vertical force caused by the magnetic field but no work is done on the system. (C).\n\nInside the field the forces on the two vertical sides are equal and opposite, so they cancel.\n\nIn the top side PQ the current flows along $+x$; with the field into the page (as drawn), $\\vec{F}=i\\vec{l}\\times \\vec{B}$ is upward with magnitude $iBa$.\n\nSince $iBa>mg$, the loop and the weight rise.\n\nThe weight gains potential energy, so work is done on the system.\n\nThis energy is supplied by the source maintaining the current; the magnetic field itself does no work.\n\nSo the weight rises due to the magnetic force, and work is done on the system.",
+        "status": "ready",
+        "images": [],
+        "source": "examside-chapter",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2013-online-23th-april-morning-slot/mvjkdd5q"
+      },
+      "source_pages": [
+        20
+      ],
+      "year": 2013,
+      "shift": null,
+      "session_label": "23 Apr"
     }
   ],
-  "count": 21616
+  "count": 21652
 }
