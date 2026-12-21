@@ -1081236,7 +1081236,166 @@
       "year": 2018,
       "shift": null,
       "session_label": "15Apr"
+    },
+    {
+      "id": "jee-main-2019-09-apr-shift-1:q74",
+      "q_no": 74,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If$\\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 2 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 3 \\\\ 0 & 1 \\end{bmatrix} \\cdots \\begin{bmatrix} 1 & n-1 \\\\ 0 & 1 \\end{bmatrix} = \\begin{bmatrix} 1 & 78 \\\\ 0 & 1 \\end{bmatrix}$, then the inverse of$\\begin{bmatrix} 1 & n \\\\ 0 & 1 \\end{bmatrix}$is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\begin{bmatrix} 1 & -12 \\\\ 0 & 1 \\end{bmatrix}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\begin{bmatrix} 1 & 0 \\\\ 12 & 1 \\end{bmatrix}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\begin{bmatrix} 1 & 0 \\\\ 13 & 1 \\end{bmatrix}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\begin{bmatrix} 1 & -13 \\\\ 0 & 1 \\end{bmatrix}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\begin{bmatrix}1 & -13\\\\ 0 & 1\\end{bmatrix}$ (D).\n\nThe product of the shear matrices adds the upper-right entries:\n$$\\begin{bmatrix}1 & 1\\\\ 0 & 1\\end{bmatrix}\\begin{bmatrix}1 & 2\\\\ 0 & 1\\end{bmatrix}\\cdots\\begin{bmatrix}1 & n-1\\\\ 0 & 1\\end{bmatrix}=\\begin{bmatrix}1 & 1+2+\\cdots+(n-1)\\\\ 0 & 1\\end{bmatrix}.$$\nHence\n$$\\dfrac{n(n-1)}{2}=78\\implies n(n-1)=156=13\\times 12,$$\nso $n=13$.\n\nThe inverse of $\\begin{bmatrix}1 & n\\\\ 0 & 1\\end{bmatrix}=\\begin{bmatrix}1 & 13\\\\ 0 & 1\\end{bmatrix}$ is $\\begin{bmatrix}1 & -13\\\\ 0 & 1\\end{bmatrix}$, because the determinant is $1$ and\n$$\\begin{bmatrix}a & b\\\\ c & d\\end{bmatrix}^{-1}=\\begin{bmatrix}d & -b\\\\ -c & a\\end{bmatrix}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "sathee+prepforbharat",
+        "source_url": "https://sathee.iitk.ac.in/jee-pyq-chapterwise/mathematics/matrices-and-determinants/matrices-and-determinants_ques_63/"
+      },
+      "source_pages": [
+        27
+      ],
+      "year": 2019,
+      "shift": 1,
+      "exam_date": "2019-04-09"
+    },
+    {
+      "id": "jee-main-2019-10-jan-shift-1:q71",
+      "q_no": 71,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If the parabolas$y^2 = 4 b(x-c)$and$y^2 = 8 ax$have a common normal, then which one of the following is a valid choice for the ordered triad$(a, b, c)$:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$(1, 1, 3)$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\left(\\frac{1}{2}, 2, 0\\right)$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\left(\\frac{1}{2}, 2, 3\\right)$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "All of above",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: All of the above (D).\n\nThe normals to $y^2=8ax$ and $y^2=4b(x-c)$ are\n$$y=mx-4am-2am^3,\\qquad y=m(x-c)-2bm-bm^3.$$\nIf they have a common normal,\n$$(c+2b)m+bm^3=4am+2am^3,$$\nso\n$$(4a-c-2b)m=(b-2a)m^3.$$\n\nFor every triad, $m=0$ satisfies this equation. The line $y=0$ is the common axis of the two parabolas and is a normal to both. Therefore each of the ordered triads $(1,1,3)$, $\\left(\\tfrac12,2,0\\right)$ and $\\left(\\tfrac12,2,3\\right)$ gives a common normal, and the answer is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "allen+cracku",
+        "source_url": "https://cracku.in/71-if-the-parabolas-y2-4bx-c-and-y2-8ax-have-a-common-x-nta-jee-main-10-jan-2019-shift-1"
+      },
+      "source_pages": [
+        28
+      ],
+      "year": 2019,
+      "shift": 1,
+      "exam_date": "2019-01-10"
+    },
+    {
+      "id": "jee-main-2019-12-apr-shift-2:q29",
+      "q_no": 29,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "In a CE transistor amplifier, the audio signal voltage across the collector resistance of 2 kΩ is 2 V, if the base resistance is 1 kΩ and the current amplification of the transistor is 100 then the input signal voltage is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "10 m V",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "1 m V",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "0.1 V",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "1 V",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $10\\,\\mathrm{mV}$ (A).\n\nThe audio signal voltage across the collector resistance is $2\\,\\mathrm{V}$, so the collector current change is\n$$\\Delta I_C=\\dfrac{2}{2\\times 10^3}=1\\times 10^{-3}\\,\\mathrm{A}.$$\nThe current amplification is $\\beta=100$, so\n$$\\Delta I_B=\\dfrac{\\Delta I_C}{\\beta}=1\\times 10^{-5}\\,\\mathrm{A}.$$\nThe base resistance is $1\\,\\mathrm{k}\\Omega$, and the input signal voltage is\n$$\\Delta I_B R_B=1\\times 10^{-5}\\times 10^3=10\\,\\mathrm{mV}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "molsynapse",
+        "source_url": "https://www.molsynapse.com/physics/jee-main/semiconductors/q/main-phys-semiconductors-082/"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2019,
+      "shift": 2,
+      "exam_date": "2019-04-12"
     }
   ],
-  "count": 21613
+  "count": 21616
 }
