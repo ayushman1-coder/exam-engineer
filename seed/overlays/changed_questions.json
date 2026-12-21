@@ -36115,9 +36115,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "No Solution Available",
-        "status": "missing",
-        "images": []
+        "latex": "Correct option: both (a) and (b) (D).\n\nAn amino acid is an organic compound that contains both a carboxylic acid group, $-\\mathrm{COOH}$, and an amino group, $-\\mathrm{NH_2}$. The methyl group in option (C) is not the defining functional group of an amino acid. Since both the carboxyl group and the amino group are present, the correct choice is (D).\n\nHence, the correct option is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "pracbee",
+        "source_url": "https://hive.pracbee.com/jee-main/questions/2002/chemistry/biomolecules/3fVsM8OaomHwGegB"
       },
       "source_pages": [
         1
@@ -36166,9 +36168,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "No Solution Available",
-        "status": "missing",
-        "images": []
+        "latex": "Correct option: ribose sugar and uracil (B).\n\nDNA contains the sugar 2-deoxyribose and the nitrogenous base thymine. RNA contains the sugar ribose and, in place of thymine, the base uracil. Adenine, guanine and cytosine occur in both. Therefore RNA differs from DNA by containing ribose and uracil.\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "vedclass",
+        "source_url": "https://www.vedclass.com/exam/aieee-2002-chemistry-question-paper-with-answer-and-solution-in-english"
       },
       "source_pages": [
         1
@@ -1083034,7 +1083038,60 @@
       "year": 2018,
       "shift": 1,
       "exam_date": "2018-04-15"
+    },
+    {
+      "id": "chemistry:chemical-kinetics:q001",
+      "q_no": 1,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The integrated rate equation is$Rt = \\log C_0 - \\log C_t$. The straight line graph is obtained by plotting",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "time vs$\\log C_t$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\frac{1}{\\text{time}}$vs$C_t$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "time vs$C_t$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\frac{1}{\\text{time}}$vs$\\frac{1}{C_t}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: time vs $\\log C_t$ (A).\n\nThe given integrated rate equation is\n$$Rt=\\log C_0-\\log C_t.$$\nRearranging,\n$$\\log C_t=\\log C_0-Rt.$$\nThis has the form $y=c+mx$, with $y=\\log C_t$ and $x=t$. A plot of time against $\\log C_t$ is therefore a straight line. The other plots are not linear for this equation.\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "filo",
+        "source_url": "https://askfilo.com/user-question-answers-smart-solutions/the-integrated-rate-equation-is-given-below-the-straight-3331343232363836"
+      },
+      "source_pages": [
+        1
+      ],
+      "year": 2002,
+      "shift": null,
+      "session_label": null
     }
   ],
-  "count": 21653
+  "count": 21654
 }
