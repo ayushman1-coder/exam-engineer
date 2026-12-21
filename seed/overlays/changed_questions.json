@@ -1079174,7 +1079174,325 @@
       "year": 2022,
       "shift": 1,
       "exam_date": "2022-06-29"
+    },
+    {
+      "id": "jee-main-2023-25-jan-shift-2:q74",
+      "q_no": 74,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let $T$ and $C$ respectively be the transverse and conjugate axes of the hyperbola $16x^{2}-y^{2}+64x+4y+44=0$. Then the area of the region above the parabola $x^{2}=y+4$, below the transverse axis $T$ and on the right of the conjugate axis $C$ is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$4\\sqrt{6}+\\dfrac{44}{3}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$4\\sqrt{6}+\\dfrac{28}{3}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$4\\sqrt{6}-\\dfrac{44}{3}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$4\\sqrt{6}-\\dfrac{28}{3}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $4\\sqrt{6}+\\dfrac{28}{3}$ (B).\n\nRewrite the hyperbola by completing the square:\n$$16(x^{2}+4x)-(y^{2}-4y)+44=0$$\n$$16(x+2)^{2}-64-(y-2)^{2}+4+44=0$$\n$$16(x+2)^{2}-(y-2)^{2}=16$$\n$$\\dfrac{(x+2)^{2}}{1}-\\dfrac{(y-2)^{2}}{16}=1.$$\nThe centre is $(-2,2)$. The transverse axis is parallel to the $x$-axis, so $T$ is $y=2$ and the conjugate axis $C$ is $x=-2$.\n\nThe parabola $x^{2}=y+4$ is $y=x^{2}-4$. It meets $y=2$ where $x^{2}=6$, so $x=\\pm\\sqrt{6}$. The region above the parabola, below $T$ and to the right of $C$ runs from $x=-2$ to $x=\\sqrt{6}$, with lower boundary $y=x^{2}-4$ and upper boundary $y=2$:\n$$A=\\int_{-2}^{\\sqrt{6}}\\bigl(2-(x^{2}-4)\\bigr)\\,dx=\\int_{-2}^{\\sqrt{6}}(6-x^{2})\\,dx=\\Bigl[6x-\\dfrac{x^{3}}{3}\\Bigr]_{-2}^{\\sqrt{6}}.$$\n$$A=\\bigl(6\\sqrt{6}-2\\sqrt{6}\\bigr)-\\bigl(-12+\\dfrac{8}{3}\\bigr)=4\\sqrt{6}+\\dfrac{28}{3}.$$\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "nta-paper-solution",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/25-jan-2023-shift-2-mathematics.pdf"
+      },
+      "source_pages": [
+        27
+      ],
+      "year": 2023,
+      "shift": 2,
+      "exam_date": "2023-01-25"
+    },
+    {
+      "id": "jee-main-2023-30-jan-shift-2:q67",
+      "q_no": 67,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Consider the following statements: $P$: I have fever; $Q$: I will not take medicine; $R$: I will take rest. The statement \"If I have fever, then I will take medicine and I will take rest\" is equivalent to:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$((\\sim P)\\vee(\\sim Q))\\wedge((\\sim P)\\vee R)$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$((\\sim P)\\vee(\\sim Q))\\wedge((\\sim P)\\vee(\\sim R))$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$(P\\vee Q)\\wedge((\\sim P)\\vee R)$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$(P\\vee(\\sim Q))\\wedge(P\\vee(\\sim R))$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $((\\sim P)\\vee(\\sim Q))\\wedge((\\sim P)\\vee R)$ (A).\n\n$P$: I have fever. $Q$: I will not take medicine. $R$: I will take rest.\n\n\"I will take medicine\" is the negation of $Q$, so it is $\\sim Q$. The given statement is therefore\n$$P\\to(\\sim Q\\wedge R).$$\nUsing $X\\to Y\\equiv(\\sim X)\\vee Y$,\n$$P\\to(\\sim Q\\wedge R)\\equiv(\\sim P)\\vee(\\sim Q\\wedge R).$$\nDistributing $\\vee$ over $\\wedge$,\n$$(\\sim P)\\vee(\\sim Q\\wedge R)\\equiv\\bigl((\\sim P)\\vee(\\sim Q)\\bigr)\\wedge\\bigl((\\sim P)\\vee R\\bigr).$$\nThis is option (A).\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "sarthaks_url": "https://cracku.in/67-consider-the-following-statements-p-i-have-fever-q-x-nta-jee-main-30-jan-2023-shift-2"
+      },
+      "source_pages": [
+        24
+      ],
+      "year": 2023,
+      "shift": 2,
+      "exam_date": "2023-01-30"
+    },
+    {
+      "id": "jee-main-2023-31-jan-shift-2:q74",
+      "q_no": 74,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If $\\phi(x)=\\dfrac{1}{\\sqrt{x}}\\int_{\\pi/4}^{x}\\bigl(4\\sqrt{2}\\sin t-3\\phi'(t)\\bigr)\\,dt$, $x>0$, then $\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right)$ is equal to:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{8}{\\sqrt{\\pi}}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{4}{6+\\sqrt{\\pi}}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{8}{6+\\sqrt{\\pi}}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{4}{6-\\sqrt{\\pi}}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{8}{6+\\sqrt{\\pi}}$ (C).\n\nWrite\n$$\\sqrt{x}\\,\\phi(x)=\\int_{\\pi/4}^{x}\\bigl(4\\sqrt{2}\\sin t-3\\phi'(t)\\bigr)\\,dt.$$\nThe integral from $\\pi/4$ to $\\pi/4$ is zero, so $\\phi(\\pi/4)=0$.\n\nDifferentiate both sides with respect to $x$:\n$$\\dfrac{1}{2\\sqrt{x}}\\phi(x)+\\sqrt{x}\\,\\phi'(x)=4\\sqrt{2}\\sin x-3\\phi'(x).$$\nPut $x=\\pi/4$. Then $\\phi(\\pi/4)=0$, $\\sqrt{\\pi/4}=\\sqrt{\\pi}/2$ and $\\sin(\\pi/4)=1/\\sqrt{2}$, so\n$$\\dfrac{\\sqrt{\\pi}}{2}\\,\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right)=4-3\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right).$$\n$$\\left(\\dfrac{\\sqrt{\\pi}}{2}+3\\right)\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right)=4$$\n$$\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right)=\\dfrac{8}{6+\\sqrt{\\pi}}.$$\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "sarthaks_url": "https://cracku.in/87-if-phix-dfrac1sqrtx-intpi4x-left4sqrt2sin-t-3phitr-x-nta-jee-main-31-jan-2023-shift-2"
+      },
+      "source_pages": [
+        23
+      ],
+      "year": 2023,
+      "shift": 2,
+      "exam_date": "2023-01-31"
+    },
+    {
+      "id": "mathematics:area-under-curves:q098",
+      "q_no": 98,
+      "subject": "mathematics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let $T$ and $C$ respectively be the transverse and conjugate axes of the hyperbola $16x^{2}-y^{2}+64x+4y+44=0$. Then the area of the region above the parabola $x^{2}=y+4$, below the transverse axis $T$ and on the right of the conjugate axis $C$ is:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$4\\sqrt{6}+\\dfrac{44}{3}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$4\\sqrt{6}+\\dfrac{28}{3}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$4\\sqrt{6}-\\dfrac{44}{3}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$4\\sqrt{6}-\\dfrac{28}{3}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $4\\sqrt{6}+\\dfrac{28}{3}$ (B).\n\nRewrite the hyperbola by completing the square:\n$$16(x^{2}+4x)-(y^{2}-4y)+44=0$$\n$$16(x+2)^{2}-64-(y-2)^{2}+4+44=0$$\n$$16(x+2)^{2}-(y-2)^{2}=16$$\n$$\\dfrac{(x+2)^{2}}{1}-\\dfrac{(y-2)^{2}}{16}=1.$$\nThe centre is $(-2,2)$. The transverse axis is parallel to the $x$-axis, so $T$ is $y=2$ and the conjugate axis $C$ is $x=-2$.\n\nThe parabola $x^{2}=y+4$ is $y=x^{2}-4$. It meets $y=2$ where $x^{2}=6$, so $x=\\pm\\sqrt{6}$. The region above the parabola, below $T$ and to the right of $C$ runs from $x=-2$ to $x=\\sqrt{6}$, with lower boundary $y=x^{2}-4$ and upper boundary $y=2$:\n$$A=\\int_{-2}^{\\sqrt{6}}\\bigl(2-(x^{2}-4)\\bigr)\\,dx=\\int_{-2}^{\\sqrt{6}}(6-x^{2})\\,dx=\\Bigl[6x-\\dfrac{x^{3}}{3}\\Bigr]_{-2}^{\\sqrt{6}}.$$\n$$A=\\bigl(6\\sqrt{6}-2\\sqrt{6}\\bigr)-\\bigl(-12+\\dfrac{8}{3}\\bigr)=4\\sqrt{6}+\\dfrac{28}{3}.$$\n\nHence, the correct option is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "nta-paper-solution",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/25-jan-2023-shift-2-mathematics.pdf"
+      },
+      "source_pages": [
+        82
+      ],
+      "year": 2023,
+      "shift": 2,
+      "session_label": "25 Jan, Shift 2"
+    },
+    {
+      "id": "mathematics:definite-integration:q211",
+      "q_no": 211,
+      "subject": "mathematics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If $\\phi(x)=\\dfrac{1}{\\sqrt{x}}\\int_{\\pi/4}^{x}\\bigl(4\\sqrt{2}\\sin t-3\\phi'(t)\\bigr)\\,dt$, $x>0$, then $\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right)$ is equal to:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{8}{\\sqrt{\\pi}}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{4}{6+\\sqrt{\\pi}}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{8}{6+\\sqrt{\\pi}}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{4}{6-\\sqrt{\\pi}}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{8}{6+\\sqrt{\\pi}}$ (C).\n\nWrite\n$$\\sqrt{x}\\,\\phi(x)=\\int_{\\pi/4}^{x}\\bigl(4\\sqrt{2}\\sin t-3\\phi'(t)\\bigr)\\,dt.$$\nThe integral from $\\pi/4$ to $\\pi/4$ is zero, so $\\phi(\\pi/4)=0$.\n\nDifferentiate both sides with respect to $x$:\n$$\\dfrac{1}{2\\sqrt{x}}\\phi(x)+\\sqrt{x}\\,\\phi'(x)=4\\sqrt{2}\\sin x-3\\phi'(x).$$\nPut $x=\\pi/4$. Then $\\phi(\\pi/4)=0$, $\\sqrt{\\pi/4}=\\sqrt{\\pi}/2$ and $\\sin(\\pi/4)=1/\\sqrt{2}$, so\n$$\\dfrac{\\sqrt{\\pi}}{2}\\,\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right)=4-3\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right).$$\n$$\\left(\\dfrac{\\sqrt{\\pi}}{2}+3\\right)\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right)=4$$\n$$\\phi'\\!\\left(\\dfrac{\\pi}{4}\\right)=\\dfrac{8}{6+\\sqrt{\\pi}}.$$\n\nHence, the correct option is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "sarthaks_url": "https://cracku.in/87-if-phix-dfrac1sqrtx-intpi4x-left4sqrt2sin-t-3phitr-x-nta-jee-main-31-jan-2023-shift-2"
+      },
+      "source_pages": [
+        159
+      ],
+      "year": 2023,
+      "shift": 2,
+      "session_label": "31 Jan, Shift 2"
+    },
+    {
+      "id": "mathematics:mathematical-reasoning:q119",
+      "q_no": 119,
+      "subject": "mathematics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Consider the following statements: $P$: I have fever; $Q$: I will not take medicine; $R$: I will take rest. The statement \"If I have fever, then I will take medicine and I will take rest\" is equivalent to:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$((\\sim P)\\vee(\\sim Q))\\wedge((\\sim P)\\vee R)$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$((\\sim P)\\vee(\\sim Q))\\wedge((\\sim P)\\vee(\\sim R))$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$(P\\vee Q)\\wedge((\\sim P)\\vee R)$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$(P\\vee(\\sim Q))\\wedge(P\\vee(\\sim R))$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $((\\sim P)\\vee(\\sim Q))\\wedge((\\sim P)\\vee R)$ (A).\n\n$P$: I have fever. $Q$: I will not take medicine. $R$: I will take rest.\n\n\"I will take medicine\" is the negation of $Q$, so it is $\\sim Q$. The given statement is therefore\n$$P\\to(\\sim Q\\wedge R).$$\nUsing $X\\to Y\\equiv(\\sim X)\\vee Y$,\n$$P\\to(\\sim Q\\wedge R)\\equiv(\\sim P)\\vee(\\sim Q\\wedge R).$$\nDistributing $\\vee$ over $\\wedge$,\n$$(\\sim P)\\vee(\\sim Q\\wedge R)\\equiv\\bigl((\\sim P)\\vee(\\sim Q)\\bigr)\\wedge\\bigl((\\sim P)\\vee R\\bigr).$$\nThis is option (A).\n\nHence, the correct option is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "sarthaks_url": "https://cracku.in/67-consider-the-following-statements-p-i-have-fever-q-x-nta-jee-main-30-jan-2023-shift-2"
+      },
+      "source_pages": [
+        72
+      ],
+      "year": 2023,
+      "shift": 2,
+      "session_label": "30 Jan, Shift 2"
     }
   ],
-  "count": 21572
+  "count": 21578
 }
