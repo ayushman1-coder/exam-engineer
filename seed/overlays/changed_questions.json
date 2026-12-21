@@ -31674,9 +31674,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $A$-III, $B$-I, $C$-IV, $D$-II (D).\n\nBenzenediazonium chloride, $\\mathrm{C_6H_5N_2^+Cl^-}$, reacts with the List-I reagents as follows.\n\n(A) With aniline it couples at the para position and gives $p$-aminoazobenzene, $\\mathrm{C_6H_5N=NC_6H_4NH_2}$. That is product III, so $A$-III.\n\n(B) With $\\mathrm{HBF_4}$ it forms benzenediazonium tetrafluoroborate, which on heating loses $\\mathrm{N_2}$ and $\\mathrm{BF_3}$ and gives fluorobenzene (Balz–Schiemann reaction). That is product I, so $B$-I.\n$$\\mathrm{C_6H_5N_2^+BF_4^-\\xrightarrow{\\Delta} C_6H_5F+N_2+BF_3}$$\n\n(C) Copper powder with $\\mathrm{HCl}$ replaces the diazonium group by chlorine (Gattermann reaction) and gives chlorobenzene. That is product IV, so $C$-IV.\n\n(D) $\\mathrm{CuCN/KCN}$ replaces the diazonium group by a cyano group (Sandmeyer reaction) and gives benzonitrile. That is product II, so $D$-II.\n\nThe matching $A$-III, $B$-I, $C$-IV, $D$-II is option (D).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://www.sarthaks.com/3506342/is-reacted-with-reagents-in-list-i-to-form-products-in-list-ii"
       },
       "source_pages": [
         85
@@ -31833,42 +31835,42 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "o-Phenyl ene dia mine $\\xrightarrow{HNO_{2}}$'X' (Major Product). 'X' is",
+        "latex": "$o$-Phenylenediamine $\\xrightarrow{\\mathrm{HNO_2}}$ 'X' (major product). 'X' is",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "",
+          "latex": null,
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_A.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_A.png",
             "role": "option_figure",
             "alt": "Option A"
           }
         },
         {
           "label": "B",
-          "latex": "",
+          "latex": null,
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_B.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_B.png",
             "role": "option_figure",
             "alt": "Option B"
           }
         },
         {
           "label": "C",
-          "latex": "",
+          "latex": null,
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_C.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_C.png",
             "role": "option_figure",
             "alt": "Option C"
           }
         },
         {
           "label": "D",
-          "latex": "",
+          "latex": null,
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_D.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_D.png",
             "role": "option_figure",
             "alt": "Option D"
           }
@@ -31882,9 +31884,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: (A).\n\n$o$-Phenylenediamine has two amino groups ortho to each other. Nitrous acid diazotises one $\\mathrm{-NH_2}$ group and gives the 2-aminobenzenediazonium ion.\n\nThe neighbouring free $\\mathrm{-NH_2}$ group then attacks the terminal nitrogen of the diazonium group intramolecularly. Loss of a proton closes a five-membered ring containing three nitrogen atoms.\n\nThe major product $\\mathrm{X}$ is therefore $1H$-benzotriazole, which is the structure in option (A). Options (B) and (C) are uncyclised diazonium species, and option (D) is a benzazirine-type structure that is not the product of this reaction.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://www.sarthaks.com/3489327/o-phenylenediamine?show=3489329"
       },
       "source_pages": [
         88
@@ -169400,9 +169404,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $A$-III, $B$-I, $C$-IV, $D$-II (D).\n\nBenzenediazonium chloride, $\\mathrm{C_6H_5N_2^+Cl^-}$, reacts with the List-I reagents as follows.\n\n(A) With aniline it couples at the para position and gives $p$-aminoazobenzene, $\\mathrm{C_6H_5N=NC_6H_4NH_2}$. That is product III, so $A$-III.\n\n(B) With $\\mathrm{HBF_4}$ it forms benzenediazonium tetrafluoroborate, which on heating loses $\\mathrm{N_2}$ and $\\mathrm{BF_3}$ and gives fluorobenzene (Balz–Schiemann reaction). That is product I, so $B$-I.\n$$\\mathrm{C_6H_5N_2^+BF_4^-\\xrightarrow{\\Delta} C_6H_5F+N_2+BF_3}$$\n\n(C) Copper powder with $\\mathrm{HCl}$ replaces the diazonium group by chlorine (Gattermann reaction) and gives chlorobenzene. That is product IV, so $C$-IV.\n\n(D) $\\mathrm{CuCN/KCN}$ replaces the diazonium group by a cyano group (Sandmeyer reaction) and gives benzonitrile. That is product II, so $D$-II.\n\nThe matching $A$-III, $B$-I, $C$-IV, $D$-II is option (D).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://www.sarthaks.com/3506342/is-reacted-with-reagents-in-list-i-to-form-products-in-list-ii"
       },
       "source_pages": [
         17
@@ -409368,7 +409374,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match Column-A with Column-B.\n Column-A\\na. Nylon $6$\\nb. Vulcanized Rubber\\nc. cis-$1,4$-poly is op rene\\nd. Poly chl or op rene\n Column-B\n I. Natural Rubber\n II. Cross Linked\n III. Caprolactam\n IV. Neoprene",
+        "latex": "Match Column-A with Column-B.\n\nColumn-A: (a) Nylon 6; (b) Vulcanized rubber; (c) cis-1,4-polyisoprene; (d) Polychloroprene.\n\nColumn-B: (I) Natural rubber; (II) Cross linked; (III) Caprolactam; (IV) Neoprene.",
         "images": []
       },
       "options": [
@@ -409401,9 +409407,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $a\\rightarrow$ III, $b\\rightarrow$ II, $c\\rightarrow$ I, $d\\rightarrow$ IV (A).\n\n- Nylon 6 is made by ring-opening polymerisation of caprolactam, so $a\\rightarrow$ III.\n- Vulcanised rubber is natural rubber whose chains have been cross-linked with sulphur, so $b\\rightarrow$ II.\n- Natural rubber is cis-1,4-polyisoprene, so $c\\rightarrow$ I.\n- Polychloroprene is the polymer commonly called neoprene, so $d\\rightarrow$ IV.\n\nThe matching $a\\rightarrow$ III, $b\\rightarrow$ II, $c\\rightarrow$ I, $d\\rightarrow$ IV is option (A).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-13th-april-morning-shift?lang=en"
       },
       "source_pages": [
         22
@@ -410694,7 +410702,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The product formed in the following multistep reaction is:\n$\\mathrm{CH_{3}{-}CH{=}CH_{2}\\xrightarrow[(ii)\\,H_{2}O_{2},\\,Na OH]{(i)\\,B_{2}H_{6}}\\xrightarrow[(iv)\\,CH_{3}Mg Br]{(iii)\\,PCC}}$",
+        "latex": "The product formed in the following multistep reaction is:\n$$\\mathrm{CH_3{-}CH{=}CH_2\\xrightarrow[(ii)\\,H_2O_2,\\,NaOH]{(i)\\,B_2H_6}\\xrightarrow[(iv)\\,CH_3MgBr]{(iii)\\,PCC}}$$",
         "images": []
       },
       "options": [
@@ -410727,9 +410735,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $\\mathrm{CH_3{-}CH_2{-}CH(OH){-}CH_3}$ (C).\n\nStep (i)–(ii): hydroboration-oxidation of propene adds water in the anti-Markovnikov sense. Boron attaches to the terminal carbon, and oxidation replaces boron by $\\mathrm{OH}$, giving propan-1-ol.\n$$\\mathrm{CH_3CH=CH_2\\xrightarrow[(ii)\\,H_2O_2,\\,NaOH]{(i)\\,B_2H_6} CH_3CH_2CH_2OH}$$\n\nStep (iii): PCC oxidises a primary alcohol only as far as the aldehyde, so propan-1-ol gives propanal.\n$$\\mathrm{CH_3CH_2CH_2OH\\xrightarrow{PCC} CH_3CH_2CHO}$$\n\nStep (iv): $\\mathrm{CH_3MgBr}$ adds a methyl group to the carbonyl carbon of propanal. The usual aqueous work-up of the Grignard addition gives the secondary alcohol butan-2-ol.\n$$\\mathrm{CH_3CH_2CHO\\xrightarrow{CH_3MgBr} CH_3CH_2CH(OH)CH_3}$$\n\nThat product is option (C). Markovnikov hydration would have given propan-2-ol, then acetone, and finally 2-methylpropan-2-ol, which is option (B).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/the-product-formed-in-the-following-multistep-reaction-is--jee-main-chemistry-4tjybxsqvqjtjbjh"
       },
       "source_pages": [
         13
@@ -427563,9 +427573,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $A\\rightarrow$ I; $B\\rightarrow$ II; $C\\rightarrow$ III; $D\\rightarrow$ IV (B).\n\nOn this paper List-II is I biodegradable polymer, II synthetic rubber, III thermosetting polymer, IV polyester.\n\n- Nylon-2-nylon-6 is a polyamide copolymer of glycine and 6-aminohexanoic acid. Microorganisms can break it down, so it is a biodegradable polymer: $A\\rightarrow$ I.\n- Buna-N is a copolymer of 1,3-butadiene and acrylonitrile. It is a synthetic rubber: $B\\rightarrow$ II.\n- Urea-formaldehyde resin is extensively cross-linked and does not soften on reheating, so it is a thermosetting polymer: $C\\rightarrow$ III.\n- Dacron (Terylene) is the polyester of ethylene glycol and terephthalic acid: $D\\rightarrow$ IV.\n\nThe matching $A\\rightarrow$ I, $B\\rightarrow$ II, $C\\rightarrow$ III, $D\\rightarrow$ IV is option (B).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/pmatch-list-i-with-list-iip-pstyle-typetextcss-jee-main-chemistry-some-basic-concepts-of-chemistry-wa8oy3zjqugarfcy"
       },
       "source_pages": [
         20
@@ -1078027,7 +1078039,424 @@
       "year": 2023,
       "shift": 1,
       "session_label": "10 Apr, Shift 1"
+    },
+    {
+      "id": "jee-main-2023-10-apr-shift-1:q21",
+      "q_no": 21,
+      "subject": "physics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "A closed circular tube of average radius $15\\,\\mathrm{cm}$, whose inner walls are rough, is kept in a vertical plane. A block of mass $1\\,\\mathrm{kg}$ just fits inside the tube. The speed of the block is $22\\,\\mathrm{m\\,s^{-1}}$ when it is introduced at the top of the tube. After completing five oscillations, the block stops at the bottom region of the tube. The work done by the tube on the block is ______ $\\mathrm{J}$. (Given $g=10\\,\\mathrm{m\\,s^{-2}}$).",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q21_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Vertical circular tube of diameter 30 cm with a 1 kg block introduced at the top at 22 m/s"
+          }
+        ]
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 245,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Correct answer: $245$.\n\nThe block starts at the top of the tube with speed $22\\,\\mathrm{m\\,s^{-1}}$ and finally stops at the bottom. The average radius is $15\\,\\mathrm{cm}$, so the vertical drop from the top to the bottom is the diameter\n$$2r=30\\,\\mathrm{cm}=0.30\\,\\mathrm{m}.$$\n\nThe initial kinetic energy is\n$$K_i=\\dfrac12(1)(22)^2=242\\,\\mathrm{J},$$\nand the final kinetic energy is $0$. The change in kinetic energy is therefore $-242\\,\\mathrm{J}$.\n\nGravity does positive work over the drop:\n$$W_g=mg(2r)=1\\times 10\\times 0.30=3\\,\\mathrm{J}.$$\n\nBy the work–energy theorem, the work done by the tube (friction and the normal constraint) plus the work done by gravity equals the change in kinetic energy:\n$$W_\\mathrm{tube}+W_g=\\Delta K$$\n$$W_\\mathrm{tube}+3=-242$$\n$$W_\\mathrm{tube}=-245\\,\\mathrm{J}.$$\n\nThe tube therefore does $245\\,\\mathrm{J}$ of work against the motion. The official numerical key records this magnitude as $245$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://www.sarthaks.com/3504479/closed-circular-tube-of-average-radius-15-whose-inner-walls-are-rough-kept-vertical-plane"
+      },
+      "source_pages": [
+        10
+      ],
+      "year": 2023,
+      "shift": 1,
+      "exam_date": "2023-04-10"
+    },
+    {
+      "id": "jee-main-2023-10-apr-shift-2:q48",
+      "q_no": 48,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "In the reaction given below, the product 'X' is:",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q48_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Amide-ketone substrate reduced by LiAlH4 followed by aqueous work-up"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q48_option_A.png",
+            "role": "option_figure",
+            "alt": "Option A"
+          }
+        },
+        {
+          "label": "B",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q48_option_B.png",
+            "role": "option_figure",
+            "alt": "Option B"
+          }
+        },
+        {
+          "label": "C",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q48_option_C.png",
+            "role": "option_figure",
+            "alt": "Option C"
+          }
+        },
+        {
+          "label": "D",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q48_option_D.png",
+            "role": "option_figure",
+            "alt": "Option D"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (C).\n\nThe substrate is $\\mathrm{H_2NCO{-}CH(CH_3){-}C(=CH_2){-}CO{-}CH_2CH_3}$: a primary amide, an isolated exocyclic $\\mathrm{C=CH_2}$ group, and a ketone.\n\n$\\mathrm{LiAlH_4}$ reduces the amide carbonyl completely to a methylene group, so $\\mathrm{-CONH_2}$ becomes $\\mathrm{-CH_2NH_2}$. It does not stop at a carbinolamine, and it does not leave an $\\mathrm{OH}$ on the former amide carbon.\n\nThe same reagent reduces the ketone to a secondary alcohol, $>\\mathrm{C=O}\\rightarrow >\\mathrm{CHOH}$.\n\nAn isolated, unconjugated $\\mathrm{C=C}$ bond is not reduced by $\\mathrm{LiAlH_4}$, so the exocyclic $\\mathrm{=CH_2}$ group remains.\n\nAqueous work-up therefore gives\n$$\\mathrm{H_2N{-}CH_2{-}CH(CH_3){-}C(=CH_2){-}CH(OH){-}CH_2CH_3}.$$\nThat structure is option (C). Option (A) has lost the double bond and kept an $\\mathrm{OH}$ on the amide carbon. Option (B) has lost the double bond. Option (D) keeps an $\\mathrm{OH}$ on the former amide carbon.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/pin-the-reaction-given-belowp-pimagep-pthe-prod-jee-main-chemistry-some-basic-concepts-of-chemistry-l8l5yumjgg6d510c"
+      },
+      "source_pages": [
+        19
+      ],
+      "year": 2023,
+      "shift": 2,
+      "exam_date": "2023-04-10"
+    },
+    {
+      "id": "jee-main-2023-11-apr-shift-1:q49",
+      "q_no": 49,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "$o$-Phenylenediamine $\\xrightarrow{\\mathrm{HNO_2}}$ 'X' (major product). 'X' is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_A.png",
+            "role": "option_figure",
+            "alt": "Option A"
+          }
+        },
+        {
+          "label": "B",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_B.png",
+            "role": "option_figure",
+            "alt": "Option B"
+          }
+        },
+        {
+          "label": "C",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_C.png",
+            "role": "option_figure",
+            "alt": "Option C"
+          }
+        },
+        {
+          "label": "D",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-1/q49_option_D.png",
+            "role": "option_figure",
+            "alt": "Option D"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (A).\n\n$o$-Phenylenediamine has two amino groups ortho to each other. Nitrous acid diazotises one $\\mathrm{-NH_2}$ group and gives the 2-aminobenzenediazonium ion.\n\nThe neighbouring free $\\mathrm{-NH_2}$ group then attacks the terminal nitrogen of the diazonium group intramolecularly. Loss of a proton closes a five-membered ring containing three nitrogen atoms.\n\nThe major product $\\mathrm{X}$ is therefore $1H$-benzotriazole, which is the structure in option (A). Options (B) and (C) are uncyclised diazonium species, and option (D) is a benzazirine-type structure that is not the product of this reaction.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://www.sarthaks.com/3489327/o-phenylenediamine?show=3489329"
+      },
+      "source_pages": [
+        19
+      ],
+      "year": 2023,
+      "shift": 1,
+      "exam_date": "2023-04-11"
+    },
+    {
+      "id": "jee-main-2023-11-apr-shift-2:q49",
+      "q_no": 49,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The compound shown undergoes the given sequence of reactions. $B$ (major) is:",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-2/q49_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Substituted phenol treated with NaNO2/HCl and then NH4SH"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-2/q49_option_A.png",
+            "role": "option_figure",
+            "alt": "Option A"
+          }
+        },
+        {
+          "label": "B",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-2/q49_option_B.png",
+            "role": "option_figure",
+            "alt": "Option B"
+          }
+        },
+        {
+          "label": "C",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-2/q49_option_C.png",
+            "role": "option_figure",
+            "alt": "Option C"
+          }
+        },
+        {
+          "label": "D",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-2/q49_option_D.png",
+            "role": "option_figure",
+            "alt": "Option D"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (A).\n\nThe starting compound is a substituted phenol: the ring carries $\\mathrm{-OH}$, a methyl group and an isopropyl group, with the position para to $\\mathrm{-OH}$ free.\n\n$\\mathrm{NaNO_2/HCl}$ generates nitrous acid. The nitrosonium ion $\\mathrm{NO^+}$ is a weak electrophile and attacks a strongly activated phenol at the less hindered position para to $\\mathrm{-OH}$. Intermediate $\\mathrm{A}$ is therefore the para-nitroso phenol.\n\n$\\mathrm{NH_4SH}$ is a mild reducing agent. It reduces the nitroso group $\\mathrm{-N=O}$ to a primary amino group $\\mathrm{-NH_2}$ and leaves the phenolic $\\mathrm{-OH}$ and the alkyl substituents unchanged.\n\nCompound $\\mathrm{B}$ is therefore the aminophenol with $\\mathrm{-NH_2}$ para to $\\mathrm{-OH}$, which is option (A). Options (B) and (D) replace or retain sulphur instead of forming the amine, and option (C) has lost the hydroxyl group.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://pyqside.com/pyq/q/Q942937872176448-compound-b-is-figure"
+      },
+      "source_pages": [
+        19
+      ],
+      "year": 2023,
+      "shift": 2,
+      "exam_date": "2023-04-11"
+    },
+    {
+      "id": "jee-main-2023-13-apr-shift-1:q49",
+      "q_no": 49,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The major product 'A' in the given reaction is",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-13-apr-shift-1/q49_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "N-methyl-2-pyrrolidone heated with NaOH and then acidified"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-13-apr-shift-1/q49_option_A.png",
+            "role": "option_figure",
+            "alt": "Option A"
+          }
+        },
+        {
+          "label": "B",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-13-apr-shift-1/q49_option_B.png",
+            "role": "option_figure",
+            "alt": "Option B"
+          }
+        },
+        {
+          "label": "C",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-13-apr-shift-1/q49_option_C.png",
+            "role": "option_figure",
+            "alt": "Option C"
+          }
+        },
+        {
+          "label": "D",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-13-apr-shift-1/q49_option_D.png",
+            "role": "option_figure",
+            "alt": "Option D"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: (A).\n\nThe starting material is $N$-methyl-2-pyrrolidone, a cyclic amide (lactam).\n\nWarm aqueous $\\mathrm{NaOH}$ hydrolyses the amide. Hydroxide attacks the carbonyl carbon, the tetrahedral intermediate breaks the ring $\\mathrm{C{-}N}$ bond, and the ring opens to the carboxylate\n$$\\mathrm{CH_3NH{-}CH_2CH_2CH_2{-}COO^-}.$$\nNo carbon atom is lost; water is effectively added across the amide linkage.\n\nAcidification in the second step protonates the carboxylate and gives the free acid\n$$\\mathrm{CH_3NH{-}CH_2CH_2CH_2{-}COOH},$$\n4-(methylamino)butanoic acid. That is option (A).\n\nOptions (B) and (C) keep the ring and only change the carbonyl into an enol or a hydrate. Option (D) is an aldehyde, which would require reduction; $\\mathrm{NaOH}$ does not reduce the lactam.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://www.compasslearning.in/pyq/question/10018/jee-main-2023-aldehydes-ketones-and-carboxylic-acids"
+      },
+      "source_pages": [
+        21
+      ],
+      "year": 2023,
+      "shift": 1,
+      "exam_date": "2023-04-13"
+    },
+    {
+      "id": "jee-main-2023-24-jan-shift-1:q76",
+      "q_no": 76,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let$PQR$be a triangle. The points$A$,$B$and$C$are on the sides$QR$,$RP$and$PQ$respectively such that$\\dfrac{QA}{AR}=\\dfrac{RB}{BP}=\\dfrac{PC}{CQ}=\\dfrac{1}{2}$. Then$\\dfrac{\\mathrm{Area}(\\Delta PQR)}{\\mathrm{Area}(\\Delta ABC)}$is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "4",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "3",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "2",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{5}{2}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $3$ (B).\n\nPlace $P$ at the origin, and let the position vectors of $Q$ and $R$ be $\\vec q$ and $\\vec r$.\n\nThe given ratios are $QA/AR=RB/BP=PC/CQ=1/2$. Thus $A$ divides $QR$ in the ratio $1:2$, $B$ divides $RP$ in the ratio $1:2$ from $R$, and $C$ divides $PQ$ in the ratio $1:2$ from $P$:\n$$\\vec A=\\dfrac{2\\vec q+\\vec r}{3},\\qquad \\vec B=\\dfrac{2\\vec r}{3},\\qquad \\vec C=\\dfrac{\\vec q}{3}.$$\n\nThe area of $\\triangle PQR$ is\n$$\\dfrac12\\lvert\\vec q\\times\\vec r\\rvert.$$\n\nNow\n$$\\overrightarrow{AB}=\\vec B-\\vec A=\\dfrac{\\vec r-2\\vec q}{3},\\qquad \\overrightarrow{AC}=\\vec C-\\vec A=\\dfrac{-\\vec q-\\vec r}{3}.$$\nTheir cross product has magnitude\n$$\\lvert\\overrightarrow{AB}\\times\\overrightarrow{AC}\\rvert=\\dfrac13\\lvert\\vec q\\times\\vec r\\rvert,$$\nso the area of $\\triangle ABC$ is\n$$\\dfrac12\\cdot\\dfrac13\\lvert\\vec q\\times\\vec r\\rvert=\\dfrac16\\lvert\\vec q\\times\\vec r\\rvert.$$\n\nTherefore\n$$\\dfrac{\\mathrm{Area}(\\triangle PQR)}{\\mathrm{Area}(\\triangle ABC)}=3.$$\nOn the official paper the options are $(1)\\,4$, $(2)\\,3$, $(3)\\,2$, $(4)\\,5/2$, and the official answer is $(2)$. In the stored A–D order that value is option (B).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/24-jan-2023-shift-1-mathematics.pdf"
+      },
+      "source_pages": [
+        28
+      ],
+      "year": 2023,
+      "shift": 1,
+      "exam_date": "2023-01-24"
+    },
+    {
+      "id": "jee-main-2023-06-apr-shift-2:q57",
+      "q_no": 57,
+      "subject": "chemistry",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "The standard reduction potentials at $298\\,\\mathrm{K}$ for the following half cells are given below:\n\n$\\mathrm{NO}_{3}^{-} + 4\\mathrm{H}^{+} + 3e^{-} \\rightarrow \\mathrm{NO}(g) + 2\\mathrm{H}_{2}\\mathrm{O}$, $E^{\\circ} = 0.97\\,\\mathrm{V}$\n\n$\\mathrm{V}^{2+}(aq) + 2e^{-} \\rightarrow \\mathrm{V}$, $E^{\\circ} = -1.19\\,\\mathrm{V}$\n\n$\\mathrm{Fe}^{3+}(aq) + 3e^{-} \\rightarrow \\mathrm{Fe}$, $E^{\\circ} = -0.04\\,\\mathrm{V}$\n\n$\\mathrm{Ag}^{+}(aq) + e^{-} \\rightarrow \\mathrm{Ag}(s)$, $E^{\\circ} = 0.80\\,\\mathrm{V}$\n\n$\\mathrm{Au}^{3+}(aq) + 3e^{-} \\rightarrow \\mathrm{Au}(s)$, $E^{\\circ} = 1.40\\,\\mathrm{V}$\n\nThe number of metal(s) which will be oxidized by $\\mathrm{NO}_{3}^{-}$ in aqueous solution is ______.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 3,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Correct answer: $3$.\n\nA metal is oxidised by $\\mathrm{NO}_3^-$ when the cell reaction with nitrate as the oxidant is spontaneous, that is, when\n$E^\\circ_\\mathrm{cell}=E^\\circ(\\mathrm{NO}_3^-/\\mathrm{NO})-E^\\circ(\\mathrm{M}^{n+}/\\mathrm{M})>0$.\nHere $E^\\circ(\\mathrm{NO}_3^-/\\mathrm{NO})=0.97\\,\\mathrm{V}$, so any metal whose reduction potential is less than $0.97\\,\\mathrm{V}$ can be oxidised.\n\n- $\\mathrm{V}$: $E^\\circ=-1.19\\,\\mathrm{V}<0.97\\,\\mathrm{V}$, so $E^\\circ_\\mathrm{cell}=0.97-(-1.19)=2.16\\,\\mathrm{V}>0$. Vanadium is oxidised.\n- $\\mathrm{Fe}$: $E^\\circ=-0.04\\,\\mathrm{V}<0.97\\,\\mathrm{V}$, so $E^\\circ_\\mathrm{cell}=0.97-(-0.04)=1.01\\,\\mathrm{V}>0$. Iron is oxidised.\n- $\\mathrm{Ag}$: $E^\\circ=0.80\\,\\mathrm{V}<0.97\\,\\mathrm{V}$, so $E^\\circ_\\mathrm{cell}=0.97-0.80=0.17\\,\\mathrm{V}>0$. Silver is oxidised.\n- $\\mathrm{Au}$: $E^\\circ=1.40\\,\\mathrm{V}>0.97\\,\\mathrm{V}$, so $E^\\circ_\\mathrm{cell}=0.97-1.40=-0.43\\,\\mathrm{V}<0$. Gold is not oxidised.\n\nThus $\\mathrm{V}$, $\\mathrm{Fe}$ and $\\mathrm{Ag}$ are oxidised, and the number of metals is $3$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/pthe-standard-reduction-potentials-at-298-mathrmk-jee-main-chemistry-some-basic-concepts-of-chemistry-7rpnexsswb13y4hi"
+      },
+      "source_pages": [
+        21
+      ],
+      "year": 2023,
+      "shift": 2,
+      "exam_date": "2023-04-06"
     }
   ],
-  "count": 21552
+  "count": 21559
 }
