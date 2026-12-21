@@ -175908,7 +175908,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Rate(r)=k[A] rate$\\rightarrow$k A Unit of rate constant is related to order of reaction(n)by the relation:(conc.)1-\"time- Thus, （Lmol-)$\\rightarrow$1-n=-1 n=2",
+        "latex": "An indicator '$X$' is used for studying the effect of variation in concentration of iodide on the rate of reaction of iodide ion with $H_{2}O_{2}$ at room temperature. The indicator '$X$' forms a blue coloured complex with compound '$A$' present in the solution. The indicator '$X$' and compound '$A$' respectively are",
         "images": []
       },
       "options": [
@@ -175919,12 +175919,12 @@
         },
         {
           "label": "B",
-          "latex": "Methyl orange and $\\mathrm{H_2O_2}$",
+          "latex": "Methyl orange and $H_{2}O_{2}$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "starch and $\\mathrm{H_2O_2}$",
+          "latex": "Starch and $H_{2}O_{2}$",
           "image": null
         },
         {
@@ -175941,9 +175941,9 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "status": "ready",
+        "images": [],
+        "latex": "Correct option: starch and iodine (A).\n\nThe reaction of iodide with hydrogen peroxide liberates iodine. Starch forms a blue complex with iodine, and that colour is used to follow the reaction. So the indicator $X$ is starch and the compound $A$ is iodine.\n\nHence, the correct option is (A)."
       },
       "source_pages": [
         12
