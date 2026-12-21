@@ -438784,28 +438784,28 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The domain of the function$\\cos^{-1}\\left ( \\frac{2\\sin^{-1}\\left ( \\frac{1}{4 x^2-1} \\right )}{\\pi} \\right )$is: \\(\\begin{array}{l}",
+        "latex": "The domain of the function $\\cos^{-1}\\left(\\dfrac{2\\sin^{-1}\\left(\\dfrac{1}{4x^{2}-1}\\right)}{\\pi}\\right)$ is",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "(-0,-[)}",
+          "latex": "$\\left(-\\infty,-\\dfrac{1}{\\sqrt{2}}\\right]\\cup\\left[\\dfrac{1}{\\sqrt{2}},\\infty\\right)\\cup\\{0\\}$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "(--[)",
+          "latex": "$\\left(-\\infty,-\\dfrac{1}{\\sqrt{2}}\\right]\\cup\\left[\\dfrac{1}{\\sqrt{2}},\\infty\\right)$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "-0,)(,){}",
+          "latex": "$\\left(-\\infty,-\\dfrac{1}{2}\\right)\\cup\\left(\\dfrac{1}{2},\\infty\\right)\\cup\\{0\\}$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "R-{-}",
+          "latex": "$\\mathbb{R}-\\left\\{-\\dfrac{1}{2},\\dfrac{1}{2}\\right\\}$",
           "image": null
         }
       ],
@@ -438817,9 +438817,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: $\\left(-\\infty,-1/\\sqrt{2}\\right]\\cup\\left[1/\\sqrt{2},\\infty\\right)\\cup\\{0\\}$ (A).\n\nFor $\\cos^{-1}$ to be defined, its argument must lie in $[-1,1]$:\n$$-1\\le \\dfrac{2}{\\pi}\\sin^{-1}\\left(\\dfrac{1}{4x^{2}-1}\\right)\\le 1.$$\nSince $\\sin^{-1}$ itself takes values in $[-\\pi/2,\\pi/2]$, this is equivalent to requiring\n$$-1\\le \\dfrac{1}{4x^{2}-1}\\le 1,$$\ntogether with $4x^{2}-1\\ne 0$.\n\nThe inequality $1/(4x^{2}-1)\\ge -1$ rearranges to $4x^{2}/((2x-1)(2x+1))\\ge 0$, so\n$$x\\in\\left(-\\infty,-\\tfrac12\\right)\\cup\\{0\\}\\cup\\left(\\tfrac12,\\infty\\right).$$\nThe inequality $1/(4x^{2}-1)\\le 1$ rearranges to $(2x^{2}-1)/((2x-1)(2x+1))\\ge 0$, so\n$$x\\in\\left(-\\infty,-\\tfrac{1}{\\sqrt{2}}\\right]\\cup\\left(-\\tfrac12,\\tfrac12\\right)\\cup\\left[\\tfrac{1}{\\sqrt{2}},\\infty\\right).$$\nIntersecting these sets gives\n$$x\\in\\left(-\\infty,-\\dfrac{1}{\\sqrt{2}}\\right]\\cup\\left[\\dfrac{1}{\\sqrt{2}},\\infty\\right)\\cup\\{0\\}.$$\n\nOn this paper that domain is option (A), and the printed answer is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+official-paper",
+        "sarthaks_url": "https://byjus.com/jee/jee-main-2022-question-paper-maths-june-29-shift-1/"
       },
       "source_pages": [
         23
@@ -1080615,7 +1080617,71 @@
       "year": 2022,
       "shift": 1,
       "exam_date": "2022-06-29"
+    },
+    {
+      "id": "jee-main-2022-29-jun-shift-1:q85",
+      "q_no": 85,
+      "subject": "mathematics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "Let $H:\\dfrac{x^{2}}{a^{2}}-\\dfrac{y^{2}}{b^{2}}=1$, $a>0$, $b>0$, be a hyperbola such that the sum of lengths of the transverse and the conjugate axes is $4(2\\sqrt{2}+\\sqrt{14})$. If the eccentricity of $H$ is $\\dfrac{\\sqrt{11}}{2}$, then the value of $a^{2}+b^{2}$ is equal to ______.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "88",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct value: $88$.\n\nThe transverse and conjugate axes have lengths $2a$ and $2b$, so\n$$2a+2b=4\\left(2\\sqrt{2}+\\sqrt{14}\\right)\\implies a+b=2\\left(2\\sqrt{2}+\\sqrt{14}\\right).$$\nThe eccentricity gives\n$$e^{2}=1+\\dfrac{b^{2}}{a^{2}}=\\dfrac{11}{4}\\implies \\dfrac{b^{2}}{a^{2}}=\\dfrac{7}{4}\\implies b=\\dfrac{\\sqrt{7}}{2}a,$$\nsince $a>0$ and $b>0$.\n\nSubstitute:\n$$a+\\dfrac{\\sqrt{7}}{2}a=2\\left(2\\sqrt{2}+\\sqrt{14}\\right)=2\\sqrt{2}\\,(2+\\sqrt{7}).$$\n$$a\\left(\\dfrac{2+\\sqrt{7}}{2}\\right)=2\\sqrt{2}\\,(2+\\sqrt{7})\\implies a=4\\sqrt{2}.$$\nThen $b=2\\sqrt{14}$, so $a^{2}=32$, $b^{2}=56$ and $a^{2}+b^{2}=88$.\n\nThe official answer is $88$.",
+        "status": "ready",
+        "images": [],
+        "source": "byjus",
+        "sarthaks_url": "https://byjus.com/jee/jee-main-2022-question-paper-maths-june-29-shift-1/"
+      },
+      "source_pages": [
+        27
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-29"
+    },
+    {
+      "id": "jee-main-2022-29-jun-shift-1:q86",
+      "q_no": 86,
+      "subject": "mathematics",
+      "section": "B",
+      "type": "numerical",
+      "stem": {
+        "latex": "$50\\tan\\left(3\\tan^{-1}\\left(\\dfrac{1}{2}\\right)+2\\cos^{-1}\\left(\\dfrac{1}{\\sqrt{5}}\\right)\\right)+4\\sqrt{2}\\tan\\left(\\dfrac{1}{2}\\tan^{-1}(2\\sqrt{2})\\right)$ is equal to ______.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": null,
+        "correct_value": "29",
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct value: $29$.\n\nFirst, $\\cos^{-1}(1/\\sqrt{5})$ lies in $(0,\\pi/2)$ and has tangent $2$, so $\\cos^{-1}(1/\\sqrt{5})=\\tan^{-1}2$. Also\n$$\\tan^{-1}\\dfrac{1}{2}+\\tan^{-1}2=\\dfrac{\\pi}{2},$$\nbecause both angles are acute and the product of their tangents is $1$. Hence\n$$2\\tan^{-1}\\dfrac{1}{2}+2\\tan^{-1}2=\\pi,$$\nand\n$$3\\tan^{-1}\\dfrac{1}{2}+2\\cos^{-1}\\dfrac{1}{\\sqrt{5}}=\\pi+\\tan^{-1}\\dfrac{1}{2}.$$\nTherefore\n$$50\\tan\\left(\\pi+\\tan^{-1}\\dfrac{1}{2}\\right)=50\\cdot\\dfrac{1}{2}=25.$$\n\nFor the second term put $2\\alpha=\\tan^{-1}(2\\sqrt{2})$, so $\\alpha\\in(0,\\pi/4)$ and $\\tan\\alpha<1$. Then\n$$\\dfrac{2\\tan\\alpha}{1-\\tan^{2}\\alpha}=2\\sqrt{2}\\implies \\sqrt{2}\\,\\tan^{2}\\alpha+\\tan\\alpha-\\sqrt{2}=0.$$\nThe roots are $\\tan\\alpha=1/\\sqrt{2}$ and $\\tan\\alpha=-\\sqrt{2}$. Only $1/\\sqrt{2}$ lies in $(0,1)$. Thus\n$$4\\sqrt{2}\\tan\\alpha=4\\sqrt{2}\\cdot\\dfrac{1}{\\sqrt{2}}=4.$$\nThe required value is $25+4=29$.\n\nThe official answer is $29$.",
+        "status": "ready",
+        "images": [],
+        "source": "byjus",
+        "sarthaks_url": "https://byjus.com/jee/jee-main-2022-question-paper-maths-june-29-shift-1/"
+      },
+      "source_pages": [
+        27
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-29"
     }
   ],
-  "count": 21599
+  "count": 21601
 }
