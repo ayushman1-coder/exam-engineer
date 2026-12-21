@@ -74071,9 +74071,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Answer: $3$.\n\nLimited water first hydrolyses phosphorus pentachloride to phosphoryl chloride:\n$$\\mathrm{PCl_5 + H_2O \\rightarrow POCl_3 + 2HCl}.$$\nSo $A$ is $\\mathrm{POCl_3}$.\n\nFurther hydrolysis converts phosphoryl chloride into orthophosphoric acid:\n$$\\mathrm{POCl_3 + 3H_2O \\rightarrow H_3PO_4 + 3HCl}.$$\nSo $B$ is $\\mathrm{H_3PO_4}$.\n\nPhosphoric acid is $\\mathrm{O=P(OH)_3}$. All three hydrogen atoms are attached to oxygen, and each $\\mathrm{O-H}$ can ionise:\n$$\\mathrm{H_3PO_4 \\rightleftharpoons H^+ + H_2PO_4^-},$$\n$$\\mathrm{H_2PO_4^- \\rightleftharpoons H^+ + HPO_4^{2-}},$$\n$$\\mathrm{HPO_4^{2-} \\rightleftharpoons H^+ + PO_4^{3-}}.$$\nThere is no $\\mathrm{P-H}$ bond. The number of ionisable hydrogens in $B$ is $3$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://cracku.in/57-pcl5-h2o-to-a-hcl-a-h2o-to-b-hcl-find-number-of-io-x-nta-jee-main-25-june-2022-shift-2"
       },
       "source_pages": [
         49
@@ -406761,7 +406763,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Given below are two statements: one is labelled as Assertion and the other is labelled as Reason.\n Assertion: Polluted water may have a value of BOD of the order of $17\\,\\mathrm{ppm}$.\n Reason: BOD is a measure of oxygen required to oxidise both the biodegradable and non-biodegradable organic material in water.\n In the light of the above statements, choose the most appropriate answer from the options given below.",
+        "latex": "Given below are two statements: one is labelled as Assertion and the other is labelled as Reason.\nAssertion: Polluted water may have a value of BOD of the order of $17\\,\\mathrm{ppm}$.\nReason: BOD is a measure of oxygen required to oxidise both the biodegradable and non-biodegradable organic material in water.\nIn the light of the above statements, choose the most appropriate answer from the options given below.",
         "images": []
       },
       "options": [
@@ -406794,9 +406796,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Correct option: Assertion is true but Reason is false (C).\n\nBiochemical oxygen demand (BOD) is the amount of dissolved oxygen needed by aerobic bacteria to oxidise the biodegradable organic matter in a water sample. Clean water has BOD below about $5\\,\\mathrm{ppm}$. Highly polluted water has BOD of $17\\,\\mathrm{ppm}$ or more. The assertion is therefore true.\n\nThe reason is false. BOD measures oxygen used for biodegradable organic material only. Non-biodegradable organic material is not oxidised by this biological test, so it is not included in BOD.\n\nThus the assertion is true and the reason is false.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/pgiven-below-are-two-statements--one-is-labelled-as-asser-jee-main-chemistry-some-basic-concepts-of-chemistry-esxffhldxsh4k2ka"
       },
       "source_pages": [
         14
@@ -407015,9 +407019,11 @@
         "tolerance": null
       },
       "solution": {
-        "latex": null,
-        "status": "pending_separate_upload",
-        "images": []
+        "latex": "Answer: $3$.\n\nLimited water first hydrolyses phosphorus pentachloride to phosphoryl chloride:\n$$\\mathrm{PCl_5 + H_2O \\rightarrow POCl_3 + 2HCl}.$$\nSo $A$ is $\\mathrm{POCl_3}$.\n\nFurther hydrolysis converts phosphoryl chloride into orthophosphoric acid:\n$$\\mathrm{POCl_3 + 3H_2O \\rightarrow H_3PO_4 + 3HCl}.$$\nSo $B$ is $\\mathrm{H_3PO_4}$.\n\nPhosphoric acid is $\\mathrm{O=P(OH)_3}$. All three hydrogen atoms are attached to oxygen, and each $\\mathrm{O-H}$ can ionise:\n$$\\mathrm{H_3PO_4 \\rightleftharpoons H^+ + H_2PO_4^-},$$\n$$\\mathrm{H_2PO_4^- \\rightleftharpoons H^+ + HPO_4^{2-}},$$\n$$\\mathrm{HPO_4^{2-} \\rightleftharpoons H^+ + PO_4^{3-}}.$$\nThere is no $\\mathrm{P-H}$ bond. The number of ionisable hydrogens in $B$ is $3$.",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://cracku.in/57-pcl5-h2o-to-a-hcl-a-h2o-to-b-hcl-find-number-of-io-x-nta-jee-main-25-june-2022-shift-2"
       },
       "source_pages": [
         21
@@ -1078668,7 +1078674,314 @@
       "year": 2022,
       "shift": 1,
       "exam_date": "2022-06-24"
+    },
+    {
+      "id": "jee-main-2022-26-jul-shift-1:q40",
+      "q_no": 40,
+      "subject": "chemistry",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The major product formed in the given reaction is:",
+        "images": [
+          {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jul-shift-1/q40_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "2-Nitroanisole treated with sodium in liquid ammonia and ethanol"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jul-shift-1/q40_option_A.png",
+            "role": "option_figure",
+            "alt": "Option A"
+          }
+        },
+        {
+          "label": "B",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jul-shift-1/q40_option_B.png",
+            "role": "option_figure",
+            "alt": "Option B"
+          }
+        },
+        {
+          "label": "C",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jul-shift-1/q40_option_C.png",
+            "role": "option_figure",
+            "alt": "Option C"
+          }
+        },
+        {
+          "label": "D",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jul-shift-1/q40_option_D.png",
+            "role": "option_figure",
+            "alt": "Option D"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: 1-methoxy-6-nitrocyclohexa-1,4-diene (C).\n\nThe substrate is 2-nitroanisole. Sodium in liquid ammonia with ethanol is a Birch reduction: the aromatic ring takes up two electrons and two protons and becomes a cyclohexa-1,4-diene.\n\nAn electron-withdrawing nitro group stabilises the carbanion on the carbon that carries it, so that carbon is protonated and becomes $sp^3$. An electron-donating methoxy group does not stabilise a negative charge on its carbon, so the methoxy-bearing carbon stays on a double bond. The two added hydrogens therefore go to the nitro carbon and to the carbon para to it.\n\nIn 2-nitroanisole the methoxy group is on C-1 and the nitro group is on C-2. After reduction, C-1 remains $sp^2$ and carries $\\mathrm{OCH_3}$, C-2 becomes $\\mathrm{CH(NO_2)}$, and the double bonds are C-1=C-6 and C-3=C-4. That structure is 1-methoxy-6-nitrocyclohexa-1,4-diene.\n\nOption (A) keeps both substituents on double-bond carbons and is a conjugated diene, which Birch reduction does not give. Option (B) moves the nitro group and leaves it on a double bond. Option (D) places the nitro group para to methoxy, changing the ortho relationship of the starting material. The matching structure on this paper is option (C).",
+        "status": "ready",
+        "images": [],
+        "source": "examside",
+        "sarthaks_url": "https://questions.examside.com/past-years/jee/question/pthe-major-product-of-the-following-reaction-isp-pima-jee-main-chemistry-some-basic-concepts-of-chemistry-wctetela4mtvdhsp"
+      },
+      "source_pages": [
+        16
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-07-26"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-1:q76",
+      "q_no": 76,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The area bounded by the curve $y=|x^{2}-9|$ and the line $y=3$ is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$8\\sqrt{6}-16\\sqrt{12}-72$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$8\\sqrt{6}+8\\sqrt{12}-72$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$16\\sqrt{6}+16\\sqrt{12}-72$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$16\\sqrt{6}-16\\sqrt{12}-64$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $16\\sqrt{6}+16\\sqrt{12}-72$ (C).\n\nThe curve $y=|x^{2}-9|$ meets the line $y=3$ where $|x^{2}-9|=3$, so $x^{2}=12$ or $x^{2}=6$. The intersection abscissae are $\\pm\\sqrt{6}$ and $\\pm\\sqrt{12}=\\pm 2\\sqrt{3}$.\n\nThe finite region bounded by the curve and the line has three parts. By symmetry it is enough to compute the right half and double.\n\nFor $0\\le x\\le\\sqrt{6}$, $x^{2}\\le 6<9$, so $y=9-x^{2}$ lies above $y=3$:\n$$\\int_{0}^{\\sqrt{6}}(6-x^{2})\\,dx=\\left[6x-\\frac{x^{3}}{3}\\right]_{0}^{\\sqrt{6}}=6\\sqrt{6}-2\\sqrt{6}=4\\sqrt{6}.$$\nBoth sides contribute $8\\sqrt{6}$.\n\nFor $\\sqrt{6}\\le x\\le 3$, the line lies above the curve and $y=9-x^{2}$:\n$$\\int_{\\sqrt{6}}^{3}(x^{2}-6)\\,dx=\\left[\\frac{x^{3}}{3}-6x\\right]_{\\sqrt{6}}^{3}=(9-18)-\\bigl(2\\sqrt{6}-6\\sqrt{6}\\bigr)=-9+4\\sqrt{6}.$$\n\nFor $3\\le x\\le 2\\sqrt{3}$, $y=x^{2}-9$:\n$$\\int_{3}^{2\\sqrt{3}}(12-x^{2})\\,dx=\\left[12x-\\frac{x^{3}}{3}\\right]_{3}^{2\\sqrt{3}}=(24\\sqrt{3}-8\\sqrt{3})-(36-9)=16\\sqrt{3}-27.$$\n\nThe right-hand outer piece is $4\\sqrt{6}+16\\sqrt{3}-36$. Both outer pieces contribute $8\\sqrt{6}+32\\sqrt{3}-72$. Adding the inner piece $8\\sqrt{6}$ gives\n$$16\\sqrt{6}+32\\sqrt{3}-72=16\\sqrt{6}+16\\sqrt{12}-72,$$\nbecause $\\sqrt{12}=2\\sqrt{3}$. Options (A), (B) and (D) are negative or do not match this sum.",
+        "status": "ready",
+        "images": [],
+        "source": "worked",
+        "sarthaks_url": null
+      },
+      "source_pages": [
+        23
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-26"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-2:q04",
+      "q_no": 4,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A solid spherical ball is rolling on a frictionless horizontal plane surface about its axis of symmetry. The ratio of rotational kinetic energy of the ball to its total kinetic energy is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{1}{5}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{2}{5}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{2}{7}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{7}{10}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{2}{7}$ (C).\n\nThe ball is rolling, so the centre-of-mass speed $v$ and the angular speed $\\omega$ satisfy $v=\\omega R$. The surface is frictionless, so no torque acts after the motion has begun, but the question states that the ball is rolling about its axis of symmetry. That rolling condition is therefore the one to use.\n\nFor a solid sphere, $I=\\dfrac{2}{5}MR^{2}$. The rotational kinetic energy is\n$$K_{\\mathrm{rot}}=\\frac12 I\\omega^{2}=\\frac12\\cdot\\frac25 MR^{2}\\cdot\\frac{v^{2}}{R^{2}}=\\frac15 Mv^{2}.$$\nThe translational kinetic energy is $\\dfrac12 Mv^{2}$. The total kinetic energy is\n$$K=\\frac12 Mv^{2}+\\frac15 Mv^{2}=\\frac{7}{10}Mv^{2}.$$\nThe required ratio is\n$$\\frac{K_{\\mathrm{rot}}}{K}=\\frac{Mv^{2}/5}{7Mv^{2}/10}=\\frac{2}{7}.$$",
+        "status": "ready",
+        "images": [],
+        "source": "worked",
+        "sarthaks_url": null
+      },
+      "source_pages": [
+        2
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-26"
+    },
+    {
+      "id": "jee-main-2022-26-jun-shift-2:q66",
+      "q_no": 66,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "$\\displaystyle\\lim_{x\\to 0}\\dfrac{\\cos(\\sin x)-\\cos x}{x^{4}}$ is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{1}{3}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{1}{6}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{1}{4}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{1}{12}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $\\dfrac{1}{6}$ (B).\n\nUse the expansions\n$$\\sin x=x-\\frac{x^{3}}{6}+O(x^{5}),\\qquad \\cos u=1-\\frac{u^{2}}{2}+\\frac{u^{4}}{24}+O(u^{6}).$$\nThen\n$$(\\sin x)^{2}=x^{2}-\\frac{x^{4}}{3}+O(x^{6}),\\qquad (\\sin x)^{4}=x^{4}+O(x^{6}).$$\nHence\n$$\\cos(\\sin x)=1-\\frac12\\left(x^{2}-\\frac{x^{4}}{3}\\right)+\\frac{1}{24}x^{4}+O(x^{6})=1-\\frac{x^{2}}{2}+\\frac{5}{24}x^{4}+O(x^{6}),$$\nand\n$$\\cos x=1-\\frac{x^{2}}{2}+\\frac{x^{4}}{24}+O(x^{6}).$$\nSubtracting,\n$$\\cos(\\sin x)-\\cos x=\\left(\\frac{5}{24}-\\frac{1}{24}\\right)x^{4}+O(x^{6})=\\frac{x^{4}}{6}+O(x^{6}).$$\nDividing by $x^{4}$ and letting $x\\to 0$ gives $\\dfrac{1}{6}$.",
+        "status": "ready",
+        "images": [],
+        "source": "worked",
+        "sarthaks_url": null
+      },
+      "source_pages": [
+        21
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-26"
+    },
+    {
+      "id": "chemistry:hydrocarbons:q135",
+      "q_no": 135,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The major product formed in the given reaction is:",
+        "images": [
+          {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jul-shift-1/q40_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "2-Nitroanisole treated with sodium in liquid ammonia and ethanol"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jul-shift-1/q40_option_A.png",
+            "role": "option_figure",
+            "alt": "Option A"
+          }
+        },
+        {
+          "label": "B",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jul-shift-1/q40_option_B.png",
+            "role": "option_figure",
+            "alt": "Option B"
+          }
+        },
+        {
+          "label": "C",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jul-shift-1/q40_option_C.png",
+            "role": "option_figure",
+            "alt": "Option C"
+          }
+        },
+        {
+          "label": "D",
+          "latex": null,
+          "image": {
+            "path": "assets/full_papers/2022/jee-main-2022-26-jul-shift-1/q40_option_D.png",
+            "role": "option_figure",
+            "alt": "Option D"
+          }
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "The Birch reduction is an organic reaction where aromatic compounds which have a benzenoid ring are converted into 1,4-cy clo hexadiene which have two hydrogen atoms attached at opposite ends of the molecule. The solvated electrons (the free electrons in the solution of sodium in liquid ammonia which are responsible for the intense blue colour) add to the aromatic ring,giving aradical anion.Thisradical anionis supplied with a proton by the alcohol The alcohol also supplies another proton to the penultimate carb anion.Now,with the alcohol present,the products Na+NHa\\rightarrow {[Na（NH}++ammonia ted electrons OCH, OCH, OCH, N +e",
+        "status": "ready",
+        "images": []
+      },
+      "source_pages": [
+        69
+      ],
+      "year": 2022,
+      "shift": 1,
+      "session_label": "26 Jul, Shift 1"
     }
   ],
-  "count": 21563
+  "count": 21568
 }
