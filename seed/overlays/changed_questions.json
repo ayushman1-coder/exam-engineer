@@ -31595,33 +31595,51 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "This reaction is known as Sandmeyer's reaction. Cu CN/$\\mathrm{KCN}$ (i)Br2 (i)H/Pd (P) (iii)Na NO2, $\\mathrm{HCl}$,OC Product (iv) H,PO 2",
-        "images": []
+        "latex": "The product ($P$) formed from the following multistep reaction is:",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q49_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "4-nitrotoluene treated with Br2, then H2/Pd, then NaNO2/HCl, then H3PO2"
+          }
+        ]
       },
       "options": [
         {
           "label": "A",
           "latex": "",
           "image": {
-            "path": "assets/chapters/chemistry/amines/q142_option_A.jpg",
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q49_opt_A.png",
             "role": "option_figure",
-            "alt": "option A for Q142"
+            "alt": "3-bromotoluene"
           }
         },
         {
           "label": "B",
-          "latex": "H, C Br Br",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q49_opt_B.png",
+            "role": "option_figure",
+            "alt": "2-bromo-4-methylphenol"
+          }
         },
         {
           "label": "C",
-          "latex": "Br",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q49_opt_C.png",
+            "role": "option_figure",
+            "alt": "2-bromotoluene"
+          }
         },
         {
           "label": "D",
-          "latex": "Br",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q49_opt_D.png",
+            "role": "option_figure",
+            "alt": "3-bromo-4-methylphenol"
+          }
         }
       ],
       "marks": 4,
@@ -43491,28 +43509,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Natural amino acid)} & \\textbf{List-II (One Letter Code)}\\\\\\mathrm{A.}\\ \\text{Glutamic acid} & \\mathrm{I.}\\ \\text{E}\\\\\\mathrm{B.}\\ \\text{Glutamine} & \\mathrm{II.}\\ \\text{Q}\\\\\\mathrm{C.}\\ \\text{Tyrosine} & \\mathrm{III.}\\ \\text{Y}\\\\\\mathrm{D.}\\ \\text{Tryptophan} & \\mathrm{IV.}\\ \\text{W}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Natural amino acid)} & \\textbf{List-II (One letter code)} \\\\\n\\mathrm{A.}\\ \\text{Glutamic acid} & \\mathrm{I.}\\ \\text{E} \\\\\n\\mathrm{B.}\\ \\text{Glutamine} & \\mathrm{II.}\\ \\text{Q} \\\\\n\\mathrm{C.}\\ \\text{Tyrosine} & \\mathrm{III.}\\ \\text{Y} \\\\\n\\mathrm{D.}\\ \\text{Tryptophan} & \\mathrm{IV.}\\ \\text{W}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "$(A) $-III, $(B) $-IV, $(C) $-I, $(D) $-II",
+          "latex": "$(A)$-III, $(B)$-IV, $(C)$-I, $(D)$-II",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$(A) $-IV, $(B) $-III, $(C) $-I, $(D) $-II",
+          "latex": "$(A)$-IV, $(B)$-III, $(C)$-I, $(D)$-II",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$(A) $-I, $(B) $-II, $(C) $-III, $(D) $-IV",
+          "latex": "$(A)$-I, $(B)$-II, $(C)$-III, $(D)$-IV",
           "image": null
         },
         {
           "label": "D",
-          "latex": "$(A) $-II, $(B) $-I, $(C) $-IV, $(D) $-III",
+          "latex": "$(A)$-II, $(B)$-I, $(C)$-IV, $(D)$-III",
           "image": null
         }
       ],
@@ -56870,28 +56888,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-l with List-Il LIST-1 LIST-II Coordination Number of unpaired electrons Complex",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Coordination Complex)} & \\textbf{List-II (Number of unpaired electrons)} \\\\\n\\mathrm{A.}\\ [\\mathrm{Cr}(\\mathrm{CN})_{6}]^{3-} & \\mathrm{I.}\\ 3 \\\\\n\\mathrm{B.}\\ [\\mathrm{Fe}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{2+} & \\mathrm{II.}\\ 4 \\\\\n\\mathrm{C.}\\ [\\mathrm{Co}(\\mathrm{NH}_{3})_{6}]^{3+} & \\mathrm{III.}\\ 0 \\\\\n\\mathrm{D.}\\ [\\mathrm{Ni}(\\mathrm{NH}_{3})_{6}]^{2+} & \\mathrm{IV.}\\ 2\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "[Cr(CN)6]3 1. 0",
+          "latex": "$A$-I, $B$-II, $C$-III, $D$-IV",
           "image": null
         },
         {
           "label": "B",
-          "latex": "[Fe($\\mathrm{H_2O}$)6]2+ Il. 3",
+          "latex": "$A$-III, $B$-IV, $C$-I, $D$-II",
           "image": null
         },
         {
           "label": "C",
-          "latex": "A-II, B-I, C-IV, D-III (D）A-IV, B-C-II, D-",
+          "latex": "$A$-II, $B$-I, $C$-IV, $D$-III",
           "image": null
         },
         {
           "label": "D",
-          "latex": "[Ni(NHs)6]2+ IV. 4 (A）A-II, B-IV, C-1, D-III (B）A-III, B-IV, C-1, D-II",
+          "latex": "$A$-IV, $B$-III, $C$-II, $D$-I",
           "image": null
         }
       ],
@@ -67062,12 +67080,12 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "The correct order of reactivity of following haloarenes towards nucleophilic substitution with aqueous $\\mathrm{Na OH}$ is:",
+        "latex": "The correct order of reactivity of the following haloarenes towards nucleophilic substitution with aqueous $\\mathrm{NaOH}$ is:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q46_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Haloarenes A–D: PhCl, o-nitro, o-OMe, picryl chloride"
+            "alt": "Haloarenes A to D: chlorobenzene, o-nitrochlorobenzene, o-chloroanisole, and 1-chloro-2,4,6-trinitrobenzene"
           }
         ]
       },
@@ -169059,7 +169077,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Natural amino acid)} & \\textbf{List-II (One Letter Code)}\\\\\\mathrm{A.}\\ \\text{Glutamic acid} & \\mathrm{I.}\\ \\text{E}\\\\\\mathrm{B.}\\ \\text{Glutamine} & \\mathrm{II.}\\ \\text{Q}\\\\\\mathrm{C.}\\ \\text{Tyrosine} & \\mathrm{III.}\\ \\text{Y}\\\\\\mathrm{D.}\\ \\text{Tryptophan} & \\mathrm{IV.}\\ \\text{W}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Natural amino acid)} & \\textbf{List-II (One letter code)} \\\\\n\\mathrm{A.}\\ \\text{Glutamic acid} & \\mathrm{I.}\\ \\text{E} \\\\\n\\mathrm{B.}\\ \\text{Glutamine} & \\mathrm{II.}\\ \\text{Q} \\\\\n\\mathrm{C.}\\ \\text{Tyrosine} & \\mathrm{III.}\\ \\text{Y} \\\\\n\\mathrm{D.}\\ \\text{Tryptophan} & \\mathrm{IV.}\\ \\text{W}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -260916,12 +260934,12 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "The equivalent resistance between $ A $ and $ B $ as shown in figure is:",
+        "latex": "The equivalent resistance between $A$ and $B$ as shown in figure is:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q12_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Resistor network A-B with 20k,20k,10k and bypasses"
+            "alt": "Resistor network between A and B"
           }
         ]
       },
@@ -359873,7 +359891,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Arrange the following gases in increasing order of van der Waals constant '$ a$' (A)$\\mathrm{Ar}$(B)$\\mathrm{CH}_{4}$(C)$\\mathrm{H}_{2}\\mathrm{O}$(D)$\\mathrm{C}_{6}\\mathrm{H}_{6}$. Choose the correct option from the following.",
+        "latex": "Arrange the following gases in increasing order of van der Waals constant '$a$':\n\n(A) $\\mathrm{Ar}$\n(B) $\\mathrm{CH}_{4}$\n(C) $\\mathrm{H}_{2}\\mathrm{O}$\n(D) $\\mathrm{C}_{6}\\mathrm{H}_{6}$\n\nChoose the correct option from the following.",
         "images": []
       },
       "options": [
@@ -426439,7 +426457,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Physical Quantity)} & \\textbf{List-II (Dimensional Formula)}\\\\\\mathrm{A.}\\ \\text{Torque} & \\mathrm{I.}\\ ML^{2}T^{-2}\\\\\\mathrm{B.}\\ \\text{Stress} & \\mathrm{II.}\\ ML^{-1}T^{-2}\\\\\\mathrm{C.}\\ \\text{Pressure gradient} & \\mathrm{III.}\\ ML^{-2}T^{-2}\\\\\\mathrm{D.}\\ \\text{Coefficient of viscosity} & \\mathrm{IV.}\\ ML^{-1}T^{-1}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Physical Quantity)} & \\textbf{List-II (Dimensional Formula)} \\\\\n\\mathrm{A.}\\ \\text{Torque} & \\mathrm{I.}\\ ML^{2}T^{-2} \\\\\n\\mathrm{B.}\\ \\text{Stress} & \\mathrm{II.}\\ ML^{-1}T^{-2} \\\\\n\\mathrm{C.}\\ \\text{Pressure gradient} & \\mathrm{III.}\\ ML^{-2}T^{-2} \\\\\n\\mathrm{D.}\\ \\text{Coefficient of viscosity} & \\mathrm{IV.}\\ ML^{-1}T^{-1}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -426492,7 +426510,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Coordination Complex)} & \\textbf{List-II (Number of unpaired electrons)}\\\\\\mathrm{A.}\\ [\\mathrm{Cr}(\\mathrm{CN})_{6}]^{3-} & \\mathrm{I.}\\ \\text{$3$}\\\\\\mathrm{B.}\\ [\\mathrm{Fe}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{2+} & \\mathrm{II.}\\ \\text{$4$}\\\\\\mathrm{C.}\\ [\\mathrm{Co}(\\mathrm{NH}_{3})_{6}]^{3+} & \\mathrm{III.}\\ \\text{$0$}\\\\\\mathrm{D.}\\ [\\mathrm{Ni}(\\mathrm{NH}_{3})_{6}]^{2+} & \\mathrm{IV.}\\ \\text{$2$}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Coordination Complex)} & \\textbf{List-II (Number of unpaired electrons)} \\\\\n\\mathrm{A.}\\ [\\mathrm{Cr}(\\mathrm{CN})_{6}]^{3-} & \\mathrm{I.}\\ 3 \\\\\n\\mathrm{B.}\\ [\\mathrm{Fe}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{2+} & \\mathrm{II.}\\ 4 \\\\\n\\mathrm{C.}\\ [\\mathrm{Co}(\\mathrm{NH}_{3})_{6}]^{3+} & \\mathrm{III.}\\ 0 \\\\\n\\mathrm{D.}\\ [\\mathrm{Ni}(\\mathrm{NH}_{3})_{6}]^{2+} & \\mathrm{IV.}\\ 2\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -434216,28 +434234,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\mathrm{B.}\\ \\text{Stress Il. ML 2 T-2} & \\mathrm{II.}\\ \\text{ML-1 T-1 Coefficient of}\\\\\\mathrm{C.}\\ \\text{Pressure gradient} & \\mathrm{IV.}\\ \\text{ML-1 T-2 viscosity}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Physical Quantity)} & \\textbf{List-II (Dimensional Formula)} \\\\\n\\mathrm{A.}\\ \\text{Torque} & \\mathrm{I.}\\ ML^{2}T^{-2} \\\\\n\\mathrm{B.}\\ \\text{Stress} & \\mathrm{II.}\\ ML^{-1}T^{-2} \\\\\n\\mathrm{C.}\\ \\text{Pressure gradient} & \\mathrm{III.}\\ ML^{-2}T^{-2} \\\\\n\\mathrm{D.}\\ \\text{Coefficient of viscosity} & \\mathrm{IV.}\\ ML^{-1}T^{-1}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "A-II, B-I, C-IV, D-II",
+          "latex": "$A$-II, $B$-I, $C$-IV, $D$-III",
           "image": null
         },
         {
           "label": "B",
-          "latex": "A-IV, B-I, C-II, D-I （C）A-II, B-V, C-I, D-",
+          "latex": "$A$-IV, $B$-II, $C$-III, $D$-I",
           "image": null
         },
         {
           "label": "C",
-          "latex": "Pressure gradient II. ML-1 T-1 Coefficient of",
+          "latex": "$A$-I, $B$-II, $C$-III, $D$-IV",
           "image": null
         },
         {
           "label": "D",
-          "latex": "A-III, B-IV, C-I, D-II",
+          "latex": "$A$-III, $B$-IV, $C$-I, $D$-II",
           "image": null
         }
       ],
@@ -443645,12 +443663,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The equivalent resistance between$A$and$B$as shown in figure is:",
+        "latex": "The equivalent resistance between $A$ and $B$ as shown in figure is:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q12_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Resistor network A-B with 20k,20k,10k and bypasses"
+            "alt": "Resistor network between A and B"
           }
         ]
       },
@@ -1014374,7 +1014392,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Given below are two statements: one is labelled as Assertion$A$and the other is labelled as Reason$R$. Assertion$A$: Electromagnets are made of soft iron. Reason$R$: Soft iron has high permeability and low retentivity. In the light of above statements, choose the most appropriate answer from the options given below.",
+        "latex": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\n\nAssertion (A): Electromagnets are made of soft iron.\n\nReason (R): Soft iron has high permeability and low retentivity.\n\nIn the light of the above statements, choose the most appropriate answer from the options given below.",
         "images": []
       },
       "options": [
@@ -1014853,7 +1014871,7 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q39_stem_figure.png",
             "role": "stem_figure",
-            "alt": "CH3CO(CH2)2CH(CH3)COOH structure"
+            "alt": "Structure of 2-methyl-5-oxohexanoic acid"
           }
         ]
       },
@@ -1014875,7 +1014893,7 @@
         },
         {
           "label": "D",
-          "latex": "5-Formyl-2-methyl hex an oic acid",
+          "latex": "5-Formyl-2-methylhexanoic acid",
           "image": null
         }
       ],
@@ -1014907,7 +1014925,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The descending order of acidity for the following carboxylic acid is- (A)$\\mathrm{CH}_{3}\\mathrm{COOH}$(B)$\\mathrm{F}_{3}\\mathrm{C{-}COOH}$(C)$\\mathrm{Cl CH}_{2}\\mathrm{{-COOH}}$(D)$\\mathrm{FCH}_{2}\\mathrm{{-COOH}}$(E)$\\mathrm{Br CH}_{2}\\mathrm{{-COOH}}$",
+        "latex": "The descending order of acidity for the following carboxylic acids is:\n\n(A) $\\mathrm{CH}_{3}\\mathrm{COOH}$\n(B) $\\mathrm{F}_{3}\\mathrm{C{-}COOH}$\n(C) $\\mathrm{ClCH}_{2}\\mathrm{COOH}$\n(D) $\\mathrm{FCH}_{2}\\mathrm{COOH}$\n(E) $\\mathrm{BrCH}_{2}\\mathrm{COOH}$\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -1014960,12 +1014978,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The correct order of reactivity of following haloarenes towards nucleophilic substitution with aqueous$\\mathrm{Na OH}$is:",
+        "latex": "The correct order of reactivity of the following haloarenes towards nucleophilic substitution with aqueous $\\mathrm{NaOH}$ is:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q46_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Haloarenes A–D: PhCl, o-nitro, o-OMe, picryl chloride"
+            "alt": "Haloarenes A to D: chlorobenzene, o-nitrochlorobenzene, o-chloroanisole, and 1-chloro-2,4,6-trinitrobenzene"
           }
         ]
       },
@@ -1015072,12 +1015090,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Major product formed in the following reaction is",
+        "latex": "Major product formed in the following reaction is:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q48_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Pent-4-enoic acid with Br2/NaHCO3"
+            "alt": "Pent-4-enoic acid treated with Br2 and NaHCO3"
           }
         ]
       },
@@ -1015106,7 +1015124,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q48_opt_C.png",
             "role": "option_figure",
-            "alt": "bromolactone with CH2Br"
+            "alt": "5-(bromomethyl)dihydrofuran-2-one"
           }
         },
         {
@@ -1016343,7 +1016361,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Which of the following have same number of significant figures? (A)$0.00253$(B)$1.0003$(C)$15.0$(D)$163$. Choose the correct answer from the options given below",
+        "latex": "Which of the following have same number of significant figures?\n\n(A) $0.00253$\n(B) $1.0003$\n(C) $15.0$\n(D) $163$\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -1016396,7 +1016414,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Arrange the following gases in increasing order of van der Waals constant '$a$' (A)$\\mathrm{Ar}$(B)$\\mathrm{CH}_{4}$(C)$\\mathrm{H}_{2}\\mathrm{O}$(D)$\\mathrm{C}_{6}\\mathrm{H}_{6}$. Choose the correct option from the following.",
+        "latex": "Arrange the following gases in increasing order of van der Waals constant '$a$':\n\n(A) $\\mathrm{Ar}$\n(B) $\\mathrm{CH}_{4}$\n(C) $\\mathrm{H}_{2}\\mathrm{O}$\n(D) $\\mathrm{C}_{6}\\mathrm{H}_{6}$\n\nChoose the correct option from the following.",
         "images": []
       },
       "options": [
@@ -1017303,7 +1017321,7 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q49_stem_figure.png",
             "role": "stem_figure",
-            "alt": "4-nitrotoluene then Br2; H2/Pd; NaNO2/HCl; H3PO2"
+            "alt": "4-nitrotoluene treated with Br2, then H2/Pd, then NaNO2/HCl, then H3PO2"
           }
         ]
       },
@@ -1017323,7 +1017341,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q49_opt_B.png",
             "role": "option_figure",
-            "alt": "bromo-methylphenol structure B"
+            "alt": "2-bromo-4-methylphenol"
           }
         },
         {
@@ -1017341,7 +1017359,7 @@
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q49_opt_D.png",
             "role": "option_figure",
-            "alt": "bromo-methylphenol structure D"
+            "alt": "3-bromo-4-methylphenol"
           }
         }
       ],
@@ -1017373,35 +1017391,45 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The correct reaction profile diagram for a positive catalyst reaction.",
-        "images": [
-          {
-            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q42_stem_figure.png",
-            "role": "stem_figure",
-            "alt": "Four energy vs reaction coordinate catalyst profiles"
-          }
-        ]
+        "latex": "The correct reaction profile diagram for a positive catalyst reaction is:",
+        "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "(A) without catalyst lower then with catalyst higher peak",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q42_opt_A.png",
+            "role": "option_figure",
+            "alt": "Energy profile: without catalyst lower peak, with catalyst higher peak and a different product"
+          }
         },
         {
           "label": "B",
-          "latex": "(B) with catalyst lower activation energy than without",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q42_opt_B.png",
+            "role": "option_figure",
+            "alt": "Energy profile: with catalyst lower activation energy than without catalyst"
+          }
         },
         {
           "label": "C",
-          "latex": "(C) with catalyst higher peak left of without",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q42_opt_C.png",
+            "role": "option_figure",
+            "alt": "Energy profile: with catalyst higher peak, shifted left of the uncatalysed peak"
+          }
         },
         {
           "label": "D",
-          "latex": "(D) dashed without higher; solid with lower",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q42_opt_D.png",
+            "role": "option_figure",
+            "alt": "Energy profile: dashed curve with catalyst higher than the solid curve without catalyst"
+          }
         }
       ],
       "marks": 4,
@@ -1069923,35 +1069951,45 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "The correct reaction profile diagram for a positive catalyst reaction.",
-        "images": [
-          {
-            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q42_stem_figure.png",
-            "role": "stem_figure",
-            "alt": "Four energy vs reaction coordinate catalyst profiles"
-          }
-        ]
+        "latex": "The correct reaction profile diagram for a positive catalyst reaction is:",
+        "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "(A) without catalyst lower then with catalyst higher peak",
-          "image": "assets/chapters/chemistry/chemical-kinetics/q156_option_A.png"
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q42_opt_A.png",
+            "role": "option_figure",
+            "alt": "Energy profile: without catalyst lower peak, with catalyst higher peak and a different product"
+          }
         },
         {
           "label": "B",
-          "latex": "(B) with catalyst lower activation energy than without",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q42_opt_B.png",
+            "role": "option_figure",
+            "alt": "Energy profile: with catalyst lower activation energy than without catalyst"
+          }
         },
         {
           "label": "C",
-          "latex": "(C) with catalyst higher peak left of without",
-          "image": "assets/chapters/chemistry/chemical-kinetics/q156_option_C.png"
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q42_opt_C.png",
+            "role": "option_figure",
+            "alt": "Energy profile: with catalyst higher peak, shifted left of the uncatalysed peak"
+          }
         },
         {
           "label": "D",
-          "latex": "(D) dashed without higher; solid with lower",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q42_opt_D.png",
+            "role": "option_figure",
+            "alt": "Energy profile: dashed curve with catalyst higher than the solid curve without catalyst"
+          }
         }
       ],
       "marks": 4,
@@ -1075246,7 +1075284,171 @@
       "year": 2023,
       "shift": null,
       "session_label": null
+    },
+    {
+      "id": "physics:magnetic-properties-of-matter:q061",
+      "stem": {
+        "latex": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\n\nAssertion (A): Electromagnets are made of soft iron.\n\nReason (R): Soft iron has high permeability and low retentivity.\n\nIn the light of the above statements, choose the most appropriate answer from the options given below.",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$A$is not correct but$R$is correct",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$A$is correct but$R$is not correct",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Both$A$and$R$are correct and$R$is the correct explanation of$A$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Both$A$and$R$are correct but$R$is NOT the correct explanation of$A$",
+          "image": null
+        }
+      ],
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      }
+    },
+    {
+      "id": "chemistry:general-organic-chemistry:q216",
+      "stem": {
+        "latex": "The correct IUPAC nomenclature for the following compound is:",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q39_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Structure of 2-methyl-5-oxohexanoic acid"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "2-Methyl-5-oxohexanoic acid",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "2-Formyl-5-methylhexan-6-oic acid",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "5-Methyl-2-oxohexan-6-oic acid",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "5-Formyl-2-methylhexanoic acid",
+          "image": null
+        }
+      ],
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      }
+    },
+    {
+      "id": "chemistry:general-organic-chemistry:q217",
+      "stem": {
+        "latex": "The descending order of acidity for the following carboxylic acids is:\n\n(A) $\\mathrm{CH}_{3}\\mathrm{COOH}$\n(B) $\\mathrm{F}_{3}\\mathrm{C{-}COOH}$\n(C) $\\mathrm{ClCH}_{2}\\mathrm{COOH}$\n(D) $\\mathrm{FCH}_{2}\\mathrm{COOH}$\n(E) $\\mathrm{BrCH}_{2}\\mathrm{COOH}$\n\nChoose the correct answer from the options given below:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$B>C>D>E>A$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$E>D>B>A>C$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$B>D>C>E>A$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$D>B>A>E>C$",
+          "image": null
+        }
+      ],
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      }
+    },
+    {
+      "id": "chemistry:carboxylic-acid-derivatives:q058",
+      "stem": {
+        "latex": "Major product formed in the following reaction is:",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q48_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Pent-4-enoic acid treated with Br2 and NaHCO3"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q48_opt_A.png",
+            "role": "option_figure",
+            "alt": "4,5-dibromopentanoic acid"
+          }
+        },
+        {
+          "label": "B",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q48_opt_B.png",
+            "role": "option_figure",
+            "alt": "4-bromopentanoic acid"
+          }
+        },
+        {
+          "label": "C",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q48_opt_C.png",
+            "role": "option_figure",
+            "alt": "5-(bromomethyl)dihydrofuran-2-one"
+          }
+        },
+        {
+          "label": "D",
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-08-apr-shift-2/q48_opt_D.png",
+            "role": "option_figure",
+            "alt": "5-bromopentanoic acid"
+          }
+        }
+      ],
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      }
     }
   ],
-  "count": 21516
+  "count": 21520
 }
