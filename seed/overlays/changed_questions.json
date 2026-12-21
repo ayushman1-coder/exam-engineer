@@ -63888,28 +63888,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "List I(Industry) List Il(Waste Generated)",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Industry)} & \\textbf{List-II (Waste generated)} \\\\\n\\mathrm{A.}\\ \\text{Steel plants} & \\mathrm{I.}\\ \\text{Slag} \\\\\n\\mathrm{B.}\\ \\text{Thermal power plants} & \\mathrm{II.}\\ \\text{Fly ash} \\\\\n\\mathrm{C.}\\ \\text{Fertilizer industries} & \\mathrm{III.}\\ \\text{Gypsum} \\\\\n\\mathrm{D.}\\ \\text{Paper mills} & \\mathrm{IV.}\\ \\text{Bio-degradable wastes}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "-(IV), ",
+          "latex": "$(A)$-I, $(B)$-II, $(C)$-III, $(D)$-IV",
           "image": null
         },
         {
           "label": "B",
-          "latex": "-(I), ",
+          "latex": "$(A)$-III, $(B)$-IV, $(C)$-I, $(D)$-II",
           "image": null
         },
         {
           "label": "C",
-          "latex": "-(II), ",
+          "latex": "$(A)$-II, $(B)$-III, $(C)$-IV, $(D)$-I",
           "image": null
         },
         {
           "label": "D",
-          "latex": "-(IⅢI)",
+          "latex": "$(A)$-IV, $(B)$-I, $(C)$-II, $(D)$-III",
           "image": null
         }
       ],
@@ -63921,7 +63921,7 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "Fly as his a fine by-product recovered from gases of burning coal in thermal powerplants.Gypsum is the waste of fertiliser industry.Non-cellulosic part of plant is wastes of paper industry and it is biodegradable.",
+        "latex": "Correct option: $(A)$-I, $(B)$-II, $(C)$-III, $(D)$-IV (A).\n\nA - Steel plants : They generate waste in the form of slag (III), which is a by-product of the smelting process used in steel production. \n\nB - Thermal power plants : These plants generate fly ash (II) as a by-product of coal combustion. \n\nC - Fertilizer industries : The manufacture of phosphate fertilizers can produce gypsum (I) as a waste product. \n\nD - Paper mills : They generate bio-degradable wastes (IV) as a result of the pulp and papermaking processes. \n\nTherefore, the correct option is A : (A)-(III), (B)-(II), (D)-(I), (C)-(IV).",
         "status": "ready",
         "images": []
       },
@@ -63939,28 +63939,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List I with List ll List I Industry List l Il Waste Generated",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Industry)} & \\textbf{List-II (Waste generated)} \\\\\n\\mathrm{A.}\\ \\text{Steel plants} & \\mathrm{I.}\\ \\text{Slag} \\\\\n\\mathrm{B.}\\ \\text{Thermal power plants} & \\mathrm{II.}\\ \\text{Fly ash} \\\\\n\\mathrm{C.}\\ \\text{Fertilizer industries} & \\mathrm{III.}\\ \\text{Gypsum} \\\\\n\\mathrm{D.}\\ \\text{Paper mills} & \\mathrm{IV.}\\ \\text{Bio-degradable wastes}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "-(II), ",
+          "latex": "$(A)$-I, $(B)$-II, $(C)$-III, $(D)$-IV",
           "image": null
         },
         {
           "label": "B",
-          "latex": "-(I), ",
+          "latex": "$(A)$-III, $(B)$-IV, $(C)$-I, $(D)$-II",
           "image": null
         },
         {
           "label": "C",
-          "latex": "-(II), ",
+          "latex": "$(A)$-II, $(B)$-III, $(C)$-IV, $(D)$-I",
           "image": null
         },
         {
           "label": "D",
-          "latex": "-(III)",
+          "latex": "$(A)$-IV, $(B)$-I, $(C)$-II, $(D)$-III",
           "image": null
         }
       ],
@@ -63972,7 +63972,7 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "waste of fertiliser industry.Non-cellulosic part of plant is wastes of paper industry and it is biodegradable. (A)Respiration (B)Burning of coal (C)Deforestation (D) Burning of petroleum",
+        "latex": "Correct option: $(A)$-I, $(B)$-II, $(C)$-III, $(D)$-IV (A).\n\nA - Steel plants : They generate waste in the form of slag (III), which is a by-product of the smelting process used in steel production. \n\nB - Thermal power plants : These plants generate fly ash (II) as a by-product of coal combustion. \n\nC - Fertilizer industries : The manufacture of phosphate fertilizers can produce gypsum (I) as a waste product. \n\nD - Paper mills : They generate bio-degradable wastes (IV) as a result of the pulp and papermaking processes. \n\nTherefore, the correct option is A : (A)-(III), (B)-(II), (D)-(I), (C)-(IV).",
         "status": "ready",
         "images": []
       },
@@ -76282,28 +76282,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-ll. List-IPolymer List-ll Type/Class",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Polymer)} & \\textbf{List-II (Type / class)} \\\\\n\\mathrm{A.}\\ \\text{Nylon-2-nylon-6} & \\mathrm{I.}\\ \\text{Biodegradable polymer} \\\\\n\\mathrm{B.}\\ \\text{Buna-N} & \\mathrm{II.}\\ \\text{Synthetic rubber} \\\\\n\\mathrm{C.}\\ \\text{Urea-formaldehyde resin} & \\mathrm{III.}\\ \\text{Thermosetting polymer} \\\\\n\\mathrm{D.}\\ \\text{Dacron} & \\mathrm{IV.}\\ \\text{Polyester}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "Nylon-2-Nylon-6 1. Thermosetting polymer",
+          "latex": "$A \\rightarrow$ IV; $B \\rightarrow$ I; $C \\rightarrow$ II; $D \\rightarrow$ III",
           "image": null
         },
         {
           "label": "B",
-          "latex": "A \\rightarrow II;B \\rightarrow III;C\\rightarrow I; D \\rightarrow IV",
+          "latex": "$A \\rightarrow$ I; $B \\rightarrow$ II; $C \\rightarrow$ III; $D \\rightarrow$ IV",
           "image": null
         },
         {
           "label": "C",
-          "latex": "Urea formaldehyde resin II. Synthetic rubber",
+          "latex": "$A \\rightarrow$ IV; $B \\rightarrow$ III; $C \\rightarrow$ I; $D \\rightarrow$ II",
           "image": null
         },
         {
           "label": "D",
-          "latex": "A \\rightarrow II; B \\rightarrow I;C \\rightarrow IV;D \\rightarrow III",
+          "latex": "$A \\rightarrow$ II; $B \\rightarrow$ I; $C \\rightarrow$ IV; $D \\rightarrow$ III",
           "image": null
         }
       ],
@@ -169632,36 +169632,28 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Given below are two statements: Statement I: Pressure in a reservoir of water is same at all points at the same level of water. In the light of the above statements,choose the correct answer from the options given below：",
+        "latex": "Given below are two statements:\n\nStatement I: Pressure in a reservoir of water is same at all points at the same level of water.\n\nStatement II: The pressure applied to enclosed water is transmitted in all directions equally.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/physics/mechanical-properties-of-fluids/q120_option_A.png",
-            "role": "option_figure",
-            "alt": "option A for Q120"
-          }
+          "latex": "Both Statement I and Statement II are false",
+          "image": null
         },
         {
           "label": "B",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/physics/mechanical-properties-of-fluids/q120_option_B.png",
-            "role": "option_figure",
-            "alt": "option B for Q120"
-          }
+          "latex": "Statement I is true but Statement II is false",
+          "image": null
         },
         {
           "label": "C",
-          "latex": "Statement is false but Statement II is true",
+          "latex": "Statement I is false but Statement II is true",
           "image": null
         },
         {
           "label": "D",
-          "latex": "Both Statement I and Statement IIaretrue",
+          "latex": "Both Statement I and Statement II are true",
           "image": null
         }
       ],
@@ -261686,12 +261678,12 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "The equivalent resistance of the circuit shown below between points $ a $ and $ b $ is:",
+        "latex": "The equivalent resistance of the circuit shown below between points $a$ and $b$ is:",
         "images": [
           {
             "path": "assets/chapters/physics/current-electricity/q293_stem_figure.png",
             "role": "stem_figure",
-            "alt": "triangular network with 4ohm and 16ohm"
+            "alt": "Triangular resistor network with 4 ohm and 16 ohm resistors"
           }
         ]
       },
@@ -268535,28 +268527,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List I with List Il: List 1 List Il",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Degrees of freedom)} & \\textbf{List-II (Gas type)} \\\\\n\\mathrm{A.}\\ \\text{3 translational degrees of freedom} & \\mathrm{I.}\\ \\text{Monoatomic gases} \\\\\n\\mathrm{B.}\\ \\text{3 translational and 2 rotational degrees of freedom} & \\mathrm{II.}\\ \\text{Rigid diatomic gases} \\\\\n\\mathrm{C.}\\ \\text{3 translational, 2 rotational and 1 vibrational degree of freedom} & \\mathrm{III.}\\ \\text{Non-rigid diatomic gases} \\\\\n\\mathrm{D.}\\ \\text{3 translational, 3 rotational and more than one vibrational degree of freedom} & \\mathrm{IV.}\\ \\text{Polyatomic gases}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "3 Translational degrees of freedom ()Mono atomic gases",
+          "latex": "$A$-I, $B$-II, $C$-III, $D$-IV",
           "image": null
         },
         {
           "label": "B",
-          "latex": "3 Translational, 2 rotational degrees of freedoms (ll)Polyatomic gases",
+          "latex": "$A$-IV, $B$-III, $C$-II, $D$-I",
           "image": null
         },
         {
           "label": "C",
-          "latex": "3 Translational, 2 rotational and 1 vibrational degrees of freedom(ll)Rigid diatomic gases",
+          "latex": "$A$-I, $B$-III, $C$-II, $D$-IV",
           "image": null
         },
         {
           "label": "D",
-          "latex": "3 Translational, 3 rotational and more than one vibrational degrees of freedom(Iv)Nonrigid diatomic gases Choose the correct answer from the options given below:",
+          "latex": "$A$-II, $B$-IV, $C$-I, $D$-III",
           "image": null
         }
       ],
@@ -268568,7 +268560,7 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "The formula for degree of freedom is given by f=3N-kwhereN is the number of particles,k is the individual axes.A nonrigid diatomic molecule has one extra degree of freedom than a rigid one.This is the vibrational degree of freedom.Hence,ithas6degrees of freedom.So,a nonrigid diatomic gas has3translational,2 rotational and1vibrational degrees of freedom.A polyatomic gas has more than two atoms per molecule.Hence， freedom. vibrational modes,the total internal energy of the system will be: (A)11RT (B) 8RT (C) 4RT (D) 16RT",
+        "latex": "Correct option: $A$-I, $B$-II, $C$-III, $D$-IV (A).\n\nEach gas type is matched by counting its degrees of freedom.\n\nA monatomic gas molecule is a point mass: only 3 translational degrees of freedom. So (C) matches (I).\n\nA rigid diatomic molecule has 3 translational and 2 rotational degrees of freedom; rotation about the bond axis does not count and the bond length is fixed, so there is no vibration. So (B) matches (III).\n\nA non-rigid diatomic molecule can also vibrate along the bond, adding 1 vibrational mode: 3 translational, 2 rotational and 1 vibrational. So (A) matches (IV).\n\nA non-linear polyatomic molecule rotates about all three axes (3 rotational) and, when not rigid, has several vibrational modes: 3 translational, 3 rotational and more than one vibrational. So (D) matches (II).\n\nThe match is (C)-(I), (B)-(III), (A)-(IV), (D)-(II).\n\nHence, the correct option is (C).",
         "status": "ready",
         "images": []
       },
@@ -382871,7 +382863,7 @@
       "section": null,
       "type": "assert_reason",
       "stem": {
-        "latex": "The position-time graphs for two students $A$ and $B$ returning from the school to their homes are shown in figure. (A)$A$ lives closer to the school (B)$B$ lives closer to the school (C)$A$ takes lesser time to reach home (D)$A$ travels faster than $ B$(E)$B$ travels faster than $ A$.\n\nChoose the correct answer from the options given below.",
+        "latex": "The position-time graphs for two students $A$ and $B$ returning from the school to their homes are shown in figure.\n\n(A) $A$ lives closer to the school\n(B) $B$ lives closer to the school\n(C) $A$ takes lesser time to reach home\n(D) $A$ travels faster than $B$\n(E) $B$ travels faster than $A$\n\nChoose the correct answer from the options given below.",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q02_stem_figure.png",
@@ -382883,34 +382875,34 @@
       "options": [
         {
           "label": "A",
-          "latex": "$(A)$, $(C)$and$(D)$only",
+          "latex": "$(A)$, $(C)$ and $(D)$ only",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$(A)$, $(C)$and$(E)$only",
+          "latex": "$(A)$, $(C)$ and $(E)$ only",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$(B)$and$(E)$only",
+          "latex": "$(B)$ and $(E)$ only",
           "image": null
         },
         {
           "label": "D",
-          "latex": "$(A)$and$(E)$only",
+          "latex": "$(A)$ and $(E)$ only",
           "image": null
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "C",
+        "correct_option": "D",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": "The root mean squared velocity of a gas is given by 3RT U= M U\\alpha \\sqrtT Let T=300KT2=600K Taking velocity ratios at the given temperatures, T 300 1 $\\mathrm{U_2}$ 600 The de Broglie wavelength is given by入 h So, mu \\alpha 1 U The ratio of the wavelengths is cadxl metal is shown in figure.The work function of the surface is Potential (V)volt 一 Stopping 8 9 10 v(\\times 10'4 Hz) (A) 2.98eV (B) 2.07eV (C)1.36eV",
+        "latex": "Correct option: $(A)$and$(E)$only (D).\n\nFrom the graphs in the question, it can be seen\n\n$_{B}>_{A}v_{B}>v_{A}$\n\n$∴$ Statement (E) is correct.\n\nAlso, $x_{A}<x_{B}$, A lives closer to school.\n\n$∴$ Statement $(A)$ is correct.\n\nBoth graphs end at the same instant, so A and B reach home at the same time. But B leaves school later than A (B's graph starts after $t=0$), so B takes less time than A to reach home.\n\n$∴$ Statements (D), (B) and (C) are incorrect, and the correct answer is (A) and (E) only.",
         "status": "ready",
         "images": []
       },
@@ -427432,7 +427424,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Degrees of Freedom)} & \\textbf{List-II (Gas Type)}\\\\\\mathrm{A.}\\ \\text{$3$Translational degrees of freedom} & \\mathrm{I.}\\ \\text{Monoatomic gases}\\\\\\mathrm{B.}\\ \\text{$3$Translational,$2$rotational degrees of freedom} & \\mathrm{II.}\\ \\text{Rigid diatomic gases}\\\\\\mathrm{C.}\\ \\text{$3$Translational,$2$rotational and$1$vibrational degrees of freedom} & \\mathrm{III.}\\ \\text{Non rigid diatomic gases}\\\\\\mathrm{D.}\\ \\text{$3$Translational,$3$rotational and more than one vibrational degrees of freedom} & \\mathrm{IV.}\\ \\text{Polyatomic gases}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Degrees of freedom)} & \\textbf{List-II (Gas type)} \\\\\n\\mathrm{A.}\\ \\text{3 translational degrees of freedom} & \\mathrm{I.}\\ \\text{Monoatomic gases} \\\\\n\\mathrm{B.}\\ \\text{3 translational and 2 rotational degrees of freedom} & \\mathrm{II.}\\ \\text{Rigid diatomic gases} \\\\\n\\mathrm{C.}\\ \\text{3 translational, 2 rotational and 1 vibrational degree of freedom} & \\mathrm{III.}\\ \\text{Non-rigid diatomic gases} \\\\\n\\mathrm{D.}\\ \\text{3 translational, 3 rotational and more than one vibrational degree of freedom} & \\mathrm{IV.}\\ \\text{Polyatomic gases}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -427485,7 +427477,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Industry)} & \\textbf{List-II (Waste Generated)}\\\\\\mathrm{A.}\\ \\text{Steel plants} & \\mathrm{I.}\\ \\text{Slag}\\\\\\mathrm{B.}\\ \\text{Thermal power plants} & \\mathrm{II.}\\ \\text{Fly ash}\\\\\\mathrm{C.}\\ \\text{Fertilizer Industries} & \\mathrm{III.}\\ \\text{Gypsum}\\\\\\mathrm{D.}\\ \\text{Paper mills} & \\mathrm{IV.}\\ \\text{Bio-degradable wastes}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Industry)} & \\textbf{List-II (Waste generated)} \\\\\n\\mathrm{A.}\\ \\text{Steel plants} & \\mathrm{I.}\\ \\text{Slag} \\\\\n\\mathrm{B.}\\ \\text{Thermal power plants} & \\mathrm{II.}\\ \\text{Fly ash} \\\\\n\\mathrm{C.}\\ \\text{Fertilizer industries} & \\mathrm{III.}\\ \\text{Gypsum} \\\\\n\\mathrm{D.}\\ \\text{Paper mills} & \\mathrm{IV.}\\ \\text{Bio-degradable wastes}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -427538,28 +427530,28 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I (Polymer)} & \\textbf{List-II (Type / Class)}\\\\\\mathrm{A.}\\ \\text{Nylon-$2$-Nylon-$6$} & \\mathrm{I.}\\ \\text{Biodegradable polymer}\\\\\\mathrm{B.}\\ \\text{Buna-N} & \\mathrm{II.}\\ \\text{Synthetic rubber}\\\\\\mathrm{C.}\\ \\text{Urea-formaldehyde resin} & \\mathrm{III.}\\ \\text{Thermosetting polymer}\\\\\\mathrm{D.}\\ \\text{Dacron} & \\mathrm{IV.}\\ \\text{Polyester}\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Polymer)} & \\textbf{List-II (Type / class)} \\\\\n\\mathrm{A.}\\ \\text{Nylon-2-nylon-6} & \\mathrm{I.}\\ \\text{Biodegradable polymer} \\\\\n\\mathrm{B.}\\ \\text{Buna-N} & \\mathrm{II.}\\ \\text{Synthetic rubber} \\\\\n\\mathrm{C.}\\ \\text{Urea-formaldehyde resin} & \\mathrm{III.}\\ \\text{Thermosetting polymer} \\\\\n\\mathrm{D.}\\ \\text{Dacron} & \\mathrm{IV.}\\ \\text{Polyester}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "$A\\rightarrow$IV;$B\\rightarrow$I;$C\\rightarrow$II;$D\\rightarrow$II",
+          "latex": "$A \\rightarrow$ IV; $B \\rightarrow$ I; $C \\rightarrow$ II; $D \\rightarrow$ III",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$A\\rightarrow$I;$B\\rightarrow$II;$C\\rightarrow$III;$D\\rightarrow$IV",
+          "latex": "$A \\rightarrow$ I; $B \\rightarrow$ II; $C \\rightarrow$ III; $D \\rightarrow$ IV",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$A\\rightarrow$IV;$B\\rightarrow$III;$C\\rightarrow$I;$D\\rightarrow$II",
+          "latex": "$A \\rightarrow$ IV; $B \\rightarrow$ III; $C \\rightarrow$ I; $D \\rightarrow$ II",
           "image": null
         },
         {
           "label": "D",
-          "latex": "$A\\rightarrow$II;$B\\rightarrow$I;$C\\rightarrow$IV;$D\\rightarrow$III",
+          "latex": "$A \\rightarrow$ II; $B \\rightarrow$ I; $C \\rightarrow$ IV; $D \\rightarrow$ III",
           "image": null
         }
       ],
@@ -1018494,7 +1018486,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The position-time graphs for two students$A$and$B$returning from the school to their homes are shown in figure. (A)$A$lives closer to the school (B)$B$lives closer to the school (C)$A$takes lesser time to reach home (D)$A$travels faster than$B$(E)$B$travels faster than$A$. Choose the correct answer from the options given below.",
+        "latex": "The position-time graphs for two students $A$ and $B$ returning from the school to their homes are shown in figure.\n\n(A) $A$ lives closer to the school\n(B) $B$ lives closer to the school\n(C) $A$ takes lesser time to reach home\n(D) $A$ travels faster than $B$\n(E) $B$ travels faster than $A$\n\nChoose the correct answer from the options given below.",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q02_stem_figure.png",
@@ -1018506,22 +1018498,22 @@
       "options": [
         {
           "label": "A",
-          "latex": "$(A)$, $(C)$and$(D)$only",
+          "latex": "$(A)$, $(C)$ and $(D)$ only",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$(A)$, $(C)$and$(E)$only",
+          "latex": "$(A)$, $(C)$ and $(E)$ only",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$(B)$and$(E)$only",
+          "latex": "$(B)$ and $(E)$ only",
           "image": null
         },
         {
           "label": "D",
-          "latex": "$(A)$and$(E)$only",
+          "latex": "$(A)$ and $(E)$ only",
           "image": null
         }
       ],
@@ -1018824,34 +1018816,34 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The equivalent resistance of the circuit shown below between points$a$and$b$is:",
+        "latex": "The equivalent resistance of the circuit shown below between points $a$ and $b$ is:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q12_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Triangle resistor network with 4 ohm and 16 ohm"
+            "alt": "Triangular resistor network with 4 ohm and 16 ohm resistors"
           }
         ]
       },
       "options": [
         {
           "label": "A",
-          "latex": "$16\\, Omega$",
+          "latex": "$16\\,\\Omega$",
           "image": null
         },
         {
           "label": "B",
-          "latex": "$3.2\\, Omega$",
+          "latex": "$3.2\\,\\Omega$",
           "image": null
         },
         {
           "label": "C",
-          "latex": "$24\\, Omega$",
+          "latex": "$24\\,\\Omega$",
           "image": null
         },
         {
           "label": "D",
-          "latex": "$20\\, Omega$",
+          "latex": "$20\\,\\Omega$",
           "image": null
         }
       ],
@@ -1019691,12 +1019683,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Identify the correct order of reactivity for the following pairs towards the respective mechanism. Choose the correct answer from the options given below.",
+        "latex": "Identify the correct order of reactivity for the following pairs towards the respective mechanism.\n\nChoose the correct answer from the options given below.",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q46_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Four reactivity comparison pairs A–D for SN1/SN2/EAS/NAS"
+            "alt": "Reactivity pairs labelled A to D"
           }
         ]
       },
@@ -1020844,7 +1020836,7 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "If the mean of the frequency distribution Class:$0$–$10$,$10$–$20$,$20$–$30$,$30$–$40$,$40$–$50$; Frequency:$2$,$3$,$x$,$5$,$4$is$28$, then its variance is _____.",
+        "latex": "If the mean of the frequency distribution\n\n\\begin{array}{|c|c|c|c|c|c|}\n\\hline\n\\text{Class} & 0\\text{--}10 & 10\\text{--}20 & 20\\text{--}30 & 30\\text{--}40 & 40\\text{--}50 \\\\\n\\hline\n\\text{Frequency} & 2 & 3 & x & 5 & 4 \\\\\n\\hline\n\\end{array}\n\nis $28$, then its variance is ______.",
         "images": []
       },
       "options": [],
@@ -1021577,62 +1021569,56 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Isomeric amines with molecular formula$\\mathrm{C}_{8}\\mathrm{H}_{11}\\mathrm{N}$give the following tests. Isomer$(P)$: Reacts with Hinsberg's reagent to give solid soluble in$\\mathrm{Na OH}$. Isomer$(Q)$: Reacts with Hinsberg's reagent to give solid insoluble in$\\mathrm{Na OH}$. Isomer$(R)$: Reacts with$\\mathrm{HONO}$followed by$\\beta$-naphthol in$\\mathrm{Na OH}$to give red dye. Isomers$(P)$,$(Q)$and$(R)$respectively are",
-        "images": [
-          {
-            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q48_stem_figure.png",
-            "role": "stem_figure",
-            "alt": "Four option panels of isomeric amines P,Q,R"
-          }
-        ]
+        "latex": "Isomeric amines with molecular formula $\\mathrm{C_8H_{11}N}$ give the following tests.\n\nIsomer $(P)$: Can be prepared by Gabriel phthalimide synthesis\n\nIsomer $(Q)$: Reacts with Hinsberg's reagent to give a solid insoluble in $\\mathrm{NaOH}$\n\nIsomer $(R)$: Reacts with $\\mathrm{HONO}$ followed by $\\beta$-naphthol in $\\mathrm{NaOH}$ to give a red dye\n\nIsomers $(P)$, $(Q)$ and $(R)$ respectively are:",
+        "images": []
       },
       "options": [
         {
           "label": "A",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q48_stem_figure.png",
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q48_opt_A.png",
             "role": "option_figure",
-            "alt": "Option A amine set"
+            "alt": "Option A: N-methylbenzylamine, 2-phenylethanamine, N-methyl-2-methylaniline"
           }
         },
         {
           "label": "B",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q48_stem_figure.png",
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q48_opt_B.png",
             "role": "option_figure",
-            "alt": "Option B amine set"
+            "alt": "Option B: 2-phenylethanamine, N-methyl-2-methylaniline, 4-ethylaniline"
           }
         },
         {
           "label": "C",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q48_stem_figure.png",
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q48_opt_C.png",
             "role": "option_figure",
-            "alt": "Option C amine set"
+            "alt": "Option C: 2-ethylaniline, 2-phenylethanamine, N-ethylaniline"
           }
         },
         {
           "label": "D",
           "latex": "",
           "image": {
-            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q48_stem_figure.png",
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q48_opt_D.png",
             "role": "option_figure",
-            "alt": "Option D amine set"
+            "alt": "Option D: 2-phenylethanamine, N,N-dimethylaniline, 2-ethylaniline"
           }
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "D",
+        "correct_option": "B",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": "Correct option: (D).\n\n(P) Gabriel phthalimide synthesis gives only primary amines with the $NH_{2}$ on an sp³ carbon, such as 2-phenylethanamine, $C_{6}H_{5}CH_{2}CH_{2}NH_{2}$; aromatic amines such as 2-ethylaniline cannot be made this way.\n\n(Q) A secondary amine reacts with Hinsberg's reagent to give an N,N-disubstituted sulphonamide, which has no acidic N–H and is insoluble in NaOH.\n\n(R) A primary aromatic amine, such as 4-ethylaniline, forms a diazonium salt with HONO at 273–278 K, which couples with β-naphthol in NaOH to give a red dye.\n\nOption (C) is the only one that meets all three tests: P = 2-phenylethanamine, Q a secondary amine and R = 4-ethylaniline. But its Q, as printed, o-$CH_{3}C_{6}H_{4}CH_{2}NHCH_{3}$, has the formula $C_{9}H_{13}N$, so it is not an isomer of $C_{8}H_{11}N$. Option (A) has an aromatic amine as P, option (B) a secondary amine as P, and option (D) a tertiary amine, N,N-dimethylaniline, as Q, which does not react with Hinsberg's reagent.\n\nNo option gives three isomers of $C_{8}H_{11}N$ that pass all three tests, so this question is treated as a bonus.",
+        "latex": "Correct option: (B). The NTA final key marks this question as dropped.\n\n(P) Gabriel phthalimide synthesis gives only primary amines with the $NH_{2}$ on an sp³ carbon, such as 2-phenylethanamine, $C_{6}H_{5}CH_{2}CH_{2}NH_{2}$; aromatic amines such as 2-ethylaniline cannot be made this way.\n\n(Q) A secondary amine reacts with Hinsberg's reagent to give an N,N-disubstituted sulphonamide, which has no acidic N–H and is insoluble in NaOH.\n\n(R) A primary aromatic amine, such as 4-ethylaniline, forms a diazonium salt with HONO at 273–278 K, which couples with β-naphthol in NaOH to give a red dye.\n\nOption (B) is the set that meets all three tests: P is 2-phenylethanamine, Q is the secondary amine $N$-methyl-2-methylaniline, and R is 4-ethylaniline. Each of those structures has formula $C_{8}H_{11}N$.\n\nOption (A) has a secondary amine as P, which Gabriel phthalimide synthesis does not prepare. Option (C) has an aromatic primary amine as P, which also cannot be made by Gabriel synthesis. Option (D) has the tertiary amine $N,N$-dimethylaniline as Q, and a tertiary amine does not give a solid with Hinsberg's reagent.\n\nThe NTA final key marks this question as dropped.",
         "status": "ready",
         "images": [],
         "source": "examside",
@@ -1021652,46 +1021638,62 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The major product '$P$' formed in the given reaction is",
+        "latex": "The major product $P$ formed in the given reaction is:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q39_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Reaction of unsaturated ester with alk. KMnO4/H3O+ and options A–D"
+            "alt": "Naphthalene ester heated with alkaline KMnO4, then acidified, giving product P"
           }
         ]
       },
       "options": [
         {
           "label": "A",
-          "latex": "Product with$\\mathrm{COOH}$and$\\mathrm{CH}_{2}\\mathrm{COOH}$(A)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q39_opt_A.png",
+            "role": "option_figure",
+            "alt": "Option A: naphthalene diol with CH2COOH and CH2COOH side chains"
+          }
         },
         {
           "label": "B",
-          "latex": "Product with$\\mathrm{COOH}$and$\\mathrm{COCH}_{3}$(B)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q39_opt_B.png",
+            "role": "option_figure",
+            "alt": "Option B: naphthalene with COOH, CH2COOH and COOH"
+          }
         },
         {
           "label": "C",
-          "latex": "meso diacid with$\\mathrm{COOH}$groups (C)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q39_opt_C.png",
+            "role": "option_figure",
+            "alt": "Option C: naphthalene with CH2COOH, CH2COOH and COCH3"
+          }
         },
         {
           "label": "D",
-          "latex": "racemic diacid with$\\mathrm{COOH}$groups (D)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q39_opt_D.png",
+            "role": "option_figure",
+            "alt": "Option D: naphthalene tricarboxylic acid"
+          }
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "B",
+        "correct_option": "D",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": "Correct option: Product with$\\mathrm{COOH}$and$\\mathrm{COCH}_{3}$(B) (B).\n\nHot alkaline $KMnO_{4}$ oxidises every side chain whose benzylic carbon carries at least one hydrogen to a $-COOH$ group attached directly to the ring; the rest of the side chain is lost as $CO_{2}$.\n\nThe ethyl group ($-CH_{2}CH_{3}$) at C-1 and the vinyl group ($-CH=CH_{2}$) at C-4 are both oxidised to $-COOH$.\n\nIn the alkaline medium the ester $-CH_{2}COOCH_{3}$ at C-6 is hydrolysed to $-CH_{2}COO-$. Its benzylic $CH_{2}$ still carries hydrogen, so it is oxidised further and the original carboxyl carbon is lost as $CO_{2}$, leaving $-COOH$ on the ring; a $-CH_{2}COOH$ group, as in option (C), does not survive.\n\nAcidification with $H_{3}O^{+}$ converts the carboxylate ions into the free acids, so P is naphthalene-1,4,6-tricarboxylic acid.\n\nHence, the correct option is (A).",
+        "latex": "Correct option: (D).\n\nHot alkaline $KMnO_{4}$ oxidises every side chain whose benzylic carbon carries at least one hydrogen to a $-COOH$ group attached directly to the ring; the rest of the side chain is lost as $CO_{2}$.\n\nThe ethyl group ($-CH_{2}CH_{3}$) at C-1 and the vinyl group ($-CH=CH_{2}$) at C-4 are both oxidised to $-COOH$.\n\nIn the alkaline medium the ester $-CH_{2}COOCH_{3}$ at C-6 is hydrolysed to $-CH_{2}COO-$. Its benzylic $CH_{2}$ still carries hydrogen, so it is oxidised further and the original carboxyl carbon is lost as $CO_{2}$, leaving $-COOH$ on the ring; a $-CH_{2}COOH$ group, as in option (C), does not survive.\n\nAcidification with $H_{3}O^{+}$ converts the carboxylate ions into the free acids, so P is naphthalene-1,4,6-tricarboxylic acid.\n\nHence, the correct option is (D).",
         "status": "ready",
         "images": [],
         "source": "examside",
@@ -1077835,7 +1077837,197 @@
       "year": 2013,
       "shift": null,
       "session_label": "25 Apr"
+    },
+    {
+      "id": "physics:mechanical-properties-of-fluids:q120",
+      "q_no": 120,
+      "subject": "physics",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Given below are two statements:\n\nStatement I: Pressure in a reservoir of water is same at all points at the same level of water.\n\nStatement II: The pressure applied to enclosed water is transmitted in all directions equally.\n\nIn the light of the above statements, choose the correct answer from the options given below:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "Both Statement I and Statement II are false",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "Statement I is true but Statement II is false",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "Statement I is false but Statement II is true",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "Both Statement I and Statement II are true",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: Both Statement I and Statement IIaretrue (D).\n\nStatement I: Pressure in a reservoir of water is same at all points at the same level of water.\n\nThis statement is true. According to the principle of fluid statics, in a body of static fluid, the pressure is the same at all points at the same horizontal level. This is because the pressure at any point in a static fluid is determined by the weight of the fluid above it. Therefore, at any given level in the reservoir, the pressure is the same because the weight of the water above each point is the same.\n\nStatement II: The pressure applied to enclosed water is transmitted in all directions equally.\n\nThis statement is also true. It is a direct statement of Pascal's law, which states that any change in pressure applied at any point in a fluid in a closed system is transmitted undiminished to all points in the fluid and acts in all directions. \n\nTherefore, both Statement I and Statement II are true.",
+        "status": "ready",
+        "images": []
+      },
+      "source_pages": [
+        58
+      ],
+      "year": 2023,
+      "shift": 1,
+      "session_label": "10 Apr, Shift 1"
+    },
+    {
+      "id": "chemistry:haloalkanes-and-haloarenes:q132",
+      "q_no": 132,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Identify the correct order of reactivity for the following pairs towards the respective mechanism.\n\nChoose the correct answer from the options given below.",
+        "images": [
+          {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-1/q46_stem_figure.png",
+            "role": "stem_figure",
+            "alt": "Reactivity pairs labelled A to D"
+          }
+        ]
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$(B)$, $(C)$and$(D)$only",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$(A)$, $(B)$, $(C)$and$(D)$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$(A)$, $(B)$and$(D)$only",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$(A)$, $(C)$and$(D)$only",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "The rate of Sv2reaction decreases with increase in steric crowding.In the given set of molecules the second molecule（Tertiary alkyl halide)is steric ally crowded,hence,it is correct option.More stable carbocation formed, higher will be the reactivity of $\\mathrm{Sv_1}$.Benz yl carbocation is more reactive than aliphatic carbocation.The deactivating groups decreases the rate of electrophilic substitution reaction.NO2is strong deactivating group for and,it is stabilised by NO2at ortho or para positions.HenceA,B,C,Dall are correct.",
+        "status": "ready",
+        "images": []
+      },
+      "source_pages": [
+        101
+      ],
+      "year": 2023,
+      "shift": 1,
+      "session_label": "10 Apr, Shift 1"
+    },
+    {
+      "id": "chemistry:polymers:q096",
+      "q_no": 96,
+      "subject": "chemistry",
+      "section": null,
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Polymer)} & \\textbf{List-II (Type / class)} \\\\\n\\mathrm{A.}\\ \\text{Nylon-2-nylon-6} & \\mathrm{I.}\\ \\text{Biodegradable polymer} \\\\\n\\mathrm{B.}\\ \\text{Buna-N} & \\mathrm{II.}\\ \\text{Synthetic rubber} \\\\\n\\mathrm{C.}\\ \\text{Urea-formaldehyde resin} & \\mathrm{III.}\\ \\text{Thermosetting polymer} \\\\\n\\mathrm{D.}\\ \\text{Dacron} & \\mathrm{IV.}\\ \\text{Polyester}\n\\end{array}\n\nChoose the correct answer from the options given below:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$A \\rightarrow$ IV; $B \\rightarrow$ I; $C \\rightarrow$ II; $D \\rightarrow$ III",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$A \\rightarrow$ I; $B \\rightarrow$ II; $C \\rightarrow$ III; $D \\rightarrow$ IV",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$A \\rightarrow$ IV; $B \\rightarrow$ III; $C \\rightarrow$ I; $D \\rightarrow$ II",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$A \\rightarrow$ II; $B \\rightarrow$ I; $C \\rightarrow$ IV; $D \\rightarrow$ III",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Thermo set plastics retain their form and stay solid under heat once cured.Urea-formaldehyde is an example of polymer.Any artificial e last omer is referred to as synthetic rubber.Buna-Nisan example of synthetic rubber.",
+        "status": "ready",
+        "images": []
+      },
+      "source_pages": [
+        67
+      ],
+      "year": 2023,
+      "shift": 1,
+      "session_label": "10 Apr, Shift 1"
+    },
+    {
+      "id": "mathematics:statistics:q115",
+      "q_no": 115,
+      "subject": "mathematics",
+      "section": null,
+      "type": "numerical",
+      "stem": {
+        "latex": "If the mean of the frequency distribution\n\n\\begin{array}{|c|c|c|c|c|c|}\n\\hline\n\\text{Class} & 0\\text{--}10 & 10\\text{--}20 & 20\\text{--}30 & 30\\text{--}40 & 40\\text{--}50 \\\\\n\\hline\n\\text{Frequency} & 2 & 3 & x & 5 & 4 \\\\\n\\hline\n\\end{array}\n\nis $28$, then its variance is ______.",
+        "images": []
+      },
+      "options": [],
+      "marks": 4,
+      "negative_marks": 0,
+      "answer": {
+        "correct_option": null,
+        "correct_value": 151,
+        "tolerance": 0
+      },
+      "solution": {
+        "latex": "Answer: $151$.\n\nGiven mean is 28\n\n$\\dfrac{2\\times5+3\\times15+x\\times25+5\\times35+4\\times45}{14+x}=28\\Rightarrow\\dfrac{10+45+25x+175+180}{14+x}=28\\Rightarrow410+25x=392+28x\\Rightarrow3x=18\\Rightarrow x=6$\n\n$∴=\\dfrac{\\sum x^{2}_{i}f_{i}}{\\sum f_{i}}-()^{2}=\\dfrac{2\\times5^{2}+3\\times15^{2}+6\\times25^{2}+5\\times35^{2}+4\\times45^{2}}{20}-(28)^{2}=\\dfrac{50+675+3750+6125+8100}{20}-(28)^{2}=\\dfrac{18700}{20}-(28)^{2}=935-784=151$",
+        "status": "ready",
+        "images": []
+      },
+      "source_pages": [
+        84,
+        85
+      ],
+      "year": 2023,
+      "shift": 1,
+      "session_label": "10 Apr, Shift 1"
     }
   ],
-  "count": 21548
+  "count": 21552
 }
