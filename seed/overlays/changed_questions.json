@@ -9613,51 +9613,35 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Incorrect method of preparation for alcohols from the following is: hydrolysis.",
+        "latex": "Incorrect method of preparation for alcohols from the following is:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/alcohols-phenols-and-ethers/q131_option_A.jpg",
-            "role": "option_figure",
-            "alt": "option A for Q131"
-          }
+          "latex": "Hydroboration-oxidation of alkene.",
+          "image": null
         },
         {
           "label": "B",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/alcohols-phenols-and-ethers/q131_option_B.jpg",
-            "role": "option_figure",
-            "alt": "option B for Q131"
-          }
+          "latex": "Reaction of ketone with RMgBr followed by hydrolysis.",
+          "image": null
         },
         {
           "label": "C",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/alcohols-phenols-and-ethers/q131_option_C.jpg",
-            "role": "option_figure",
-            "alt": "option C for Q131"
-          }
+          "latex": "Ozonolysis of alkene.",
+          "image": null
         },
         {
           "label": "D",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/alcohols-phenols-and-ethers/q131_option_D.jpg",
-            "role": "option_figure",
-            "alt": "option D for Q131"
-          }
+          "latex": "Reaction of alkyl halide with aqueous NaOH.",
+          "image": null
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "D",
+        "correct_option": "C",
         "correct_value": null,
         "tolerance": null
       },
@@ -57282,28 +57266,28 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-l with List-ll. List-I Complex List-II Crystal Field splitting energy ()",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Complex)} & \\textbf{List-II (Crystal field splitting energy }\\Delta_0\\textbf{)} \\\\\n\\mathrm{A.}\\ [\\mathrm{Ti}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{2+} & \\mathrm{I.}\\ -1.2 \\\\\n\\mathrm{B.}\\ [\\mathrm{V}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{2+} & \\mathrm{II.}\\ -0.6 \\\\\n\\mathrm{C.}\\ [\\mathrm{Mn}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{3+} & \\mathrm{III.}\\ 0 \\\\\n\\mathrm{D.}\\ [\\mathrm{Fe}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{3+} & \\mathrm{IV.}\\ -0.8\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "[Ti(H, O), ]2+ I.-1.2",
+          "latex": "A-II, B-IV, C-I, D-III",
           "image": null
         },
         {
           "label": "B",
-          "latex": "A-IV, B-I, C-III, D-I （C）A-IV, B-1, C-II, D-(D）A-II, B-IV, C-III, D-I",
+          "latex": "A-IV, B-I, C-III, D-II",
           "image": null
         },
         {
           "label": "C",
-          "latex": "[Mn(H, O), ]* II. 0 IV.-0.8",
+          "latex": "A-IV, B-I, C-II, D-III",
           "image": null
         },
         {
           "label": "D",
-          "latex": "[Fe(H, O), ]+ （A）A-II, B-IV, C-I, D-I",
+          "latex": "A-III, B-IV, C-II, D-I",
           "image": null
         }
       ],
@@ -169991,47 +169975,35 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "A gas is compressed adiabatic ally,which one of the following statement is NOT true?",
+        "latex": "A gas is compressed adiabatically, which one of the following statement is NOT true?",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "There isno heat supplied to the system",
+          "latex": "There is no heat supplied to the system",
           "image": null
         },
         {
           "label": "B",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/physics/thermodynamics/q173_option_B.png",
-            "role": "option_figure",
-            "alt": "option B for Q173"
-          }
+          "latex": "The temperature of the gas increases",
+          "image": null
         },
         {
           "label": "C",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/physics/thermodynamics/q173_option_C.png",
-            "role": "option_figure",
-            "alt": "option C for Q173"
-          }
+          "latex": "There is no change in the internal energy",
+          "image": null
         },
         {
           "label": "D",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/physics/thermodynamics/q173_option_D.png",
-            "role": "option_figure",
-            "alt": "option D for Q173"
-          }
+          "latex": "The change in the internal energy is equal to the work done on the gas",
+          "image": null
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "B",
+        "correct_option": "C",
         "correct_value": null,
         "tolerance": null
       },
@@ -170298,12 +170270,12 @@
       "section": "B",
       "type": "numerical",
       "stem": {
-        "latex": "An electron revolves around an infinite cylindrical wire having uniform linear charge density$2\\times 10^{-8}\\,\\mathrm{Cm}^{-1}$in circular path under the influence of attractive electrostatic field as shown in the figure. The velocity of electron with which it is revolving is \\_\\_\\_\\_$\\times 10^{6}\\,\\mathrm{ms}^{-1}$. Given mass of electron$=9\\times 10^{-31}\\,\\mathrm{kg}$",
+        "latex": "An electron revolves around an infinite cylindrical wire having uniform linear charge density$2\\times 10^{-8}\\,\\mathrm{Cm}^{-1}$in circular path under the influence of attractive electrostatic field as shown in the figure. The velocity of electron with which it is revolving is \\underline{\\hspace{1.2 em}}$\\times 10^{6}\\,\\mathrm{ms}^{-1}$. Given mass of electron$=9\\times 10^{-31}\\,\\mathrm{kg}$",
         "images": [
           {
-            "path": "assets/chapters/physics/circular-motion/q060_stem_figure.png",
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q25_stem_figure.png",
             "role": "stem_figure",
-            "alt": "electron circling charged cylindrical wire"
+            "alt": "Electron circling a positively charged cylindrical wire"
           }
         ]
       },
@@ -170406,7 +170378,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\mathrm{A.}\\ 16\\,\\mathrm{g}$ of $\\mathrm{CH}_{4}(g) & \\mathrm{I.}\\ Weighs 28\\,\\mathrm{g}\\\\\\mathrm{B.}\\ 1\\,\\mathrm{g}$ of $\\mathrm{H}_{2}(g) & \\mathrm{II.}\\ 60.2\\times 10^{23} electrons\\\\\\mathrm{C.}\\ 1$ mole of $\\mathrm{N}_{2}(g) & \\mathrm{III.}\\ Weighs 32\\,\\mathrm{g}\\\\\\mathrm{D.}\\ 0.5 mol of \\mathrm{SO}_{2}(g) \\nList-II & \\mathrm{IV.}\\ Occupies 11.4\\,\\mathrm{L} volume at STP \\nChoose the correct answer from the options given below\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I} & \\textbf{List-II} \\\\\n\\mathrm{A.}\\ \\text{16 g of }\\mathrm{CH}_{4}(g) & \\mathrm{I.}\\ \\text{Weighs 28 g} \\\\\n\\mathrm{B.}\\ \\text{1 g of }\\mathrm{H}_{2}(g) & \\mathrm{II.}\\ 60.2\\times 10^{23}\\ \\text{electrons} \\\\\n\\mathrm{C.}\\ \\text{1 mole of }\\mathrm{N}_{2}(g) & \\mathrm{III.}\\ \\text{Weighs 32 g} \\\\\n\\mathrm{D.}\\ \\text{0.5 mol of }\\mathrm{SO}_{2}(g) & \\mathrm{IV.}\\ \\text{Occupies 11.4 L volume at STP}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -170459,56 +170431,40 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Incorrect method of preparation for alcohols from the following is: hydrolysis.",
+        "latex": "Incorrect method of preparation for alcohols from the following is:",
         "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/alcohols-phenols-and-ethers/q131_option_A.png",
-            "role": "option_figure",
-            "alt": "option A for Q131"
-          }
+          "latex": "Hydroboration-oxidation of alkene.",
+          "image": null
         },
         {
           "label": "B",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/alcohols-phenols-and-ethers/q131_option_B.png",
-            "role": "option_figure",
-            "alt": "option B for Q131"
-          }
+          "latex": "Reaction of ketone with RMgBr followed by hydrolysis.",
+          "image": null
         },
         {
           "label": "C",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/alcohols-phenols-and-ethers/q131_option_C.png",
-            "role": "option_figure",
-            "alt": "option C for Q131"
-          }
+          "latex": "Ozonolysis of alkene.",
+          "image": null
         },
         {
           "label": "D",
-          "latex": "",
-          "image": {
-            "path": "assets/chapters/chemistry/alcohols-phenols-and-ethers/q131_option_D.png",
-            "role": "option_figure",
-            "alt": "option D for Q131"
-          }
+          "latex": "Reaction of alkyl halide with aqueous NaOH.",
+          "image": null
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "D",
+        "correct_option": "C",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": "Correct option: (D).\n\nReductive ozonolysis of alkenes will lead to\nformation of aldehyde or ketones, oxidative\nozonolysis of alkenes will lead to formation of\ncarboxylic acids or ketones.\n\nSo, alcohol is not formed by ozonolysis of alkenes.",
+        "latex": "Correct option: (C).\n\nReductive ozonolysis of alkenes will lead to\nformation of aldehyde or ketones, oxidative\nozonolysis of alkenes will lead to formation of\ncarboxylic acids or ketones.\n\nSo, alcohol is not formed by ozonolysis of alkenes.",
         "status": "ready",
         "images": [],
         "source": "examside",
@@ -360026,7 +359982,7 @@
       "section": null,
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\mathrm{A.}\\ 16\\,\\mathrm{g}$ of $\\mathrm{CH}_{4}(g) & \\mathrm{I.}\\ Weighs 28\\,\\mathrm{g}\\\\\\mathrm{B.}\\ 1\\,\\mathrm{g}$ of $\\mathrm{H}_{2}(g) & \\mathrm{II.}\\ 60.2\\times 10^{23} electrons\\\\\\mathrm{C.}\\ 1$ mole of $\\mathrm{N}_{2}(g) & \\mathrm{III.}\\ Weighs 32\\,\\mathrm{g}\\\\\\mathrm{D.}\\ 0.5$ mol of $\\mathrm{SO}_{2}(g) & \\mathrm{IV.}\\ Occupies 11.4\\,\\mathrm{L} volume at STP\\end{array}\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I} & \\textbf{List-II} \\\\\n\\mathrm{A.}\\ \\text{16 g of }\\mathrm{CH}_{4}(g) & \\mathrm{I.}\\ \\text{Weighs 28 g} \\\\\n\\mathrm{B.}\\ \\text{1 g of }\\mathrm{H}_{2}(g) & \\mathrm{II.}\\ 60.2\\times 10^{23}\\ \\text{electrons} \\\\\n\\mathrm{C.}\\ \\text{1 mole of }\\mathrm{N}_{2}(g) & \\mathrm{III.}\\ \\text{Weighs 32 g} \\\\\n\\mathrm{D.}\\ \\text{0.5 mol of }\\mathrm{SO}_{2}(g) & \\mathrm{IV.}\\ \\text{Occupies 11.4 L volume at STP}\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -427710,7 +427666,7 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "Match List I (hexa-aqua complex ion) with List II (its crystal field splitting energy ($\\Delta_0$)).\n\nChoose the correct answer from the options given below:",
+        "latex": "Match the following.\n\n\\begin{array}{ll}\n\\textbf{List-I (Complex)} & \\textbf{List-II (Crystal field splitting energy }\\Delta_0\\textbf{)} \\\\\n\\mathrm{A.}\\ [\\mathrm{Ti}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{2+} & \\mathrm{I.}\\ -1.2 \\\\\n\\mathrm{B.}\\ [\\mathrm{V}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{2+} & \\mathrm{II.}\\ -0.6 \\\\\n\\mathrm{C.}\\ [\\mathrm{Mn}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{3+} & \\mathrm{III.}\\ 0 \\\\\n\\mathrm{D.}\\ [\\mathrm{Fe}(\\mathrm{H}_{2}\\mathrm{O})_{6}]^{3+} & \\mathrm{IV.}\\ -0.8\n\\end{array}\n\nChoose the correct answer from the options given below:",
         "images": []
       },
       "options": [
@@ -1022521,7 +1022477,7 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q16_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Vo vs frequency graphs"
+            "alt": "Stopping potential versus frequency graph"
           }
         ]
       },
@@ -1023009,12 +1022965,12 @@
       "section": "A",
       "type": "mcq_single",
       "stem": {
-        "latex": "The correct order of acidity of the following hydroxyl compounds is: A.$\\text{CH}_3\\text{OH}$, B.$(\\text{CH}_3)_3\\text{COH}$, and C, D, E shown in the figure. Choose the correct answer from the options given below:",
+        "latex": "The correct order of acidity of the following hydroxyl compounds is:\n\nA. $\\mathrm{CH}_{3}\\mathrm{OH}$\n\nB. $(\\mathrm{CH}_{3})_{3}\\mathrm{COH}$\n\nC. cyclohexanol\n\nD. $p$-methoxyphenol\n\nE. $p$-nitrophenol\n\nChoose the correct answer from the options given below:",
         "images": [
           {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q39_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Hydroxyl compounds A-D"
+            "alt": "Hydroxyl compounds A, B, C, D and E"
           }
         ]
       },
@@ -1023073,7 +1023029,7 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q40_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Carbocations A-D"
+            "alt": "Carbocations A, B, C and D"
           }
         ]
       },
@@ -1023185,30 +1023141,46 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q46_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Organic reaction to product P"
+            "alt": "Intramolecular Friedel-Crafts reaction forming product P"
           }
         ]
       },
       "options": [
         {
           "label": "A",
-          "latex": "(4)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q46_option_A.png",
+            "role": "option_figure",
+            "alt": "Option A"
+          }
         },
         {
           "label": "B",
-          "latex": "(1)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q46_option_B.png",
+            "role": "option_figure",
+            "alt": "Option B"
+          }
         },
         {
           "label": "C",
-          "latex": "(2)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q46_option_C.png",
+            "role": "option_figure",
+            "alt": "Option C"
+          }
         },
         {
           "label": "D",
-          "latex": "(3)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q46_option_D.png",
+            "role": "option_figure",
+            "alt": "Option D"
+          }
         }
       ],
       "marks": 4,
@@ -1023219,7 +1023191,7 @@
         "tolerance": null
       },
       "solution": {
-        "latex": "Correct option: (4) (A).\n\nAnhydrous $AlCl_{3}$ removes $Cl^{-}$ from the side chain $Ar-CH_{2}-CH_{2}-CH_{2}-CHCl-CH_{3}$ and gives the secondary carbocation $Ar-CH_{2}-CH_{2}-CH_{2}-C^{+}H-CH_{3}$.\n\nThis carbocation is four carbons away from the ring, so attack by the ring carbon next to the side chain (intramolecular Friedel-Crafts alkylation) closes a six-membered ring. The new ring contains the three $CH_{2}$ groups and the $CH(CH_{3})$ carbon, so the methyl group sits on the carbon bonded directly to the benzene ring.\n\nTwo ring carbons lie next to the side chain. One is ortho to $-OCH_{3}$ and crowded between $-OCH_{3}$ and the chain; the other is para to $-OCH_{3}$ and unhindered. Both are meta to $-NO_{2}$, so the activating $-OCH_{3}$ group decides, and the major product comes from attack at the position para to it.\n\nThe product of attack ortho to $-OCH_{3}$ is the minor isomer, and a ring with the methyl group on the second carbon from the benzene ring cannot form from this carbocation. An intermolecular dimer is not favoured when a six-membered ring can close within the molecule.\n\nHence, the correct option is (A).",
+        "latex": "Correct option: (A).\n\nAnhydrous $AlCl_{3}$ removes $Cl^{-}$ from the side chain $Ar-CH_{2}-CH_{2}-CH_{2}-CHCl-CH_{3}$ and gives the secondary carbocation $Ar-CH_{2}-CH_{2}-CH_{2}-C^{+}H-CH_{3}$.\n\nThis carbocation is four carbons away from the ring, so attack by the ring carbon next to the side chain (intramolecular Friedel-Crafts alkylation) closes a six-membered ring. The new ring contains the three $CH_{2}$ groups and the $CH(CH_{3})$ carbon, so the methyl group sits on the carbon bonded directly to the benzene ring.\n\nTwo ring carbons lie next to the side chain. One is ortho to $-OCH_{3}$ and crowded between $-OCH_{3}$ and the chain; the other is para to $-OCH_{3}$ and unhindered. Both are meta to $-NO_{2}$, so the activating $-OCH_{3}$ group decides, and the major product comes from attack at the position para to it.\n\nThe product of attack ortho to $-OCH_{3}$ is the minor isomer, and a ring with the methyl group on the second carbon from the benzene ring cannot form from this carbocation. An intermolecular dimer is not favoured when a six-membered ring can close within the molecule.\n\nHence, the correct option is (A).",
         "status": "ready",
         "images": [],
         "source": "examside",
@@ -1025312,45 +1025284,55 @@
       "type": "mcq_single",
       "stem": {
         "latex": "Buna-S can be represented as:",
-        "images": [
-          {
-            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q49_stem_figure.png",
-            "role": "stem_figure",
-            "alt": "Buna-S / structure options"
-          }
-        ]
+        "images": []
       },
       "options": [
         {
           "label": "A",
-          "latex": "(1)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q49_option_A.png",
+            "role": "option_figure",
+            "alt": "Option A"
+          }
         },
         {
           "label": "B",
-          "latex": "(2)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q49_option_B.png",
+            "role": "option_figure",
+            "alt": "Option B"
+          }
         },
         {
           "label": "C",
-          "latex": "(3)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q49_option_C.png",
+            "role": "option_figure",
+            "alt": "Option C"
+          }
         },
         {
           "label": "D",
-          "latex": "(4)",
-          "image": null
+          "latex": "",
+          "image": {
+            "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q49_option_D.png",
+            "role": "option_figure",
+            "alt": "Option D"
+          }
         }
       ],
       "marks": 4,
       "negative_marks": 1,
       "answer": {
-        "correct_option": "B",
+        "correct_option": "A",
         "correct_value": null,
         "tolerance": null
       },
       "solution": {
-        "latex": "Correct option: the butadiene-styrene repeating unit (B).\n\nBuna-S is styrene-butadiene rubber. It is a copolymer of 1,3-butadiene and styrene.\n1,4-addition of butadiene contributes $\\mathrm{{-}CH_2{-}CH{=}CH{-}CH_2{-}}$ and styrene contributes $\\mathrm{{-}CH_2{-}CH(C_6H_5){-}}$.\nThe repeating unit is therefore $\\mathrm{({-}CH_2{-}CH{=}CH{-}CH_2{-}CH_2{-}CH(C_6H_5){-})_n}$.\nUnits containing $\\mathrm{CN}$, $\\mathrm{Cl}$ or a methyl group on the double bond belong to Buna-N, neoprene and natural rubber.",
+        "latex": "Correct option: the butadiene-styrene repeating unit (A).\n\nBuna-S is styrene-butadiene rubber. It is a copolymer of 1,3-butadiene and styrene.\n1,4-addition of butadiene contributes $\\mathrm{{-}CH_2{-}CH{=}CH{-}CH_2{-}}$ and styrene contributes $\\mathrm{{-}CH_2{-}CH(C_6H_5){-}}$.\nThe repeating unit is therefore $\\mathrm{({-}CH_2{-}CH{=}CH{-}CH_2{-}CH_2{-}CH(C_6H_5){-})_n}$.\nUnits containing $\\mathrm{CN}$, $\\mathrm{Cl}$ or a methyl group on the double bond belong to Buna-N, neoprene and natural rubber.",
         "status": "ready",
         "images": [],
         "source": "examside",
@@ -1078213,14 +1078195,14 @@
           {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q48_stem_figure.png",
             "role": "stem_figure",
-            "alt": "Amide-ketone substrate reduced by LiAlH4 followed by aqueous work-up"
+            "alt": "Amide-ketone substrate treated with LiAlH4 then aqueous acid"
           }
         ]
       },
       "options": [
         {
           "label": "A",
-          "latex": null,
+          "latex": "",
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q48_option_A.png",
             "role": "option_figure",
@@ -1078229,7 +1078211,7 @@
         },
         {
           "label": "B",
-          "latex": null,
+          "latex": "",
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q48_option_B.png",
             "role": "option_figure",
@@ -1078238,7 +1078220,7 @@
         },
         {
           "label": "C",
-          "latex": null,
+          "latex": "",
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q48_option_C.png",
             "role": "option_figure",
@@ -1078247,7 +1078229,7 @@
         },
         {
           "label": "D",
-          "latex": null,
+          "latex": "",
           "image": {
             "path": "assets/full_papers/2023/jee-main-2023-10-apr-shift-2/q48_option_D.png",
             "role": "option_figure",
@@ -1088554,5 +1088536,5 @@
       "exam_date": "2023-01-29"
     }
   ],
-  "count": 21735
+  "count": 21758
 }
