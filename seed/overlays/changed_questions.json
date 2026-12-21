@@ -1079926,7 +1079926,431 @@
       "year": 2022,
       "shift": 2,
       "exam_date": "2022-06-26"
+    },
+    {
+      "id": "jee-main-2022-27-jul-shift-2:q11",
+      "q_no": 11,
+      "subject": "physics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "A. The drift velocity of electrons decreases with the increase in the temperature of conductor.\nB. The drift velocity is inversely proportional to the area of cross-section of given conductor.\nC. The drift velocity does not depend on the applied potential difference to the conductor.\nD. The drift velocity of electron is inversely proportional to the length of the conductor.\nE. The drift velocity increases with the increase in the temperature of conductor.\nChoose the correct answer from the options given below:",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "A and B only",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "A and D only",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "B and E only",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "B and C only",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "B",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: A and D only (B).\n\nThe drift speed is $v_d=eE\\tau/m$. With a fixed potential difference $V$ across a conductor of length $l$, $E=V/l$, so\n$$v_d=\\dfrac{eV\\tau}{ml}.$$\n\nStatement A is correct: raising the temperature shortens the relaxation time $\\tau$, so $v_d$ decreases. Statement E says the opposite and is false.\n\nStatement D is correct: for fixed $V$, $v_d$ is inversely proportional to the length $l$.\n\nStatement C is false, because $v_d$ is proportional to $V$.\n\nStatement B is false for the usual reading of the conductor at fixed potential difference. The current is $I=V A/(\\rho l)$, and $v_d=I/(neA)$, so the area cancels and $v_d$ does not depend on the cross-section. Statement B would hold only if the current, rather than the potential difference, were kept fixed, which the statement does not say.\n\nHence only A and D are correct. The answer printed on this paper is (B).",
+        "status": "ready",
+        "images": [],
+        "source": "pyqvault+dronacharya",
+        "sarthaks_url": "https://www.pyqvault.com/questions/jee-mains/physics/current-electricity/a-the-drift-velocity-of-electrons-decreases-with-090f048f"
+      },
+      "source_pages": [
+        5
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-07-27"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-1:q62",
+      "q_no": 62,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If $x=\\displaystyle\\sum_{n=0}^{\\infty}a^{n}$, $y=\\displaystyle\\sum_{n=0}^{\\infty}b^{n}$, $z=\\displaystyle\\sum_{n=0}^{\\infty}c^{n}$, where $a,b,c$ are in A.P. and $|a|<1$, $|b|<1$, $|c|<1$, $abc\\neq 0$, then",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$x,y,z$ are in A.P.",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$x,y,z$ are in G.P.",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{1}{x},\\dfrac{1}{y},\\dfrac{1}{z}$ are in A.P.",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{1}{x}+\\dfrac{1}{y}+\\dfrac{1}{z}=1-(a+b+c)$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $1/x$, $1/y$, $1/z$ are in A.P. (C).\n\nEach sum is an infinite geometric series with first term $1$:\n$$x=\\dfrac{1}{1-a},\\qquad y=\\dfrac{1}{1-b},\\qquad z=\\dfrac{1}{1-c}.$$\nHence $1/x=1-a$, $1/y=1-b$ and $1/z=1-c$.\n\nSince $a$, $b$, $c$ are in A.P., $2b=a+c$. Therefore\n$$\\dfrac{1}{x}+\\dfrac{1}{z}=(1-a)+(1-c)=2-(a+c)=2-2b=2(1-b)=\\dfrac{2}{y}.$$\nSo $1/x$, $1/y$, $1/z$ are in A.P.\n\nThe sums $x$, $y$, $z$ themselves need not be in A.P. or G.P., and $1/x+1/y+1/z=3-(a+b+c)$, not $1-(a+b+c)$.\n\nThe official answer is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "collegedekho",
+        "sarthaks_url": "https://static.collegedekho.com/media/uploads/2024/12/26/2706-maths-morning-2022.pdf"
+      },
+      "source_pages": [
+        23
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-1:q69",
+      "q_no": 69,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "$\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)+\\cos^{-1}\\left(\\cos\\dfrac{7\\pi}{6}\\right)+\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{4}\\right)$ is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{11\\pi}{12}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{17\\pi}{12}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{31\\pi}{12}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$-\\dfrac{3\\pi}{4}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $11\\pi/12$ (A).\n\nUse the principal ranges.\n\n$\\sin^{-1}$ takes values in $[-\\pi/2,\\pi/2]$. Since $\\sin(2\\pi/3)=\\sin(\\pi-2\\pi/3)=\\sin(\\pi/3)$,\n$$\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)=\\dfrac{\\pi}{3}.$$\n\n$\\cos^{-1}$ takes values in $[0,\\pi]$. Since $\\cos(7\\pi/6)=\\cos(2\\pi-7\\pi/6)=\\cos(5\\pi/6)$,\n$$\\cos^{-1}\\left(\\cos\\dfrac{7\\pi}{6}\\right)=\\dfrac{5\\pi}{6}.$$\n\n$\\tan^{-1}$ takes values in $(-\\pi/2,\\pi/2)$. Since $\\tan(3\\pi/4)=-1$,\n$$\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{4}\\right)=-\\dfrac{\\pi}{4}.$$\n\nAdding,\n$$\\dfrac{\\pi}{3}+\\dfrac{5\\pi}{6}-\\dfrac{\\pi}{4}=\\dfrac{4\\pi+10\\pi-3\\pi}{12}=\\dfrac{11\\pi}{12}.$$\n\nThe official answer is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku+collegedekho",
+        "sarthaks_url": "https://cracku.in/69-sin-1leftsinfrac2pi3right-cos-1leftcosfrac7pi6righ-x-nta-jee-main-27-june-2022-shift-1"
+      },
+      "source_pages": [
+        25
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-1:q73",
+      "q_no": 73,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "If $\\displaystyle\\int\\dfrac{(x^{2}+1)e^{x}}{(x+1)^{2}}\\,dx=f(x)e^{x}+C$, where $C$ is a constant, then $\\dfrac{d^{3}f}{dx^{3}}$ at $x=1$ is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{3}{4}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{3}{8}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$-\\dfrac{3}{2}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{7}{8}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $3/4$ (A).\n\nRewrite the rational factor:\n$$\\dfrac{x^{2}+1}{(x+1)^{2}}=\\dfrac{(x^{2}-1)+2}{(x+1)^{2}}=\\dfrac{x-1}{x+1}+\\dfrac{2}{(x+1)^{2}}.$$\nLet $f(x)=(x-1)/(x+1)$. Then $f'(x)=2/(x+1)^{2}$, so\n$$f(x)+f'(x)=\\dfrac{x^{2}+1}{(x+1)^{2}}.$$\nThe standard form $\\int(f+f')e^{x}\\,dx=f e^{x}+C$ therefore gives exactly this $f$.\n\nWrite $f(x)=1-2/(x+1)$. Differentiating three times,\n$$f'(x)=\\dfrac{2}{(x+1)^{2}},\\qquad f''(x)=-\\dfrac{4}{(x+1)^{3}},\\qquad f'''(x)=\\dfrac{12}{(x+1)^{4}}.$$\nAt $x=1$,\n$$f'''(1)=\\dfrac{12}{16}=\\dfrac{3}{4}.$$\n\nThe answer printed on this paper is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku",
+        "sarthaks_url": "https://cracku.in/73-int-fracx21exx12-dx-fxex-c-where-c-is-a-constant-t-x-nta-jee-main-27-june-2022-shift-1"
+      },
+      "source_pages": [
+        26
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-1:q74",
+      "q_no": 74,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The value of the integral $\\displaystyle\\int_{-2}^{2}\\dfrac{|x^{3}+x|}{e^{x|x|}+1}\\,dx$ is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$5e^{2}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$3e^{-2}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$4$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$6$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $6$ (D).\n\nLet $f(x)=|x^{3}+x|/(e^{x|x|}+1)$. The numerator $|x^{3}+x|$ is even, while $x|x|$ is odd. Hence\n$$f(-x)=\\dfrac{|x^{3}+x|}{e^{-x|x|}+1}.$$\nAdding,\n$$f(x)+f(-x)=|x^{3}+x|\\left(\\dfrac{1}{e^{x|x|}+1}+\\dfrac{1}{e^{-x|x|}+1}\\right)=|x^{3}+x|,$$\nbecause $1/(e^{t}+1)+1/(e^{-t}+1)=1$.\n\nThe integral from $-2$ to $2$ is therefore equal to the integral of the even function $|x^{3}+x|$ from $0$ to $2$:\n$$\\int_{-2}^{2}f(x)\\,dx=\\int_{0}^{2}(x^{3}+x)\\,dx=\\left[\\dfrac{x^{4}}{4}+\\dfrac{x^{2}}{2}\\right]_{0}^{2}=4+2=6.$$\n\nThe official answer is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "dronacharya+compass",
+        "sarthaks_url": "https://dronacharya.ai/exams/jee-main/2022/27-june/shift-1/maths/q10"
+      },
+      "source_pages": [
+        26
+      ],
+      "year": 2022,
+      "shift": 1,
+      "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-2:q61",
+      "q_no": 61,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let for some real numbers $\\alpha$ and $\\beta$, $a=\\alpha-i\\beta$. If the system of equations $4ix+(1+i)y=0$ and $8\\left(\\cos\\dfrac{2\\pi}{3}+i\\sin\\dfrac{2\\pi}{3}\\right)x+\\bar{a}y=0$ has more than one solution, then $\\dfrac{\\alpha}{\\beta}$ is equal to",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$2-\\sqrt{3}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$2+\\sqrt{3}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$-2+\\sqrt{3}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$-2-\\sqrt{3}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "A",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $2-\\sqrt{3}$ (A).\n\nA homogeneous system has more than one solution only when the determinant of the coefficients vanishes. Here $\\bar a=\\alpha+i\\beta$ and\n$$8\\left(\\cos\\dfrac{2\\pi}{3}+i\\sin\\dfrac{2\\pi}{3}\\right)=-4+4\\sqrt{3}\\,i.$$\nThe determinant condition is\n$$4i(\\alpha+i\\beta)-(1+i)(-4+4\\sqrt{3}\\,i)=0.$$\nExpanding,\n$$(1+i)(-4+4\\sqrt{3}\\,i)=-(4+4\\sqrt{3})+(4\\sqrt{3}-4)i,$$\nso\n$$(-4\\beta+4+4\\sqrt{3})+i(4\\alpha-4\\sqrt{3}+4)=0.$$\nEquating real and imaginary parts gives $\\beta=1+\\sqrt{3}$ and $\\alpha=\\sqrt{3}-1$. Therefore\n$$\\dfrac{\\alpha}{\\beta}=\\dfrac{\\sqrt{3}-1}{\\sqrt{3}+1}=2-\\sqrt{3}.$$\n\nThe answer printed on this paper is (A).",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+cracku",
+        "sarthaks_url": "https://byjus.com/jee/jee-main-2022-question-paper-maths-june-27-shift-2/"
+      },
+      "source_pages": [
+        24
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-2:q72",
+      "q_no": 72,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "The value of $\\cot\\left(\\displaystyle\\sum_{n=1}^{50}\\tan^{-1}\\left(\\dfrac{1}{1+n+n^{2}}\\right)\\right)$ is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$\\dfrac{25}{26}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{50}{51}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{26}{25}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{52}{51}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "C",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $26/25$ (C).\n\nRewrite each term:\n$$\\dfrac{1}{1+n+n^{2}}=\\dfrac{(n+1)-n}{1+n(n+1)}.$$\nFor $n\\ge 1$ the arguments are positive, so\n$$\\tan^{-1}\\left(\\dfrac{1}{1+n+n^{2}}\\right)=\\tan^{-1}(n+1)-\\tan^{-1}n.$$\nThe sum telescopes:\n$$\\sum_{n=1}^{50}\\tan^{-1}\\left(\\dfrac{1}{1+n+n^{2}}\\right)=\\tan^{-1}51-\\tan^{-1}1=\\tan^{-1}51-\\dfrac{\\pi}{4}.$$\nThen\n$$\\tan\\left(\\tan^{-1}51-\\dfrac{\\pi}{4}\\right)=\\dfrac{51-1}{1+51}=\\dfrac{50}{52}=\\dfrac{25}{26},$$\nand\n$$\\cot\\left(\\tan^{-1}51-\\dfrac{\\pi}{4}\\right)=\\dfrac{26}{25}.$$\n\nThe answer printed on this paper is (C).",
+        "status": "ready",
+        "images": [],
+        "source": "byjus+cracku",
+        "sarthaks_url": "https://byjus.com/jee/jee-main-2022-question-paper-maths-june-27-shift-2/"
+      },
+      "source_pages": [
+        27
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-27"
+    },
+    {
+      "id": "jee-main-2022-27-jun-shift-2:q77",
+      "q_no": 77,
+      "subject": "mathematics",
+      "section": "A",
+      "type": "mcq_single",
+      "stem": {
+        "latex": "Let $\\vec{a}$ and $\\vec{b}$ be the vectors along the diagonals of a parallelogram having area $2\\sqrt{2}$. Let the angle between $\\vec{a}$ and $\\vec{b}$ be acute, $|\\vec{a}|=1$ and $|\\vec{a}\\cdot\\vec{b}|=|\\vec{a}\\times\\vec{b}|$. If $\\vec{c}=2\\sqrt{2}(\\vec{a}\\times\\vec{b})-2\\vec{b}$, then an angle between $\\vec{b}$ and $\\vec{c}$ is",
+        "images": []
+      },
+      "options": [
+        {
+          "label": "A",
+          "latex": "$-\\dfrac{\\pi}{4}$",
+          "image": null
+        },
+        {
+          "label": "B",
+          "latex": "$\\dfrac{5\\pi}{6}$",
+          "image": null
+        },
+        {
+          "label": "C",
+          "latex": "$\\dfrac{\\pi}{3}$",
+          "image": null
+        },
+        {
+          "label": "D",
+          "latex": "$\\dfrac{3\\pi}{4}$",
+          "image": null
+        }
+      ],
+      "marks": 4,
+      "negative_marks": 1,
+      "answer": {
+        "correct_option": "D",
+        "correct_value": null,
+        "tolerance": null
+      },
+      "solution": {
+        "latex": "Correct option: $3\\pi/4$ (D).\n\nThe area of a parallelogram is half the magnitude of the cross product of its diagonals:\n$$\\dfrac{1}{2}|\\vec{a}\\times\\vec{b}|=2\\sqrt{2}\\implies |\\vec{a}\\times\\vec{b}|=4\\sqrt{2}.$$\nLet $\\theta$ be the acute angle between $\\vec{a}$ and $\\vec{b}$. The given equality $|\\vec{a}\\cdot\\vec{b}|=|\\vec{a}\\times\\vec{b}|$ becomes $\\cos\\theta=\\sin\\theta$, so $\\theta=\\pi/4$. With $|\\vec{a}|=1$,\n$$4\\sqrt{2}=|\\vec{b}|\\sin(\\pi/4)=\\dfrac{|\\vec{b}|}{\\sqrt{2}}\\implies |\\vec{b}|=8.$$\n\nNow $\\vec{b}\\cdot(\\vec{a}\\times\\vec{b})=0$, so\n$$\\vec{b}\\cdot\\vec{c}=-2|\\vec{b}|^{2}=-128.$$\nThe two parts of $\\vec{c}$ are perpendicular, and\n$$|2\\sqrt{2}(\\vec{a}\\times\\vec{b})|=2\\sqrt{2}\\cdot 4\\sqrt{2}=16,\\qquad |-2\\vec{b}|=16,$$\nso $|\\vec{c}|=\\sqrt{16^{2}+16^{2}}=16\\sqrt{2}$. If $\\alpha$ is the angle between $\\vec{b}$ and $\\vec{c}$,\n$$\\cos\\alpha=\\dfrac{-128}{8\\cdot 16\\sqrt{2}}=-\\dfrac{1}{\\sqrt{2}}\\implies \\alpha=\\dfrac{3\\pi}{4}.$$\n\nThe official answer is (D).",
+        "status": "ready",
+        "images": [],
+        "source": "cracku+collegedunia",
+        "sarthaks_url": "https://cracku.in/77-let-veca-and-vecb-be-the-vectors-along-the-diagona-x-nta-jee-main-27-june-2022-shift-2"
+      },
+      "source_pages": [
+        29
+      ],
+      "year": 2022,
+      "shift": 2,
+      "exam_date": "2022-06-27"
     }
   ],
-  "count": 21586
+  "count": 21594
 }
