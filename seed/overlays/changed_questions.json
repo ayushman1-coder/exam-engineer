@@ -4826,7 +4826,7 @@
     },
     {
      "label": "B",
-     "latex": "o-toluidine",
+     "latex": "o-Toluidine",
      "image": null
     },
     {
@@ -4836,7 +4836,7 @@
     },
     {
      "label": "D",
-     "latex": "benzamide",
+     "latex": "Benzamide",
      "image": null
     }
    ],
@@ -4848,9 +4848,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Meta-cresol the group should be base sensitivity means it should have acidic hydrogen because it is soluble in10and it should be less acidic thanH2CO C because it is insoluble in NaHCO.NaHC",
+    "latex": "Correct option: m-Cresol (A).\n\nX does not dissolve in $5\\%$ $\\mathrm{HCl}$, so it is not a base. This rules out o-toluidine.\n\nX dissolves in $10\\%$ $\\mathrm{NaOH}$ but not in $10\\%$ $\\mathrm{NaHCO_{3}}$, so it is an acid weaker than carbonic acid. Phenols ($\\mathrm{p}K_{a}\\approx10$) behave like this.\n\nOleic acid is a carboxylic acid ($\\mathrm{p}K_{a}\\approx5$) and dissolves in $\\mathrm{NaHCO_{3}}$. Benzamide is neutral and does not dissolve in dilute acid or alkali. Both are ruled out.\n\nm-Cresol (3-methylphenol) fits: it is sparingly soluble in water and dissolves in $\\mathrm{NaOH}$ as its sodium salt:\n\n$\\mathrm{CH_{3}C_{6}H_{4}OH+NaOH\\rightarrow CH_{3}C_{6}H_{4}O^{-}Na^{+}+H_{2}O}$\n\nHence, the correct option is (A).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     36
@@ -15509,7 +15510,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "In the following reaction: The best combination is:",
+    "latex": "In the following reaction:\n\n$\\text{Aldehyde}+\\text{Alcohol}\\xrightarrow{\\mathrm{HCl}}\\text{Acetal}$\n\nAldehyde: $\\mathrm{HCHO}$, $\\mathrm{CH_{3}CHO}$\n\nAlcohol: $\\mathrm{{}^{t}BuOH}$, $\\mathrm{MeOH}$\n\nThe best combination is:",
     "images": [
      {
       "path": "assets/full_papers/2019/jee-main-2019-12-jan-shift-1/q57_stem_figure.jpg",
@@ -15521,38 +15522,37 @@
    "options": [
     {
      "label": "A",
-     "latex": "HCHO and Me OH",
+     "latex": "$\\mathrm{HCHO}$ and $\\mathrm{MeOH}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "$CH_3$CHO and t-Bu OH",
+     "latex": "$\\mathrm{CH_{3}CHO}$ and $\\mathrm{{}^{t}BuOH}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "$CH_3$CHO and Me OH",
+     "latex": "$\\mathrm{CH_{3}CHO}$ and $\\mathrm{MeOH}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "HCHO and t-Bu OH",
+     "latex": "$\\mathrm{HCHO}$ and $\\mathrm{{}^{t}BuOH}$",
      "image": null
     }
    ],
    "marks": 4,
    "negative_marks": 1,
    "answer": {
-    "correct_option": "B",
+    "correct_option": "A",
     "correct_value": null,
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $CH_3$CHO and t-Bu OH (B).\n\nThe substrate is 4,4-dimethyl-5-oxohexanal, $CH_{3}COC(CH_{3})_{2}CH_{2}CH_{2}CHO$. Its $\\alpha$-hydrogens are on the methyl group of the ketone and on the $CH_{2}$ next to the CHO group; the carbon between the ketone and the chain carries two methyl groups and no hydrogen.\n\nDilute NaOH brings about an intramolecular aldol reaction. The enolate formed at the $CH_{2}$ next to CHO could reach the ketone carbonyl only by closing a strained four-membered ring, so the cyclobutane products of options (A) and (C) are not formed.\n\nThe enolate of the methyl ketone, $-COCH_{2}^{-}$, adds to the aldehyde carbonyl and closes a strain-free six-membered ring, giving the $\\beta$-hydroxy ketone A, 5-hydroxy-2,2-dimethylcyclohexan-1-one.\n\nOn heating with acid, A loses water from the $\\beta$-OH group and an $\\alpha$-hydrogen of the ring $CH_{2}$ next to the carbonyl, giving B, 6,6-dimethylcyclohex-2-en-1-one, whose C=C bond is conjugated with the C=O group. The isomer with an isolated C=C bond, as in option (D), is not the dehydration product.\n\nHence, the correct option is (B).",
+    "latex": "Correct option: $\\mathrm{HCHO}$ and $\\mathrm{MeOH}$ (A).\n\nAn acetal forms when the alcohol, acting as a nucleophile, attacks the carbonyl carbon of the aldehyde in the presence of $\\mathrm{HCl}$:\n\n$\\mathrm{HCHO+2CH_{3}OH\\xrightarrow{HCl}CH_{2}(OCH_{3})_{2}+H_{2}O}$\n\nAldehyde: $\\mathrm{HCHO}$ is less hindered than $\\mathrm{CH_{3}CHO}$, and its carbonyl carbon is more electron-deficient because there is no $+I$ effect of a methyl group. So $\\mathrm{HCHO}$ reacts faster.\n\nAlcohol: $\\mathrm{MeOH}$ is small, while $\\mathrm{{}^{t}BuOH}$ is bulky and attacks slowly. So $\\mathrm{MeOH}$ reacts faster.\n\nThe best combination is $\\mathrm{HCHO}$ and $\\mathrm{MeOH}$.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-12th-january-morning-slot/rkjkF6SNdOUunMBcHaf3S"
+    "source": "worked"
    },
    "source_pages": [
     30
@@ -38792,28 +38792,28 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\n\nList-I &\n\nList-II\\\\\\mathrm{A.}\\ \\text{Lysine p. 1-naphthol} & \\mathrm{I.}\\ \\text{1-naphthol b. Furfural}\\\\\\mathrm{B.}\\ \\text{Furfural q. Ninhydrin} & \\mathrm{II.}\\ \\text{Ninhydrin c. Benzyl alcohol}\\\\\\mathrm{C.}\\ Benzyl alcohol r. KMn O _4  & \\mathrm{III.}\\ KMn O _4 d. Styrene\\\\\\mathrm{D.}\\ \\text{Styrene s. Ceric ammonium nitrate} & \\mathrm{IV.}\\ \\text{Ceric ammonium nitrate}\\end{array}\n\nChoose the correct answer from the options given below:",
+    "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{Item I (Compound)} & \\textbf{Item II (Reagent)}\\\\\\text{(a) Lysine} & \\text{(p) 1-naphthol}\\\\\\text{(b) Furfural} & \\text{(q) Ninhydrin}\\\\\\text{(c) Benzyl alcohol} & \\text{(r) $\\mathrm{KMnO_4}$}\\\\\\text{(d) Styrene} & \\text{(s) Ceric ammonium nitrate}\\end{array}\n\nChoose the correct answer from the options given below:",
     "images": []
    },
    "options": [
     {
      "label": "A",
-     "latex": "a $\\rightarrow $q, b $\\rightarrow $r, c $\\rightarrow $s, d $\\rightarrow $p",
+     "latex": "a$\\rightarrow$q, b$\\rightarrow$r, c$\\rightarrow$s, d$\\rightarrow$p",
      "image": null
     },
     {
      "label": "B",
-     "latex": "a $\\rightarrow $q, b $\\rightarrow $p, c $\\rightarrow $s, d $\\rightarrow $r",
+     "latex": "a$\\rightarrow$q, b$\\rightarrow$p, c$\\rightarrow$s, d$\\rightarrow$r",
      "image": null
     },
     {
      "label": "C",
-     "latex": "a $\\rightarrow $r, b $\\rightarrow $p, c $\\rightarrow $q, d $\\rightarrow $s",
+     "latex": "a$\\rightarrow$r, b$\\rightarrow$p, c$\\rightarrow$q, d$\\rightarrow$s",
      "image": null
     },
     {
      "label": "D",
-     "latex": "a $\\rightarrow $q, b $\\rightarrow $p, c $\\rightarrow $r, d $\\rightarrow $s",
+     "latex": "a$\\rightarrow$q, b$\\rightarrow$p, c$\\rightarrow$r, d$\\rightarrow$s",
      "image": null
     }
    ],
@@ -38825,11 +38825,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: a $\\rightarrow $q, b $\\rightarrow $p, c $\\rightarrow $s, d $\\rightarrow $r (B).\n\nLysine, $H_{2}N(CH_{2})_{4}CH(NH_{2})COOH$, is an $\\alpha$-amino acid; its free $\\alpha$-amino group gives a purple colour with ninhydrin: (A) $\\to$ (Q).\n\nFurfural (furan-2-carbaldehyde) is the aldehyde formed from pentoses in Molisch's test; it condenses with 1-naphthol to give a purple-violet colour: (B) $\\to$ (P).\n\nBenzyl alcohol, $C_{6}H_{5}CH_{2}OH$, has an alcoholic $-$ group, which gives a red (pink) colour with ceric ammonium nitrate: (C) $\\to$ (S).\n\nStyrene, $C_{6}H_{5}CH=CH_{2}$, has a $C=C$ bond, which decolourises pink alkaline $KMnO_{4}$ (Baeyer's test): (D) $\\to$ (R).\n\nHence, the correct option is (B).",
+    "latex": "Correct option: a$\\rightarrow$q, b$\\rightarrow$p, c$\\rightarrow$s, d$\\rightarrow$r (B).\n\nLysine, $H_{2}N(CH_{2})_{4}CH(NH_{2})COOH$, is an $\\alpha$-amino acid; its free $\\alpha$-amino group gives a purple colour with ninhydrin: (A) $\\to$ (Q).\n\nFurfural (furan-2-carbaldehyde) is the aldehyde formed from pentoses in Molisch's test; it condenses with 1-naphthol to give a purple-violet colour: (B) $\\to$ (P).\n\nBenzyl alcohol, $C_{6}H_{5}CH_{2}OH$, has an alcoholic $\\mathrm{-OH}$ group, which gives a red (pink) colour with ceric ammonium nitrate: (C) $\\to$ (S).\n\nStyrene, $C_{6}H_{5}CH=CH_{2}$, has a $C=C$ bond, which decolourises pink alkaline $KMnO_{4}$ (Baeyer's test): (D) $\\to$ (R).\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-10th-january-evening-slot/zt1pSlBdnxcZnZhd8f84m"
+    "source": "worked"
    },
    "source_pages": [
     25
@@ -51213,22 +51212,22 @@
    "options": [
     {
      "label": "A",
-     "latex": "Cr O /acetic acid, $\\mathrm{H_3O}$+",
+     "latex": "$\\mathrm{CH_{3}-(CH_{2})_{11}-C_{6}H_{4}-SO_{3}^{-}Na^{+}}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "Cr O 3 /acetic anhydride, $\\mathrm{H_3O}$+",
+     "latex": "$\\mathrm{CH_{3}-(CH_{2})_{16}-COO^{-}Na^{+}}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "KMn O 4/$\\mathrm{HCl}$, $\\mathrm{H_3O}$+",
+     "latex": "$\\mathrm{[CH_{3}-(CH_{2})_{15}-N(CH_{3})_{3}]^{+}Br^{-}}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "CO, $\\mathrm{HCl}$, Anhyd. AICl 3",
+     "latex": "$\\mathrm{CH_{3}(CH_{2})_{16}COO(CH_{2}CH_{2}O)_{n}CH_{2}CH_{2}OH}$",
      "image": null
     }
    ],
@@ -51240,11 +51239,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Cr O 3 /acetic anhydride, $\\mathrm{H_3O}$+ (B).\n\n$CH_{3}-(CH_{2})_{16}-COO^{-}Na^{+}$\n\nSodium stearate is example of soap.",
+    "latex": "Correct option: $\\mathrm{CH_{3}-(CH_{2})_{16}-COO^{-}Na^{+}}$ (B).\n\n$\\mathrm{CH_{3}-(CH_{2})_{16}-COO^{-}Na^{+}}$ is sodium stearate, the sodium salt of a long-chain fatty acid. It is a soap, not a synthetic detergent.\n\nThe others are synthetic detergents: (A) sodium dodecylbenzenesulphonate is anionic, (C) cetyltrimethylammonium bromide is cationic, and (D) the ester of stearic acid with polyethylene glycol is non-ionic.\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-26th-june-evening-shift/1l58jyay1"
+    "source": "worked"
    },
    "source_pages": [
     28
@@ -56423,7 +56421,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "White precipitate of $\\mathrm{Ag Cl}$ dissolves in aqueous ammonia solution due to formation of",
+    "latex": "White precipitate of$\\mathrm{Ag Cl}$dissolves in aqueous ammonia solution due to formation of",
     "images": []
    },
    "options": [
@@ -56456,11 +56454,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $[\\mathrm{Ag(NH_{3})_{2}}]\\mathrm{Cl}$ (C).\n\n$AgCl+2NH_{3}\\to[Ag(NH_{3})_{2}]^{+}Cl^{-}$",
+    "latex": "Correct option: $[\\mathrm{Ag(NH_{3})_{2}}]\\mathrm{Cl}$ (C).\n\nSilver chloride dissolves in aqueous ammonia because a soluble complex is formed:\n\n$\\mathrm{AgCl+2NH_{3}\\rightarrow[Ag(NH_{3})_{2}]Cl}$\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-25th-june-morning-shift/1l5alxjao"
+    "source": "worked"
    },
    "source_pages": [
     91
@@ -82445,12 +82442,12 @@
    "marks": 4,
    "negative_marks": 1,
    "answer": {
-    "correct_option": "A",
+    "correct_option": "B",
     "correct_value": null,
     "tolerance": null
    },
    "solution": {
-    "latex": "frequencies(line spectrum).Thisis true. Statemen II Using v =RcZ²() For He+ (Z=2), second Balmer line (n1 = 2,n2 = 4): v = 4Rc(↓) = 3Rc For H(Z=1),first Lyman line (n = 1,n2 = 2):v=Rc(1 -) =Rc Both frequencies are equal.Statement lIl istrue. Both statements are true. Acadx",
+    "latex": "Correct option: Both Statement I and Statement II are true (B).\n\nfrequencies(line spectrum).Thisis true. Statemen II Using v =RcZ²() For He+ (Z=2), second Balmer line (n1 = 2,n2 = 4): v = 4Rc(↓) = 3Rc For H(Z=1),first Lyman line (n = 1,n2 = 2):v=Rc(1 -) =Rc Both frequencies are equal.Statement lIl istrue. Both statements are true. Acadx",
     "status": "ready",
     "images": []
    },
@@ -85885,16 +85882,15 @@
    "marks": 4,
    "negative_marks": 1,
    "answer": {
-    "correct_option": "C",
+    "correct_option": "B",
     "correct_value": null,
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Statement-1 is false, Statement-2 is true (C).\n\nLet $A=abcd$ where $a,b,c,d$ $\\ne0$\n\n$A^{2}=abcdabcd$\n\n$\\Rightarrow A^{2}=a^{2}+bcab+bdac+cdbc+d^{2}$\n\n$\\Rightarrow a^{2}+bc=1,bc+d^{2}=1$\n\n$ab+bd=ac+cd=0$\n\n$c\\ne0b\\ne0$\n\n$\\Rightarrow a+d=0\\Rightarrow Tr(A)=0$\n\n$|A|=ad-bc=-a^{2}-bc=-1$",
+    "latex": "Correct option: Statement-1 is true, Statement-2 is false (B).\n\nLet $A=\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}$ with $a,b,c,d\\ne0$.\n\n$A^{2}=\\begin{bmatrix}a^{2}+bc&b(a+d)\\\\c(a+d)&bc+d^{2}\\end{bmatrix}=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$\n\n$b(a+d)=0$ and $b\\ne0$, so $a+d=0$, that is $\\mathrm{Tr}(A)=0$. Statement-1 is true.\n\n$|A|=ad-bc=-a^{2}-bc=-(a^{2}+bc)=-1$. Statement-2 says $|A|=1$, so it is false.\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2010/hHBIhG3bWMTtRnpl"
+    "source": "worked"
    },
    "source_pages": [
     25
@@ -88791,11 +88787,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $4$ (C).\n\nUsing $a^{2}+b^{2}+c^{2}=0$: $b^{2}+c^{2}=-a^{2}$, $c^{2}+a^{2}=-b^{2}$, $a^{2}+b^{2}=-c^{2}$.\n\nThe determinant becomes $∣-a^{2}abacab-b^{2}bcacbc-c^{2}∣$.\n\nTaking $a,b,c$ out of $R_{1},R_{2},R_{3}$ and then out of $C_{1},C_{2},C_{3}$, it equals $a^{2}b^{2}c^{2}\\begin{vmatrix}-1&1&1\\\\1&-1&1\\\\1&1&-1\\end{vmatrix}$.\n\nThe last determinant is $-1(1-1)-1(-1-1)+1(1+1)=4$.\n\nSo the determinant is $4a^{2}b^{2}c^{2}$ and $k=4$.",
+    "latex": "Correct option: $4$ (C).\n\nUsing $a^{2}+b^{2}+c^{2}=0$: $b^{2}+c^{2}=-a^{2}$, $c^{2}+a^{2}=-b^{2}$, $a^{2}+b^{2}=-c^{2}$\n\n$\\begin{vmatrix}-a^{2}&ab&ac\\\\ab&-b^{2}&bc\\\\ac&bc&-c^{2}\\end{vmatrix}$\n\nTake $a,b,c$ out of the rows and then out of the columns:\n\n$=a^{2}b^{2}c^{2}\\begin{vmatrix}-1&1&1\\\\1&-1&1\\\\1&1&-1\\end{vmatrix}=a^{2}b^{2}c^{2}\\left[-1(1-1)-1(-1-1)+1(1+1)\\right]=4a^{2}b^{2}c^{2}$\n\nSo $k=4$.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2012-online-19th-may/mvkk2egj"
+    "source": "worked"
    },
    "source_pages": [
     25
@@ -90310,11 +90305,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $6\\, \\mathrm{Vm}^{-1}$ (D).\n\nFrom question,\n\n$B_{0}=20nT=20\\times10^{-9}T$\n\n( as velocity of light in vacuum $C=3\\times10^{8}ms^{-1}$ )\n\n$\\vec{E}_{0}=\\vec{B}_{0}\\times \\vec{C}$\n\n$∣\\vec{E}_{0}∣=∣\\vec{B}∣.∣\\vec{C}∣=20\\times10^{-9}\\times3\\times10^{8}$\n\n$=6V/m.$",
+    "latex": "Correct option: $6\\, \\mathrm{Vm}^{-1}$ (D).\n\nIn an electromagnetic wave $E_{0}=cB_{0}$:\n\n$E_{0}=3\\times10^{8}\\times20\\times10^{-9}=6\\,\\mathrm{V\\,m^{-1}}$\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2013-offline/4c5niHBpA9z8BUuz"
+    "source": "worked"
    },
    "source_pages": [
     17
@@ -95405,11 +95399,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $-80\\, \\mathrm{JC}^{-1}$ (C).\n\nFor a field along $x$, $dV=-Edx$, so\n\n$V_{A}-V_{O}=-\\int_{0}^{2}30x^{2}dx=-[10x^{3}]^{2}_{0}=-10(8-0)=-80$\n\nThe field points along $+x$, so the potential falls along $+x$ and $V_{A}<V_{B}$.\n\nHence, the correct option is (C).",
+    "latex": "Correct option: $-80\\, \\mathrm{JC}^{-1}$ (C).\n\nFor a field along $x$, $dV=-E\\,dx$:\n\n$V_{A}-V_{O}=-\\int_{0}^{2}30x^{2}\\,dx=-\\left[10x^{3}\\right]_{0}^{2}=-80\\,\\mathrm{J\\,C^{-1}}$\n\nThe field points along $+x$, so the potential falls along $+x$ and $V_{A}<V_{O}$.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2014-offline/mYHueforZ9AVvImQ"
+    "source": "worked"
    },
    "source_pages": [
     10
@@ -113211,11 +113204,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $180\\, \\mathrm{V}$ (C).\n\nWith $A=20$ and $B=10$, $\\vec{E}=(20x+10)\\hat{i}^{-1}$.\n\nThe potential difference is $V_{1}-V_{2}=-\\int_{-5}^{1}Edx$:\n\n$V_{1}-V_{2}=-[10x^{2}+10x]^{1}_{-5}=-[(10+10)-(250-50)]=-(20-200)=180$\n\nHence, the correct option is (C).",
+    "latex": "Correct option: $180\\, \\mathrm{V}$ (C).\n\n$\\vec{E}=(20x+10)\\hat{i}\\,\\mathrm{N\\,C^{-1}}$\n\n$V_{1}-V_{2}=-\\int_{-5}^{1}E\\,dx=-\\left[10x^{2}+10x\\right]_{-5}^{1}$\n\n$=-[(10+10)-(250-50)]=-(20-200)=180\\,\\mathrm{V}$\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-8th-april-evening-slot/wNKzzwUhAdNCElKmWNkcP"
+    "source": "worked"
    },
    "source_pages": [
     7
@@ -120204,11 +120196,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: a$\\rightarrow$q, b$\\rightarrow$p, c$\\rightarrow$s, d$\\rightarrow$r (B).\n\nLysine, $H_{2}N(CH_{2})_{4}CH(NH_{2})COOH$, is an $\\alpha$-amino acid; its free $\\alpha$-amino group gives a purple colour with ninhydrin: (A) $\\to$ (Q).\n\nFurfural (furan-2-carbaldehyde) is the aldehyde formed from pentoses in Molisch's test; it condenses with 1-naphthol to give a purple-violet colour: (B) $\\to$ (P).\n\nBenzyl alcohol, $C_{6}H_{5}CH_{2}OH$, has an alcoholic $-$ group, which gives a red (pink) colour with ceric ammonium nitrate: (C) $\\to$ (S).\n\nStyrene, $C_{6}H_{5}CH=CH_{2}$, has a $C=C$ bond, which decolourises pink alkaline $KMnO_{4}$ (Baeyer's test): (D) $\\to$ (R).\n\nHence, the correct option is (B).",
+    "latex": "Correct option: a$\\rightarrow$q, b$\\rightarrow$p, c$\\rightarrow$s, d$\\rightarrow$r (B).\n\nLysine, $H_{2}N(CH_{2})_{4}CH(NH_{2})COOH$, is an $\\alpha$-amino acid; its free $\\alpha$-amino group gives a purple colour with ninhydrin: (A) $\\to$ (Q).\n\nFurfural (furan-2-carbaldehyde) is the aldehyde formed from pentoses in Molisch's test; it condenses with 1-naphthol to give a purple-violet colour: (B) $\\to$ (P).\n\nBenzyl alcohol, $C_{6}H_{5}CH_{2}OH$, has an alcoholic $\\mathrm{-OH}$ group, which gives a red (pink) colour with ceric ammonium nitrate: (C) $\\to$ (S).\n\nStyrene, $C_{6}H_{5}CH=CH_{2}$, has a $C=C$ bond, which decolourises pink alkaline $KMnO_{4}$ (Baeyer's test): (D) $\\to$ (R).\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-10th-january-evening-slot/zt1pSlBdnxcZnZhd8f84m"
+    "source": "worked"
    },
    "source_pages": [
     22
@@ -131799,7 +131790,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $3$.\n\n$\\begin{vmatrix}\\lambda-1&3\\lambda+1&2\\lambda\\\\\\lambda-1&4\\lambda-2&\\lambda+3\\\\2&3\\lambda+1&3(\\lambda-1)\\end{vmatrix}$ = 0\n\nR$_{2}$ $\\to$ R$_{2}$\n – R$_{1}$\n\nR$_{3}$ $\\to$ R$_{3}$\n – R$_{1}$\n\n$∣\\lambda-13\\lambda+12\\lambda0\\lambda-3-\\lambda+33-\\lambda0\\lambda-3∣=0$\n\nC$_{1}$ $\\to$ C$_{1}$\n + C$_{3}$\n\n$\\begin{vmatrix}3\\lambda-1&3\\lambda+1&2\\lambda\\\\-\\lambda+3&\\lambda-3&-\\lambda+3\\\\0&0&\\lambda-3\\end{vmatrix}=0$\n\n$\\Rightarrow$ ($\\lambda$ - 3) [(3$\\lambda$ - 1) ($\\lambda$ - 3) – (3 – $\\lambda$) (3$\\lambda$ + 1)] = 0\n\n$\\Rightarrow$ ($\\lambda$ – 3) [3$\\lambda$$^{2}$\n – 10$\\lambda$ + 3 –(8$\\lambda$ –3$\\lambda$$^{2}$\n + 3)] = 0\n\n$\\Rightarrow$ ($\\lambda$ – 3) (6$\\lambda$$^{2}$\n – 18$\\lambda$) = 0\n\n$\\Rightarrow$ (6$\\lambda$) ($\\lambda$ – 3)$^{2}$ = 0\n\n$\\Rightarrow$ $\\lambda$ = 0, 3\n\n$∴$ sum of values of $\\lambda$ = 0 + 3 = 3\n\nHence, the answer is 3.",
+    "latex": "Answer: $3$.\n\nFor non-zero solutions the determinant of coefficients is zero:\n\n$\\begin{vmatrix}\\lambda-1&3\\lambda+1&2\\lambda\\\\\\lambda-1&4\\lambda-2&\\lambda+3\\\\2&3\\lambda+1&3(\\lambda-1)\\end{vmatrix}=0$\n\n$R_{2}\\to R_{2}-R_{1}$ and $R_{3}\\to R_{3}-R_{1}$:\n\n$\\begin{vmatrix}\\lambda-1&3\\lambda+1&2\\lambda\\\\0&\\lambda-3&-\\lambda+3\\\\3-\\lambda&0&\\lambda-3\\end{vmatrix}=0$\n\n$C_{1}\\to C_{1}+C_{3}$:\n\n$\\begin{vmatrix}3\\lambda-1&3\\lambda+1&2\\lambda\\\\-\\lambda+3&\\lambda-3&-\\lambda+3\\\\0&0&\\lambda-3\\end{vmatrix}=0$\n\n$(\\lambda-3)[(3\\lambda-1)(\\lambda-3)+(\\lambda-3)(3\\lambda+1)]=0$\n\n$6\\lambda(\\lambda-3)^{2}=0\\Rightarrow\\lambda=0$ or $\\lambda=3$\n\nSum of distinct values $=0+3=3$\n\nHence, the answer is 3.",
     "status": "ready",
     "images": [],
     "source": "worked"
@@ -146890,11 +146881,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $492$.\n\nA spring balance is graduated in kg (kgf): a reading of $60$ in the stationary lift means the person's weight is $60$, so the mass is $m=60$ and the true weight is $60\\times10=600$.\n\nWhen the lift descends with acceleration $a=1.8$, for the person\n\n$mg-N=ma\\Rightarrow N=m(g-a)$\n\nThe weight shown by the balance (apparent weight) is\n\n$N=60\\times(10-1.8)=60\\times8.2=492$\n\nHence, the answer is 492.",
+    "latex": "Answer: $492$.\n\nThe balance reads $60\\,\\mathrm{kg}$ in the stationary lift, so the mass of the person is $60\\,\\mathrm{kg}$.\n\nWhen the lift descends with acceleration $a=1.8\\,\\mathrm{m\\,s^{-2}}$:\n\n$mg-N=ma\\Rightarrow N=m(g-a)$\n\n$N=60\\times(10-1.8)=492\\,\\mathrm{N}$\n\nHence, the answer is 492.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-26th-february-morning-slot/UOz9RWhqE536lvPDXO1kltjjskc"
+    "source": "worked"
    },
    "source_pages": [
     8
@@ -147204,11 +147194,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $4$ (B).\n\nLet $A=abbc$\n\n$A^{2}=abbcabbc=a^{2}+b^{2}ab+bcab+bcc^{2}+b^{2}$\n\n$=a^{2}+2b^{2}+c^{2}=1$\n\n$a=1,b=0,c=0$\n\n$a=0,b=0,c=1$\n\n$a=-1,b=0,c=0$\n\n$c=-1,b=0,a=0$",
+    "latex": "Correct option: $4$ (B).\n\nLet $A=\\begin{bmatrix}a&b\\\\b&c\\end{bmatrix}$ with integer entries.\n\n$A^{2}=\\begin{bmatrix}a^{2}+b^{2}&ab+bc\\\\ab+bc&b^{2}+c^{2}\\end{bmatrix}$\n\nSum of the diagonal elements: $a^{2}+2b^{2}+c^{2}=1$\n\n$b\\ne0$ would give at least $2$, so $b=0$ and $a^{2}+c^{2}=1$.\n\nThe solutions are $(a,c)=(1,0),(-1,0),(0,1),(0,-1)$, so there are $4$ such matrices.\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-26th-february-morning-slot/BTVrgRhS5ZberuUFEM1klug7r15"
+    "source": "worked"
    },
    "source_pages": [
     23
@@ -158027,28 +158016,28 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "Addition of $\\mathrm{H_2SO_4}$ to Ba O 2 produces",
+    "latex": "Addition of $\\mathrm{H_{2}SO_{4}}$ to $\\mathrm{BaO_{2}}$ produces",
     "images": []
    },
    "options": [
     {
      "label": "A",
-     "latex": "Ba O, SO 2 and $\\mathrm{H_2O}$",
+     "latex": "$\\mathrm{BaO}$, $\\mathrm{SO_{2}}$ and $\\mathrm{H_{2}O}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "Ba HSO 4 and O 2",
+     "latex": "$\\mathrm{BaHSO_{4}}$ and $\\mathrm{O_{2}}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "Ba SO 4, H 2 and O 2",
+     "latex": "$\\mathrm{BaSO_{4}}$, $\\mathrm{H_{2}}$ and $\\mathrm{O_{2}}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "Ba SO 4 and $\\mathrm{H_2O_2}$",
+     "latex": "$\\mathrm{BaSO_{4}}$ and $\\mathrm{H_{2}O_{2}}$",
      "image": null
     }
    ],
@@ -158060,11 +158049,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Ba SO 4 and $\\mathrm{H_2O_2}$ (D).\n\n$BaO_{2}\\cdot8H_{2}O+H_{2}SO_{4}\\to BaSO_{4}+H_{2}O_{2}+H_{2}O$\n\nThis is a common method to prepare hydrogen peroxide",
+    "latex": "Correct option: $\\mathrm{BaSO_{4}}$ and $\\mathrm{H_{2}O_{2}}$ (D).\n\nDilute sulphuric acid reacts with barium peroxide to give insoluble barium sulphate and hydrogen peroxide:\n\n$\\mathrm{BaO_{2}\\cdot8H_{2}O+H_{2}SO_{4}\\rightarrow BaSO_{4}+H_{2}O_{2}+8H_{2}O}$\n\nThis is a common method of preparing hydrogen peroxide.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-june-morning-shift/1l57rstcx"
+    "source": "worked"
    },
    "source_pages": [
     11
@@ -158132,28 +158120,28 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "Be Cl 2 reacts with Li Al H 4 to give",
+    "latex": "$\\mathrm{BeCl_{2}}$ reacts with $\\mathrm{LiAlH_{4}}$ to give",
     "images": []
    },
    "options": [
     {
      "label": "A",
-     "latex": "Be + Li [Al Cl 4] + H 2",
+     "latex": "$\\mathrm{Be+Li[AlCl_{4}]+H_{2}}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "Be + Al H + Li Cl + $\\mathrm{HCl}$",
+     "latex": "$\\mathrm{Be+AlH_{3}+LiCl+HCl}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "Be H 2 + Li Cl + AICl 3",
+     "latex": "$\\mathrm{BeH_{2}+LiCl+AlCl_{3}}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "Be H 2 + Li[Al CL 4]",
+     "latex": "$\\mathrm{BeH_{2}+Li[AlCl_{4}]}$",
      "image": null
     }
    ],
@@ -158165,11 +158153,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Be H 2 + Li Cl + AICl 3 (C).\n\n2BeCl$_{2}$ + LiAlH$_{4}$ $\\to$ 2 BeH$_{2}$ + LiCl + AlCl$_{3}$\n\nThe above reaction using LiAlH$_{4}$ is an important preparation method for production of hydrides.",
+    "latex": "Correct option: $\\mathrm{BeH_{2}+LiCl+AlCl_{3}}$ (C).\n\n$\\mathrm{LiAlH_{4}}$ changes beryllium chloride into beryllium hydride:\n\n$\\mathrm{2BeCl_{2}+LiAlH_{4}\\rightarrow2BeH_{2}+LiCl+AlCl_{3}}$\n\nThis is the usual method of preparing $\\mathrm{BeH_{2}}$, which cannot be made by direct combination of the elements.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-june-morning-shift/1l57ruusd"
+    "source": "worked"
    },
    "source_pages": [
     17
@@ -166191,11 +166178,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (D) (D).\n\nA methoxy group stabilises a carbocation by resonance (+R) only when it is attached to a carbon that bears the positive charge in some resonance structure; on any other carbon it acts mainly by its $-$ effect.\n\n(A) $CH_{2}=C(OCH_{3})-CH_{2}^{+}$: an allyl cation with $OCH_{3}$ on the central carbon, which never bears the positive charge (the charge is shared only by the two terminal carbons), so the oxygen lone pair cannot reach it.\n\n(B) $CH_{2}=C(OCH_{3})-CH=CH-CH_{2}^{+}$: a pentadienyl cation whose charge is shared by the first, third and fifth carbons counted from $CH_{2}^{+}$; the $OCH_{3}$ group is on the fourth carbon, so again there is no oxonium resonance.\n\n(C) $CH_{3}O-CH=CH-CH_{2}^{+}$: the charge reaches the carbon bearing $OCH_{3}$, giving the oxonium form $CH_{3}O^{+}=CH-CH=CH_{2}$ in which every atom has an octet.\n\n(D) $CH_{3}O-CH=CH-CH=CH-CH_{2}^{+}$: the charge is delocalised over three carbons of the pentadienyl chain and finally onto oxygen, $CH_{3}O^{+}=CH-CH=CH-CH=CH_{2}$. It has the oxonium stabilisation of (C) together with one more conjugated double bond, so it is the most stable.\n\nHence, the correct option is (D).",
+    "latex": "Correct option: (D) (D).\n\nA methoxy group stabilises a carbocation by resonance (+R) only when it is attached to a carbon that bears the positive charge in some resonance structure; on any other carbon it acts mainly by its $-I$ effect.\n\n(A) $CH_{2}=C(OCH_{3})-CH_{2}^{+}$: an allyl cation with $OCH_{3}$ on the central carbon, which never bears the positive charge (the charge is shared only by the two terminal carbons), so the oxygen lone pair cannot reach it.\n\n(B) $CH_{2}=C(OCH_{3})-CH=CH-CH_{2}^{+}$: a pentadienyl cation whose charge is shared by the first, third and fifth carbons counted from $CH_{2}^{+}$; the $OCH_{3}$ group is on the fourth carbon, so again there is no oxonium resonance.\n\n(C) $CH_{3}O-CH=CH-CH_{2}^{+}$: the charge reaches the carbon bearing $OCH_{3}$, giving the oxonium form $CH_{3}O^{+}=CH-CH=CH_{2}$ in which every atom has an octet.\n\n(D) $CH_{3}O-CH=CH-CH=CH-CH_{2}^{+}$: the charge is delocalised over three carbons of the pentadienyl chain and finally onto oxygen, $CH_{3}O^{+}=CH-CH=CH-CH=CH_{2}$. It has the oxonium stabilisation of (C) together with one more conjugated double bond, so it is the most stable.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-29th-june-evening-shift/1l54ylyj2"
+    "source": "worked"
    },
    "source_pages": [
     12
@@ -177315,11 +177301,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $|\\mathrm{Adj}\\, P|=1$ (D).\n\nTaking the transpose of $P^{T}=aP+(a-1)I$ gives $P=aP^{T}+(a-1)I$. Substituting for $P^{T}$:\n\n$P=a(aP+(a-1)I)+(a-1)I=a^{2}P+(a-1)(a+1)I$\n\n$(1-a^{2})P=(a^{2}-1)I$\n\nSince $a>1$, $a^{2}-1\\ne0$, so $P=-I$.\n\nThen $|P|=(-1)^{3}=-1$, so $P$ is non-singular, and for a $3\\times3$ matrix\n\n$|P|=|P|^{2}=1$\n\nHence, the correct option is (D).",
+    "latex": "Correct option: $|\\mathrm{Adj}\\,P|=1$ (D).\n\nTake the transpose of $P^{T}=aP+(a-1)I$:\n\n$P=aP^{T}+(a-1)I$\n\nSubstitute for $P^{T}$:\n\n$P=a[aP+(a-1)I]+(a-1)I=a^{2}P+(a^{2}-1)I$\n\n$(1-a^{2})P=(a^{2}-1)I\\Rightarrow P=-I$, since $a>1$\n\n$|P|=(-1)^{3}=-1$, so $P$ is non-singular.\n\nFor a $3\\times3$ matrix, $|\\mathrm{Adj}\\,P|=|P|^{2}=1$\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-30th-january-evening-shift/ldqwv9fj"
+    "source": "worked"
    },
    "source_pages": [
     24
@@ -185937,11 +185922,10 @@
     "tolerance": 0
    },
    "solution": {
-    "latex": "Answer: $44$.\n\n$X^{T}AX=0\\ \\forall X\\Rightarrow A$ is skew-symmetric. The two given images determine all entries of $A$.\nThen $\\det(\\mathrm{adj}(2(A+I)))=(\\det(2(A+I)))^{2}=2^{\\alpha}3^{\\beta}5^{\\gamma}$ with $\\alpha^{2}+\\beta^{2}+\\gamma^{2}=44$.",
+    "latex": "Answer: $44$.\n\n$X^{T}AX=O$ for all $X$ means that $A$ is skew-symmetric. Let\n\n$A=\\begin{bmatrix}0&x&y\\\\-x&0&z\\\\-y&-z&0\\end{bmatrix}$\n\n$A\\begin{bmatrix}1\\\\1\\\\1\\end{bmatrix}=\\begin{bmatrix}1\\\\4\\\\-5\\end{bmatrix}$ gives $x+y=1$, $-x+z=4$, $y+z=5$.\n\n$A\\begin{bmatrix}1\\\\2\\\\1\\end{bmatrix}=\\begin{bmatrix}0\\\\4\\\\-8\\end{bmatrix}$ gives $2x+y=0$, $-x+z=4$, $y+2z=8$.\n\nSo $x=-1$, $y=2$, $z=3$.\n\n$A+I=\\begin{bmatrix}1&-1&2\\\\1&1&3\\\\-2&-3&1\\end{bmatrix}$\n\n$|A+I|=1(1+9)+1(1+6)+2(-3+2)=10+7-2=15$\n\n$|2(A+I)|=2^{3}\\times15=120$\n\n$|\\mathrm{adj}(2(A+I))|=120^{2}=(2^{3}\\cdot3\\cdot5)^{2}=2^{6}\\cdot3^{2}\\cdot5^{2}$\n\n$\\alpha=6$, $\\beta=2$, $\\gamma=2$\n\n$\\alpha^{2}+\\beta^{2}+\\gamma^{2}=36+4+4=44$\n\nHence, the answer is 44.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2025-online-24th-january-morning-shift/m6ulvj1r"
+    "source": "worked"
    },
    "source_pages": [
     24
@@ -200555,7 +200539,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "If $ a, b, c $ are non zero complex numbers satisfying $ a^2 + b^2 + c^2 = 0 $ and$$\\begin{vmatrix} b^2+c^2 & ab & ac \\\\ ab & c^2+a^2 & bc \\\\ ac & bc & a^2+b^2 \\end{vmatrix} = ka^2 b^2 c^2$$, then $k$ is equal to",
+    "latex": "If$a, b, c$are non zero complex numbers satisfying$a^2 + b^2 + c^2 = 0$and$$\\begin{vmatrix} b^2+c^2 & ab & ac \\\\ ab & c^2+a^2 & bc \\\\ ac & bc & a^2+b^2 \\end{vmatrix} = ka^2 b^2 c^2$$, then$k$is equal to",
     "images": [
      {
       "path": "assets/chapters/mathematics/determinants/q018_stem_figure.png",
@@ -200594,9 +200578,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $4$ (C).\n\nUsing $a^{2}+b^{2}+c^{2}=0$: $b^{2}+c^{2}=-a^{2}$, $c^{2}+a^{2}=-b^{2}$, $a^{2}+b^{2}=-c^{2}$.\n\nThe determinant becomes $∣-a^{2}abacab-b^{2}bcacbc-c^{2}∣$.\n\nTaking $a,b,c$ out of $R_{1},R_{2},R_{3}$ and then out of $C_{1},C_{2},C_{3}$, it equals $a^{2}b^{2}c^{2}\\begin{vmatrix}-1&1&1\\\\1&-1&1\\\\1&1&-1\\end{vmatrix}$.\n\nThe last determinant is $-1(1-1)-1(-1-1)+1(1+1)=4$.\n\nSo the determinant is $4a^{2}b^{2}c^{2}$ and $k=4$.",
+    "latex": "Correct option: $4$ (C).\n\nUsing $a^{2}+b^{2}+c^{2}=0$: $b^{2}+c^{2}=-a^{2}$, $c^{2}+a^{2}=-b^{2}$, $a^{2}+b^{2}=-c^{2}$\n\n$\\begin{vmatrix}-a^{2}&ab&ac\\\\ab&-b^{2}&bc\\\\ac&bc&-c^{2}\\end{vmatrix}$\n\nTake $a,b,c$ out of the rows and then out of the columns:\n\n$=a^{2}b^{2}c^{2}\\begin{vmatrix}-1&1&1\\\\1&-1&1\\\\1&1&-1\\end{vmatrix}=a^{2}b^{2}c^{2}\\left[-1(1-1)-1(-1-1)+1(1+1)\\right]=4a^{2}b^{2}c^{2}$\n\nSo $k=4$.\n\nHence, the correct option is (C).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     10,
@@ -202624,7 +202609,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Let the numbers 2, b, c be in an A.P. and $ A = \\begin{pmatrix} 1 & 1 & 1 \\\\ 2 & b & c \\\\ 4 & b^{2} & c^{2} \\end{pmatrix}$. If $\\det(A) \\in [2, 16]$, then $c$ lies in the interval:",
+    "latex": "Let the numbers 2, b, c be in an A.P. and$A = \\begin{pmatrix} 1 & 1 & 1 \\\\ 2 & b & c \\\\ 4 & b^{2} & c^{2} \\end{pmatrix}$. If$\\det(A) \\in [2, 16]$, then$c$lies in the interval:",
     "images": []
    },
    "options": [
@@ -202657,11 +202642,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: [4, 6] (B).\n\nSince $2,b,c$ are in A.P. with common difference $d$, $b=2+d$ and $c=2+2d$.\n\nApplying $C_{2}\\to C_{2}-C_{1}$ and $C_{3}\\to C_{3}-C_{1}$ and taking $(b-2)$ and $(c-2)$ common from the new columns,\n\n$\\det (A)=\\begin{vmatrix}1&0&0\\\\2&b-2&c-2\\\\4&b^{2}-4&c^{2}-4\\end{vmatrix}=(b-2)(c-2)∣11b+2c+2∣=(b-2)(c-2)(c-b)$\n\nHere $b-2=d$, $c-2=2d$ and $c-b=d$, so\n\n$\\det (A)=(C)(2d)(C)=2d^{3}$\n\nThe condition $2\\le2d^{3}\\le16$ gives $1\\le d^{3}\\le8$, that is $1\\le d\\le2$.\n\nThen $c=2+2d$ satisfies $4\\le c\\le6$, so $c\\in[4,6]$.\n\nHence, the correct option is (B).",
+    "latex": "Correct option: [4, 6] (B).\n\nSince $2,b,c$ are in A.P. with common difference $d$: $b=2+d$ and $c=2+2d$.\n\n$\\det(A)$ is a Vandermonde determinant:\n\n$\\det(A)=(b-2)(c-2)(c-b)=(d)(2d)(d)=2d^{3}$\n\n$2\\le2d^{3}\\le16\\Rightarrow1\\le d\\le2$\n\n$c=2+2d$, so $4\\le c\\le6$, that is $c\\in[4,6]$.\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-8th-april-evening-slot/JRTEaKMvpR1dXBveR2RUC"
+    "source": "worked"
    },
    "source_pages": [
     53
@@ -203400,7 +203384,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "If $\\Delta = \\begin{vmatrix} x-2 & 2 x-3 & 3 x-4 \\\\ 2 x-3 & 3 x-4 & 4 x-5 \\\\ 3 x-5 & 5 x-8 & 10 x-17 \\end{vmatrix} = Ax^3 + Bx^2 + Cx + D $, then $ B + C $ is equal to:",
+    "latex": "If$\\Delta = \\begin{vmatrix} x-2 & 2 x-3 & 3 x-4 \\\\ 2 x-3 & 3 x-4 & 4 x-5 \\\\ 3 x-5 & 5 x-8 & 10 x-17 \\end{vmatrix} = Ax^3 + Bx^2 + Cx + D$, then$B + C$is equal to:",
     "images": []
    },
    "options": [
@@ -203433,11 +203417,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $-3$ (C).\n\nApply $R_{3}\\to R_{3}-R_{2}$ and then $R_{2}\\to R_{2}-R_{1}$:\n\n$\\Delta=∣x-22x-33x-4x-1x-1x-1x-22(x-2)6(x-2)∣=(x-1)(x-2)\\begin{vmatrix}x-2&2x-3&3x-4\\\\1&1&1\\\\1&2&6\\end{vmatrix}$\n\nExpanding along the first row: $(x-2)(6-2)-(2x-3)(6-1)+(3x-4)(2-1)=4x-8-10x+15+3x-4=-3(x-1)$.\n\nSo $\\Delta=-3(x-1)^{2}(x-2)=-3(x^{3}-4x^{2}+5x-2)=-3x^{3}+12x^{2}-15x+6$.\n\nComparing with $Ax^{3}+Bx^{2}+Cx+D$: $B=12$, $C=-15$, so $B+C=-3$.\n\nHence, the correct option is (C).",
+    "latex": "Correct option: $-3$ (C).\n\n$R_{3}\\to R_{3}-R_{2}$ and $R_{2}\\to R_{2}-R_{1}$:\n\n$\\Delta=\\begin{vmatrix}x-2&2x-3&3x-4\\\\x-1&x-1&x-1\\\\x-2&2(x-2)&6(x-2)\\end{vmatrix}=(x-1)(x-2)\\begin{vmatrix}x-2&2x-3&3x-4\\\\1&1&1\\\\1&2&6\\end{vmatrix}$\n\nExpanding along the first row:\n\n$(x-2)(4)-(2x-3)(5)+(3x-4)(1)=-3x+3=-3(x-1)$\n\n$\\Delta=-3(x-1)^{2}(x-2)=-3x^{3}+12x^{2}-15x+6$\n\n$B=12$ and $C=-15$, so $B+C=-3$.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2020-online-3rd-september-morning-slot/HLdljjorhu7gjuwSpEjgy2xukf0wdn0c"
+    "source": "worked"
    },
    "source_pages": [
     70
@@ -203863,7 +203846,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $3$.\n\n$\\begin{vmatrix}\\lambda-1&3\\lambda+1&2\\lambda\\\\\\lambda-1&4\\lambda-2&\\lambda+3\\\\2&3\\lambda+1&3(\\lambda-1)\\end{vmatrix}$ = 0\n\nR$_{2}$ $\\to$ R$_{2}$\n – R$_{1}$\n\nR$_{3}$ $\\to$ R$_{3}$\n – R$_{1}$\n\n$∣\\lambda-13\\lambda+12\\lambda0\\lambda-3-\\lambda+33-\\lambda0\\lambda-3∣=0$\n\nC$_{1}$ $\\to$ C$_{1}$\n + C$_{3}$\n\n$\\begin{vmatrix}3\\lambda-1&3\\lambda+1&2\\lambda\\\\-\\lambda+3&\\lambda-3&-\\lambda+3\\\\0&0&\\lambda-3\\end{vmatrix}=0$\n\n$\\Rightarrow$ ($\\lambda$ - 3) [(3$\\lambda$ - 1) ($\\lambda$ - 3) – (3 – $\\lambda$) (3$\\lambda$ + 1)] = 0\n\n$\\Rightarrow$ ($\\lambda$ – 3) [3$\\lambda$$^{2}$\n – 10$\\lambda$ + 3 –(8$\\lambda$ –3$\\lambda$$^{2}$\n + 3)] = 0\n\n$\\Rightarrow$ ($\\lambda$ – 3) (6$\\lambda$$^{2}$\n – 18$\\lambda$) = 0\n\n$\\Rightarrow$ (6$\\lambda$) ($\\lambda$ – 3)$^{2}$ = 0\n\n$\\Rightarrow$ $\\lambda$ = 0, 3\n\n$∴$ sum of values of $\\lambda$ = 0 + 3 = 3\n\nHence, the answer is 3.",
+    "latex": "Answer: $3$.\n\nFor non-zero solutions the determinant of coefficients is zero:\n\n$\\begin{vmatrix}\\lambda-1&3\\lambda+1&2\\lambda\\\\\\lambda-1&4\\lambda-2&\\lambda+3\\\\2&3\\lambda+1&3(\\lambda-1)\\end{vmatrix}=0$\n\n$R_{2}\\to R_{2}-R_{1}$ and $R_{3}\\to R_{3}-R_{1}$:\n\n$\\begin{vmatrix}\\lambda-1&3\\lambda+1&2\\lambda\\\\0&\\lambda-3&-\\lambda+3\\\\3-\\lambda&0&\\lambda-3\\end{vmatrix}=0$\n\n$C_{1}\\to C_{1}+C_{3}$:\n\n$\\begin{vmatrix}3\\lambda-1&3\\lambda+1&2\\lambda\\\\-\\lambda+3&\\lambda-3&-\\lambda+3\\\\0&0&\\lambda-3\\end{vmatrix}=0$\n\n$(\\lambda-3)[(3\\lambda-1)(\\lambda-3)+(\\lambda-3)(3\\lambda+1)]=0$\n\n$6\\lambda(\\lambda-3)^{2}=0\\Rightarrow\\lambda=0$ or $\\lambda=3$\n\nSum of distinct values $=0+3=3$\n\nHence, the answer is 3.",
     "status": "ready",
     "images": [],
     "source": "worked"
@@ -211541,7 +211524,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Let $A $be a $2\\times 2 $matrix with non-zero entries and let $A^{2}=I $, where $I $is $2\\times 2 $identity matrix. Define $\\mathrm{Tr}(A)=$sum of diagonal elements of $A $and $|A|=$determinant of $A $. Statement-1: $\\mathrm{Tr}(A)=0 $. Statement-2: $|A|=1 $.",
+    "latex": "Let$A$be a$2\\times 2$matrix with non-zero entries and let$A^{2}=I$, where$I$is$2\\times 2$identity matrix. Define$\\mathrm{Tr}(A)=$sum of diagonal elements of$A$and$|A|=$determinant of$A$. Statement-1:$\\mathrm{Tr}(A)=0$. Statement-2:$|A|=1$.",
     "images": []
    },
    "options": [
@@ -211569,14 +211552,15 @@
    "marks": 4,
    "negative_marks": 1,
    "answer": {
-    "correct_option": "C",
+    "correct_option": "B",
     "correct_value": null,
     "tolerance": null
    },
    "solution": {
-    "latex": "Non-zero entries and $A^{2}=I$ force $\\mathrm{Tr}(A)=0$ and $|A|=-1$. Statement-1 true, Statement-2 false.",
+    "latex": "Correct option: Statement-1 is true, Statement-2 is false (B).\n\nLet $A=\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}$ with $a,b,c,d\\ne0$.\n\n$A^{2}=\\begin{bmatrix}a^{2}+bc&b(a+d)\\\\c(a+d)&bc+d^{2}\\end{bmatrix}=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$\n\n$b(a+d)=0$ and $b\\ne0$, so $a+d=0$, that is $\\mathrm{Tr}(A)=0$. Statement-1 is true.\n\n$|A|=ad-bc=-a^{2}-bc=-(a^{2}+bc)=-1$. Statement-2 says $|A|=1$, so it is false.\n\nHence, the correct option is (B).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     5
@@ -214093,7 +214077,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Let $A $be a symmetric matrix of order $2 $with integer entries. If the sum of the diagonal elements of $A^{2}$is $1 $, then the possible number of such matrices is",
+    "latex": "Let$A$be a symmetric matrix of order$2$with integer entries. If the sum of the diagonal elements of$A^{2}$is$1$, then the possible number of such matrices is",
     "images": []
    },
    "options": [
@@ -214126,9 +214110,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "$a^{2}+2b^{2}+c^{2}=1$ forces $b=0$ and four matrices.",
+    "latex": "Correct option: $4$ (B).\n\nLet $A=\\begin{bmatrix}a&b\\\\b&c\\end{bmatrix}$ with integer entries.\n\n$A^{2}=\\begin{bmatrix}a^{2}+b^{2}&ab+bc\\\\ab+bc&b^{2}+c^{2}\\end{bmatrix}$\n\nSum of the diagonal elements: $a^{2}+2b^{2}+c^{2}=1$\n\n$b\\ne0$ would give at least $2$, so $b=0$ and $a^{2}+c^{2}=1$.\n\nThe solutions are $(a,c)=(1,0),(-1,0),(0,1),(0,-1)$, so there are $4$ such matrices.\n\nHence, the correct option is (B).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     47
@@ -216412,7 +216397,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "If $P $is a $3\\times 3 $real matrix such that $P^{T}=a P+(a-1)I $, where $a>1 $, then",
+    "latex": "If$P$is a$3\\times 3$real matrix such that$P^{T}=a P+(a-1)I$, where$a>1$, then",
     "images": []
    },
    "options": [
@@ -216445,9 +216430,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "$P=-I\\Rightarrow|\\mathrm{Adj}\\,P|=1$.",
+    "latex": "Correct option: $|\\mathrm{Adj}\\,P|=1$ (D).\n\nTake the transpose of $P^{T}=aP+(a-1)I$:\n\n$P=aP^{T}+(a-1)I$\n\nSubstitute for $P^{T}$:\n\n$P=a[aP+(a-1)I]+(a-1)I=a^{2}P+(a^{2}-1)I$\n\n$(1-a^{2})P=(a^{2}-1)I\\Rightarrow P=-I$, since $a>1$\n\n$|P|=(-1)^{3}=-1$, so $P$ is non-singular.\n\nFor a $3\\times3$ matrix, $|\\mathrm{Adj}\\,P|=|P|^{2}=1$\n\nHence, the correct option is (D).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     96
@@ -217947,7 +217933,7 @@
    "section": null,
    "type": "numerical",
    "stem": {
-    "latex": "Let $A$ be a $3\\times 3 $ matrix such that $ X^{T}AX=O $ for all nonzero $3\\times 1 $ matrices $ X=\\begin{bmatrix}x\\\\ y\\\\ z\\end{bmatrix}$. If $A\\begin{bmatrix}1\\\\ 1\\\\ 1\\end{bmatrix}=\\begin{bmatrix}1\\\\ 4\\\\ -5\\end{bmatrix}$, $A\\begin{bmatrix}1\\\\ 2\\\\ 1\\end{bmatrix}=\\begin{bmatrix}0\\\\ 4\\\\ -8\\end{bmatrix}$, and $\\det(\\mathrm{adj}(2(A+I)))=2^{\\alpha}3^{\\beta}5^{\\gamma}$, $\\alpha,\\beta,\\gamma\\in\\mathbb{N}$, then $\\alpha^{2}+\\beta^{2}+\\gamma^{2}$ is ________.",
+    "latex": "Let $A$ be a $3\\times 3$ matrix such that $ X^{T}AX=O $ for all nonzero $3\\times 1$ matrices $ X=\\begin{bmatrix}x\\\\ y\\\\ z\\end{bmatrix}$. If $A\\begin{bmatrix}1\\\\ 1\\\\ 1\\end{bmatrix}=\\begin{bmatrix}1\\\\ 4\\\\ -5\\end{bmatrix}$,$A\\begin{bmatrix}1\\\\ 2\\\\ 1\\end{bmatrix}=\\begin{bmatrix}0\\\\ 4\\\\ -8\\end{bmatrix}$, and $\\det(\\mathrm{adj}(2(A+I)))=2^{\\alpha}3^{\\beta}5^{\\gamma}$,$\\alpha,\\beta,\\gamma\\in\\mathbb{N}$, then $\\alpha^{2}+\\beta^{2}+\\gamma^{2}$ is ________.",
     "images": []
    },
    "options": [],
@@ -217959,12 +217945,10 @@
     "tolerance": 0
    },
    "solution": {
-    "latex": "Answer: $44$.\n\n$X^{T}AX=0\\ \\forall X\\Rightarrow A$ is skew-symmetric. The two given images determine all entries of $A$.\nThen $\\det(\\mathrm{adj}(2(A+I)))=(\\det(2(A+I)))^{2}=2^{\\alpha}3^{\\beta}5^{\\gamma}$ with $\\alpha^{2}+\\beta^{2}+\\gamma^{2}=44$.",
+    "latex": "Answer: $44$.\n\n$X^{T}AX=O$ for all $X$ means that $A$ is skew-symmetric. Let\n\n$A=\\begin{bmatrix}0&x&y\\\\-x&0&z\\\\-y&-z&0\\end{bmatrix}$\n\n$A\\begin{bmatrix}1\\\\1\\\\1\\end{bmatrix}=\\begin{bmatrix}1\\\\4\\\\-5\\end{bmatrix}$ gives $x+y=1$, $-x+z=4$, $y+z=5$.\n\n$A\\begin{bmatrix}1\\\\2\\\\1\\end{bmatrix}=\\begin{bmatrix}0\\\\4\\\\-8\\end{bmatrix}$ gives $2x+y=0$, $-x+z=4$, $y+2z=8$.\n\nSo $x=-1$, $y=2$, $z=3$.\n\n$A+I=\\begin{bmatrix}1&-1&2\\\\1&1&3\\\\-2&-3&1\\end{bmatrix}$\n\n$|A+I|=1(1+9)+1(1+6)+2(-3+2)=10+7-2=15$\n\n$|2(A+I)|=2^{3}\\times15=120$\n\n$|\\mathrm{adj}(2(A+I))|=120^{2}=(2^{3}\\cdot3\\cdot5)^{2}=2^{6}\\cdot3^{2}\\cdot5^{2}$\n\n$\\alpha=6$, $\\beta=2$, $\\gamma=2$\n\n$\\alpha^{2}+\\beta^{2}+\\gamma^{2}=36+4+4=44$\n\nHence, the answer is 44.",
     "status": "ready",
     "images": [],
-    "source": "paper_copy",
-    "copied_from": "jee-main-2025-24-jan-shift-1:q73",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2025-online-24th-january-morning-shift/m6ulvj1r"
+    "source": "worked"
    },
    "source_pages": [
     124
@@ -231595,7 +231579,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "If $\\vec{u}, \\vec{v}, \\vec{w}$ are non-coplanar vectors and $ p, q $ are real numbers, then the equality $[3\\vec{u} \\;\\; p\\vec{v} \\;\\; p\\vec{w}] - [p\\vec{v} \\;\\; \\vec{w} \\;\\; q\\vec{u}] - [2\\vec{w} \\;\\; q\\vec{v} \\;\\; q\\vec{u}] = 0$ holds for",
+    "latex": "If$\\vec{u}, \\vec{v}, \\vec{w}$are non-coplanar vectors and$p, q$are real numbers, then the equality$[3\\vec{u} \\;\\; p\\vec{v} \\;\\; p\\vec{w}] - [p\\vec{v} \\;\\; \\vec{w} \\;\\; q\\vec{u}] - [2\\vec{w} \\;\\; q\\vec{v} \\;\\; q\\vec{u}] = 0$holds for",
     "images": []
    },
    "options": [
@@ -231628,11 +231612,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: exactly one value of$(p, q)$ (A).\n\n$[3u\\to pv\\to p\\omega\\to]-[pv\\to\\omega\\to qu\\to]-[2\\omega\\to qv\\to qu\\to]=0$\n\n$\\Rightarrow(3p^{2}-pq+2q^{2})[\\vec{u} v\\to\\omega\\to]=0$\n\n$\\Rightarrow3p^{2}-pq+2q^{2}=0$ $($ As $[\\vec{u} v\\to\\omega\\to]\\ne0$ $)$\n\n$\\Rightarrow2p^{2}+p^{2}-pq+\\dfrac{q^{2}}{4}+\\dfrac{7q^{2}}{4}=0$\n\n$\\Rightarrow2p^{2}+(p-\\dfrac{q}{2})^{2}+\\dfrac{7}{4}q^{2}=0$\n\n$\\Rightarrow p=0,q=0,p=\\dfrac{q}{2}$ $\\Rightarrow p=0,q=0$\n\n$∴$ Exactly one value of $(p,q)$",
+    "latex": "Correct option: exactly one value of$(p, q)$ (A).\n\nTake the scalars out of each scalar triple product and use $[\\vec{v}\\ \\vec{w}\\ \\vec{u}]=[\\vec{u}\\ \\vec{v}\\ \\vec{w}]$ and $[\\vec{w}\\ \\vec{v}\\ \\vec{u}]=-[\\vec{u}\\ \\vec{v}\\ \\vec{w}]$:\n\n$(3p^{2}-pq+2q^{2})[\\vec{u}\\ \\vec{v}\\ \\vec{w}]=0$\n\nThe vectors are non-coplanar, so $[\\vec{u}\\ \\vec{v}\\ \\vec{w}]\\ne0$ and\n\n$3p^{2}-pq+2q^{2}=0$\n\n$2p^{2}+\\left(p-\\dfrac{q}{2}\\right)^{2}+\\dfrac{7q^{2}}{4}=0$\n\nEach term is a square with a positive coefficient, so $p=0$ and $q=0$.\n\nThere is exactly one value of $(p,q)$, namely $(0,0)$.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2009/hZS5SQ5907JAkQoO"
+    "source": "worked"
    },
    "source_pages": [
     19,
@@ -232766,7 +232749,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Let $\\vec{u}$ be a vector coplanar with the vectors $\\vec{a} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ and $\\vec{b} = \\hat{j} + \\hat{k}$. If $\\vec{u}$ is perpendicular to $\\vec{a}$ and $\\vec{u} \\cdot \\vec{b} = 24$, then $|\\vec{u}|^2$ is equal to:",
+    "latex": "Let$\\vec{u}$be a vector coplanar with the vectors$\\vec{a} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$and$\\vec{b} = \\hat{j} + \\hat{k}$. If$\\vec{u}$is perpendicular to$\\vec{a}$and$\\vec{u} \\cdot \\vec{b} = 24$, then$|\\vec{u}|^2$is equal to:",
     "images": []
    },
    "options": [
@@ -232799,11 +232782,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: 336 (B).\n\nYou should know that, when $\\vec{u}$ is coplanar with $\\vec{a}$ and $\\vec{b}$ then we can write $\\vec{u}=xa\\to+yb\\to$\n\nHere, $\\vec{u}$ is perpendicular with $\\vec{a}$ then,\n\n$\\vec{u}.\\vec{a}=0$\n\n$\\Rightarrow xa\\to+y\\vec{b}.\\vec{a}=0$\n\n$\\Rightarrow x.\\vec{a}.\\vec{a}+y.\\vec{a}.\\vec{b}=0$\n\n$\\Rightarrow x.∣\\vec{a}∣^{2}+y\\vec{a}.\\vec{b}=0$\n\n[ As $∣\\vec{a}∣=\\sqrt{2^{2}+3^{2}+(-1)^{2}}=\\sqrt{14}$\n\nand $\\vec{a}.\\vec{b}=(2\\hat{i}+3\\hat{j}-\\hat{k}).(\\hat{j}+\\hat{k})$\n\n$=(2.0+3.1+(-1).1)$\n\n$=2$ ]\n\n$\\Rightarrow x.(14)+y.2=0$\n\n$\\Rightarrow7x+y=0........(1)$\n\nGiven, $\\vec{u}.\\vec{b}=24$\n\n$\\Rightarrow xa\\to+y\\vec{b}.\\vec{b}=24$\n\n$\\Rightarrow x\\vec{a}.\\vec{b}+y∣\\vec{b}∣^{2}=24$\n\n$\\Rightarrow x.2+y.(\\sqrt{1^{2}+1^{2}})^{2}=24$\n\n$\\Rightarrow2x+2y=24$\n\n$\\Rightarrow x+y=12.......(2)$\n\nBy solvig (1) and (2) we get,\n\nx = - 2 and y = 14\n\nNow, $∣\\vec{u}∣^{2}=\\vec{u}.\\vec{u}$\n\n$=xa\\to+y\\vec{b}.\\vec{u}$\n\n$=x\\vec{a}.\\vec{u}+y\\vec{b}.\\vec{u}$\n\n$=x\\vec{a}.\\vec{u}+y\\vec{b}.\\vec{u}$\n\n$=0+14\\times24$ [as $\\vec{a}.\\vec{u}=0$ and $\\vec{u}.\\vec{b}=24]$\n\n$=$ 336",
+    "latex": "Correct option: 336 (B).\n\n$\\vec{u}$ is coplanar with $\\vec{a}$ and $\\vec{b}$, so $\\vec{u}=x\\vec{a}+y\\vec{b}$.\n\n$\\vec{a}\\cdot\\vec{a}=4+9+1=14$, $\\vec{b}\\cdot\\vec{b}=2$, $\\vec{a}\\cdot\\vec{b}=0+3-1=2$\n\n$\\vec{u}\\cdot\\vec{a}=0$: $14x+2y=0\\Rightarrow y=-7x$\n\n$\\vec{u}\\cdot\\vec{b}=24$: $2x+2y=24\\Rightarrow x+y=12$\n\nSo $x=-2$ and $y=14$.\n\n$|\\vec{u}|^{2}=\\vec{u}\\cdot(x\\vec{a}+y\\vec{b})=x(\\vec{u}\\cdot\\vec{a})+y(\\vec{u}\\cdot\\vec{b})=0+14\\times24=336$\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2018-offline/CknOj9CXeWNGkcOX"
+    "source": "worked"
    },
    "source_pages": [
     45
@@ -296798,11 +296780,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Hept-1-en-6-yn-4-ol (D).\n\nPrincipal $-$ol; on tie, C=C gets lower number than C≡C.",
+    "latex": "Correct option: Hept-1-en-6-yn-4-ol (D).\n\nThe compound is $\\mathrm{HC\\equiv C-CH_{2}-CH(OH)-CH_{2}-CH=CH_{2}}$. The $\\mathrm{-OH}$ group is the principal group, so the name ends in \"-ol\".  The chain has $7$ carbon atoms, and $\\mathrm{-OH}$ is on C-4 from either end.  When both numberings give the same locants, the double bond gets the lower number. So $\\mathrm{C=C}$ is at C-1, $\\mathrm{C\\equiv C}$ at C-6 and $\\mathrm{-OH}$ at C-4: hept-1-en-6-yn-4-ol.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "sarthaks",
-    "sarthaks_url": "https://questions.examside.com/past-years/jee/question/pthe-iupac-name-of-the-following-compound-isp-pimage-jee-main-chemistry-some-basic-concepts-of-chemistry-l5mlirjd3ebh8ng1"
+    "source": "worked"
    },
    "source_pages": [
     14
@@ -435636,7 +435617,7 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "Match List-I with List-II.\n\n: (a) Chloroprene (i) (b) Neoprene (ii) (c) Acrylonitrile (iii) (d) Isoprene (iv) CH$_2$=CH-CN Choose the correct answer from the options given",
+    "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\text{(a) Chloroprene} & \\text{(i) $\\mathrm{CH_{2}=C(CH_{3})-CH=CH_{2}}$}\\\\\\text{(b) Neoprene} & \\text{(ii) $\\mathrm{CH_{2}=C(Cl)-CH=CH_{2}}$}\\\\\\text{(c) Acrylonitrile} & \\text{(iii) $\\mathrm{-[CH_{2}-C(Cl)=CH-CH_{2}]_{n}-}$}\\\\\\text{(d) Isoprene} & \\text{(iv) $\\mathrm{CH_{2}=CH-CN}$}\\end{array}\n\nChoose the correct answer from the options given below:",
     "images": [
      {
       "path": "assets/full_papers/2021/jee-main-2021-22-jul-shift-1/q50_stem_figure.png",
@@ -435685,11 +435666,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i) (B).\n\nChloroprene is 2-chlorobuta-1,3-diene, $CH_{2}=C(Cl)-CH=CH_{2}$, structure (ii).\n\nNeoprene is polychloroprene; 1,4-addition leaves one $C=C$ bond in each unit, $[CH_{2}-C(Cl)=CH-CH_{2}]_{n}$, structure (iii).\n\nAcrylonitrile is $CH_{2}=CH-CN$, structure (iv).\n\nIsoprene is 2-methylbuta-1,3-diene, $CH_{2}=C(CH_{3})-CH=CH_{2}$, structure (i).\n\nSo the matching is (A)-(ii), (B)-(iii), (C)-(iv), (D)-(i).\n\nHence, the correct option is (B).",
+    "latex": "Correct option: (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i) (B).\n\nChloroprene is 2-chlorobuta-1,3-diene, $\\mathrm{CH_{2}=C(Cl)-CH=CH_{2}}$: (a)–(ii)\n\nNeoprene is the polymer of chloroprene, $\\mathrm{-[CH_{2}-C(Cl)=CH-CH_{2}]_{n}-}$: (b)–(iii)\n\nAcrylonitrile is $\\mathrm{CH_{2}=CH-CN}$: (c)–(iv)\n\nIsoprene is 2-methylbuta-1,3-diene, $\\mathrm{CH_{2}=C(CH_{3})-CH=CH_{2}}$: (d)–(i)\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-22th-july-evening-shift/1krt51lq7"
+    "source": "worked"
    },
    "source_pages": [
     18
@@ -439134,7 +439114,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Match List-I with List-II.\n\n: (a) Chloroprene (i) (b) Neoprene (ii) (c) Acrylonitrile (iii) (d) Isoprene (iv) CH$_2$=CH-CN Choose the correct answer from the options given",
+    "latex": "Match List-I with List-II.\n\n\\begin{array}{ll}\\textbf{List-I} & \\textbf{List-II}\\\\\\text{(a) Chloroprene} & \\text{(i) $\\mathrm{CH_{2}=C(CH_{3})-CH=CH_{2}}$}\\\\\\text{(b) Neoprene} & \\text{(ii) $\\mathrm{CH_{2}=C(Cl)-CH=CH_{2}}$}\\\\\\text{(c) Acrylonitrile} & \\text{(iii) $\\mathrm{-[CH_{2}-C(Cl)=CH-CH_{2}]_{n}-}$}\\\\\\text{(d) Isoprene} & \\text{(iv) $\\mathrm{CH_{2}=CH-CN}$}\\end{array}\n\nChoose the correct answer from the options given below:",
     "images": [
      {
       "path": "assets/full_papers/2021/jee-main-2021-22-jul-shift-1/q50_stem_figure.png",
@@ -439183,11 +439163,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i) (B).\n\nChloroprene is 2-chlorobuta-1,3-diene, $CH_{2}=C(Cl)-CH=CH_{2}$, structure (ii).\n\nNeoprene is polychloroprene; 1,4-addition leaves one $C=C$ bond in each unit, $[CH_{2}-C(Cl)=CH-CH_{2}]_{n}$, structure (iii).\n\nAcrylonitrile is $CH_{2}=CH-CN$, structure (iv).\n\nIsoprene is 2-methylbuta-1,3-diene, $CH_{2}=C(CH_{3})-CH=CH_{2}$, structure (i).\n\nSo the matching is (A)-(ii), (B)-(iii), (C)-(iv), (D)-(i).\n\nHence, the correct option is (B).",
+    "latex": "Correct option: (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i) (B).\n\nChloroprene is 2-chlorobuta-1,3-diene, $\\mathrm{CH_{2}=C(Cl)-CH=CH_{2}}$: (a)–(ii)\n\nNeoprene is the polymer of chloroprene, $\\mathrm{-[CH_{2}-C(Cl)=CH-CH_{2}]_{n}-}$: (b)–(iii)\n\nAcrylonitrile is $\\mathrm{CH_{2}=CH-CN}$: (c)–(iv)\n\nIsoprene is 2-methylbuta-1,3-diene, $\\mathrm{CH_{2}=C(CH_{3})-CH=CH_{2}}$: (d)–(i)\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-22th-july-evening-shift/1krt51lq7"
+    "source": "worked"
    },
    "source_pages": [
     36
@@ -463065,9 +463044,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "$E=Bc=20\\times 10^{-9}\\times 3\\times 10^{8}=6\\,\\mathrm{V/m}$",
+    "latex": "Correct option: $6\\, \\mathrm{Vm}^{-1}$ (D).\n\nIn an electromagnetic wave $E_{0}=cB_{0}$:\n\n$E_{0}=3\\times10^{8}\\times20\\times10^{-9}=6\\,\\mathrm{V\\,m^{-1}}$\n\nHence, the correct option is (D).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     4
@@ -464662,9 +464642,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "$V_{A}-V_{O}=-\\int_{0}^{2}30x^{2}\\,dx=-80\\,\\mathrm{JC}^{-1}$.",
+    "latex": "Correct option: $-80\\, \\mathrm{JC}^{-1}$ (C).\n\nFor a field along $x$, $dV=-E\\,dx$:\n\n$V_{A}-V_{O}=-\\int_{0}^{2}30x^{2}\\,dx=-\\left[10x^{3}\\right]_{0}^{2}=-80\\,\\mathrm{J\\,C^{-1}}$\n\nThe field points along $+x$, so the potential falls along $+x$ and $V_{A}<V_{O}$.\n\nHence, the correct option is (C).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     17
@@ -465133,9 +465114,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "$V_{1}-V_{2}=-\\int_{-5}^{1}(Ax+B)\\,dx=180\\,\\mathrm{V}$.",
+    "latex": "Correct option: $180\\, \\mathrm{V}$ (C).\n\n$\\vec{E}=(20x+10)\\hat{i}\\,\\mathrm{N\\,C^{-1}}$\n\n$V_{1}-V_{2}=-\\int_{-5}^{1}E\\,dx=-\\left[10x^{2}+10x\\right]_{-5}^{1}$\n\n$=-[(10+10)-(250-50)]=-(20-200)=180\\,\\mathrm{V}$\n\nHence, the correct option is (C).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     45
@@ -470140,24 +470122,24 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Two fixed friction less inclined planes making an angle$30^{\\circ}$and$60^{\\circ}$with the vertical are shown in the figure. Two blocks$A$and$B$are placed on the two planes. What is the relative vertical acceleration of$A$with respect to$B$?",
+    "latex": "Two fixed friction less inclined plane making an angle$30^\\circ$and$60^\\circ$with the vertical are shown in the figure. Two block$A$and$B$are placed on the two planes. What is the relative vertical acceleration of$A$with respect to$B$?",
     "images": [
      {
-      "path": "assets/chapters/physics/laws-of-motion/q028_stem_figure.png",
+      "path": "assets/full_papers/2010/jee-main-2010/q04_stem_figure.png",
       "role": "stem_figure",
-      "alt": "blocks A and B on 60 and 30 degree inclines"
+      "alt": "Figure for Q4"
      }
     ]
    },
    "options": [
     {
      "label": "A",
-     "latex": "$4.9\\, \\mathrm{ms}^{-2}$in horizontal direction",
+     "latex": "$4.9$ms$^{-2}$in horizontal direction",
      "image": null
     },
     {
      "label": "B",
-     "latex": "$9.8\\, \\mathrm{ms}^{-2}$in vertical direction",
+     "latex": "$9.8$ms$^{-2}$in vertical direction",
      "image": null
     },
     {
@@ -470167,7 +470149,7 @@
     },
     {
      "label": "D",
-     "latex": "$4.9\\, \\mathrm{ms}^{-2}$in vertical direction",
+     "latex": "$4.9$ms$^{-2}$in vertical direction",
      "image": null
     }
    ],
@@ -470179,9 +470161,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Vertical component $g\\sin^{2}\\theta$; relative vertical acceleration of $A$ w.r.t. $B$ is $4.9\\,\\mathrm{ms}^{-2}$.",
+    "latex": "Correct option: $4.9$ms$^{-2}$in vertical direction (D).\n\nA block sliding down a smooth plane has acceleration $g\\cos\\phi$ along the plane, where $\\phi$ is the angle of the plane with the vertical. In terms of the angle $\\theta$ with the horizontal this is $g\\sin\\theta$, and its vertical component is $g\\sin^{2}\\theta$.\n\nBlock $A$ is on the plane at $30^{\\circ}$ with the vertical, so $\\theta=60^{\\circ}$ and $a_{A}=g\\sin^{2}60^{\\circ}=\\dfrac{3g}{4}$.\n\nBlock $B$ is on the plane at $60^{\\circ}$ with the vertical, so $\\theta=30^{\\circ}$ and $a_{B}=g\\sin^{2}30^{\\circ}=\\dfrac{g}{4}$.\n\nRelative vertical acceleration $=\\dfrac{3g}{4}-\\dfrac{g}{4}=\\dfrac{g}{2}=4.9\\,\\mathrm{m\\,s^{-2}}$, in the vertical direction.\n\nHence, the correct option is (D).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     12
@@ -603754,11 +603737,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: exactly one value of$(p, q)$ (A).\n\n$[3u\\to pv\\to p\\omega\\to]-[pv\\to\\omega\\to qu\\to]-[2\\omega\\to qv\\to qu\\to]=0$\n\n$\\Rightarrow(3p^{2}-pq+2q^{2})[\\vec{u} v\\to\\omega\\to]=0$\n\n$\\Rightarrow3p^{2}-pq+2q^{2}=0$ $($ As $[\\vec{u} v\\to\\omega\\to]\\ne0$ $)$\n\n$\\Rightarrow2p^{2}+p^{2}-pq+\\dfrac{q^{2}}{4}+\\dfrac{7q^{2}}{4}=0$\n\n$\\Rightarrow2p^{2}+(p-\\dfrac{q}{2})^{2}+\\dfrac{7}{4}q^{2}=0$\n\n$\\Rightarrow p=0,q=0,p=\\dfrac{q}{2}$ $\\Rightarrow p=0,q=0$\n\n$∴$ Exactly one value of $(p,q)$",
+    "latex": "Correct option: exactly one value of$(p, q)$ (A).\n\nTake the scalars out of each scalar triple product and use $[\\vec{v}\\ \\vec{w}\\ \\vec{u}]=[\\vec{u}\\ \\vec{v}\\ \\vec{w}]$ and $[\\vec{w}\\ \\vec{v}\\ \\vec{u}]=-[\\vec{u}\\ \\vec{v}\\ \\vec{w}]$:\n\n$(3p^{2}-pq+2q^{2})[\\vec{u}\\ \\vec{v}\\ \\vec{w}]=0$\n\nThe vectors are non-coplanar, so $[\\vec{u}\\ \\vec{v}\\ \\vec{w}]\\ne0$ and\n\n$3p^{2}-pq+2q^{2}=0$\n\n$2p^{2}+\\left(p-\\dfrac{q}{2}\\right)^{2}+\\dfrac{7q^{2}}{4}=0$\n\nEach term is a square with a positive coefficient, so $p=0$ and $q=0$.\n\nThere is exactly one value of $(p,q)$, namely $(0,0)$.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2009/hZS5SQ5907JAkQoO"
+    "source": "worked"
    },
    "source_pages": [
     9
@@ -605802,11 +605784,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $4.9$ms$^{-2}$in vertical direction (D).\n\nAlong inclined plane the equation of motion of the body\n\n$mgsin\\theta=ma$ $∴$ $a=gsin\\theta$\n\nwhere $a$ is along the inclined plane.\n\n$∴$ vertical component of acceleration is $(g\\sin \\theta)\\sin \\theta$ = $gsin^{2}\\theta$ (Along vertical)\n\nFor block A,\n\n$a_{A(alongvertical)}=gsin^{2}60^{\\circ}$\n\nFor block B,\n\n$a_{B(alongvertical)}=gsin^{2}30^{\\circ}$\n\n$∴$ relative vertical acceleration of $A$ with respect to $B$ is\n\n$gsin^{2}60^{\\circ}$ - $gsin^{2}30^{\\circ}$\n\n=$g(\\sin^{2}60^{\\circ}-\\sin^{2}30^{\\circ})$\n\n$=4.9$ $m/s^{2}$ in vertical direction",
+    "latex": "Correct option: $4.9$ms$^{-2}$in vertical direction (D).\n\nA block sliding down a smooth plane has acceleration $g\\cos\\phi$ along the plane, where $\\phi$ is the angle of the plane with the vertical. In terms of the angle $\\theta$ with the horizontal this is $g\\sin\\theta$, and its vertical component is $g\\sin^{2}\\theta$.\n\nBlock $A$ is on the plane at $30^{\\circ}$ with the vertical, so $\\theta=60^{\\circ}$ and $a_{A}=g\\sin^{2}60^{\\circ}=\\dfrac{3g}{4}$.\n\nBlock $B$ is on the plane at $60^{\\circ}$ with the vertical, so $\\theta=30^{\\circ}$ and $a_{B}=g\\sin^{2}30^{\\circ}=\\dfrac{g}{4}$.\n\nRelative vertical acceleration $=\\dfrac{3g}{4}-\\dfrac{g}{4}=\\dfrac{g}{2}=4.9\\,\\mathrm{m\\,s^{-2}}$, in the vertical direction.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2010/nsNOXFb1o8rlP9u3"
+    "source": "worked"
    },
    "source_pages": [
     19
@@ -621746,7 +621727,7 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "This question has Statement 1 and Statement",
+    "latex": "This question has Statement 1 and Statement 2. Of the four choices given after the Statements, choose the one that best describes the two Statements.\n\nStatement 1: When moment of inertia $I$ of a body rotating about an axis with angular speed $\\omega$ increases, its angular momentum $L$ is unchanged but the kinetic energy $K$ increases if there is no torque applied on it.\n\nStatement 2: $L=I\\omega$, kinetic energy of rotation $=\\dfrac{1}{2}I\\omega^{2}$",
     "images": []
    },
    "options": [
@@ -621779,7 +621760,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Statement 1 is false, Statement 2 is true. (B).\n\nWith no external torque, the angular momentum $L=I\\omega$ stays constant.\n\nRotational kinetic energy $K=\\dfrac{1}{2}I\\omega^{2}=\\dfrac{L^{2}}{2I}$.\n\nWith $L$ fixed, an increase in $I$ makes $K$ decrease, not increase, so Statement 1 is false.\n\nThe relations in Statement 2 are the standard ones, so Statement 2 is true.\n\nHence Statement 1 is false and Statement 2 is true.",
+    "latex": "Correct option: Statement 1 is false, Statement 2 is true (B).\n\nWith no external torque, the angular momentum $L=I\\omega$ stays constant.\n\nRotational kinetic energy $K=\\dfrac{1}{2}I\\omega^{2}=\\dfrac{L^{2}}{2I}$.\n\nWith $L$ fixed, an increase in $I$ makes $K$ decrease, not increase, so Statement 1 is false.\n\nThe relations in Statement 2 are the standard ones, so Statement 2 is true.\n\nHence Statement 1 is false and Statement 2 is true.",
     "status": "ready",
     "images": [],
     "source": "examside",
@@ -623080,28 +623061,28 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "If$K_{sp}$of Ca F$_2$at$25^\\circ C$is$1.7\\times 10^{-10}$, the combination amongst the following which gives a precipitate of Ca F$_2$is",
+    "latex": "If $K_{sp}$ of $\\mathrm{CaF_{2}}$ at $25^{\\circ}\\mathrm{C}$ is $1.7\\times10^{-10}$, the combination amongst the following which gives a precipitate of $\\mathrm{CaF_{2}}$ is",
     "images": []
    },
    "options": [
     {
      "label": "A",
-     "latex": "$1\\times 10^{-2}$MCa$^{2+}$and$1\\times 10^{-3}$MF$^-$",
+     "latex": "$1\\times10^{-2}\\,\\mathrm{M\\ Ca^{2+}}$ and $1\\times10^{-3}\\,\\mathrm{M\\ F^{-}}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "$1\\times 10^{-4}$MCa$^{2+}$and$1\\times 10^{-4}$MF$^-$",
+     "latex": "$1\\times10^{-4}\\,\\mathrm{M\\ Ca^{2+}}$ and $1\\times10^{-4}\\,\\mathrm{M\\ F^{-}}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "$1\\times 10^{-2}$MCa$^{2+}$and$1\\times 10^{-5}$MF$^-$",
+     "latex": "$1\\times10^{-2}\\,\\mathrm{M\\ Ca^{2+}}$ and $1\\times10^{-5}\\,\\mathrm{M\\ F^{-}}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "$1\\times 10^{-3}$MCa$^{2+}$and$1\\times 10^{-5}$MF$^-$",
+     "latex": "$1\\times10^{-3}\\,\\mathrm{M\\ Ca^{2+}}$ and $1\\times10^{-5}\\,\\mathrm{M\\ F^{-}}$",
      "image": null
     }
    ],
@@ -623113,11 +623094,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $1\\times 10^{-2}$MCa$^{2+}$and$1\\times 10^{-3}$MF$^-$ (A).\n\n$CaF_{2}$ precipitates when the ionic product $Q=[Ca^{2+}][F^{-}]^{2}$ exceeds $K_{sp}=1.7\\times10^{-10}$.\n\n$10^{-2}$ and $10^{-3}$: $Q=10^{-2}\\times(10^{-3})^{2}=10^{-8}>K_{sp}$.\n\n$10^{-4}$ and $10^{-4}$: $Q=10^{-4}\\times(10^{-4})^{2}=10^{-12}$10^{-2}$ and $10^{-5}$: $Q=10^{-12}$; $10^{-3}$ and $10^{-5}$: $Q=10^{-13}$; both are $Only $10^{-2}MCa^{2+}$ with $10^{-3}MF^{-}$ gives a precipitate.",
+    "latex": "Correct option: $1\\times10^{-2}\\,\\mathrm{M\\ Ca^{2+}}$ and $1\\times10^{-3}\\,\\mathrm{M\\ F^{-}}$ (A).\n\n$\\mathrm{CaF_{2}}$ precipitates when the ionic product $Q=\\mathrm{[Ca^{2+}][F^{-}]^{2}}$ is greater than $K_{sp}=1.7\\times10^{-10}$.\n\n(A) $Q=10^{-2}\\times(10^{-3})^{2}=10^{-8}>K_{sp}$: precipitate forms.\n\n(B) $Q=10^{-4}\\times(10^{-4})^{2}=10^{-12}<K_{sp}$: no precipitate.\n\n(C) $Q=10^{-2}\\times(10^{-5})^{2}=10^{-12}<K_{sp}$: no precipitate.\n\n(D) $Q=10^{-3}\\times(10^{-5})^{2}=10^{-13}<K_{sp}$: no precipitate.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2012-online-19th-may/mvkk2a0f"
+    "source": "worked"
    },
    "source_pages": [
     15
@@ -626705,11 +626685,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (iv) < (ii) < (iii) < (i) (B).\n\nBy the $(n+l)$ rule, a lower $(n+l)$ value means lower energy; for equal $(n+l)$, the orbital with lower $n$ has lower energy.\n\n(i) $4p$: $n+l=5$; (ii) $4s$: $n+l=4$; (iii) $3d$: $n+l=5$; (iv) $3p$: $n+l=4$.\n\nOf (iv) and (ii), $3p$ has the lower $n$, so $3pOf (iii) and (i), $3d$ has the lower $n$, so $3dHence the increasing order of energy is (iv) $<$ (ii) $<$ (iii) $<$ (i).",
+    "latex": "Correct option: (iv) < (ii) < (iii) < (i) (B).\n\nBy the $(n+l)$ rule, the orbital with the lower $(n+l)$ value has the lower energy. If $(n+l)$ is equal, the orbital with the lower $n$ has the lower energy.\n\n(i) $4p$: $n+l=5$\n\n(ii) $4s$: $n+l=4$\n\n(iii) $3d$: $n+l=5$\n\n(iv) $3p$: $n+l=4$\n\nBetween (iv) and (ii), $3p$ has the lower $n$, so $E(3p)<E(4s)$.\n\nBetween (iii) and (i), $3d$ has the lower $n$, so $E(3d)<E(4p)$.\n\nIncreasing order of energy: (iv) < (ii) < (iii) < (i)\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2012-online-26th-may/mvkk2k5h"
+    "source": "worked"
    },
    "source_pages": [
     13
@@ -635091,11 +635070,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $CH_3 CH_2 COOH$ (B).\n\nReaction $(III)$ is a Hofmann bromamide reaction formation of $CH_{3}CH_{2}NH_{2}$ is possible only from a compound $CH_{3}CH_{2}CONH_{2}$ which can be obtained from the compound $CH_{3}CH_{2}COO^{-}NH^{+}_{4}$ $(D)$ in $(II)$ reaction further propanoic acid $(CH_{3}CH_{2}COOH)$ on reaction with $NH_{3}$ produce $CH_{3}CH_{2}COO^{-}NH^{+}_{4}$ (reaction $I$) hence the reaction will be",
+    "latex": "Correct option: $CH_3 CH_2 COOH$ (B).\n\n$\\mathrm{Br_{2}}$ with $\\mathrm{KOH}$ converts an amide into an amine with one carbon fewer (Hofmann bromamide reaction). So C must be propanamide:\n\n$\\mathrm{CH_{3}CH_{2}CONH_{2}\\xrightarrow{Br_{2}/KOH}CH_{3}CH_{2}NH_{2}}$\n\nAn amide is formed when the ammonium salt of the acid is heated, so B is ammonium propanoate and A is propanoic acid:\n\n$\\mathrm{CH_{3}CH_{2}COOH\\xrightarrow{NH_{3}}CH_{3}CH_{2}COONH_{4}\\xrightarrow{\\Delta}CH_{3}CH_{2}CONH_{2}+H_{2}O}$\n\nA is $\\mathrm{CH_{3}CH_{2}COOH}$.\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2013-offline/tVO4kJBeRqoqe0Tq"
+    "source": "worked"
    },
    "source_pages": [
     2
@@ -654208,11 +654186,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: They all have the same osmotic pressure. (A).\n\n$\\pi=iCRT$\n\n$^{\\pi}C_{2}H_{5}OH$\n\n$=1\\times0.500\\times R\\times T=0.5RT$\n\n$^{\\pi}Mg_{3}(PO_{4})_{2}$\n\n$=5\\times0.100\\times R\\times T$ $=0.5RT$\n\n$^{\\pi}KBr=2\\times0.250\\times R\\times T=0.5RT$\n\n$^{\\pi}Na_{3}PO_{4}=4\\times0.125\\times RT=0.5RT$\n\nSince the osmotic pressure of all the given solutions is equal.\n\nHence all are isotonic solution.",
+    "latex": "Correct option: They all have the same osmotic pressure (A).\n\nOsmotic pressure $\\pi=iCRT$:\n\n$\\mathrm{C_{2}H_{5}OH}$: $i=1$, $\\pi=1\\times0.500\\,RT=0.5RT$\n\n$\\mathrm{Mg_{3}(PO_{4})_{2}}$: $i=5$, $\\pi=5\\times0.100\\,RT=0.5RT$\n\n$\\mathrm{KBr}$: $i=2$, $\\pi=2\\times0.250\\,RT=0.5RT$\n\n$\\mathrm{Na_{3}PO_{4}}$: $i=4$, $\\pi=4\\times0.125\\,RT=0.5RT$\n\nAll four solutions have the same osmotic pressure.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2014-offline/kaDUZp1Vne9f6oX2"
+    "source": "worked"
    },
    "source_pages": [
     16
@@ -656819,11 +656796,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Angular momentum changes in direction but not in magnitude (C).\n\nTorque working on the bob of mass $m$ is, $\\tau=mg\\times lsin\\theta.$ (Direction of torque by the weight is parallel to plane of rotation of the particle)\nAs $\\tau$ is perpendicular to the angular momentum $\\vec{L}$ of the bob, so the direction of $L$ changes but magnitude remains same.",
+    "latex": "Correct option: Angular momentum changes in direction but not in magnitude (C).\n\nAbout the point of suspension, the tension has no torque. The torque of the weight is $\\tau=mgl\\sin\\theta$, which is not zero, so the angular momentum is not constant.\n\nThis torque is horizontal and always perpendicular to the angular momentum $\\vec{L}$ of the bob.\n\nA torque perpendicular to $\\vec{L}$ changes only its direction and not its magnitude ($L=mvl$ stays the same because the speed is constant).\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2014-offline/2KZ8qDYvVby0twN7"
+    "source": "worked"
    },
    "source_pages": [
     13
@@ -678829,11 +678805,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (C).\n\nDown group 2 ($Mg\\to Ba$), the size of the cation increases and its polarising power decreases.\n\nA less polarising cation distorts the $OH^{-}$ ion less, so the hydroxide decomposes to $MO+H_{2}O$ less easily.\n\nIn line with this, the basic (ionic) character of the hydroxides also increases down the group.\n\nSo thermal stability increases down the group: $Mg(OH)_{2}<Ca(OH)_{2}<Sr(OH)_{2}<Ba(OH)_{2}$.",
+    "latex": "Correct option: (C).\n\nThe more easily the lone pair on nitrogen is available, the stronger the base.\n\nIn methylamine, $\\mathrm{CH_{3}NH_{2}}$, the lone pair is free and is supported by the $+I$ effect of the methyl group. It is the strongest base.\n\nIn aromatic amines the lone pair is spread into the benzene ring, so they are weaker bases than aliphatic amines.\n\nA $\\mathrm{-OCH_{3}}$ group at the para position donates electrons to the ring ($+M$ effect) and makes p-methoxyaniline a stronger base than aniline.\n\nA $\\mathrm{-NO_{2}}$ group at the para position withdraws electrons ($-M$ and $-I$ effects) and makes p-nitroaniline a much weaker base than aniline.\n\nOrder of basicity: p-nitroaniline < aniline < p-methoxyaniline < $\\mathrm{CH_{3}NH_{2}}$\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2015-online-10th-april-morning-slot/1RhErIaNXfW6oy1yWVDo0"
+    "source": "worked"
    },
    "source_pages": [
     22
@@ -709793,11 +709768,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: 336 (B).\n\nYou should know that, when $\\vec{u}$ is coplanar with $\\vec{a}$ and $\\vec{b}$ then we can write $\\vec{u}=xa\\to+yb\\to$\n\nHere, $\\vec{u}$ is perpendicular with $\\vec{a}$ then,\n\n$\\vec{u}.\\vec{a}=0$\n\n$\\Rightarrow xa\\to+y\\vec{b}.\\vec{a}=0$\n\n$\\Rightarrow x.\\vec{a}.\\vec{a}+y.\\vec{a}.\\vec{b}=0$\n\n$\\Rightarrow x.∣\\vec{a}∣^{2}+y\\vec{a}.\\vec{b}=0$\n\n[ As $∣\\vec{a}∣=\\sqrt{2^{2}+3^{2}+(-1)^{2}}=\\sqrt{14}$\n\nand $\\vec{a}.\\vec{b}=(2\\hat{i}+3\\hat{j}-\\hat{k}).(\\hat{j}+\\hat{k})$\n\n$=(2.0+3.1+(-1).1)$\n\n$=2$ ]\n\n$\\Rightarrow x.(14)+y.2=0$\n\n$\\Rightarrow7x+y=0........(1)$\n\nGiven, $\\vec{u}.\\vec{b}=24$\n\n$\\Rightarrow xa\\to+y\\vec{b}.\\vec{b}=24$\n\n$\\Rightarrow x\\vec{a}.\\vec{b}+y∣\\vec{b}∣^{2}=24$\n\n$\\Rightarrow x.2+y.(\\sqrt{1^{2}+1^{2}})^{2}=24$\n\n$\\Rightarrow2x+2y=24$\n\n$\\Rightarrow x+y=12.......(2)$\n\nBy solvig (1) and (2) we get,\n\nx = - 2 and y = 14\n\nNow, $∣\\vec{u}∣^{2}=\\vec{u}.\\vec{u}$\n\n$=xa\\to+y\\vec{b}.\\vec{u}$\n\n$=x\\vec{a}.\\vec{u}+y\\vec{b}.\\vec{u}$\n\n$=x\\vec{a}.\\vec{u}+y\\vec{b}.\\vec{u}$\n\n$=0+14\\times24$ [as $\\vec{a}.\\vec{u}=0$ and $\\vec{u}.\\vec{b}=24]$\n\n$=$ 336",
+    "latex": "Correct option: 336 (B).\n\n$\\vec{u}$ is coplanar with $\\vec{a}$ and $\\vec{b}$, so $\\vec{u}=x\\vec{a}+y\\vec{b}$.\n\n$\\vec{a}\\cdot\\vec{a}=4+9+1=14$, $\\vec{b}\\cdot\\vec{b}=2$, $\\vec{a}\\cdot\\vec{b}=0+3-1=2$\n\n$\\vec{u}\\cdot\\vec{a}=0$: $14x+2y=0\\Rightarrow y=-7x$\n\n$\\vec{u}\\cdot\\vec{b}=24$: $2x+2y=24\\Rightarrow x+y=12$\n\nSo $x=-2$ and $y=14$.\n\n$|\\vec{u}|^{2}=\\vec{u}\\cdot(x\\vec{a}+y\\vec{b})=x(\\vec{u}\\cdot\\vec{a})+y(\\vec{u}\\cdot\\vec{b})=0+14\\times24=336$\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2018-offline/CknOj9CXeWNGkcOX"
+    "source": "worked"
    },
    "source_pages": [
     31
@@ -710984,7 +710958,7 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "Phenol on treatment with$CO_2$in the presence of Na OH followed by acidification produces compound X as the major product. X on treatment with$(CH_3 CO)_2 O$in the presence of catalytic amount of$H_2 SO_4$produces:",
+    "latex": "Phenol on treatment with $\\mathrm{CO_{2}}$ in the presence of $\\mathrm{NaOH}$ followed by acidification produces compound X as the major product. X on treatment with $\\mathrm{(CH_{3}CO)_{2}O}$ in the presence of a catalytic amount of $\\mathrm{H_{2}SO_{4}}$ produces:",
     "images": []
    },
    "options": [
@@ -711017,11 +710991,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (D).\n\nPhenol with NaOH gives sodium phenoxide, which reacts with $CO_{2}$ (Kolbe reaction) mainly at the ortho position to give sodium salicylate; acidification gives salicylic acid (2-hydroxybenzoic acid), which is X.\n\n$C_{6}H_{5}OH_{CO_{2}}^{NaOH}oHOC_{6}H_{4}COONa^{H_{3}O^{+}}oHOC_{6}H_{4}COOH$\n\nAcetic anhydride with a catalytic amount of $H_{2}SO_{4}$ acetylates the phenolic $-OH$ of X (O-acylation), giving acetylsalicylic acid (aspirin, 2-acetoxybenzoic acid) and acetic acid.\n\n$oHOC_{6}H_{4}COOH+(CH_{3}CO)_{2}O^{H_{2}SO_{4}}oCH_{3}COOC_{6}H_{4}COOH+CH_{3}COOH$\n\nThe para-acetoxy acid in (C) would come from 4-hydroxybenzoic acid, which is not the major Kolbe product; (A) needs a second carboxyl group, and (D) leaves the phenolic $-OH$ unacetylated.\n\nHence, the correct option is (D).",
+    "latex": "Correct option: (D).\n\nKolbe reaction: sodium phenoxide reacts with $\\mathrm{CO_{2}}$ mainly at the ortho position, and acidification gives salicylic acid X:\n\n$\\mathrm{C_{6}H_{5}OH\\xrightarrow[(ii)\\,CO_{2}]{(i)\\,NaOH}o\\text{-}HOC_{6}H_{4}COONa\\xrightarrow{H_{3}O^{+}}o\\text{-}HOC_{6}H_{4}COOH}$\n\nAcetic anhydride with a little $\\mathrm{H_{2}SO_{4}}$ acetylates the phenolic $\\mathrm{-OH}$ group of X and gives acetylsalicylic acid (aspirin):\n\n$\\mathrm{o\\text{-}HOC_{6}H_{4}COOH+(CH_{3}CO)_{2}O\\xrightarrow{H_{2}SO_{4}}o\\text{-}CH_{3}COOC_{6}H_{4}COOH+CH_{3}COOH}$\n\nThe product is aspirin, 2-acetoxybenzoic acid.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2018-offline/niMc3ekcWrrHsB3J"
+    "source": "worked"
    },
    "source_pages": [
     21
@@ -730204,11 +730177,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: m-Cresol (A).\n\nInsolubility in 5% HCl shows that X is not a base, so o-toluidine, an aromatic amine that dissolves in dilute HCl as its anilinium salt, is excluded.\n\nSolubility in 10% NaOH but not in 10% $NaHCO_{3}$ shows that X is an acid weaker than carbonic acid, as phenols are ($K_{a}\\approx10$).\n\nOleic acid, a carboxylic acid ($K_{a}\\approx5$), dissolves in $NaHCO_{3}$ with evolution of $CO_{2}$, so it is excluded; benzamide is a neutral amide, insoluble in both dilute HCl and dilute NaOH, so it is excluded.\n\nm-Cresol (3-methylphenol) is sparingly soluble in water, does not dissolve in dilute HCl or $NaHCO_{3}$, and dissolves in NaOH as sodium m-cresolate:\n\n$CH_{3}C_{6}H_{4}OH+NaOH\\rightarrow CH_{3}C_{6}H_{4}O^{-}Na^{+}+H_{2}O$\n\nHence, the correct option is (A).",
+    "latex": "Correct option: m-Cresol (A).\n\nX does not dissolve in $5\\%$ $\\mathrm{HCl}$, so it is not a base. This rules out o-toluidine.\n\nX dissolves in $10\\%$ $\\mathrm{NaOH}$ but not in $10\\%$ $\\mathrm{NaHCO_{3}}$, so it is an acid weaker than carbonic acid. Phenols ($\\mathrm{p}K_{a}\\approx10$) behave like this.\n\nOleic acid is a carboxylic acid ($\\mathrm{p}K_{a}\\approx5$) and dissolves in $\\mathrm{NaHCO_{3}}$. Benzamide is neutral and does not dissolve in dilute acid or alkali. Both are ruled out.\n\nm-Cresol (3-methylphenol) fits: it is sparingly soluble in water and dissolves in $\\mathrm{NaOH}$ as its sodium salt:\n\n$\\mathrm{CH_{3}C_{6}H_{4}OH+NaOH\\rightarrow CH_{3}C_{6}H_{4}O^{-}Na^{+}+H_{2}O}$\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-8th-april-morning-slot/CetQBZODlm54nVg7phYbS"
+    "source": "worked"
    },
    "source_pages": [
     21
@@ -730257,11 +730229,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (A).\n\nNo colour with neutral $FeCl_{3}$ means no phenolic $-$; no reaction with Fehling solution means no $-CHO$ group; a positive iodoform test needs a $CH_{3}CO-$ or $CH_{3}CH(OH)-$ group; reaction with Grignard reagent needs a $C=O$ group (nucleophilic addition) or an acidic $-$ (acid–base reaction).\n\n(A) 2-Hydroxyacetophenone has a phenolic $-$ and gives a colour with neutral $FeCl_{3}$, so it is excluded.\n\n(B) 2-Methoxybenzaldehyde has neither a $CH_{3}CO-$ nor a $CH_{3}CH(OH)-$ group, so it gives no iodoform.\n\n(C) 1-(2-Methoxyphenyl)propan-1-one is an ethyl ketone ($C_{2}H_{5}CO-$) with no $CH_{3}CO-$ or $CH_{3}CH(OH)-$ group, so it gives no iodoform.\n\n(D) 1-[2-(1-Hydroxyethyl)phenyl]propan-1-one has an alcoholic (not phenolic) $-$ and no $-CHO$, so it reacts with neither neutral $FeCl_{3}$ nor Fehling solution. Its $C=O$ group adds $RMgX$ and its $-$ decomposes $RMgX$, and its $CH_{3}CH(OH)-$ group is oxidised by $NaOI$ to $CH_{3}CO-$, which gives yellow $CHI_{3}$.\n\nHence, the correct option is (A).",
+    "latex": "Correct option: (A).\n\nNo colour with neutral $\\mathrm{FeCl_{3}}$: there is no phenolic $\\mathrm{-OH}$ group.\n\nNo reaction with Fehling solution: there is no aliphatic $\\mathrm{-CHO}$ group.\n\nPositive iodoform test: the compound has a $\\mathrm{CH_{3}CO-}$ or $\\mathrm{CH_{3}CH(OH)-}$ group.\n\nReaction with a Grignard reagent: the compound has a $\\mathrm{C=O}$ group or an acidic $\\mathrm{-OH}$ hydrogen.\n\nThe compound with a $\\mathrm{CH_{3}CH(OH)-}$ side chain and a ketone $\\mathrm{C=O}$ group on the benzene ring satisfies all four conditions. Its $\\mathrm{-OH}$ group is alcoholic, not phenolic, and it has no $\\mathrm{-CHO}$ group. $\\mathrm{NaOI}$ oxidises $\\mathrm{CH_{3}CH(OH)-}$ to $\\mathrm{CH_{3}CO-}$, which gives yellow $\\mathrm{CHI_{3}}$.\n\nThe other options fail: 2-hydroxyacetophenone gives a colour with $\\mathrm{FeCl_{3}}$, while 2-methoxybenzaldehyde and the ethyl ketone 1-(2-methoxyphenyl)propan-1-one have neither a $\\mathrm{CH_{3}CO-}$ nor a $\\mathrm{CH_{3}CH(OH)-}$ group.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-8th-april-morning-slot/rOQWGd0iNFCe4rdODLdo2"
+    "source": "worked"
    },
    "source_pages": [
     24
@@ -734696,11 +734667,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (D).\n\nPotassium tert-butoxide removes the acidic $\\alpha$-hydrogen on the carbon next to $CH_{2}Cl$ and chloride leaves, giving the conjugated vinyl ketone $Ar-CH_{2}-CO-CH=CH_{2}$ (Ar = 3-isopropylphenyl).\n\nIn conc. $H_{2}SO_{4}$ the carbonyl oxygen is protonated and the positive charge is delocalised onto the terminal $\\beta$-carbon of the enone, $Ar-CH_{2}-C(OH)=CH-CH_{2}^{+}$, which becomes the electrophilic centre.\n\nThe benzene ring attacks this $\\beta$-carbon intramolecularly (Friedel–Crafts alkylation). Bonding through a ring carbon ortho to the $CH_{2}$ group closes a six-membered ring (ring carbon, $CH_{2}$, $C=O$, $CH_{2}$, $CH_{2}$, ring carbon), so the product is a 3,4-dihydronaphthalen-2(1H)-one (2-tetralone). The methyl-indanones would need a cation on the carbon next to $C=O$, which the carbonyl group destabilises.\n\nOf the two ortho positions, the one between the two substituents is crowded by the isopropyl group, while the other is para to the activating, ortho/para-directing isopropyl group. Ring closure therefore occurs para to isopropyl, giving 7-isopropyl-3,4-dihydronaphthalen-2(1H)-one: isopropyl meta to the ring-junction carbon bearing $CH_{2}-C=O$ and para to the one bearing $CH_{2}CH_{2}$.\n\nHence, the correct option is (D).",
+    "latex": "Correct option: (D).\n\nThe reaction and the four structures of this question are given only as figures, and these figures are missing at present. So a worked solution cannot be shown here yet. The official answer is option (D).\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-8th-april-evening-slot/ymh6ZIXesIOm0jicPn1QK"
+    "source": "worked"
    },
    "source_pages": [
     24
@@ -734749,11 +734719,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: [4, 6] (B).\n\nSince $2,b,c$ are in A.P. with common difference $d$, $b=2+d$ and $c=2+2d$.\n\nApplying $C_{2}\\to C_{2}-C_{1}$ and $C_{3}\\to C_{3}-C_{1}$ and taking $(b-2)$ and $(c-2)$ common from the new columns,\n\n$\\det (A)=\\begin{vmatrix}1&0&0\\\\2&b-2&c-2\\\\4&b^{2}-4&c^{2}-4\\end{vmatrix}=(b-2)(c-2)∣11b+2c+2∣=(b-2)(c-2)(c-b)$\n\nHere $b-2=d$, $c-2=2d$ and $c-b=d$, so\n\n$\\det (A)=(C)(2d)(C)=2d^{3}$\n\nThe condition $2\\le2d^{3}\\le16$ gives $1\\le d^{3}\\le8$, that is $1\\le d\\le2$.\n\nThen $c=2+2d$ satisfies $4\\le c\\le6$, so $c\\in[4,6]$.\n\nHence, the correct option is (B).",
+    "latex": "Correct option: [4, 6] (B).\n\nSince $2,b,c$ are in A.P. with common difference $d$: $b=2+d$ and $c=2+2d$.\n\n$\\det(A)$ is a Vandermonde determinant:\n\n$\\det(A)=(b-2)(c-2)(c-b)=(d)(2d)(d)=2d^{3}$\n\n$2\\le2d^{3}\\le16\\Rightarrow1\\le d\\le2$\n\n$c=2+2d$, so $4\\le c\\le6$, that is $c\\in[4,6]$.\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-8th-april-evening-slot/JRTEaKMvpR1dXBveR2RUC"
+    "source": "worked"
    },
    "source_pages": [
     32
@@ -738149,11 +738118,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: 0.27 N m (D).\n\n$∣\\tau\\to∣=∣M-\\times B-∣$\n\n$\\tau=NI\\times A\\times B\\times \\sin 45^{o}$\n\n$\\tau=0.27Nm$",
+    "latex": "Correct option: 0.27 N m (D).\n\n$\\vec{\\tau}=\\vec{M}\\times\\vec{B}$, with $M=NIA$\n\n$A=5\\times2.5\\times10^{-4}=12.5\\times10^{-4}\\,\\mathrm{m^{2}}$\n\nAfter tilting, the angle between $\\vec{M}$ and $\\vec{B}$ is $45^{\\circ}$:\n\n$\\tau=NIAB\\sin45^{\\circ}=100\\times3\\times12.5\\times10^{-4}\\times1\\times\\dfrac{1}{\\sqrt{2}}=0.27\\,\\mathrm{N\\,m}$\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-9th-april-morning-slot/2qeCNfqnysklKZZjcjP7T"
+    "source": "worked"
    },
    "source_pages": [
     16
@@ -753631,11 +753599,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: III < I < II (C).\n\nCH$_{3}$ group increases\nthe electron density of benzene by +I effect and hyper\nconjugation effects and hence makes the\ncompound more reactive towards electrophilic aromatic substitution reaction.\n\nCl\ngroup decreases the electron density of\nbenzene by –I effect.\n\nCOCH$_{3}$ group\nstrongly decreases the electron density of\nbenzene by –I and –R effects.\n\n$∴$ Correct increasing order is",
+    "latex": "Correct option: III < I < II (C).\n\nAn electron-donating group on the benzene ring makes electrophilic substitution faster, and an electron-withdrawing group makes it slower.\n\n$\\mathrm{-CH_{3}}$ donates electrons by the $+I$ effect and hyperconjugation, so this compound is the most reactive.\n\n$\\mathrm{-Cl}$ withdraws electrons by the $-I$ effect, so this compound is less reactive than benzene.\n\n$\\mathrm{-COCH_{3}}$ withdraws electrons strongly by the $-I$ and $-R$ effects, so this compound is the least reactive.\n\nIncreasing order: compound with $\\mathrm{-COCH_{3}}$ (III) < compound with $\\mathrm{-Cl}$ (I) < compound with $\\mathrm{-CH_{3}}$ (II)\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-10th-april-morning-slot/lsX4IZ4iB7q7fZTtio3rsa0w2w9jwwep6a4"
+    "source": "worked"
    },
    "source_pages": [
     18
@@ -754450,16 +754417,15 @@
    "marks": 4,
    "negative_marks": 1,
    "answer": {
-    "correct_option": "A",
+    "correct_option": "B",
     "correct_value": null,
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (I) < (II) < (III) < (IV) (A).\n\nCH$_{3}$ group increases\nthe electron density of benzene by +I effect and hyper\nconjugation effects and hence makes the\ncompound more reactive towards electrophilic aromatic substitution reaction.\n\nCl\ngroup decreases the electron density of\nbenzene by –I effect.\n\nCOCH$_{3}$ group\nstrongly decreases the electron density of\nbenzene by –I and –R effects.\n\n$∴$ Correct increasing order is",
+    "latex": "Correct option: (II) < (I) < (III) < (IV) (B).\n\nIn an $\\mathrm{S_{N}1}$ reaction the slow step is the formation of the carbocation. The more stable the benzylic carbocation, the faster the reaction.\n\nCompound (I) has no substituent on the ring and gives the simple benzylic carbocation.\n\nIn (II) the $\\mathrm{-OCH_{3}}$ group is at the meta position. It cannot help by resonance there, and its $-I$ effect makes the carbocation less stable than in (I).\n\nIn (III) the $\\mathrm{-CH_{3}}$ group stabilises the carbocation by hyperconjugation and the $+I$ effect.\n\nIn (IV) the $\\mathrm{-OCH_{3}}$ group is at the para position and stabilises the carbocation strongly by resonance ($+R$ effect).\n\nIncreasing rate: (II) < (I) < (III) < (IV)\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-10th-april-morning-slot/lsX4IZ4iB7q7fZTtio3rsa0w2w9jwwep6a4"
+    "source": "worked"
    },
    "source_pages": [
     24
@@ -758788,11 +758754,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $-48\\hat{k}$ (C).\n\n$\\vec{v}=2\\hat{i}-6t\\hat{j}$\n\nAt t = 2\n\n$\\vec{v}=2\\hat{i}-12\\hat{j}$\n\n$\\vec{P}=mv\\to=4\\hat{i}-24\\hat{j}$\n\nAt t = 2\n\n$\\vec{r}=4\\hat{i}-12\\hat{j}$\n\n$\\vec{L}=\\vec{r}\\times \\vec{P}=\\begin{vmatrix}\\hat{i}&\\hat{j}&\\hat{k}\\\\4&-12&0\\\\4&-24&0\\end{vmatrix}$\n\n$=\\{4(-24)+4\\times12\\}\\hat{k}$\n\n$=(-96+48)\\hat{k}$\n\n$=-48\\hat{k}$",
+    "latex": "Correct option: $-48\\hat{k}$ (C).\n\n$\\vec{v}=2\\hat{i}-6t\\hat{j}$\n\nAt t = 2\n\n$\\vec{v}=2\\hat{i}-12\\hat{j}$\n\n$\\vec{P}=m\\vec{v}=4\\hat{i}-24\\hat{j}$\n\nAt t = 2\n\n$\\vec{r}=4\\hat{i}-12\\hat{j}$\n\n$\\vec{L}=\\vec{r}\\times \\vec{P}=\\begin{vmatrix}\\hat{i}&\\hat{j}&\\hat{k}\\\\4&-12&0\\\\4&-24&0\\end{vmatrix}$\n\n$=\\{4(-24)+4\\times12\\}\\hat{k}$\n\n$=(-96+48)\\hat{k}$\n\n$=-48\\hat{k}$\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-10th-april-evening-slot/n2loNcUjIP1k2lGyy23rsa0w2w9jwzk8ih4"
+    "source": "worked"
    },
    "source_pages": [
     3
@@ -785550,7 +785515,7 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "In the following reaction: The best combination is:",
+    "latex": "In the following reaction:\n\n$\\text{Aldehyde}+\\text{Alcohol}\\xrightarrow{\\mathrm{HCl}}\\text{Acetal}$\n\nAldehyde: $\\mathrm{HCHO}$, $\\mathrm{CH_{3}CHO}$\n\nAlcohol: $\\mathrm{{}^{t}BuOH}$, $\\mathrm{MeOH}$\n\nThe best combination is:",
     "images": [
      {
       "path": "assets/full_papers/2019/jee-main-2019-12-jan-shift-1/q57_stem_figure.png",
@@ -785562,38 +785527,37 @@
    "options": [
     {
      "label": "A",
-     "latex": "HCHO and Me OH",
+     "latex": "$\\mathrm{HCHO}$ and $\\mathrm{MeOH}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "$CH_3$CHO and t-Bu OH",
+     "latex": "$\\mathrm{CH_{3}CHO}$ and $\\mathrm{{}^{t}BuOH}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "$CH_3$CHO and Me OH",
+     "latex": "$\\mathrm{CH_{3}CHO}$ and $\\mathrm{MeOH}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "HCHO and t-Bu OH",
+     "latex": "$\\mathrm{HCHO}$ and $\\mathrm{{}^{t}BuOH}$",
      "image": null
     }
    ],
    "marks": 4,
    "negative_marks": 1,
    "answer": {
-    "correct_option": "B",
+    "correct_option": "A",
     "correct_value": null,
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $CH_3$CHO and t-Bu OH (B).\n\nThe substrate is 4,4-dimethyl-5-oxohexanal, $CH_{3}COC(CH_{3})_{2}CH_{2}CH_{2}CHO$. Its $\\alpha$-hydrogens are on the methyl group of the ketone and on the $CH_{2}$ next to the CHO group; the carbon between the ketone and the chain carries two methyl groups and no hydrogen.\n\nDilute NaOH brings about an intramolecular aldol reaction. The enolate formed at the $CH_{2}$ next to CHO could reach the ketone carbonyl only by closing a strained four-membered ring, so the cyclobutane products of options (A) and (C) are not formed.\n\nThe enolate of the methyl ketone, $-COCH_{2}^{-}$, adds to the aldehyde carbonyl and closes a strain-free six-membered ring, giving the $\\beta$-hydroxy ketone A, 5-hydroxy-2,2-dimethylcyclohexan-1-one.\n\nOn heating with acid, A loses water from the $\\beta$-OH group and an $\\alpha$-hydrogen of the ring $CH_{2}$ next to the carbonyl, giving B, 6,6-dimethylcyclohex-2-en-1-one, whose C=C bond is conjugated with the C=O group. The isomer with an isolated C=C bond, as in option (D), is not the dehydration product.\n\nHence, the correct option is (B).",
+    "latex": "Correct option: $\\mathrm{HCHO}$ and $\\mathrm{MeOH}$ (A).\n\nAn acetal forms when the alcohol, acting as a nucleophile, attacks the carbonyl carbon of the aldehyde in the presence of $\\mathrm{HCl}$:\n\n$\\mathrm{HCHO+2CH_{3}OH\\xrightarrow{HCl}CH_{2}(OCH_{3})_{2}+H_{2}O}$\n\nAldehyde: $\\mathrm{HCHO}$ is less hindered than $\\mathrm{CH_{3}CHO}$, and its carbonyl carbon is more electron-deficient because there is no $+I$ effect of a methyl group. So $\\mathrm{HCHO}$ reacts faster.\n\nAlcohol: $\\mathrm{MeOH}$ is small, while $\\mathrm{{}^{t}BuOH}$ is bulky and attacks slowly. So $\\mathrm{MeOH}$ reacts faster.\n\nThe best combination is $\\mathrm{HCHO}$ and $\\mathrm{MeOH}$.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-12th-january-morning-slot/rkjkF6SNdOUunMBcHaf3S"
+    "source": "worked"
    },
    "source_pages": [
     22
@@ -788214,11 +788178,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (D).\n\nExcess HBr on heating cleaves the aryl methyl ether: the ether oxygen is protonated and $Br^{-}$ attacks the methyl carbon ($2$), giving the phenol and $CH_{3}Br$. The $O-C$ bond to the ring is not broken, because resonance of the oxygen lone pair with the ring gives it partial double-bond character and $2$ attack cannot occur at an $sp^{2}$ ring carbon.\n\nHBr also adds to the side-chain double bond. Protonation of the carbon farther from the ring gives the benzylic carbocation on the carbon attached to the ring, stabilised by resonance with the ring and by the +R effect of the para oxygen; $Br^{-}$ then bonds to this carbon.\n\n$CH_{3}O-C_{6}H_{4}-CH=CH-CH_{3}\\xrightarrow{\\Delta}HO-C_{6}H_{4}-CH(Br)-CH_{2}-CH_{3}+CH_{3}Br$\n\nThe product is 4-(1-bromopropyl)phenol. Options (A) and (B) carry Br on the carbon away from the ring, and options (B) and (C) keep the methyl ether, which does not survive excess HBr on heating.\n\nHence, the correct option is (D).",
+    "latex": "Correct option: (D).\n\nExcess $\\mathrm{HBr}$ on heating does two things.\n\n1. It cleaves the aryl methyl ether. The ether oxygen is protonated and $\\mathrm{Br^{-}}$ attacks the methyl carbon ($\\mathrm{S_{N}2}$), giving the phenol and $\\mathrm{CH_{3}Br}$. The bond between oxygen and the ring is not broken, because it has partial double-bond character.\n\n2. It adds to the side-chain double bond. Protonation gives the benzylic carbocation, which is stabilised by the ring, and $\\mathrm{Br^{-}}$ bonds to this carbon.\n\n$\\mathrm{CH_{3}O-C_{6}H_{4}-CH=CH-CH_{3}\\xrightarrow[\\Delta]{excess\\ HBr}HO-C_{6}H_{4}-CH(Br)-CH_{2}-CH_{3}+CH_{3}Br}$\n\nThe product is 4-(1-bromopropyl)phenol.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2019-online-12th-january-evening-slot/evFLLem3k8ZbqRQ0Kjb2V"
+    "source": "worked"
    },
    "source_pages": [
     23
@@ -792344,11 +792307,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $2$.\n\nGiven, $∣\\vec{a}∣=∣\\vec{b}∣=∣\\vec{c}∣=1$\n\n$∣\\vec{a}-\\vec{b}∣^{2}$ + $∣\\vec{a}-\\vec{c}∣^{2}$ = 8\n\n$\\Rightarrow$ $∣\\vec{a}∣^{2}+∣\\vec{b}∣^{2}-2\\vec{a}.\\vec{b}+∣\\vec{a}∣^{2}+∣\\vec{c}∣^{2}-2\\vec{a}.\\vec{c}$ = 8\n\n$\\Rightarrow$ $\\vec{a}.\\vec{b}+\\vec{a}.\\vec{c}$ = -2\n\nNow, $∣\\vec{a}+2\\vec{b}∣^{2}$ + $∣\\vec{a}+2\\vec{c}∣^{2}$\n\n= $∣\\vec{a}∣^{2}+4∣\\vec{b}∣^{2}+4\\vec{a}.\\vec{b}+∣\\vec{a}∣^{2}+4∣\\vec{c}∣^{2}+4\\vec{a}.\\vec{c}$\n\n= 10 + 4$\\vec{a}.\\vec{b}+\\vec{a}.\\vec{c}$\n\n= 10 + 4(-2)\n\n= 2",
+    "latex": "Answer: $2$.\n\nGiven, $∣\\vec{a}∣=∣\\vec{b}∣=∣\\vec{c}∣=1$\n\n$∣\\vec{a}-\\vec{b}∣^{2}$ + $∣\\vec{a}-\\vec{c}∣^{2}$ = 8\n\n$\\Rightarrow$ $∣\\vec{a}∣^{2}+∣\\vec{b}∣^{2}-2\\vec{a}.\\vec{b}+∣\\vec{a}∣^{2}+∣\\vec{c}∣^{2}-2\\vec{a}.\\vec{c}$ = 8\n\n$\\Rightarrow$ $\\vec{a}.\\vec{b}+\\vec{a}.\\vec{c}$ = -2\n\nNow, $∣\\vec{a}+2\\vec{b}∣^{2}$ + $∣\\vec{a}+2\\vec{c}∣^{2}$\n\n= $∣\\vec{a}∣^{2}+4∣\\vec{b}∣^{2}+4\\vec{a}.\\vec{b}+∣\\vec{a}∣^{2}+4∣\\vec{c}∣^{2}+4\\vec{a}.\\vec{c}$\n\n= 10 + $4(\\vec{a}\\cdot\\vec{b}+\\vec{a}\\cdot\\vec{c})$\n\n= 10 + 4(-2)\n\n= 2\n\nHence, the answer is 2.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2020-online-2nd-september-morning-slot/wxnynWl5nmUW9g7btjjgy2xukewt1roa"
+    "source": "worked"
    },
    "source_pages": [
     26
@@ -797825,11 +797787,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $-3$ (C).\n\nApply $R_{3}\\to R_{3}-R_{2}$ and then $R_{2}\\to R_{2}-R_{1}$:\n\n$\\Delta=∣x-22x-33x-4x-1x-1x-1x-22(x-2)6(x-2)∣=(x-1)(x-2)\\begin{vmatrix}x-2&2x-3&3x-4\\\\1&1&1\\\\1&2&6\\end{vmatrix}$\n\nExpanding along the first row: $(x-2)(6-2)-(2x-3)(6-1)+(3x-4)(2-1)=4x-8-10x+15+3x-4=-3(x-1)$.\n\nSo $\\Delta=-3(x-1)^{2}(x-2)=-3(x^{3}-4x^{2}+5x-2)=-3x^{3}+12x^{2}-15x+6$.\n\nComparing with $Ax^{3}+Bx^{2}+Cx+D$: $B=12$, $C=-15$, so $B+C=-3$.\n\nHence, the correct option is (C).",
+    "latex": "Correct option: $-3$ (C).\n\n$R_{3}\\to R_{3}-R_{2}$ and $R_{2}\\to R_{2}-R_{1}$:\n\n$\\Delta=\\begin{vmatrix}x-2&2x-3&3x-4\\\\x-1&x-1&x-1\\\\x-2&2(x-2)&6(x-2)\\end{vmatrix}=(x-1)(x-2)\\begin{vmatrix}x-2&2x-3&3x-4\\\\1&1&1\\\\1&2&6\\end{vmatrix}$\n\nExpanding along the first row:\n\n$(x-2)(4)-(2x-3)(5)+(3x-4)(1)=-3x+3=-3(x-1)$\n\n$\\Delta=-3(x-1)^{2}(x-2)=-3x^{3}+12x^{2}-15x+6$\n\n$B=12$ and $C=-15$, so $B+C=-3$.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2020-online-3rd-september-morning-slot/HLdljjorhu7gjuwSpEjgy2xukf0wdn0c"
+    "source": "worked"
    },
    "source_pages": [
     20
@@ -808173,11 +808134,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (A).\n\nDiazotisation of p-toluidine with $NaNO_{2}+HCl$ at $05^{\\circ}$ gives 4-methylbenzenediazonium chloride, and the Sandmeyer reaction with $Cu_{2}Cl_{2}/HCl$ replaces $-N_{2}^{+}$ by Cl:\n\n$CH_{3}C_{6}H_{4}NH_{2}\\xrightarrow{NaNO_{2},HCl}CH_{3}C_{6}H_{4}N_{2}^{+}Cl^{-}\\xrightarrow{Cu_{2}Cl_{2},HCl}CH_{3}C_{6}H_{4}Cl$\n\nSo [A] is 4-chlorotoluene.\n\nChlorine in light reacts by a free-radical chain at the benzylic methyl group, not at the ring, so [B] is 4-chlorobenzyl chloride, $ClC_{6}H_{4}CH_{2}Cl$.\n\nWith sodium in dry ether (Wurtz reaction) the reactive benzylic C–Cl bonds couple, while the aryl C–Cl bond, with partial double-bond character, is retained:\n\n$2ClC_{6}H_{4}CH_{2}Cl+2Na\\xrightarrow{\\text{dry ether}}ClC_{6}H_{4}CH_{2}CH_{2}C_{6}H_{4}Cl+2NaCl$\n\n[C] is 1,2-bis(4-chlorophenyl)ethane. \n\nHence, the correct option is (A).",
+    "latex": "Correct option: (A).\n\nDiazotisation of p-toluidine with $NaNO_{2}+HCl$ at $0$ to $5^{\\circ}\\mathrm{C}$ gives 4-methylbenzenediazonium chloride, and the Sandmeyer reaction with $Cu_{2}Cl_{2}/HCl$ replaces $-N_{2}^{+}$ by Cl:\n\n$CH_{3}C_{6}H_{4}NH_{2}\\xrightarrow{NaNO_{2},HCl}CH_{3}C_{6}H_{4}N_{2}^{+}Cl^{-}\\xrightarrow{Cu_{2}Cl_{2},HCl}CH_{3}C_{6}H_{4}Cl$\n\nSo [A] is 4-chlorotoluene.\n\nChlorine in light reacts by a free-radical chain at the benzylic methyl group, not at the ring, so [B] is 4-chlorobenzyl chloride, $ClC_{6}H_{4}CH_{2}Cl$.\n\nWith sodium in dry ether (Wurtz reaction) the reactive benzylic C–Cl bonds couple, while the aryl C–Cl bond, with partial double-bond character, is retained:\n\n$2ClC_{6}H_{4}CH_{2}Cl+2Na\\xrightarrow{\\text{dry ether}}ClC_{6}H_{4}CH_{2}CH_{2}C_{6}H_{4}Cl+2NaCl$\n\n[C] is 1,2-bis(4-chlorophenyl)ethane.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2020-online-4th-september-evening-slot/u7FzCxEXymoh4dg1L5jgy2xukfc8vpxl"
+    "source": "worked"
    },
    "source_pages": [
     16
@@ -839998,11 +839958,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $\\frac{\\mu_0 I}{4\\pi xy}\\left(\\sqrt{x^2+y^2}+(x+y)\\right)$ (C).\n\nB$_{due to wire (1)}$ = $\\dfrac{\\mu_{0}I}{4\\pi y}[\\sin 90+\\sin \\theta_{1}]$\n\n$=\\dfrac{\\mu_{0}}{4\\pi}\\dfrac{I}{y}(1+\\dfrac{x}{\\sqrt{x^{2}+y^{2}}})$ ....(1)\n\nB$_{due to wire (2)}$ = $\\dfrac{\\mu_{0}}{4\\pi}\\dfrac{I}{x}(\\sin 90^{\\circ}+\\sin \\theta_{2})$\n\n$=\\dfrac{\\mu_{0}}{4\\pi}\\dfrac{I}{x}(1+\\dfrac{y}{\\sqrt{x^{2}+y^{2}}})$ ....(2)\n\nTotal magnetic field\n\n$B=B_{1}+B_{2}$\n\n$B=\\dfrac{\\mu_{0}I}{4\\pi}[\\dfrac{1}{y}+\\dfrac{x}{y\\sqrt{x^{2}+y^{2}}}+\\dfrac{1}{x}+\\dfrac{y}{x\\sqrt{x^{2}+y^{2}}}]$\n\n$B=\\dfrac{\\mu_{0}I}{4\\pi}[\\dfrac{x+y}{xy}+\\dfrac{x^{2}+y^{2}}{xy\\sqrt{x^{2}+y^{2}}}]$\n\n$B=\\dfrac{\\mu_{0}I}{4\\pi}[\\dfrac{x+y}{xy}+\\dfrac{\\sqrt{x^{2}+y^{2}}}{xy}]$\n\n$B=\\dfrac{\\mu_{0}I}{4\\pi xy}[\\sqrt{x^{2}+y^{2}}+(x+y)]$\n\nOption (1)",
+    "latex": "Correct option: $\\frac{\\mu_0 I}{4\\pi xy}\\left(\\sqrt{x^2+y^2}+(x+y)\\right)$ (C).\n\nThe field of a wire that starts at a point and goes to infinity is $B=\\dfrac{\\mu_{0}I}{4\\pi d}(\\sin90^{\\circ}+\\sin\\theta)$, where $d$ is the distance of $P$ from the wire.\n\nWire 1 (at distance $y$ from $P$):\n\n$B_{1}=\\dfrac{\\mu_{0}I}{4\\pi y}\\left(1+\\dfrac{x}{\\sqrt{x^{2}+y^{2}}}\\right)$\n\nWire 2 (at distance $x$ from $P$):\n\n$B_{2}=\\dfrac{\\mu_{0}I}{4\\pi x}\\left(1+\\dfrac{y}{\\sqrt{x^{2}+y^{2}}}\\right)$\n\nBoth fields are in the same direction, so they add:\n\n$B=\\dfrac{\\mu_{0}I}{4\\pi}\\left[\\dfrac{x+y}{xy}+\\dfrac{x^{2}+y^{2}}{xy\\sqrt{x^{2}+y^{2}}}\\right]$\n\n$B=\\dfrac{\\mu_{0}I}{4\\pi xy}\\left[\\sqrt{x^{2}+y^{2}}+(x+y)\\right]$\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-1st-september-evening-shift/1ktmqdiqv"
+    "source": "worked"
    },
    "source_pages": [
     9
@@ -849599,11 +849558,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $20$.\n\n$\\tau\\to=\\vec{r}\\times \\vec{F}$\n\n$=[(2-2)\\hat{i}+(0-3)\\hat{j}+(0-4)\\hat{k}]\\times(4\\hat{i}+3\\hat{j}+4\\hat{k})$\n\n$=(-3\\hat{j}-4\\hat{k})\\times(4\\hat{i}+3\\hat{j}+4\\hat{k})$\n\n$=-16\\hat{j}+12\\hat{k}$\n\n$|\\tau\\to|=20$ units",
+    "latex": "Answer: $20$.\n\n$\\vec{\\tau}=\\vec{r}\\times \\vec{F}$\n\n$=[(2-2)\\hat{i}+(0-3)\\hat{j}+(0-4)\\hat{k}]\\times(4\\hat{i}+3\\hat{j}+4\\hat{k})$\n\n$=(-3\\hat{j}-4\\hat{k})\\times(4\\hat{i}+3\\hat{j}+4\\hat{k})$\n\n$=-16\\hat{j}+12\\hat{k}$\n\n$|\\vec{\\tau}|=20$ units\n\nHence, the answer is 20.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-16th-march-evening-shift/EBY84tAudUadnrGYPm1kmiq73xb"
+    "source": "worked"
    },
    "source_pages": [
     8
@@ -860616,11 +860574,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: argon, chlorine and sodium (C).\n\nWe are told:\n\n$IE(Mg)$ is smaller than $IE(X)$ and $IE(Y)$.\n\n$IE(Mg)$ is greater than $IE(Z)$.\n\nHence we want:\n\n$IE(Mg)IE(Z).$\n\nApproximate first ionization energies (in $kJmol^{-1}$) of the relevant elements:\n\n$IE(Ne)\\approx2080$\n\n$IE(Na)\\approx496$\n\n$IE(Mg)\\approx738$\n\n$IE(Al)\\approx578$ (not listed but for reference)\n\n$IE(Si)\\approx787$ (not listed but for reference)\n\n$IE(P)\\approx1012$ (not listed but for reference)\n\n$IE(S)\\approx1000$ (not listed but for reference)\n\n$IE(Cl)\\approx1251$\n\n$IE(Ar)\\approx1521$\n\n$IE(Li)\\approx520$\n\nWe test each option:\n\n(D) neon, sodium, chlorine\n\n$X=Ne$: $IE(Ne)=2080>738$ ✓\n\n$Y=Na$: $IE(Na)=496$Z=Cl$: $IE(Cl)=1251>738$ ✗ (contradicts “$Mg$ > $Z$”)\n\nSo (D) does not fit the requirement.\n\n(C) argon, chlorine, sodium\n\n$X=Ar$: $IE(Ar)=1521>738$ ✓\n\n$Y=Cl$: $IE(Cl)=1251>738$ ✓\n\n$Z=Na$: $IE(Na)=496Thus $IE(Mg)IE(Na)$.\n\nThis matches perfectly.\n\n(A) chlorine, lithium, sodium\n\n$X=Cl$: $IE(Cl)=1251>738$ ✓\n\n$Y=Li$: $IE(Li)=520$Z=Na$: $IE(Na)=496(B) argon, lithium, sodium\n\n$X=Ar$: $IE(Ar)=1521>738$ ✓\n\n$Y=Li$: $IE(Li)=520$Z=Na$: $IE(Na)=496Hence only (C) satisfies all conditions:",
+    "latex": "Correct option: argon, chlorine and sodium (C).\n\nFirst ionization energies (in $\\mathrm{kJ\\,mol^{-1}}$): $\\mathrm{Mg}=738$, $\\mathrm{Ar}=1521$, $\\mathrm{Ne}=2080$, $\\mathrm{Cl}=1251$, $\\mathrm{Li}=520$, $\\mathrm{Na}=496$\n\nX and Y must have larger values than $\\mathrm{Mg}$, and Z must have a smaller value.\n\n(A) and (B): Y is lithium, with $520<738$. Not possible.\n\n(D): Y is sodium, with $496<738$. Not possible.\n\n(C): argon ($1521$) and chlorine ($1251$) are larger than $738$, and sodium ($496$) is smaller. This fits.\n\nAcross a period the ionization energy increases, and $\\mathrm{Mg}$ has a larger value than $\\mathrm{Na}$ because of its smaller size and filled $3s$ subshell.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-18th-march-evening-shift/2hTGONkgwIUqTCaGI31kmm13av5"
+    "source": "worked"
    },
    "source_pages": [
     8
@@ -872397,11 +872354,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $200(1-e^{-1})$ (A).\n\n$I=\\int^{100\\pi}_{0}\\dfrac{sin^{2}x}{e^{(\\dfrac{x}{\\pi}-[\\dfrac{x}{\\pi}])}}dx$\n\n$∵$ Integrand is periodic with period π\n\n$∴$ $I=100\\int^{\\pi}_{0}\\dfrac{sin^{2}x}{e^{\\{\\dfrac{x}{\\pi}\\}}}dx$\n\nLet $\\dfrac{x}{\\pi}=t\\Rightarrow dx=\\pi dt$\n\n$=100\\pi\\int^{1}_{0}\\dfrac{sin^{2}(\\pi t)dt}{e^{t}}$\n\n$=50\\pi\\int^{1}_{0}e^{-t}(1-\\cos 2\\pi t)dt$\n\n$=50\\pi\\int^{1}_{0}e^{-t}dt-50\\pi\\int^{1}_{0}e^{-t}\\cos (2\\pi t)dt$\n\n$=-50\\pi[e^{-t}]^{1}_{0}-50\\pi[\\dfrac{e^{-t}}{1+4\\pi^{2}}(-\\cos 2\\pi t+2\\pi \\sin 2\\pi t)]^{1}_{0}$\n\n$=-50\\pi(e^{-1}-1)-\\dfrac{50\\pi}{1+4\\pi^{2}}(e^{-1}(-1+0)-(-1+0))$\n\n$=-50\\pi(e^{-1}-1)-\\dfrac{50\\pi(1-e^{-1})}{1+4\\pi^{2}}$\n\n$=\\dfrac{200\\pi^{3}(1-e^{-1})}{1+4\\pi^{2}}=\\dfrac{\\alpha\\pi^{3}}{1+4\\pi^{2}}$ (Given)\n\n$∴$ $\\alpha=200(1-e^{-1})$",
+    "latex": "Correct option: $200(1-e^{-1})$ (A).\n\n$\\dfrac{x}{\\pi}-\\left[\\dfrac{x}{\\pi}\\right]$ and $\\sin^{2}x$ are periodic with period $\\pi$:\n\n$I=100\\int_{0}^{\\pi}\\dfrac{\\sin^{2}x}{e^{x/\\pi}}\\,dx$\n\nPut $x=\\pi t$:\n\n$I=100\\pi\\int_{0}^{1}e^{-t}\\sin^{2}(\\pi t)\\,dt=50\\pi\\int_{0}^{1}e^{-t}(1-\\cos2\\pi t)\\,dt$\n\n$\\int_{0}^{1}e^{-t}\\,dt=1-e^{-1}$\n\n$\\int_{0}^{1}e^{-t}\\cos2\\pi t\\,dt=\\left[\\dfrac{e^{-t}(-\\cos2\\pi t+2\\pi\\sin2\\pi t)}{1+4\\pi^{2}}\\right]_{0}^{1}=\\dfrac{1-e^{-1}}{1+4\\pi^{2}}$\n\n$I=50\\pi(1-e^{-1})\\left[1-\\dfrac{1}{1+4\\pi^{2}}\\right]=\\dfrac{200\\pi^{3}(1-e^{-1})}{1+4\\pi^{2}}$\n\n$\\alpha=200(1-e^{-1})$\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-22th-july-evening-shift/1krtdtbei"
+    "source": "worked"
    },
    "source_pages": [
     25
@@ -875407,7 +875363,7 @@
    "section": "B",
    "type": "numerical",
    "stem": {
-    "latex": "If$\\int_{-a}^{a} (|x| + |x - 2|) dx = 22$,$a > 2$, then$\\int_{-a}^{a} (x + |x|) dx$is equal to ______",
+    "latex": "If $\\int_{-a}^{a}(|x|+|x-2|)\\,dx=22$, $(a>2)$ and $[x]$ denotes the greatest integer $\\le x$, then $\\int_{a}^{-a}(x+[x])\\,dx$ is equal to _________.",
     "images": []
    },
    "options": [],
@@ -875419,11 +875375,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $3$.\n\nFor $a>2$, split at $0$ and $2$:\n\n$\\int_{-a}^{0}(-x+2-x)dx+\\int_{0}^{2}(x+2-x)dx+\\int_{2}^{a}(x+x-2)dx=(a^{2}+2a)+4+(a^{2}-2a)=2a^{2}+4$\n\nSo $2a^{2}+4=22$, giving $a^{2}=9$ and $a=3$.\n\nThe required integral has lower limit $3$ and upper limit $-3$, so\n\n$\\int_{3}^{-3}(x+[x])dx=-\\int_{-3}^{3}(x+[x])dx$\n\nHere $\\int_{-3}^{3}xdx=0$ (odd function), and $[x]$ takes the values $-3,-2,-1,0,1,2$ on the six unit intervals from $-3$ to $3$:\n\n$\\int_{-3}^{3}[x]dx=-3-2-1+0+1+2=-3$\n\nTherefore $\\int_{3}^{-3}(x+[x])dx=-(0-3)=3$.\n\nHence, the answer is 3.",
+    "latex": "Answer: $3$.\n\nFor $a>2$, split the integral at $0$ and $2$:\n\n$\\int_{-a}^{0}(2-2x)\\,dx+\\int_{0}^{2}2\\,dx+\\int_{2}^{a}(2x-2)\\,dx=(a^{2}+2a)+4+(a^{2}-2a)=2a^{2}+4$\n\n$2a^{2}+4=22\\Rightarrow a=3$\n\n$\\int_{3}^{-3}(x+[x])\\,dx=-\\int_{-3}^{3}x\\,dx-\\int_{-3}^{3}[x]\\,dx$\n\n$\\int_{-3}^{3}x\\,dx=0$, and $\\int_{-3}^{3}[x]\\,dx=-3-2-1+0+1+2=-3$\n\nSo the required integral is $-(0-3)=3$.\n\nHence, the answer is 3.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-24th-february-morning-slot/IfPvLnsNDscWEEcX6S1klrjrrft"
+    "source": "worked"
    },
    "source_pages": [
     31
@@ -888111,7 +888066,7 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "The correct order of following 3 d metal oxides, according to their oxidation numbers is: (a) Cr O$_3$(b) Fe$_2$O$_3$(c) Mn O$_2$(d) V$_2$O$_5$(e) Cu$_2$O",
+    "latex": "The correct order of the following 3d metal oxides, according to their oxidation numbers, is:\n\n(a) $\\mathrm{CrO_{3}}$ (b) $\\mathrm{Fe_{2}O_{3}}$ (c) $\\mathrm{MnO_{2}}$ (d) $\\mathrm{V_{2}O_{5}}$ (e) $\\mathrm{Cu_{2}O}$",
     "images": []
    },
    "options": [
@@ -888144,11 +888099,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (a) > (d) > (c) > (b) > (e) (C).\n\n(A) $C^{+6}rO_{3}$ : Since there are three oxygen atoms each with an oxidation number of -2, the total oxidation number from the oxygen atoms is -6. To make the compound neutral, Chromium (Cr) must therefore have an oxidation number of +6.\n\n(B) $Fe_{2}^{+3}O_{3}$ : Here, there are three oxygen atoms, contributing a total oxidation number of -6. To balance this, the total oxidation number for the two iron (Fe) atoms must be +6, meaning each Fe atom has an oxidation number of +3.\n\n(C) $Mn^{+4}O_{2}$ : With two oxygen atoms, the total oxidation number is -4. Thus, the manganese (Mn) atom must have an oxidation number of +4 to balance this.\n\n (D) $V_{2}^{+5}O_{5}$ : In this case, there are five oxygen atoms for a total oxidation number of -10. To balance this, the total oxidation number for the two vanadium (V) atoms must be +10, meaning each V atom has an oxidation number of +5.\n\n(e) $Cu_{2}^{+1}O$ : Here, there's one oxygen atom with an oxidation number of -2. To balance this, the total oxidation number for the two copper (Cu) atoms must be +2, meaning each Cu atom has an oxidation number of +1.\n\nSo, the order of the oxidation numbers from highest to lowest is :\n\n(A) CrO$_{3}$ > (D) V$_{2}$O$_{5}$ > (C) MnO$_{2}$ > (B) Fe$_{2}$O$_{3}$ > (e) Cu$_{2}$O.\n\nTherefore, the answer is Option C : (A) > (D) > (C) > (B) > (e).",
+    "latex": "Correct option: (a) > (d) > (c) > (b) > (e) (C).\n\nOxygen has oxidation number $-2$ in each oxide.\n\n$\\mathrm{CrO_{3}}$: $\\mathrm{Cr}$ is $+6$\n\n$\\mathrm{V_{2}O_{5}}$: $\\mathrm{V}$ is $+5$\n\n$\\mathrm{MnO_{2}}$: $\\mathrm{Mn}$ is $+4$\n\n$\\mathrm{Fe_{2}O_{3}}$: $\\mathrm{Fe}$ is $+3$\n\n$\\mathrm{Cu_{2}O}$: $\\mathrm{Cu}$ is $+1$\n\nOrder: (a) > (d) > (c) > (b) > (e)\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-25th-july-morning-shift/1krut0zde"
+    "source": "worked"
    },
    "source_pages": [
     14
@@ -895207,11 +895161,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $1$.\n\n$\\tau\\to=M_{2}\\rightarrow\\times \\vec{B}_{1}$\n\n$\\tau=M_{2}B_{1}\\sin 90^{\\circ}$\n\n$=1\\times\\dfrac{\\mu_{0}}{4\\pi}\\dfrac{M_{1}}{(1)^{3}}1$\n\n= 10$^{-7}$ N.m",
+    "latex": "Answer: $1$.\n\n$\\vec{\\tau}=\\vec{m}_{2}\\times\\vec{B}_{1}$, where $\\vec{B}_{1}$ is the field of $m_{1}$ at $P$.\n\nFrom the figure $P$ lies at $r=1\\,\\mathrm{m}$ on the equatorial line of $m_{1}$, and $\\vec{m}_{2}$ is perpendicular to $\\vec{B}_{1}$:\n\n$B_{1}=\\dfrac{\\mu_{0}}{4\\pi}\\cdot\\dfrac{m_{1}}{r^{3}}=10^{-7}\\times\\dfrac{1}{1^{3}}=10^{-7}\\,\\mathrm{T}$\n\n$\\tau=m_{2}B_{1}\\sin90^{\\circ}=1\\times10^{-7}\\,\\mathrm{N\\,m}$\n\nHence, the answer is 1.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-26th-august-morning-shift/1ktagsd9j"
+    "source": "worked"
    },
    "source_pages": [
     2
@@ -933213,11 +933166,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $B > A > C$ (B).\n\nA is the cyclopentyl cation, a secondary carbocation stabilised by hyperconjugation with four $\\alpha$-hydrogens.\n\nB is the tetrahydrofuran-2-yl cation: the positive carbon is bonded directly to the ring oxygen, whose lone pair delocalises onto it, $-O-CH^{+-}-O^{+}=CH-$. In the oxonium form every atom has an octet, so B is the most stable.\n\nC is the tetrahydrofuran-3-yl cation: the positive carbon is one carbon away from the oxygen, so no resonance is possible and the $-$ effect of oxygen destabilises it. It has the same four $\\alpha$-hydrogens as A, so C is less stable than A.\n\nDecreasing order of stability: $>>$, which is the order given in option (B).\n\nHence, the correct option is (B).",
+    "latex": "Correct option: $B > A > C$ (B).\n\nA is the cyclopentyl cation, a secondary carbocation stabilised by hyperconjugation with four $\\alpha$-hydrogens.\n\nB is the tetrahydrofuran-2-yl cation: the positive carbon is bonded directly to the ring oxygen, whose lone pair delocalises onto it, $\\mathrm{-\\ddot{O}-\\overset{+}{C}H-\\leftrightarrow-\\overset{+}{O}=CH-}$. In the oxonium form every atom has an octet, so B is the most stable.\n\nC is the tetrahydrofuran-3-yl cation: the positive carbon is one carbon away from the oxygen, so no resonance is possible and the $-I$ effect of oxygen destabilises it. It has the same four $\\alpha$-hydrogens as A, so C is less stable than A.\n\nDecreasing order of stability: $B>A>C$, which is the order given in option (B).\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-24th-june-evening-shift/1l5bddpj1"
+    "source": "worked"
    },
    "source_pages": [
     11
@@ -942758,11 +942710,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $\\mathrm{Mn^{3+}}$ (A).\n\nStrongest oxidising agent have highest reduction potential value\n\n$E^{\\circ}_{Fe^{3+}∣Fe^{2+}}=+0.77VE^{\\circ}_{Ti^{3+}∣Ti^{2+}}=-0.37V$\n\n$E^{\\circ}_{Mn^{+3}∣Mn^{+2}}=+1.57VE^{\\circ}_{Cr^{3+}∣Cr^{2+}}=-0.41V$\n\n$Mn^{+3}$ is the best oxidising agent among the given series.",
+    "latex": "Correct option: $\\mathrm{Mn^{3+}}$ (A).\n\nThe species with the highest standard reduction potential is the strongest oxidising agent:\n\n$E^{\\circ}(\\mathrm{Mn^{3+}/Mn^{2+}})=+1.57\\,\\mathrm{V}$\n\n$E^{\\circ}(\\mathrm{Fe^{3+}/Fe^{2+}})=+0.77\\,\\mathrm{V}$\n\n$E^{\\circ}(\\mathrm{Ti^{3+}/Ti^{2+}})=-0.37\\,\\mathrm{V}$\n\n$E^{\\circ}(\\mathrm{Cr^{3+}/Cr^{2+}})=-0.41\\,\\mathrm{V}$\n\n$\\mathrm{Mn^{3+}}$ ($3d^{4}$) easily gains one electron to reach the stable half-filled $3d^{5}$ configuration, so it is the strongest oxidising agent.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-25th-june-morning-shift/1l5alzs8s"
+    "source": "worked"
    },
    "source_pages": [
     13
@@ -942864,11 +942815,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $[\\mathrm{Ag(NH_{3})_{2}}]\\mathrm{Cl}$ (C).\n\n$AgCl+2NH_{3}\\to[Ag(NH_{3})_{2}]^{+}Cl^{-}$",
+    "latex": "Correct option: $[\\mathrm{Ag(NH_{3})_{2}}]\\mathrm{Cl}$ (C).\n\nSilver chloride dissolves in aqueous ammonia because a soluble complex is formed:\n\n$\\mathrm{AgCl+2NH_{3}\\rightarrow[Ag(NH_{3})_{2}]Cl}$\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-25th-june-morning-shift/1l5alxjao"
+    "source": "worked"
    },
    "source_pages": [
     14
@@ -944079,11 +944029,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $576$.\n\n$∣\\vec{a}-\\vec{b}\\times \\vec{a}+\\vec{b}∣^{2}+4\\vec{a}.\\vec{b}^{2}$\n\n$\\Rightarrow∣\\vec{a}\\times \\vec{a}+\\vec{a}\\times \\vec{b}-\\vec{b}\\times \\vec{a}-\\vec{b}\\times \\vec{b}∣^{2}+4\\vec{a}.\\vec{b}^{2}$\n\n$\\Rightarrow∣2\\vec{a}\\times \\vec{b}∣^{2}+4\\vec{a}.\\vec{b}^{2}$\n\n$\\Rightarrow4\\vec{a}\\times \\vec{b}^{2}+4\\vec{a}.\\vec{b}^{2}$\n\n$\\Rightarrow4∣\\vec{a}∣^{2}∣\\vec{b}∣^{2}=4.16.9=576$",
+    "latex": "Answer: $576$.\n\n$(\\vec{a}-\\vec{b})\\times(\\vec{a}+\\vec{b})=\\vec{a}\\times\\vec{b}-\\vec{b}\\times\\vec{a}=2(\\vec{a}\\times\\vec{b})$\n\n$|2(\\vec{a}\\times\\vec{b})|^{2}+4(\\vec{a}\\cdot\\vec{b})^{2}=4\\left[|\\vec{a}\\times\\vec{b}|^{2}+(\\vec{a}\\cdot\\vec{b})^{2}\\right]$\n\n$|\\vec{a}\\times\\vec{b}|^{2}+(\\vec{a}\\cdot\\vec{b})^{2}=|\\vec{a}|^{2}|\\vec{b}|^{2}(\\sin^{2}\\theta+\\cos^{2}\\theta)=16\\times9=144$\n\nThe value is $4\\times144=576$.\n\nHence, the answer is 576.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-25th-june-morning-shift/1l5ajnmz4"
+    "source": "worked"
    },
    "source_pages": [
     28
@@ -960534,22 +960483,22 @@
    "options": [
     {
      "label": "A",
-     "latex": "Cr O /acetic acid, $\\mathrm{H_3O}$+",
+     "latex": "$\\mathrm{CH_{3}-(CH_{2})_{11}-C_{6}H_{4}-SO_{3}^{-}Na^{+}}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "Cr O 3 /acetic anhydride, $\\mathrm{H_3O}$+",
+     "latex": "$\\mathrm{CH_{3}-(CH_{2})_{16}-COO^{-}Na^{+}}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "KMn O 4/$\\mathrm{HCl}$, $\\mathrm{H_3O}$+",
+     "latex": "$\\mathrm{[CH_{3}-(CH_{2})_{15}-N(CH_{3})_{3}]^{+}Br^{-}}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "CO, $\\mathrm{HCl}$, Anhyd. AICl 3",
+     "latex": "$\\mathrm{CH_{3}(CH_{2})_{16}COO(CH_{2}CH_{2}O)_{n}CH_{2}CH_{2}OH}$",
      "image": null
     }
    ],
@@ -960561,11 +960510,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Cr O 3 /acetic anhydride, $\\mathrm{H_3O}$+ (B).\n\n$CH_{3}-(CH_{2})_{16}-COO^{-}Na^{+}$\n\nSodium stearate is example of soap.",
+    "latex": "Correct option: $\\mathrm{CH_{3}-(CH_{2})_{16}-COO^{-}Na^{+}}$ (B).\n\n$\\mathrm{CH_{3}-(CH_{2})_{16}-COO^{-}Na^{+}}$ is sodium stearate, the sodium salt of a long-chain fatty acid. It is a soap, not a synthetic detergent.\n\nThe others are synthetic detergents: (A) sodium dodecylbenzenesulphonate is anionic, (C) cetyltrimethylammonium bromide is cationic, and (D) the ester of stearic acid with polyethylene glycol is non-ionic.\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-26th-june-evening-shift/1l58jyay1"
+    "source": "worked"
    },
    "source_pages": [
     15
@@ -965301,11 +965249,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Only (S2) is correct (D).\n\nOpening the moduli in each interval of $f(x)=2+|x|-|x-1|+|x+1|$:\n\n$f(x)=-x,xFor example, for $x(S1): $f'-\\dfrac{3}{2}+f'-\\dfrac{1}{2}+f'\\dfrac{1}{2}+f'\\dfrac{3}{2}=-1+1+3+1=4\\ne2$, so (S1) is wrong.\n\n(S2): integrating piece by piece,\n\n$\\int_{-2}^{-1}(-x)dx=\\dfrac{3}{2},\\int_{-1}^{0}(x+2)dx=\\dfrac{3}{2},\\int_{0}^{1}(3x+2)dx=\\dfrac{7}{2},\\int_{1}^{2}(x+4)dx=\\dfrac{11}{2}$\n\n$\\int_{-2}^{2}f(x)dx=\\dfrac{3+3+7+11}{2}=12$\n\nso (S2) is correct.\n\nHence, the correct option is (D).",
+    "latex": "Correct option: Only (S2) is correct (D).\n\nOpen the moduli of $f(x)=2+|x|-|x-1|+|x+1|$ in each interval:\n\n$f(x)=\\begin{cases}-x,&x<-1\\\\x+2,&-1\\le x<0\\\\3x+2,&0\\le x<1\\\\x+4,&x\\ge1\\end{cases}$\n\n(S1): $f'\\left(-\\dfrac{3}{2}\\right)+f'\\left(-\\dfrac{1}{2}\\right)+f'\\left(\\dfrac{1}{2}\\right)+f'\\left(\\dfrac{3}{2}\\right)=-1+1+3+1=4\\ne2$, so (S1) is wrong.\n\n(S2): $\\int_{-2}^{-1}(-x)\\,dx=\\dfrac{3}{2}$, $\\int_{-1}^{0}(x+2)\\,dx=\\dfrac{3}{2}$, $\\int_{0}^{1}(3x+2)\\,dx=\\dfrac{7}{2}$, $\\int_{1}^{2}(x+4)\\,dx=\\dfrac{11}{2}$\n\n$\\int_{-2}^{2}f(x)\\,dx=\\dfrac{3+3+7+11}{2}=12$, so (S2) is correct.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-july-evening-shift/1l6kiq196"
+    "source": "worked"
    },
    "source_pages": [
     27
@@ -967283,28 +967230,28 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "The susceptibility of a para magnetic material is $99$. The permeability of the material in Wb/A-m, is [Permeability of free space μ_{0} = 4π × 10^{-7} Wb/A-m]",
+    "latex": "The susceptibility of a paramagnetic material is $99$. The permeability of the material in $\\mathrm{Wb/A\\,m}$ is [Permeability of free space $\\mu_{0}=4\\pi\\times10^{-7}\\,\\mathrm{Wb/A\\,m}$]",
     "images": []
    },
    "options": [
     {
      "label": "A",
-     "latex": "4π × 10^{-7}",
+     "latex": "$4\\pi\\times10^{-7}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "4π × 10^{-4}",
+     "latex": "$4\\pi\\times10^{-4}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "4π × 10^{-5}",
+     "latex": "$4\\pi\\times10^{-5}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "4π × 10^{-6}",
+     "latex": "$4\\pi\\times10^{-6}$",
      "image": null
     }
    ],
@@ -967316,7 +967263,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: 4π × 10^{-5} (C).\n\nRelative permeability:\n\n$\\mu_{r}=1+\\chi=1+99=100$\n\nPermeability of the material:\n\n$\\mu=\\mu_{r}\\mu_{0}=100\\times4\\pi\\times10^{-7}=4\\pi\\times10^{-5}$\n\nHence, the correct option is (C).",
+    "latex": "Correct option: $4\\pi\\times10^{-5}$ (C).\n\nRelative permeability:\n\n$\\mu_{r}=1+\\chi=1+99=100$\n\nPermeability of the material:\n\n$\\mu=\\mu_{r}\\mu_{0}=100\\times4\\pi\\times10^{-7}=4\\pi\\times10^{-5}$\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
     "source": "examside",
@@ -968028,7 +967975,7 @@
    "section": "B",
    "type": "numerical",
    "stem": {
-    "latex": "The limiting molar conduct iv i ties of Na I, Na NO_{3} and Ag NO_{3} are 12.7, 12.0 and 13.3 m S m^{2} mol-1, respectively (all at 25°C). The limiting molar conductivity of Agl at this temperature is ____ m S m^{2} mol-1.",
+    "latex": "The limiting molar conductivities of $\\mathrm{NaI}$, $\\mathrm{NaNO_{3}}$ and $\\mathrm{AgNO_{3}}$ are $12.7$, $12.0$ and $13.3\\,\\mathrm{mS\\,m^{2}\\,mol^{-1}}$ respectively (all at $25^{\\circ}\\mathrm{C}$). The limiting molar conductivity of $\\mathrm{AgI}$ at this temperature is ____ $\\mathrm{mS\\,m^{2}\\,mol^{-1}}$.",
     "images": []
    },
    "options": [],
@@ -968040,11 +967987,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $14$.\n\nGiven\n\n(1) $\\lambda^{\\infty}_{m}(NaI)=12.7mSm^{2}mol^{-1}$\n\n(2) $\\lambda^{\\infty}_{m}(NaNO_{3})=12.0mSm^{2}mol^{-1}$\n\n(3) $\\lambda^{\\infty}_{m}(AgNO_{3})=13.3mSm^{2}mol^{-1}$\n\n$\\lambda^{\\infty}_{m}(AgI)=(1)+(3)-(2)$\n\n$=12.7+13.3-12.0$\n\n$=26.0-12.0$\n\n$\\lambda^{\\infty}_{m}(AgI)=14.0$",
+    "latex": "Answer: $14$.\n\nBy Kohlrausch's law:\n\n$\\Lambda_{m}^{\\circ}(\\mathrm{AgI})=\\Lambda_{m}^{\\circ}(\\mathrm{NaI})+\\Lambda_{m}^{\\circ}(\\mathrm{AgNO_{3}})-\\Lambda_{m}^{\\circ}(\\mathrm{NaNO_{3}})$\n\n$=12.7+13.3-12.0=14.0\\,\\mathrm{mS\\,m^{2}\\,mol^{-1}}$\n\nHence, the answer is 14.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-june-morning-shift/1l57t17ol"
+    "source": "worked"
    },
    "source_pages": [
     21
@@ -968718,28 +968664,28 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "BeCl, reacts with Li AlH , to give (A) Be + Li[AICly] + Ho (8) Be + ALHs + LiCl + $\\mathrm{HCl}$",
+    "latex": "$\\mathrm{BeCl_{2}}$ reacts with $\\mathrm{LiAlH_{4}}$ to give",
     "images": []
    },
    "options": [
     {
      "label": "A",
-     "latex": "Be + Li [Al Cl 4] + H 2 H+ ++ ()) (C) Be H 2 + Li Cl + AICl 3 (D) Be H 2 + Li[Al CL 4] [4 marks,-1 fora wrong answer] ANSWER:C No solution stored for this question. 35. Addition of $\\mathrm{H_2SO_4}$ to Ba O 2 produces It h discipline (A) Ba O, SO 2 and H 20",
+     "latex": "$\\mathrm{Be+Li[AlCl_{4}]+H_{2}}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "Ba HSO 4 and O 2",
+     "latex": "$\\mathrm{Be+AlH_{3}+LiCl+HCl}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "Ba SO 4, H 2 and O 2",
+     "latex": "$\\mathrm{BeH_{2}+LiCl+AlCl_{3}}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "Ba SO 4 and H 202",
+     "latex": "$\\mathrm{BeH_{2}+Li[AlCl_{4}]}$",
      "image": null
     }
    ],
@@ -968751,11 +968697,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Ba SO 4, H 2 and O 2 (C).\n\n2BeCl$_{2}$ + LiAlH$_{4}$ $\\to$ 2 BeH$_{2}$ + LiCl + AlCl$_{3}$\n\nThe above reaction using LiAlH$_{4}$ is an important preparation method for production of hydrides.",
+    "latex": "Correct option: $\\mathrm{BeH_{2}+LiCl+AlCl_{3}}$ (C).\n\n$\\mathrm{LiAlH_{4}}$ changes beryllium chloride into beryllium hydride:\n\n$\\mathrm{2BeCl_{2}+LiAlH_{4}\\rightarrow2BeH_{2}+LiCl+AlCl_{3}}$\n\nThis is the usual method of preparing $\\mathrm{BeH_{2}}$, which cannot be made by direct combination of the elements.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-june-morning-shift/1l57ruusd"
+    "source": "worked"
    },
    "source_pages": [
     11
@@ -969421,28 +969366,28 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "[Permeability of free spaceμo=4π×10-7 Wb/A-m]",
+    "latex": "The susceptibility of a paramagnetic material is $99$. The permeability of the material in $\\mathrm{Wb/A\\,m}$ is [Permeability of free space $\\mu_{0}=4\\pi\\times10^{-7}\\,\\mathrm{Wb/A\\,m}$]",
     "images": []
    },
    "options": [
     {
      "label": "A",
-     "latex": "4π × 10-5",
+     "latex": "$4\\pi\\times10^{-5}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "4π × 10-6",
+     "latex": "$4\\pi\\times10^{-6}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "4π×10-7 UCAT",
+     "latex": "$4\\pi\\times10^{-7}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "4π × 10-4",
+     "latex": "$4\\pi\\times10^{-4}$",
      "image": null
     }
    ],
@@ -969454,7 +969399,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: 4$\\pi$ $\\times$ 10$^{-5}$ (A).\n\nRelative permeability:\n\n$\\mu_{r}=1+\\chi=1+99=100$\n\nPermeability of the material:\n\n$\\mu=\\mu_{r}\\mu_{0}=100\\times4\\pi\\times10^{-7}=4\\pi\\times10^{-5}$\n\nHence, the correct option is (A).",
+    "latex": "Correct option: $4\\pi\\times10^{-5}$ (A).\n\nRelative permeability:\n\n$\\mu_{r}=1+\\chi=1+99=100$\n\nPermeability of the material:\n\n$\\mu=\\mu_{r}\\mu_{0}=100\\times4\\pi\\times10^{-7}=4\\pi\\times10^{-5}$\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
     "source": "examside",
@@ -974314,11 +974259,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $2$.\n\nLet $g(x)=f(x)-(2x+3)$ on $[0,1]$.\n\n$g(0)=3-3=0$ and $g(1)=5-5=0$, so the line $y=2x+3$ meets the graph at both end points.\n\nThe line also meets the graph at two distinct points $aBy Rolle's theorem on $[0,a]$, $[a,b]$ and $[b,1]$, $g^{'}(x)=f^{'}(x)-2$ vanishes at three points $c_{1}By Rolle's theorem on $[c_{1},c_{2}]$ and $[c_{2},c_{3}]$, $g''(x)=f''(x)$ vanishes at least at two points of $(0,1)$.\n\nTwo is attained: for $g(x)=x(x-\\dfrac{1}{3})(x-\\dfrac{2}{3})(x-1)$, a quartic, $f=g+2x+3$ meets the line only at $\\dfrac{1}{3},\\dfrac{2}{3}$ inside $(0,1)$ and $f''$ is a quadratic with exactly two zeros there.\n\nSo the least number of points where $f''(x)=0$ is $2$.\n\nHence, the answer is 2.",
+    "latex": "Answer: $2$.\n\nLet $g(x)=f(x)-(2x+3)$ on $[0,1]$.\n\n$g(0)=3-3=0$ and $g(1)=5-5=0$\n\nThe line also meets the graph at two distinct points $a<b$ in $(0,1)$, so $g(a)=g(b)=0$.\n\nBy Rolle's theorem on $[0,a]$, $[a,b]$ and $[b,1]$, $g'(x)=f'(x)-2$ is zero at three points $c_{1}<c_{2}<c_{3}$.\n\nBy Rolle's theorem on $[c_{1},c_{2}]$ and $[c_{2},c_{3}]$, $g''(x)=f''(x)$ is zero at least at two points of $(0,1)$.\n\nSo the least number of points where $f''(x)=0$ is $2$.\n\nHence, the answer is 2.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-28th-july-morning-shift/1l6m6jj6x"
+    "source": "worked"
    },
    "source_pages": [
     28
@@ -999740,11 +999684,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (A).\n\nTriphenylmethyl chloride, $(C_{6}H_{5})_{3}C-Cl$, is a tertiary halide: the three phenyl groups block backside attack, so an $S_{N}2$ path is not possible.\n\nIonisation instead gives the triphenylmethyl (trityl) carbocation, which is strongly stabilised by delocalisation of the positive charge over the three benzene rings, so the reaction follows the $S_{N}1$ path.\n\nThe slow step is ionisation of the halide; $OH^{-}$ attacks the carbocation only in the fast step, and pyridine is the solvent and base, not a reactant in the slow step:\n\n$=k[(C_{6}H_{5})_{3}C-Cl]$\n\nThe rate rises linearly with $[(C_{6}H_{5})_{3}C-Cl]$ from the origin and does not depend on $[OH^{-}]$ or [pyridine], which rules out (B) and (C); (D) is the plot of a zero-order reaction.\n\nHence, the correct option is (A).",
+    "latex": "Correct option: (A).\n\nThe reaction and the four structures of this question are given only as figures, and these figures are missing at present. So a worked solution cannot be shown here yet. The official answer is option (A).\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-1st-february-evening-shift/1ldo2zs1k"
+    "source": "worked"
    },
    "source_pages": [
     16
@@ -1000560,11 +1000503,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $10$ (A).\n\nThe absolute maximum and minimum are the greatest and least values of $f$ on $[-1,3]$.\n\n$x^{2}-5x+6=(x-2)(x-3)$ is non-negative on $[-1,2]$ and non-positive on $[2,3]$.\n\nOn $[-1,2]$: $f(x)=x^{2}-5x+6-3x+2=x^{2}-8x+8$, and $f'(x)=2x-8On $[2,3]$: $f(x)=-(x^{2}-5x+6)-3x+2=-x^{2}+2x-4$, and $f^{'}(x)=-2x+2$f$ is continuous and decreasing on the whole of $[-1,3]$, so its greatest value is $f(-1)=1+8+8=17$ and its least value is $f(3)=-9+6-4=-7$.\n\n$17+(-7)=10$\n\nHence, the correct option is (A).",
+    "latex": "Correct option: $10$ (A).\n\n$x^{2}-5x+6=(x-2)(x-3)$ is non-negative on $[-1,2]$ and non-positive on $[2,3]$.\n\nOn $[-1,2]$: $f(x)=x^{2}-5x+6-3x+2=x^{2}-8x+8$, and $f'(x)=2x-8<0$.\n\nOn $[2,3]$: $f(x)=-(x^{2}-5x+6)-3x+2=-x^{2}+2x-4$, and $f'(x)=-2x+2<0$.\n\nSo $f$ is continuous and decreasing on the whole of $[-1,3]$.\n\nGreatest value: $f(-1)=1+8+8=17$\n\nLeast value: $f(3)=-9+6-4=-7$\n\nSum $=17+(-7)=10$\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-1st-february-evening-shift/1ldo4vr0v"
+    "source": "worked"
    },
    "source_pages": [
     29
@@ -1002020,11 +1001962,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (3) (C).\n\nTriphenylmethyl chloride, $(C_{6}H_{5})_{3}C-Cl$, is a tertiary halide: the three phenyl groups block backside attack, so an $S_{N}2$ path is not possible.\n\nIonisation instead gives the triphenylmethyl (trityl) carbocation, which is strongly stabilised by delocalisation of the positive charge over the three benzene rings, so the reaction follows the $S_{N}1$ path.\n\nThe slow step is ionisation of the halide; $OH^{-}$ attacks the carbocation only in the fast step, and pyridine is the solvent and base, not a reactant in the slow step:\n\n$=k[(C_{6}H_{5})_{3}C-Cl]$\n\nThe rate rises linearly with $[(C_{6}H_{5})_{3}C-Cl]$ from the origin and does not depend on $[OH^{-}]$ or [pyridine], which rules out (B) and (C); (D) is the plot of a zero-order reaction.\n\nHence, the correct option is (C).",
+    "latex": "Correct option: (3) (C).\n\n$\\mathrm{(C_{6}H_{5})_{3}C-Cl}$ is a tertiary halide with three phenyl groups. It ionises to the very stable triphenylmethyl carbocation, so the reaction follows the $\\mathrm{S_{N}1}$ path.\n\nSlow step: $\\mathrm{(C_{6}H_{5})_{3}C-Cl\\rightarrow(C_{6}H_{5})_{3}C^{+}+Cl^{-}}$\n\nFast step: $\\mathrm{(C_{6}H_{5})_{3}C^{+}+OH^{-}\\rightarrow(C_{6}H_{5})_{3}C-OH}$\n\nOnly the halide takes part in the slow step:\n\n$\\text{Rate}=k\\,\\mathrm{[(C_{6}H_{5})_{3}C-Cl]}$\n\nSo the rate increases linearly with $\\mathrm{[(C_{6}H_{5})_{3}C-Cl]}$, starting from the origin, and does not depend on $\\mathrm{[OH^{-}]}$ or on the concentration of pyridine.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-1st-february-evening-shift/1ldo2zs1k"
+    "source": "worked"
    },
    "source_pages": [
     17
@@ -1010569,11 +1010510,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $A-\\mathrm{Br}_{(a)};\\ B-\\mathrm{I}_{(a)};\\ C-\\mathrm{Br}_{(b)};\\ D-\\mathrm{Br}_{(a)}$ (C).\n\nReactivity towards $S_{N}1$ is decided by the stability of the carbocation formed when the halide ion leaves.\n\nCompound A, $C_{6}H_{5}-CHBr-CHBr-CH_{3}$: loss of Br(A) gives a secondary benzylic carbocation, stabilised by resonance with the phenyl ring; loss of Br(D) gives a plain secondary carbocation next to an electron-withdrawing CHBr group. Br(A) is more reactive.\n\nCompound B, $ICH_{2}-CH=CH-CH_{2}-CH_{2}I$: loss of I(A) gives an allylic carbocation, stabilised by resonance with the double bond; loss of I(D) would give an unstabilised primary carbocation. I(A) is more reactive.\n\nCompound C: Br(A) sits on a bridgehead carbon of the bicyclo[2.2.1]heptane ring. A bridgehead carbocation cannot become planar, so it is very unstable and the bridgehead bromide is almost inert in $S_{N}1$. Br(D) is on a tertiary ring carbon that also carries the methyl group and gives a tertiary carbocation. Br(D) is more reactive.\n\nCompound D, $(CH_{3})_{2}CBr-CH_{2}-CH_{2}Br$: Br(A) is tertiary and gives a tertiary carbocation; Br(D) is primary. Br(A) is more reactive.\n\nThe most reactive halogens are A-Br(A), B-I(A), C-Br(D) and D-Br(A).\n\nHence, the correct option is (C).",
+    "latex": "Correct option: $A-\\mathrm{Br}_{(a)};\\ B-\\mathrm{I}_{(a)};\\ C-\\mathrm{Br}_{(b)};\\ D-\\mathrm{Br}_{(a)}$ (C).\n\nThe more stable the carbocation formed, the more reactive the halogen is towards $\\mathrm{S_{N}1}$.\n\nCompound A, $\\mathrm{C_{6}H_{5}-CHBr-CHBr-CH_{3}}$: loss of $\\mathrm{Br_{(a)}}$, next to the ring, gives a benzylic carbocation. $\\mathrm{Br_{(a)}}$ is more reactive.\n\nCompound B, $\\mathrm{ICH_{2}-CH=CH-CH_{2}-CH_{2}I}$: loss of $\\mathrm{I_{(a)}}$ gives an allylic carbocation, while loss of $\\mathrm{I_{(b)}}$ gives a primary one. $\\mathrm{I_{(a)}}$ is more reactive.\n\nCompound C: $\\mathrm{Br_{(a)}}$ is on a bridgehead carbon of the bicyclic ring. A bridgehead carbocation cannot become planar, so it is very unstable. $\\mathrm{Br_{(b)}}$ gives an ordinary tertiary carbocation. $\\mathrm{Br_{(b)}}$ is more reactive.\n\nCompound D, $\\mathrm{(CH_{3})_{2}CBr-CH_{2}-CH_{2}Br}$: $\\mathrm{Br_{(a)}}$ is tertiary and $\\mathrm{Br_{(b)}}$ is primary. $\\mathrm{Br_{(a)}}$ is more reactive.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-8th-april-morning-shift/1lh03jzzh"
+    "source": "worked"
    },
    "source_pages": [
     15
@@ -1028816,11 +1028756,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: A only (B).\n\n$NaI$ with $H_{3}PO_{4}$ generates HI in situ, which converts butan-2-ol into 2-iodobutane, $CH_{3}CH_{2}CH(I)CH_{3}$ ($H_{3}PO_{4}$ is used instead of $H_{2}SO_{4}$ so that HI is not oxidised to $I_{2}$).\n\nMg in dry ether converts 2-iodobutane into the Grignard reagent, $CH_{3}CH_{2}CH(MgI)CH_{3}$.\n\nThe carbanion-like carbon of the Grignard reagent takes a deuteron from $D_{2}O$, so D ends up on the carbon that carried the OH and no oxygen remains on carbon:\n\n$CH_{3}CH_{2}CH(MgI)CH_{3}+D_{2}O\\rightarrow CH_{3}CH_{2}CHDCH_{3}+Mg(OD)I$\n\nThe product X is 2-deuteriobutane; (A) is the starting alcohol, and no step forms the butenes (C) and (D).\n\nHence, the correct option is (B).",
+    "latex": "Correct option: A only (B).\n\nThe reaction and the products A to D of this question are given only as a figure, and this figure is missing at present. So a worked solution cannot be shown here yet. The official answer is option (B).\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-11th-april-evening-shift/1lgsz0375"
+    "source": "worked"
    },
    "source_pages": [
     12
@@ -1029558,11 +1029497,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (C).\n\n$NaI$ with $H_{3}PO_{4}$ generates HI in situ, which converts butan-2-ol into 2-iodobutane, $CH_{3}CH_{2}CH(I)CH_{3}$ ($H_{3}PO_{4}$ is used instead of $H_{2}SO_{4}$ so that HI is not oxidised to $I_{2}$).\n\nMg in dry ether converts 2-iodobutane into the Grignard reagent, $CH_{3}CH_{2}CH(MgI)CH_{3}$.\n\nThe carbanion-like carbon of the Grignard reagent takes a deuteron from $D_{2}O$, so D ends up on the carbon that carried the OH and no oxygen remains on carbon:\n\n$CH_{3}CH_{2}CH(MgI)CH_{3}+D_{2}O\\rightarrow CH_{3}CH_{2}CHDCH_{3}+Mg(OD)I$\n\nThe product X is 2-deuteriobutane; (A) is the starting alcohol, and no step forms the butenes (C) and (D).\n\nHence, the correct option is (C).",
+    "latex": "Correct option: (C).\n\n$\\mathrm{NaI}$ with $\\mathrm{H_{3}PO_{4}}$ gives $\\mathrm{HI}$, which converts butan-2-ol into 2-iodobutane:\n\n$\\mathrm{CH_{3}CH_{2}CH(OH)CH_{3}\\xrightarrow{NaI,\\,H_{3}PO_{4}}CH_{3}CH_{2}CH(I)CH_{3}}$\n\nMagnesium in dry ether gives the Grignard reagent:\n\n$\\mathrm{CH_{3}CH_{2}CH(I)CH_{3}\\xrightarrow{Mg,\\,dry\\ ether}CH_{3}CH_{2}CH(MgI)CH_{3}}$\n\nThe Grignard reagent takes a deuteron from $\\mathrm{D_{2}O}$:\n\n$\\mathrm{CH_{3}CH_{2}CH(MgI)CH_{3}+D_{2}O\\rightarrow CH_{3}CH_{2}CHDCH_{3}+Mg(OD)I}$\n\nX is 2-deuteriobutane, with $\\mathrm{D}$ on the carbon that carried the $\\mathrm{OH}$ group.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-11th-april-evening-shift/1lgsz0375"
+    "source": "worked"
    },
    "source_pages": [
     18
@@ -1031228,11 +1031166,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $6$.\n\nOnly the first row of $D_{k}$ depends on $k$, so the sum is taken in that row:\n\n$\\sum_{k=1}^{n}1=n,\\sum_{k=1}^{n}2k=n(n+1),\\sum_{k=1}^{n}(2k-1)=n^{2}$\n\n$\\sum_{k=1}^{n}D_{k}=∣nn^{2}+nn^{2}nn^{2}+n+2n^{2}nn^{2}+nn^{2}+n+2∣$\n\nApply $R_{1}\\to R_{1}-R_{2}$ and $R_{2}\\to R_{2}-R_{3}$:\n\n$=\\begin{vmatrix}0&-2&0\\\\0&2&-n-2\\\\n&n^{2}+n&n^{2}+n+2\\end{vmatrix}$\n\nExpanding along $C_{1}$: $n[(-2)(-n-2)-0]=2n(n+2)$.\n\n$2n(n+2)=96\\Rightarrow n^{2}+2n-48=0\\Rightarrow(n-6)(n+8)=0$.\n\nSince $n$ is the number of terms of the sum, $n$ is a natural number, so $n=6$.\n\nHence, the answer is 6.",
+    "latex": "Answer: $6$.\n\nOnly the first row of $D_{k}$ depends on $k$, so the sum is taken in that row:\n\n$\\sum_{k=1}^{n}1=n$, $\\sum_{k=1}^{n}2k=n^{2}+n$, $\\sum_{k=1}^{n}(2k-1)=n^{2}$\n\n$\\sum_{k=1}^{n}D_{k}=\\begin{vmatrix}n&n^{2}+n&n^{2}\\\\n&n^{2}+n+2&n^{2}\\\\n&n^{2}+n&n^{2}+n+2\\end{vmatrix}$\n\n$R_{2}\\to R_{2}-R_{1}$ and $R_{3}\\to R_{3}-R_{1}$:\n\n$=\\begin{vmatrix}n&n^{2}+n&n^{2}\\\\0&2&0\\\\0&0&n+2\\end{vmatrix}=2n(n+2)$\n\n$2n(n+2)=96\\Rightarrow n^{2}+2n-48=0\\Rightarrow(n-6)(n+8)=0$\n\n$n=6$, since $n$ is a natural number.\n\nHence, the answer is 6.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-12th-april-morning-shift/1lgrghmb3"
+    "source": "worked"
    },
    "source_pages": [
     27
@@ -1040982,11 +1040919,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (C).\n\nAniline is diazotised by $NaNO_{2}$ with mineral acid (HCl) at $05^{\\circ}$, giving benzenediazonium chloride, A.\n\n$C_{6}H_{5}NH_{2}+NaNO_{2}+2HCl\\rightarrow C_{6}H_{5}N_{2}^{+}Cl^{-}+NaCl+2H_{2}O$\n\nThe diazonium ion is a weak electrophile and attacks the strongly activated ring of N,N-dimethylaniline at the para position (diazo coupling), so B is p-(N,N-dimethylamino)azobenzene, $C_{6}H_{5}-N=N-C_{6}H_{4}-N(CH_{3})_{2}$, with the azo link kept.\n\nOptions (B), (C) and (D) contain an $N-N$ single (hydrazo) link or a biphenyl skeleton, none of which forms in diazo coupling.\n\nHence, the correct option is (C).",
+    "latex": "Correct option: (C).\n\nAniline is diazotised by $NaNO_{2}$ with mineral acid (HCl) at $0$ to $5^{\\circ}\\mathrm{C}$, giving benzenediazonium chloride, A.\n\n$C_{6}H_{5}NH_{2}+NaNO_{2}+2HCl\\rightarrow C_{6}H_{5}N_{2}^{+}Cl^{-}+NaCl+2H_{2}O$\n\nThe diazonium ion is a weak electrophile and attacks the strongly activated ring of N,N-dimethylaniline at the para position (diazo coupling), so B is p-(N,N-dimethylamino)azobenzene, $C_{6}H_{5}-N=N-C_{6}H_{4}-N(CH_{3})_{2}$, with the azo link kept.\n\nOptions (B), (C) and (D) contain an $N-N$ single (hydrazo) link or a biphenyl skeleton, none of which forms in diazo coupling.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-15th-april-morning-shift/lgnzj56q"
+    "source": "worked"
    },
    "source_pages": [
     16
@@ -1041956,11 +1041892,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $2$.\n\n$AgNO_{3}$ precipitates AgCl only from C–Cl bonds that ionise to a stable carbocation ($1$ type).\n\nThe secondary benzylic Cl gives a resonance-stabilised benzylic carbocation, and the tertiary Cl on the side chain gives a tertiary carbocation stabilised by hyperconjugation; both ionise and give AgCl.\n\nThe vinylic Cl and the aryl Cl are bonded to $sp^{2}$ carbons; their C–Cl bonds have partial double-bond character through resonance, and vinyl or aryl cations are highly unstable, so these two Cl atoms do not react.\n\nEach mole of the compound therefore gives 2 mol of AgCl.\n\nHence, the answer is 2.",
+    "latex": "Answer: $2$.\n\n$\\mathrm{AgNO_{3}}$ precipitates $\\mathrm{AgCl}$ only from $\\mathrm{C-Cl}$ bonds that ionise to a stable carbocation ($\\mathrm{S_{N}1}$ type).\n\nThe secondary benzylic $\\mathrm{Cl}$ gives a resonance-stabilised carbocation, and the tertiary $\\mathrm{Cl}$ gives a tertiary carbocation. Both give $\\mathrm{AgCl}$.\n\nThe vinylic $\\mathrm{Cl}$ and the aryl $\\mathrm{Cl}$ are bonded to $sp^{2}$ carbons. Their $\\mathrm{C-Cl}$ bonds have partial double-bond character, so they do not react.\n\nEach mole of the compound gives $2$ mol of $\\mathrm{AgCl}$.\n\nHence, the answer is 2.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-24th-january-morning-shift/1ldyhkrbs"
+    "source": "worked"
    },
    "source_pages": [
     23
@@ -1043020,11 +1042955,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (B).\n\n$AgNO_{3}$ precipitates AgCl only from C–Cl bonds that ionise to a stable carbocation ($1$ type).\n\nThe secondary benzylic Cl gives a resonance-stabilised benzylic carbocation, and the tertiary Cl on the side chain gives a tertiary carbocation stabilised by hyperconjugation; both ionise and give AgCl.\n\nThe vinylic Cl and the aryl Cl are bonded to $sp^{2}$ carbons; their C–Cl bonds have partial double-bond character through resonance, and vinyl or aryl cations are highly unstable, so these two Cl atoms do not react.\n\nEach mole of the compound therefore gives 2 mol of AgCl.\n\nHence, the answer is 2.",
+    "latex": "Correct option: (B).\n\nThe reaction sequence and the four structures of this question are given only as figures, and these figures are missing at present. So a worked solution cannot be shown here yet. The official answer is option (B).\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-24th-january-morning-shift/1ldyhkrbs"
+    "source": "worked"
    },
    "source_pages": [
     20
@@ -1047381,11 +1047315,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $2$.\n\n$\\mu_{s}=\\sqrt{n(n+2)}BM(n=no$ of unpaired electrons)\n\n$nV^{3+}:[Ar]3d^{2}4s^{0}2Cr^{3+}:[Ar]3d^{3}4s^{0}3Fe^{2+}:[Ar]3d^{6}4s^{0}4Ni^{3+}:[Ar]3d^{7}4s^{0}3$\n\n$Cr^{3+}\\&Ni^{3+}$ have same value of $\\mu_{s}$",
+    "latex": "Answer: $2$.\n\nSpin only magnetic moment $\\mu=\\sqrt{n(n+2)}\\,\\mathrm{BM}$, where $n$ is the number of unpaired electrons.\n\n$\\mathrm{V^{3+}}$: $3d^{2}$, $n=2$\n\n$\\mathrm{Cr^{3+}}$: $3d^{3}$, $n=3$\n\n$\\mathrm{Fe^{2+}}$: $3d^{6}$, $n=4$\n\n$\\mathrm{Ni^{3+}}$: $3d^{7}$, $n=3$\n\n$\\mathrm{Cr^{3+}}$ and $\\mathrm{Ni^{3+}}$ have the same value, so the answer is $2$.\n\nHence, the answer is 2.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-25th-january-morning-shift/1ldv0ui0t"
+    "source": "worked"
    },
    "source_pages": [
     23
@@ -1059020,11 +1058953,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $(1+d)^{2}=(m+q)^{2}$ (D).\n\nFor $A=mnpq$, $A=q-n-pm$ and $d=mq-np$.\n\n$A-dA=m-dqn(1+d)p(1+d)q-dm$\n\nSetting its determinant to zero:\n\n$(m-dq)(q-dm)-np(1+d)^{2}=0$\n\n$mq-d(m^{2}+q^{2})+d^{2}mq-np-2dnp-d^{2}np=0$\n\n$(mq-np)(1+d^{2})=d(m^{2}+q^{2}+2np)$\n\nWith $mq-np=d\\ne0$, this gives $1+d^{2}=m^{2}+q^{2}+2np$. Adding $2d=2mq-2np$:\n\n$1+2d+d^{2}=m^{2}+2mq+q^{2}\\Rightarrow(1+d)^{2}=(m+q)^{2}$\n\nHence, the correct option is (D).",
+    "latex": "Correct option: $(1+d)^{2}=(m+q)^{2}$ (D).\n\nFor $A=\\begin{bmatrix}m&n\\\\p&q\\end{bmatrix}$, $\\mathrm{Adj}\\,A=\\begin{bmatrix}q&-n\\\\-p&m\\end{bmatrix}$ and $d=mq-np$.\n\n$A-d(\\mathrm{Adj}\\,A)=\\begin{bmatrix}m-dq&n(1+d)\\\\p(1+d)&q-dm\\end{bmatrix}$\n\nIts determinant is zero:\n\n$(m-dq)(q-dm)-np(1+d)^{2}=0$\n\n$mq-d(m^{2}+q^{2})+d^{2}mq-np(1+2d+d^{2})=0$\n\n$(mq-np)(1+d^{2})=d(m^{2}+q^{2}+2np)$\n\nSince $mq-np=d\\ne0$: $1+d^{2}=m^{2}+q^{2}+2np$\n\nAdding $2d=2mq-2np$ to both sides:\n\n$(1+d)^{2}=m^{2}+2mq+q^{2}=(m+q)^{2}$\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/jee/question/plet-aleftbeginarrayccmathrmm--mathrmn--jee-main-mathematics-trigonometric-functions-and-equations-3sfbos5r6hivq3sp"
+    "source": "worked"
    },
    "source_pages": [
     28
@@ -1059892,11 +1059824,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (aq) (iii) HNO (D).\n\nIn Y the two Br atoms are meta to $CH_{3}$ (positions 3 and 5) and the nitrogen group is gone, so $-NO_{2}$ must first become an $-NH_{2}$ group that directs bromine and is then removed.\n\n$Fe/H^{+}$ reduces $-NO_{2}$ to $-NH_{2}$, giving 4-methylaniline.\n\n$-NH_{2}$ is the strongest ortho/para director, so $Br_{2}$(aq) brominates both positions ortho to it, giving 2,6-dibromo-4-methylaniline; these positions are meta to $CH_{3}$.\n\n$HNO_{2}$ at $05^{\\circ}$ converts $-NH_{2}$ into $-N_{2}^{+}$, and $H_{3}PO_{2}$ replaces $-N_{2}^{+}$ by H, giving 3,5-dibromotoluene (Y).\n\nIn (C), CuBr would replace $-N_{2}^{+}$ by Br and give 3,4,5-tribromotoluene; (A) and (B) never remove the nitrogen group.\n\nHence, the correct option is (D).",
+    "latex": "Correct option: (aq) (iii) HNO (D).\n\nIn Y the two Br atoms are meta to $CH_{3}$ (positions 3 and 5) and the nitrogen group is gone, so $-NO_{2}$ must first become an $-NH_{2}$ group that directs bromine and is then removed.\n\n$Fe/H^{+}$ reduces $-NO_{2}$ to $-NH_{2}$, giving 4-methylaniline.\n\n$-NH_{2}$ is the strongest ortho/para director, so $Br_{2}$(aq) brominates both positions ortho to it, giving 2,6-dibromo-4-methylaniline; these positions are meta to $CH_{3}$.\n\n$HNO_{2}$ at $0$ to $5^{\\circ}\\mathrm{C}$ converts $-NH_{2}$ into $-N_{2}^{+}$, and $H_{3}PO_{2}$ replaces $-N_{2}^{+}$ by H, giving 3,5-dibromotoluene (Y).\n\nIn (C), CuBr would replace $-N_{2}^{+}$ by Br and give 3,4,5-tribromotoluene; (A) and (B) never remove the nitrogen group.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-30th-january-evening-shift/ldqx5vea"
+    "source": "worked"
    },
    "source_pages": [
     18
@@ -1072439,7 +1072370,7 @@
    "section": "A",
    "type": "mcq_single",
    "stem": {
-    "latex": "Let$A$and$B$be two symmetric matrices of order",
+    "latex": "Let $A$ and $B$ be two symmetric matrices of order $3$.\n\nStatement-1: $A(BA)$ and $(AB)A$ are symmetric matrices.\n\nStatement-2: $AB$ is symmetric matrix if matrix multiplication of $A$ with $B$ is commutative.",
     "images": []
    },
    "options": [
@@ -1072472,7 +1072403,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Statement-1 is true, Statement-2 is true; Statement-2 is not a correct explanation for Statement-1. (A).\n\nGiven $A^{T}=A$ and $B^{T}=B$.\n\n$(A(BA))^{T}=(BA)^{T}A^{T}=(A^{T}B^{T})A^{T}=(AB)A=A(BA)$\n\nSo $A(BA)$ is symmetric, and $(AB)A$ is the same matrix by associativity, so Statement-1 is true.\n\n$(AB)^{T}=B^{T}A^{T}=BA$, so when $AB=BA$, $(AB)^{T}=AB$ and $AB$ is symmetric; Statement-2 is true.\n\nStatement-1 holds for every pair of symmetric matrices, whether or not they commute, so it does not rest on Statement-2; Statement-2 is not a correct explanation of Statement-1.\n\nHence, the correct option is (A).",
+    "latex": "Correct option: Statement-1 is true, Statement-2 is true; Statement-2 is not a correct explanation for Statement-1 (A).\n\nGiven $A^{T}=A$ and $B^{T}=B$.\n\n$(A(BA))^{T}=(BA)^{T}A^{T}=(A^{T}B^{T})A^{T}=(AB)A=A(BA)$\n\nSo $A(BA)$ is symmetric, and $(AB)A$ is the same matrix by associativity, so Statement-1 is true.\n\n$(AB)^{T}=B^{T}A^{T}=BA$, so when $AB=BA$, $(AB)^{T}=AB$ and $AB$ is symmetric; Statement-2 is true.\n\nStatement-1 holds for every pair of symmetric matrices, whether or not they commute, so it does not rest on Statement-2; Statement-2 is not a correct explanation of Statement-1.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
     "source": "examside",
@@ -1072795,11 +1072726,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $2(e-1)$ (B).\n\nFor $0\\le x\\le2$, split the integral at $t=x$:\n\n$f(x)=\\int_{0}^{x}e^{x-t}dt+\\int_{x}^{2}e^{t-x}dt=(e^{x}-1)+(e^{2-x}-1)=e^{x}+e^{2-x}-2$\n\nBy AM–GM, $e^{x}+e^{2-x}\\ge2\\sqrt{e^{x}\\cdot e^{2-x}}=2e$, with equality at $x=1$, so the least value on $[0,2]$ is $2e-2=2(e-1)$.\n\nFor $x>2$, $f(x)=\\int_{0}^{2}e^{x-t}dt=e^{x-2}(e^{2}-1)>e^{2}-1$.\n\nFor $xe^{2}-1$.\n\nSince $e^{2}-1=(e-1)(e+1)>2(e-1)$, the minimum value of $f$ is $2(e-1)$.\n\nHence, the correct option is (B).",
+    "latex": "Correct option: $2(e-1)$ (B).\n\nFor $0\\le x\\le2$, split the integral at $t=x$:\n\n$f(x)=\\int_{0}^{x}e^{x-t}\\,dt+\\int_{x}^{2}e^{t-x}\\,dt=e^{x}+e^{2-x}-2$\n\nBy A.M. $\\ge$ G.M., $e^{x}+e^{2-x}\\ge2e$, with equality at $x=1$. The least value on $[0,2]$ is $2e-2=2(e-1)$.\n\nFor $x>2$: $f(x)=e^{x-2}(e^{2}-1)>e^{2}-1$\n\nFor $x<0$: $f(x)=e^{-x}(e^{2}-1)>e^{2}-1$\n\nSince $e^{2}-1=(e-1)(e+1)>2(e-1)$, the minimum value of $f$ is $2(e-1)$.\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-25th-january-morning-shift/1ldv16kbb"
+    "source": "worked"
    },
    "source_pages": [
     28
@@ -1100123,9 +1100053,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: 0.27 N m (D).\n\n$∣\\tau\\to∣=∣M-\\times B-∣$\n\n$\\tau=NI\\times A\\times B\\times \\sin 45^{o}$\n\n$\\tau=0.27Nm$",
+    "latex": "Correct option: 0.27 N m (D).\n\n$\\vec{\\tau}=\\vec{M}\\times\\vec{B}$, with $M=NIA$\n\n$A=5\\times2.5\\times10^{-4}=12.5\\times10^{-4}\\,\\mathrm{m^{2}}$\n\nAfter tilting, the angle between $\\vec{M}$ and $\\vec{B}$ is $45^{\\circ}$:\n\n$\\tau=NIAB\\sin45^{\\circ}=100\\times3\\times12.5\\times10^{-4}\\times1\\times\\dfrac{1}{\\sqrt{2}}=0.27\\,\\mathrm{N\\,m}$\n\nHence, the correct option is (D).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     55,
@@ -1115445,28 +1115376,28 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "If$K_{sp}$of Ca F$_2$at$25^\\circ C$is$1.7\\times 10^{-10}$, the combination amongst the following which gives a precipitate of Ca F$_2$is",
+    "latex": "If $K_{sp}$ of $\\mathrm{CaF_{2}}$ at $25^{\\circ}\\mathrm{C}$ is $1.7\\times10^{-10}$, the combination amongst the following which gives a precipitate of $\\mathrm{CaF_{2}}$ is",
     "images": []
    },
    "options": [
     {
      "label": "A",
-     "latex": "$1\\times 10^{-2}$MCa$^{2+}$and$1\\times 10^{-3}$MF$^-$",
+     "latex": "$1\\times10^{-2}\\,\\mathrm{M\\ Ca^{2+}}$ and $1\\times10^{-3}\\,\\mathrm{M\\ F^{-}}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "$1\\times 10^{-4}$MCa$^{2+}$and$1\\times 10^{-4}$MF$^-$",
+     "latex": "$1\\times10^{-4}\\,\\mathrm{M\\ Ca^{2+}}$ and $1\\times10^{-4}\\,\\mathrm{M\\ F^{-}}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "$1\\times 10^{-2}$MCa$^{2+}$and$1\\times 10^{-5}$MF$^-$",
+     "latex": "$1\\times10^{-2}\\,\\mathrm{M\\ Ca^{2+}}$ and $1\\times10^{-5}\\,\\mathrm{M\\ F^{-}}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "$1\\times 10^{-3}$MCa$^{2+}$and$1\\times 10^{-5}$MF$^-$",
+     "latex": "$1\\times10^{-3}\\,\\mathrm{M\\ Ca^{2+}}$ and $1\\times10^{-5}\\,\\mathrm{M\\ F^{-}}$",
      "image": null
     }
    ],
@@ -1115478,9 +1115409,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $1\\times 10^{-2}$MCa$^{2+}$and$1\\times 10^{-3}$MF$^-$ (A).\n\n$CaF_{2}$ precipitates when the ionic product $Q=[Ca^{2+}][F^{-}]^{2}$ exceeds $K_{sp}=1.7\\times10^{-10}$.\n\n$10^{-2}$ and $10^{-3}$: $Q=10^{-2}\\times(10^{-3})^{2}=10^{-8}>K_{sp}$.\n\n$10^{-4}$ and $10^{-4}$: $Q=10^{-4}\\times(10^{-4})^{2}=10^{-12}$10^{-2}$ and $10^{-5}$: $Q=10^{-12}$; $10^{-3}$ and $10^{-5}$: $Q=10^{-13}$; both are $Only $10^{-2}MCa^{2+}$ with $10^{-3}MF^{-}$ gives a precipitate.",
+    "latex": "Correct option: $1\\times10^{-2}\\,\\mathrm{M\\ Ca^{2+}}$ and $1\\times10^{-3}\\,\\mathrm{M\\ F^{-}}$ (A).\n\n$\\mathrm{CaF_{2}}$ precipitates when the ionic product $Q=\\mathrm{[Ca^{2+}][F^{-}]^{2}}$ is greater than $K_{sp}=1.7\\times10^{-10}$.\n\n(A) $Q=10^{-2}\\times(10^{-3})^{2}=10^{-8}>K_{sp}$: precipitate forms.\n\n(B) $Q=10^{-4}\\times(10^{-4})^{2}=10^{-12}<K_{sp}$: no precipitate.\n\n(C) $Q=10^{-2}\\times(10^{-5})^{2}=10^{-12}<K_{sp}$: no precipitate.\n\n(D) $Q=10^{-3}\\times(10^{-5})^{2}=10^{-13}<K_{sp}$: no precipitate.\n\nHence, the correct option is (A).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     7
@@ -1120068,9 +1120000,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Angular momentum changes in direction but not in magnitude (C).\n\nTorque working on the bob of mass $m$ is, $\\tau=mg\\times lsin\\theta.$ (Direction of torque by the weight is parallel to plane of rotation of the particle)\nAs $\\tau$ is perpendicular to the angular momentum $\\vec{L}$ of the bob, so the direction of $L$ changes but magnitude remains same.",
+    "latex": "Correct option: Angular momentum changes in direction but not in magnitude (C).\n\nAbout the point of suspension, the tension has no torque. The torque of the weight is $\\tau=mgl\\sin\\theta$, which is not zero, so the angular momentum is not constant.\n\nThis torque is horizontal and always perpendicular to the angular momentum $\\vec{L}$ of the bob.\n\nA torque perpendicular to $\\vec{L}$ changes only its direction and not its magnitude ($L=mvl$ stays the same because the speed is constant).\n\nHence, the correct option is (C).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     4
@@ -1159869,11 +1159802,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Only (S2) is correct (D).\n\nOpening the moduli in each interval of $f(x)=2+|x|-|x-1|+|x+1|$:\n\n$f(x)=-x,xFor example, for $x(S1): $f'-\\dfrac{3}{2}+f'-\\dfrac{1}{2}+f'\\dfrac{1}{2}+f'\\dfrac{3}{2}=-1+1+3+1=4\\ne2$, so (S1) is wrong.\n\n(S2): integrating piece by piece,\n\n$\\int_{-2}^{-1}(-x)dx=\\dfrac{3}{2},\\int_{-1}^{0}(x+2)dx=\\dfrac{3}{2},\\int_{0}^{1}(3x+2)dx=\\dfrac{7}{2},\\int_{1}^{2}(x+4)dx=\\dfrac{11}{2}$\n\n$\\int_{-2}^{2}f(x)dx=\\dfrac{3+3+7+11}{2}=12$\n\nso (S2) is correct.\n\nHence, the correct option is (D).",
+    "latex": "Correct option: Only (S2) is correct (D).\n\nOpen the moduli of $f(x)=2+|x|-|x-1|+|x+1|$ in each interval:\n\n$f(x)=\\begin{cases}-x,&x<-1\\\\x+2,&-1\\le x<0\\\\3x+2,&0\\le x<1\\\\x+4,&x\\ge1\\end{cases}$\n\n(S1): $f'\\left(-\\dfrac{3}{2}\\right)+f'\\left(-\\dfrac{1}{2}\\right)+f'\\left(\\dfrac{1}{2}\\right)+f'\\left(\\dfrac{3}{2}\\right)=-1+1+3+1=4\\ne2$, so (S1) is wrong.\n\n(S2): $\\int_{-2}^{-1}(-x)\\,dx=\\dfrac{3}{2}$, $\\int_{-1}^{0}(x+2)\\,dx=\\dfrac{3}{2}$, $\\int_{0}^{1}(3x+2)\\,dx=\\dfrac{7}{2}$, $\\int_{1}^{2}(x+4)\\,dx=\\dfrac{11}{2}$\n\n$\\int_{-2}^{2}f(x)\\,dx=\\dfrac{3+3+7+11}{2}=12$, so (S2) is correct.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-july-evening-shift/1l6kiq196"
+    "source": "worked"
    },
    "source_pages": [
     90
@@ -1161029,9 +1160961,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $-48\\hat{k}$ (C).\n\n$\\vec{v}=2\\hat{i}-6t\\hat{j}$\n\nAt t = 2\n\n$\\vec{v}=2\\hat{i}-12\\hat{j}$\n\n$\\vec{P}=mv\\to=4\\hat{i}-24\\hat{j}$\n\nAt t = 2\n\n$\\vec{r}=4\\hat{i}-12\\hat{j}$\n\n$\\vec{L}=\\vec{r}\\times \\vec{P}=\\begin{vmatrix}\\hat{i}&\\hat{j}&\\hat{k}\\\\4&-12&0\\\\4&-24&0\\end{vmatrix}$\n\n$=\\{4(-24)+4\\times12\\}\\hat{k}$\n\n$=(-96+48)\\hat{k}$\n\n$=-48\\hat{k}$",
+    "latex": "Correct option: $-48\\hat{k}$ (C).\n\n$\\vec{v}=2\\hat{i}-6t\\hat{j}$\n\nAt t = 2\n\n$\\vec{v}=2\\hat{i}-12\\hat{j}$\n\n$\\vec{P}=m\\vec{v}=4\\hat{i}-24\\hat{j}$\n\nAt t = 2\n\n$\\vec{r}=4\\hat{i}-12\\hat{j}$\n\n$\\vec{L}=\\vec{r}\\times \\vec{P}=\\begin{vmatrix}\\hat{i}&\\hat{j}&\\hat{k}\\\\4&-12&0\\\\4&-24&0\\end{vmatrix}$\n\n$=\\{4(-24)+4\\times12\\}\\hat{k}$\n\n$=(-96+48)\\hat{k}$\n\n$=-48\\hat{k}$\n\nHence, the correct option is (C).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     72,
@@ -1185891,7 +1185824,7 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "The sum of the absolute maximum and minimum values of the function$f(x)=|x^2-5 x+6|-3 x+2$5 x+6∣−3 x+2 in the interval$[-1,3]$is equal to:",
+    "latex": "The sum of the absolute maximum and minimum values of the function $f(x)=|x^{2}-5x+6|-3x+2$ in the interval $[-1,3]$ is equal to:",
     "images": []
    },
    "options": [
@@ -1185924,9 +1185857,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $10$ (A).\n\nThe absolute maximum and minimum are the greatest and least values of $f$ on $[-1,3]$.\n\n$x^{2}-5x+6=(x-2)(x-3)$ is non-negative on $[-1,2]$ and non-positive on $[2,3]$.\n\nOn $[-1,2]$: $f(x)=x^{2}-5x+6-3x+2=x^{2}-8x+8$, and $f'(x)=2x-8On $[2,3]$: $f(x)=-(x^{2}-5x+6)-3x+2=-x^{2}+2x-4$, and $f^{'}(x)=-2x+2$f$ is continuous and decreasing on the whole of $[-1,3]$, so its greatest value is $f(-1)=1+8+8=17$ and its least value is $f(3)=-9+6-4=-7$.\n\n$17+(-7)=10$\n\nHence, the correct option is (A).",
+    "latex": "Correct option: $10$ (A).\n\n$x^{2}-5x+6=(x-2)(x-3)$ is non-negative on $[-1,2]$ and non-positive on $[2,3]$.\n\nOn $[-1,2]$: $f(x)=x^{2}-5x+6-3x+2=x^{2}-8x+8$, and $f'(x)=2x-8<0$.\n\nOn $[2,3]$: $f(x)=-(x^{2}-5x+6)-3x+2=-x^{2}+2x-4$, and $f'(x)=-2x+2<0$.\n\nSo $f$ is continuous and decreasing on the whole of $[-1,3]$.\n\nGreatest value: $f(-1)=1+8+8=17$\n\nLeast value: $f(3)=-9+6-4=-7$\n\nSum $=17+(-7)=10$\n\nHence, the correct option is (A).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     191
@@ -1223405,9 +1223339,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $200(1-e^{-1})$ (A).\n\n$I=\\int^{100\\pi}_{0}\\dfrac{sin^{2}x}{e^{(\\dfrac{x}{\\pi}-[\\dfrac{x}{\\pi}])}}dx$\n\n$∵$ Integrand is periodic with period π\n\n$∴$ $I=100\\int^{\\pi}_{0}\\dfrac{sin^{2}x}{e^{\\{\\dfrac{x}{\\pi}\\}}}dx$\n\nLet $\\dfrac{x}{\\pi}=t\\Rightarrow dx=\\pi dt$\n\n$=100\\pi\\int^{1}_{0}\\dfrac{sin^{2}(\\pi t)dt}{e^{t}}$\n\n$=50\\pi\\int^{1}_{0}e^{-t}(1-\\cos 2\\pi t)dt$\n\n$=50\\pi\\int^{1}_{0}e^{-t}dt-50\\pi\\int^{1}_{0}e^{-t}\\cos (2\\pi t)dt$\n\n$=-50\\pi[e^{-t}]^{1}_{0}-50\\pi[\\dfrac{e^{-t}}{1+4\\pi^{2}}(-\\cos 2\\pi t+2\\pi \\sin 2\\pi t)]^{1}_{0}$\n\n$=-50\\pi(e^{-1}-1)-\\dfrac{50\\pi}{1+4\\pi^{2}}(e^{-1}(-1+0)-(-1+0))$\n\n$=-50\\pi(e^{-1}-1)-\\dfrac{50\\pi(1-e^{-1})}{1+4\\pi^{2}}$\n\n$=\\dfrac{200\\pi^{3}(1-e^{-1})}{1+4\\pi^{2}}=\\dfrac{\\alpha\\pi^{3}}{1+4\\pi^{2}}$ (Given)\n\n$∴$ $\\alpha=200(1-e^{-1})$",
+    "latex": "Correct option: $200(1-e^{-1})$ (A).\n\n$\\dfrac{x}{\\pi}-\\left[\\dfrac{x}{\\pi}\\right]$ and $\\sin^{2}x$ are periodic with period $\\pi$:\n\n$I=100\\int_{0}^{\\pi}\\dfrac{\\sin^{2}x}{e^{x/\\pi}}\\,dx$\n\nPut $x=\\pi t$:\n\n$I=100\\pi\\int_{0}^{1}e^{-t}\\sin^{2}(\\pi t)\\,dt=50\\pi\\int_{0}^{1}e^{-t}(1-\\cos2\\pi t)\\,dt$\n\n$\\int_{0}^{1}e^{-t}\\,dt=1-e^{-1}$\n\n$\\int_{0}^{1}e^{-t}\\cos2\\pi t\\,dt=\\left[\\dfrac{e^{-t}(-\\cos2\\pi t+2\\pi\\sin2\\pi t)}{1+4\\pi^{2}}\\right]_{0}^{1}=\\dfrac{1-e^{-1}}{1+4\\pi^{2}}$\n\n$I=50\\pi(1-e^{-1})\\left[1-\\dfrac{1}{1+4\\pi^{2}}\\right]=\\dfrac{200\\pi^{3}(1-e^{-1})}{1+4\\pi^{2}}$\n\n$\\alpha=200(1-e^{-1})$\n\nHence, the correct option is (A).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     85
@@ -1228497,9 +1228432,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $\\mathrm{Mn^{3+}}$ (A).\n\nStrongest oxidising agent have highest reduction potential value\n\n$E^{\\circ}_{Fe^{3+}∣Fe^{2+}}=+0.77VE^{\\circ}_{Ti^{3+}∣Ti^{2+}}=-0.37V$\n\n$E^{\\circ}_{Mn^{+3}∣Mn^{+2}}=+1.57VE^{\\circ}_{Cr^{3+}∣Cr^{2+}}=-0.41V$\n\n$Mn^{+3}$ is the best oxidising agent among the given series.",
+    "latex": "Correct option: $\\mathrm{Mn^{3+}}$ (A).\n\nThe species with the highest standard reduction potential is the strongest oxidising agent:\n\n$E^{\\circ}(\\mathrm{Mn^{3+}/Mn^{2+}})=+1.57\\,\\mathrm{V}$\n\n$E^{\\circ}(\\mathrm{Fe^{3+}/Fe^{2+}})=+0.77\\,\\mathrm{V}$\n\n$E^{\\circ}(\\mathrm{Ti^{3+}/Ti^{2+}})=-0.37\\,\\mathrm{V}$\n\n$E^{\\circ}(\\mathrm{Cr^{3+}/Cr^{2+}})=-0.41\\,\\mathrm{V}$\n\n$\\mathrm{Mn^{3+}}$ ($3d^{4}$) easily gains one electron to reach the stable half-filled $3d^{5}$ configuration, so it is the strongest oxidising agent.\n\nHence, the correct option is (A).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     30
@@ -1228734,7 +1228670,7 @@
    "section": null,
    "type": "numerical",
    "stem": {
-    "latex": "How many of the following metal ions have similar value of spin only magnetic moment ingaseous state? (Given:Atomic number:V,23;Cr,24;Fe,26;Ni,28) v 3+,Cr 3+,Fe²+,Ni+",
+    "latex": "How many of the following metal ions have similar value of spin only magnetic moment in gaseous state? (Given atomic number: V, 23; Cr, 24; Fe, 26; Ni, 28)\n\n$\\mathrm{V^{3+},\\ Cr^{3+},\\ Fe^{2+},\\ Ni^{3+}}$\n\nThe number is ______.",
     "images": []
    },
    "options": [],
@@ -1228743,12 +1228679,13 @@
    "answer": {
     "correct_option": null,
     "correct_value": 2,
-    "tolerance": 0
+    "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $2$.\n\n$\\mu_{s}=\\sqrt{n(n+2)}BM(n=no$ of unpaired electrons)\n\n$nV^{3+}:[Ar]3d^{2}4s^{0}2Cr^{3+}:[Ar]3d^{3}4s^{0}3Fe^{2+}:[Ar]3d^{6}4s^{0}4Ni^{3+}:[Ar]3d^{7}4s^{0}3$\n\n$Cr^{3+}\\&Ni^{3+}$ have same value of $\\mu_{s}$",
+    "latex": "Answer: $2$.\n\nSpin only magnetic moment $\\mu=\\sqrt{n(n+2)}\\,\\mathrm{BM}$, where $n$ is the number of unpaired electrons.\n\n$\\mathrm{V^{3+}}$: $3d^{2}$, $n=2$\n\n$\\mathrm{Cr^{3+}}$: $3d^{3}$, $n=3$\n\n$\\mathrm{Fe^{2+}}$: $3d^{6}$, $n=4$\n\n$\\mathrm{Ni^{3+}}$: $3d^{7}$, $n=3$\n\n$\\mathrm{Cr^{3+}}$ and $\\mathrm{Ni^{3+}}$ have the same value, so the answer is $2$.\n\nHence, the answer is 2.",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     38
@@ -1260205,11 +1260142,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: A only (B).\n\n$NaI$ with $H_{3}PO_{4}$ generates HI in situ, which converts butan-2-ol into 2-iodobutane, $CH_{3}CH_{2}CH(I)CH_{3}$ ($H_{3}PO_{4}$ is used instead of $H_{2}SO_{4}$ so that HI is not oxidised to $I_{2}$).\n\nMg in dry ether converts 2-iodobutane into the Grignard reagent, $CH_{3}CH_{2}CH(MgI)CH_{3}$.\n\nThe carbanion-like carbon of the Grignard reagent takes a deuteron from $D_{2}O$, so D ends up on the carbon that carried the OH and no oxygen remains on carbon:\n\n$CH_{3}CH_{2}CH(MgI)CH_{3}+D_{2}O\\rightarrow CH_{3}CH_{2}CHDCH_{3}+Mg(OD)I$\n\nThe product X is 2-deuteriobutane; (A) is the starting alcohol, and no step forms the butenes (C) and (D).\n\nHence, the correct option is (B).",
+    "latex": "Correct option: A only (B).\n\nThe reaction and the products A to D of this question are given only as a figure, and this figure is missing at present. So a worked solution cannot be shown here yet. The official answer is option (B).\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-11th-april-evening-shift/1lgsz0375"
+    "source": "worked"
    },
    "source_pages": [
     19
@@ -1267060,11 +1266996,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: A only (B).\n\n$NaI$ with $H_{3}PO_{4}$ generates HI in situ, which converts butan-2-ol into 2-iodobutane, $CH_{3}CH_{2}CH(I)CH_{3}$ ($H_{3}PO_{4}$ is used instead of $H_{2}SO_{4}$ so that HI is not oxidised to $I_{2}$).\n\nMg in dry ether converts 2-iodobutane into the Grignard reagent, $CH_{3}CH_{2}CH(MgI)CH_{3}$.\n\nThe carbanion-like carbon of the Grignard reagent takes a deuteron from $D_{2}O$, so D ends up on the carbon that carried the OH and no oxygen remains on carbon:\n\n$CH_{3}CH_{2}CH(MgI)CH_{3}+D_{2}O\\rightarrow CH_{3}CH_{2}CHDCH_{3}+Mg(OD)I$\n\nThe product X is 2-deuteriobutane; (A) is the starting alcohol, and no step forms the butenes (C) and (D).\n\nHence, the correct option is (B).",
+    "latex": "Correct option: A only (B).\n\nThe reaction and the products A to D of this question are given only as a figure, and this figure is missing at present. So a worked solution cannot be shown here yet. The official answer is option (B).\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2023-online-11th-april-evening-shift/1lgsz0375"
+    "source": "worked"
    },
    "source_pages": [
     56
@@ -1270676,11 +1270611,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (iv) < (ii) < (iii) < (i) (B).\n\nBy the $(n+l)$ rule, a lower $(n+l)$ value means lower energy; for equal $(n+l)$, the orbital with lower $n$ has lower energy.\n\n(i) $4p$: $n+l=5$; (ii) $4s$: $n+l=4$; (iii) $3d$: $n+l=5$; (iv) $3p$: $n+l=4$.\n\nOf (iv) and (ii), $3p$ has the lower $n$, so $3pOf (iii) and (i), $3d$ has the lower $n$, so $3dHence the increasing order of energy is (iv) $<$ (ii) $<$ (iii) $<$ (i).",
+    "latex": "Correct option: (iv) < (ii) < (iii) < (i) (B).\n\nBy the $(n+l)$ rule, the orbital with the lower $(n+l)$ value has the lower energy. If $(n+l)$ is equal, the orbital with the lower $n$ has the lower energy.\n\n(i) $4p$: $n+l=5$\n\n(ii) $4s$: $n+l=4$\n\n(iii) $3d$: $n+l=5$\n\n(iv) $3p$: $n+l=4$\n\nBetween (iv) and (ii), $3p$ has the lower $n$, so $E(3p)<E(4s)$.\n\nBetween (iii) and (i), $3d$ has the lower $n$, so $E(3d)<E(4p)$.\n\nIncreasing order of energy: (iv) < (ii) < (iii) < (i)\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/aieee-2012-online-26th-may/mvkk2k5h"
+    "source": "worked"
    },
    "source_pages": [
     11
@@ -1273313,28 +1273247,28 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Be Cl 2 reacts with Li Al H 4 to give",
+    "latex": "$\\mathrm{BeCl_{2}}$ reacts with $\\mathrm{LiAlH_{4}}$ to give",
     "images": []
    },
    "options": [
     {
      "label": "A",
-     "latex": "Be + Li [Al Cl 4] + H 2",
+     "latex": "$\\mathrm{Be+Li[AlCl_{4}]+H_{2}}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "Be + Al H + Li Cl + $\\mathrm{HCl}$",
+     "latex": "$\\mathrm{Be+AlH_{3}+LiCl+HCl}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "Be H 2 + Li Cl + AICl 3",
+     "latex": "$\\mathrm{BeH_{2}+LiCl+AlCl_{3}}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "Be H 2 + Li[Al CL 4]",
+     "latex": "$\\mathrm{BeH_{2}+Li[AlCl_{4}]}$",
      "image": null
     }
    ],
@@ -1273346,11 +1273280,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Be H 2 + Li Cl + AICl 3 (C).\n\n2BeCl$_{2}$ + LiAlH$_{4}$ $\\to$ 2 BeH$_{2}$ + LiCl + AlCl$_{3}$\n\nThe above reaction using LiAlH$_{4}$ is an important preparation method for production of hydrides.",
+    "latex": "Correct option: $\\mathrm{BeH_{2}+LiCl+AlCl_{3}}$ (C).\n\n$\\mathrm{LiAlH_{4}}$ changes beryllium chloride into beryllium hydride:\n\n$\\mathrm{2BeCl_{2}+LiAlH_{4}\\rightarrow2BeH_{2}+LiCl+AlCl_{3}}$\n\nThis is the usual method of preparing $\\mathrm{BeH_{2}}$, which cannot be made by direct combination of the elements.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-june-morning-shift/1l57ruusd"
+    "source": "worked"
    },
    "source_pages": [
     40
@@ -1273366,28 +1273299,28 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Addition of $\\mathrm{H_2SO_4}$ to Ba O 2 produces",
+    "latex": "Addition of $\\mathrm{H_{2}SO_{4}}$ to $\\mathrm{BaO_{2}}$ produces",
     "images": []
    },
    "options": [
     {
      "label": "A",
-     "latex": "Ba O, SO 2 and $\\mathrm{H_2O}$",
+     "latex": "$\\mathrm{BaO}$, $\\mathrm{SO_{2}}$ and $\\mathrm{H_{2}O}$",
      "image": null
     },
     {
      "label": "B",
-     "latex": "Ba HSO 4 and O 2",
+     "latex": "$\\mathrm{BaHSO_{4}}$ and $\\mathrm{O_{2}}$",
      "image": null
     },
     {
      "label": "C",
-     "latex": "Ba SO 4, H 2 and O 2",
+     "latex": "$\\mathrm{BaSO_{4}}$, $\\mathrm{H_{2}}$ and $\\mathrm{O_{2}}$",
      "image": null
     },
     {
      "label": "D",
-     "latex": "Ba SO 4 and $\\mathrm{H_2O_2}$",
+     "latex": "$\\mathrm{BaSO_{4}}$ and $\\mathrm{H_{2}O_{2}}$",
      "image": null
     }
    ],
@@ -1273399,11 +1273332,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Ba SO 4 and $\\mathrm{H_2O_2}$ (D).\n\n$BaO_{2}\\cdot8H_{2}O+H_{2}SO_{4}\\to BaSO_{4}+H_{2}O_{2}+H_{2}O$\n\nThis is a common method to prepare hydrogen peroxide",
+    "latex": "Correct option: $\\mathrm{BaSO_{4}}$ and $\\mathrm{H_{2}O_{2}}$ (D).\n\nDilute sulphuric acid reacts with barium peroxide to give insoluble barium sulphate and hydrogen peroxide:\n\n$\\mathrm{BaO_{2}\\cdot8H_{2}O+H_{2}SO_{4}\\rightarrow BaSO_{4}+H_{2}O_{2}+8H_{2}O}$\n\nThis is a common method of preparing hydrogen peroxide.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside-chapter",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-27th-june-morning-shift/1l57rstcx"
+    "source": "worked"
    },
    "source_pages": [
     41
@@ -1274618,11 +1274550,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $B > A > C$ (B).\n\nA is the cyclopentyl cation, a secondary carbocation stabilised by hyperconjugation with four $\\alpha$-hydrogens.\n\nB is the tetrahydrofuran-2-yl cation: the positive carbon is bonded directly to the ring oxygen, whose lone pair delocalises onto it, $-O-CH^{+-}-O^{+}=CH-$. In the oxonium form every atom has an octet, so B is the most stable.\n\nC is the tetrahydrofuran-3-yl cation: the positive carbon is one carbon away from the oxygen, so no resonance is possible and the $-$ effect of oxygen destabilises it. It has the same four $\\alpha$-hydrogens as A, so C is less stable than A.\n\nDecreasing order of stability: $>>$, which is the order given in option (B).\n\nHence, the correct option is (B).",
+    "latex": "Correct option: $B > A > C$ (B).\n\nA is the cyclopentyl cation, a secondary carbocation stabilised by hyperconjugation with four $\\alpha$-hydrogens.\n\nB is the tetrahydrofuran-2-yl cation: the positive carbon is bonded directly to the ring oxygen, whose lone pair delocalises onto it, $\\mathrm{-\\ddot{O}-\\overset{+}{C}H-\\leftrightarrow-\\overset{+}{O}=CH-}$. In the oxonium form every atom has an octet, so B is the most stable.\n\nC is the tetrahydrofuran-3-yl cation: the positive carbon is one carbon away from the oxygen, so no resonance is possible and the $-I$ effect of oxygen destabilises it. It has the same four $\\alpha$-hydrogens as A, so C is less stable than A.\n\nDecreasing order of stability: $B>A>C$, which is the order given in option (B).\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-24th-june-evening-shift/1l5bddpj1"
+    "source": "worked"
    },
    "source_pages": [
     58
@@ -1294456,11 +1294387,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $(1+d)^{2}=(m+q)^{2}$ (D).\n\nFor $A=mnpq$, $A=q-n-pm$ and $d=mq-np$.\n\n$A-dA=m-dqn(1+d)p(1+d)q-dm$\n\nSetting its determinant to zero:\n\n$(m-dq)(q-dm)-np(1+d)^{2}=0$\n\n$mq-d(m^{2}+q^{2})+d^{2}mq-np-2dnp-d^{2}np=0$\n\n$(mq-np)(1+d^{2})=d(m^{2}+q^{2}+2np)$\n\nWith $mq-np=d\\ne0$, this gives $1+d^{2}=m^{2}+q^{2}+2np$. Adding $2d=2mq-2np$:\n\n$1+2d+d^{2}=m^{2}+2mq+q^{2}\\Rightarrow(1+d)^{2}=(m+q)^{2}$\n\nHence, the correct option is (D).",
+    "latex": "Correct option: $(1+d)^{2}=(m+q)^{2}$ (D).\n\nFor $A=\\begin{bmatrix}m&n\\\\p&q\\end{bmatrix}$, $\\mathrm{Adj}\\,A=\\begin{bmatrix}q&-n\\\\-p&m\\end{bmatrix}$ and $d=mq-np$.\n\n$A-d(\\mathrm{Adj}\\,A)=\\begin{bmatrix}m-dq&n(1+d)\\\\p(1+d)&q-dm\\end{bmatrix}$\n\nIts determinant is zero:\n\n$(m-dq)(q-dm)-np(1+d)^{2}=0$\n\n$mq-d(m^{2}+q^{2})+d^{2}mq-np(1+2d+d^{2})=0$\n\n$(mq-np)(1+d^{2})=d(m^{2}+q^{2}+2np)$\n\nSince $mq-np=d\\ne0$: $1+d^{2}=m^{2}+q^{2}+2np$\n\nAdding $2d=2mq-2np$ to both sides:\n\n$(1+d)^{2}=m^{2}+2mq+q^{2}=(m+q)^{2}$\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/jee/question/plet-aleftbeginarrayccmathrmm--mathrmn--jee-main-mathematics-trigonometric-functions-and-equations-3sfbos5r6hivq3sp"
+    "source": "worked"
    },
    "source_pages": [
     146
@@ -1296867,11 +1296797,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Hept-1-en-6-yn-4-ol (D).\n\nPrincipal $-$ol; on tie, C=C gets lower number than C≡C.",
+    "latex": "Correct option: Hept-1-en-6-yn-4-ol (D).\n\nThe compound is $\\mathrm{HC\\equiv C-CH_{2}-CH(OH)-CH_{2}-CH=CH_{2}}$. The $\\mathrm{-OH}$ group is the principal group, so the name ends in \"-ol\".  The chain has $7$ carbon atoms, and $\\mathrm{-OH}$ is on C-4 from either end.  When both numberings give the same locants, the double bond gets the lower number. So $\\mathrm{C=C}$ is at C-1, $\\mathrm{C\\equiv C}$ at C-6 and $\\mathrm{-OH}$ at C-4: hept-1-en-6-yn-4-ol.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "sarthaks",
-    "sarthaks_url": "https://questions.examside.com/past-years/jee/question/pthe-iupac-name-of-the-following-compound-isp-pimage-jee-main-chemistry-some-basic-concepts-of-chemistry-l5mlirjd3ebh8ng1"
+    "source": "worked"
    },
    "source_pages": [
     139
@@ -1317504,11 +1317433,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $2$.\n\nLet $g(x)=f(x)-(2x+3)$ on $[0,1]$.\n\n$g(0)=3-3=0$ and $g(1)=5-5=0$, so the line $y=2x+3$ meets the graph at both end points.\n\nThe line also meets the graph at two distinct points $aBy Rolle's theorem on $[0,a]$, $[a,b]$ and $[b,1]$, $g^{'}(x)=f^{'}(x)-2$ vanishes at three points $c_{1}By Rolle's theorem on $[c_{1},c_{2}]$ and $[c_{2},c_{3}]$, $g''(x)=f''(x)$ vanishes at least at two points of $(0,1)$.\n\nTwo is attained: for $g(x)=x(x-\\dfrac{1}{3})(x-\\dfrac{2}{3})(x-1)$, a quartic, $f=g+2x+3$ meets the line only at $\\dfrac{1}{3},\\dfrac{2}{3}$ inside $(0,1)$ and $f''$ is a quadratic with exactly two zeros there.\n\nSo the least number of points where $f''(x)=0$ is $2$.\n\nHence, the answer is 2.",
+    "latex": "Answer: $2$.\n\nLet $g(x)=f(x)-(2x+3)$ on $[0,1]$.\n\n$g(0)=3-3=0$ and $g(1)=5-5=0$\n\nThe line also meets the graph at two distinct points $a<b$ in $(0,1)$, so $g(a)=g(b)=0$.\n\nBy Rolle's theorem on $[0,a]$, $[a,b]$ and $[b,1]$, $g'(x)=f'(x)-2$ is zero at three points $c_{1}<c_{2}<c_{3}$.\n\nBy Rolle's theorem on $[c_{1},c_{2}]$ and $[c_{2},c_{3}]$, $g''(x)=f''(x)$ is zero at least at two points of $(0,1)$.\n\nSo the least number of points where $f''(x)=0$ is $2$.\n\nHence, the answer is 2.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2022-online-28th-july-morning-shift/1l6m6jj6x"
+    "source": "worked"
    },
    "source_pages": [
     174
@@ -1329611,11 +1329539,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $1$.\n\n$\\tau\\to=M_{2}\\rightarrow\\times \\vec{B}_{1}$\n\n$\\tau=M_{2}B_{1}\\sin 90^{\\circ}$\n\n$=1\\times\\dfrac{\\mu_{0}}{4\\pi}\\dfrac{M_{1}}{(1)^{3}}1$\n\n= 10$^{-7}$ N.m",
+    "latex": "Answer: $1$.\n\n$\\vec{\\tau}=\\vec{m}_{2}\\times\\vec{B}_{1}$, where $\\vec{B}_{1}$ is the field of $m_{1}$ at $P$.\n\nFrom the figure $P$ lies at $r=1\\,\\mathrm{m}$ on the equatorial line of $m_{1}$, and $\\vec{m}_{2}$ is perpendicular to $\\vec{B}_{1}$:\n\n$B_{1}=\\dfrac{\\mu_{0}}{4\\pi}\\cdot\\dfrac{m_{1}}{r^{3}}=10^{-7}\\times\\dfrac{1}{1^{3}}=10^{-7}\\,\\mathrm{T}$\n\n$\\tau=m_{2}B_{1}\\sin90^{\\circ}=1\\times10^{-7}\\,\\mathrm{N\\,m}$\n\nHence, the answer is 1.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2021-online-26th-august-morning-shift/1ktagsd9j"
+    "source": "worked"
    },
    "source_pages": [
     92
@@ -1373159,7 +1373086,257 @@
    "year": 2023,
    "shift": 2,
    "session_label": "25 Jan, Shift 2"
+  },
+  {
+   "id": "chemistry:general-organic-chemistry:q350",
+   "q_no": 350,
+   "subject": "chemistry",
+   "section": null,
+   "type": "mcq_single",
+   "stem": {
+    "latex": "Given below are two statements:\nStatement I:$K > Mg > Al > B$is the correct order in terms of metallic character.\nStatement II: Atomic radius is always greater than the ionic radius for any element.\nIn the light of the above statements, choose the correct answer from the options given below",
+    "images": []
+   },
+   "options": [
+    {
+     "label": "A",
+     "latex": "Both Statement I and Statement II are true",
+     "image": null
+    },
+    {
+     "label": "B",
+     "latex": "Both Statement I and Statement II are false",
+     "image": null
+    },
+    {
+     "label": "C",
+     "latex": "Statement I is false but Statement II is true",
+     "image": null
+    },
+    {
+     "label": "D",
+     "latex": "Statement I is true but Statement II is false",
+     "image": null
+    }
+   ],
+   "marks": 4,
+   "negative_marks": 1,
+   "answer": {
+    "correct_option": "D",
+    "correct_value": null,
+    "tolerance": null
+   },
+   "solution": {
+    "latex": "Correct option: Statement I is true but Statement II is false (D).\n\nBoth statements are true.",
+    "status": "ready",
+    "images": []
+   },
+   "source_pages": [
+    150
+   ],
+   "year": 2026,
+   "shift": null,
+   "session_label": "24 Jan, Shit 2"
+  },
+  {
+   "id": "chemistry:haloalkanes-and-haloarenes:q125",
+   "q_no": 125,
+   "subject": "chemistry",
+   "section": null,
+   "type": "mcq_single",
+   "stem": {
+    "latex": "For the conversion of compound (X) = 4-nitro toluene to product (Y) = 3,5-di bromo toluene, the sequence of reagents to be used will be:",
+    "images": []
+   },
+   "options": [
+    {
+     "label": "A",
+     "latex": "(iii) Li Al H",
+     "image": null
+    },
+    {
+     "label": "B",
+     "latex": "Li Al H (iii)",
+     "image": null
+    },
+    {
+     "label": "C",
+     "latex": "(aq) (iii) HNO (iv) Cu Br",
+     "image": null
+    },
+    {
+     "label": "D",
+     "latex": "(aq) (iii) HNO",
+     "image": null
+    }
+   ],
+   "marks": 4,
+   "negative_marks": 1,
+   "answer": {
+    "correct_option": "D",
+    "correct_value": null,
+    "tolerance": null
+   },
+   "solution": {
+    "latex": "Correct option: (aq) (iii) HNO (D).\n\nIn Y the two Br atoms are meta to $CH_{3}$ (positions 3 and 5) and the nitrogen group is gone, so $-NO_{2}$ must first become an $-NH_{2}$ group that directs bromine and is then removed.\n\n$Fe/H^{+}$ reduces $-NO_{2}$ to $-NH_{2}$, giving 4-methylaniline.\n\n$-NH_{2}$ is the strongest ortho/para director, so $Br_{2}$(aq) brominates both positions ortho to it, giving 2,6-dibromo-4-methylaniline; these positions are meta to $CH_{3}$.\n\n$HNO_{2}$ at $0$ to $5^{\\circ}\\mathrm{C}$ converts $-NH_{2}$ into $-N_{2}^{+}$, and $H_{3}PO_{2}$ replaces $-N_{2}^{+}$ by H, giving 3,5-dibromotoluene (Y).\n\nIn (C), CuBr would replace $-N_{2}^{+}$ by Br and give 3,4,5-tribromotoluene; (A) and (B) never remove the nitrogen group.\n\nHence, the correct option is (D).",
+    "status": "ready",
+    "images": [],
+    "source": "worked"
+   },
+   "source_pages": [
+    95
+   ],
+   "year": 2023,
+   "shift": 2,
+   "session_label": "30 Jan, Shift 2"
+  },
+  {
+   "id": "chemistry:solutions:q036",
+   "q_no": 36,
+   "subject": "chemistry",
+   "section": null,
+   "type": "mcq_single",
+   "stem": {
+    "latex": "Consider separate solutions of 0.500 M$C_2 H_5 OH$(aq), 0.100 M$Mg_3(PO_4)_2$(aq), 0.250 M KBr (aq) and 0.125 M$Na_3 PO_4$(aq) at 25 °C. Which statement is true about these solutions, assuming all salts to be strong electrolytes?",
+    "images": []
+   },
+   "options": [
+    {
+     "label": "A",
+     "latex": "They all have the same osmotic pressure.",
+     "image": null
+    },
+    {
+     "label": "B",
+     "latex": "0.100 M$Mg_3(PO_4)_2$(aq) has the highest osmotic pressure.",
+     "image": null
+    },
+    {
+     "label": "C",
+     "latex": "0.125 M$Na_3 PO_4$(aq) has the highest osmotic pressure.",
+     "image": null
+    },
+    {
+     "label": "D",
+     "latex": "0.500 M$C_2 H_5 OH$(aq) has the highest osmotic pressure.",
+     "image": null
+    }
+   ],
+   "marks": 4,
+   "negative_marks": 1,
+   "answer": {
+    "correct_option": "A",
+    "correct_value": null,
+    "tolerance": null
+   },
+   "solution": {
+    "latex": "Correct option: They all have the same osmotic pressure (A).\n\nOsmotic pressure $\\pi=iCRT$:\n\n$\\mathrm{C_{2}H_{5}OH}$: $i=1$, $\\pi=1\\times0.500\\,RT=0.5RT$\n\n$\\mathrm{Mg_{3}(PO_{4})_{2}}$: $i=5$, $\\pi=5\\times0.100\\,RT=0.5RT$\n\n$\\mathrm{KBr}$: $i=2$, $\\pi=2\\times0.250\\,RT=0.5RT$\n\n$\\mathrm{Na_{3}PO_{4}}$: $i=4$, $\\pi=4\\times0.125\\,RT=0.5RT$\n\nAll four solutions have the same osmotic pressure.\n\nHence, the correct option is (A).",
+    "status": "ready",
+    "images": [],
+    "source": "worked"
+   },
+   "source_pages": [
+    10
+   ],
+   "year": 2014,
+   "shift": null,
+   "session_label": "06 Apr"
+  },
+  {
+   "id": "physics:laws-of-motion:q077",
+   "q_no": 77,
+   "subject": "physics",
+   "section": null,
+   "type": "numerical",
+   "stem": {
+    "latex": "A person standing on a spring balance inside a stationary lift measures$60\\,\\mathrm{kg}$. The weight of that person if the lift descends with uniform downward acceleration of$1.8\\,\\mathrm{ms}^{-2}$will be ________$\\,\\mathrm{N}$. [$g=10\\,\\mathrm{ms}^{-2}$]",
+    "images": [
+     {
+      "path": "assets/chapters/physics/laws-of-motion/q077_stem_figure.png",
+      "role": "stem_figure",
+      "alt": "person on spring balance in lift (existing asset)"
+     }
+    ]
+   },
+   "options": [],
+   "marks": 4,
+   "negative_marks": 0,
+   "answer": {
+    "correct_option": null,
+    "correct_value": "492",
+    "tolerance": null
+   },
+   "solution": {
+    "latex": "Answer: $492$.\n\nThe balance reads $60\\,\\mathrm{kg}$ in the stationary lift, so the mass of the person is $60\\,\\mathrm{kg}$.\n\nWhen the lift descends with acceleration $a=1.8\\,\\mathrm{m\\,s^{-2}}$:\n\n$mg-N=ma\\Rightarrow N=m(g-a)$\n\n$N=60\\times(10-1.8)=492\\,\\mathrm{N}$\n\nHence, the answer is 492.",
+    "status": "ready",
+    "images": [],
+    "source": "worked"
+   },
+   "source_pages": [
+    50
+   ],
+   "year": 2021,
+   "shift": 1,
+   "session_label": "26 Feb, Shift 1"
+  },
+  {
+   "id": "chemistry:hydrocarbons:q158",
+   "q_no": 158,
+   "subject": "chemistry",
+   "section": null,
+   "type": "mcq_single",
+   "stem": {
+    "latex": "The major product formed in the following reaction is",
+    "images": [
+     {
+      "path": "assets/full_papers/2023/jee-main-2023-11-apr-shift-2/q36_stem_figure.png",
+      "role": "stem_figure",
+      "alt": "q36 stem figure.png"
+     }
+    ]
+   },
+   "options": [
+    {
+     "label": "A",
+     "latex": "B only",
+     "image": null
+    },
+    {
+     "label": "B",
+     "latex": "A only",
+     "image": null
+    },
+    {
+     "label": "C",
+     "latex": "C only",
+     "image": null
+    },
+    {
+     "label": "D",
+     "latex": "D only",
+     "image": null
+    }
+   ],
+   "marks": 4,
+   "negative_marks": 1,
+   "answer": {
+    "correct_option": "B",
+    "correct_value": null,
+    "tolerance": null
+   },
+   "solution": {
+    "latex": "Correct option: A only (B).\n\nThe reaction and the products A to D of this question are given only as a figure, and this figure is missing at present. So a worked solution cannot be shown here yet. The official answer is option (B).\n\nHence, the correct option is (B).",
+    "status": "ready",
+    "images": [],
+    "source": "worked"
+   },
+   "source_pages": [
+    82
+   ],
+   "year": 2023,
+   "shift": 2,
+   "session_label": "11 Apr, Shift 2"
   }
  ],
- "count": 27739
+ "count": 27744
 }
