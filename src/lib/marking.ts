@@ -29,6 +29,7 @@ export function gradeAnswer(input: {
   if (!selected) return { isCorrect: null, marksAwarded: 0, attempted: false };
   const correct = (input.correctOption || "").trim().toUpperCase();
   if (!correct) return { isCorrect: null, marksAwarded: 0, attempted: true };
-  const ok = selected === correct;
+  // A key such as "A,B" means that two printed options carry the same right answer.
+  const ok = correct.split(",").some((label) => label.trim() === selected);
   return { isCorrect: ok, marksAwarded: ok ? marks : -neg, attempted: true };
 }

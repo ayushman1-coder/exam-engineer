@@ -32,8 +32,10 @@ export function OptionList({
     <div className="grid gap-1.5">
       {options.map((opt) => {
         const isSelected = selected === opt.label;
-        const isCorrect = revealCorrect && correctOption === opt.label;
-        const isWrong = revealCorrect && isSelected && correctOption && correctOption !== opt.label;
+        // "A,B" means that both options are accepted.
+        const matchesKey = (correctOption || "").split(",").some((label) => label.trim() === opt.label);
+        const isCorrect = revealCorrect && matchesKey;
+        const isWrong = revealCorrect && isSelected && correctOption && !matchesKey;
         const showLatex = hasUsableLatex(opt.latex);
         // Prefer text latex when usable; if latex is empty/broken, show the option figure.
         const showImage = Boolean(opt.image_url) && !showLatex;
