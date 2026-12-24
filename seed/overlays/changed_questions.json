@@ -68272,13 +68272,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Given below are two statements:\n\nStatement I:$\\mathrm{Et_2 N{-}CH_2 CH_2 Cl}$ will undergo alkaline hydrolysis at a faster rate than $\\mathrm{Et_2 CH{-}CH_2 CH_2 Cl}$.\n\nStatement II: In $\\mathrm{Et_2 N{-}CH_2 CH_2 Cl}$, intramolecular substitution takes place first by involving lone pair of electrons on nitrogen.\nIn the light of the above statements, choose the most appropriate answer from the options given below",
-    "images": [
-     {
-      "path": "assets/full_papers/2025/jee-main-2025-28-jan-shift-1/q40_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "Structures of Et2N-CH2CH2Cl and Et2CH-CH2CH2Cl referenced in statements"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -184145,13 +184139,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Let one focus of the hyperbola $ H:\\dfrac{x^{2}}{a^{2}}-\\dfrac{y^{2}}{b^{2}}=1$ be at$(\\sqrt{10},0)$ and the corresponding directrix be $ x=\\dfrac{9}{\\sqrt{10}}$. If $e$ and $l$ respectively are the eccentricity and the length of the latus rectum of $ H$, then $9(e^{2}+l)$ is equal to:",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/hyperbola/q085_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q85"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -184823,13 +184811,7 @@
    "type": "numerical",
    "stem": {
     "latex": "$20\\,\\mathrm{mL}$ of $2\\,\\mathrm{M}$ $\\mathrm{NaOH}$ solution is added to $400\\,\\mathrm{mL}$ of $0.5\\,\\mathrm{M}$ $\\mathrm{NaOH}$ solution. The final concentration of the solution is ______ $\\times 10^{-2}\\,\\mathrm{M}$. (Nearest integer)",
-    "images": [
-     {
-      "path": "assets/chapters/chemistry/some-basic-concepts-of-chemistry/q145_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q145"
-     }
-    ]
+    "images": []
    },
    "options": [],
    "marks": 4,
@@ -184861,13 +184843,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "If $\\displaystyle\\lim_{x \\to \\infty}\\left(\\left(\\dfrac{e}{1-e}\\right)\\left(\\dfrac{1}{e} - \\dfrac{x}{1+x}\\right)\\right)^{x} = \\alpha$, then the value of $\\dfrac{\\log_{e}\\alpha}{1 + \\log_{e}\\alpha}$ equals:",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/limits/q125_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q125"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -185196,13 +185172,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "If the line $3 x-2 y+12=0$ intersects the parabola $4 y=3 x^{2}$ at the points $A$ and $ B$, then at the vertex of the parabola, the line segment $ AB $ subtends an angle equal to",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/parabola/q116_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q116"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -185413,13 +185383,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Let the shortest distance from$(a,0)$,$ a>0$, to the parabola $ y^{2}=4 x $ be $4$. Then the equation of the circle passing through the point$(a,0)$ and the focus of the parabola, and having its centre on the axis of the parabola is:",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/parabola/q117_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q117"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -185525,13 +185489,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "If the area of the region $\\{(x,y):-1\\le x\\le 1,\\,0\\le y\\le a+e^{|x|}-e^{-x},\\,a>0\\}$ is $\\dfrac{e^{2}+8 e+1}{e}$, then the value of $a$ is:",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/area-under-curves/q148_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q148"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -185971,13 +185929,7 @@
    "type": "numerical",
    "stem": {
     "latex": "The hydrocarbon ($ X$) with molar mass $80\\,\\mathrm{g\\,mol}^{-1}$ and $90\\%$ carbon has ______ degree of unsaturation.",
-    "images": [
-     {
-      "path": "assets/chapters/chemistry/general-organic-chemistry/q311_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q311"
-     }
-    ]
+    "images": []
    },
    "options": [],
    "marks": 4,
@@ -186062,13 +186014,7 @@
    "type": "numerical",
    "stem": {
     "latex": "Let $y=y(x)$ be the solution of the differential equation $2\\cos x\\dfrac{dy}{dx}=\\sin2x-4y\\sin x$, $x\\in\\left(0,\\dfrac{\\pi}{2}\\right)$. If $y\\left(\\dfrac{\\pi}{3}\\right)=0$, then $y'\\left(\\dfrac{\\pi}{4}\\right)+y\\left(\\dfrac{\\pi}{4}\\right)$ is equal to ______.",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/differential-equations/q221_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q221"
-     }
-    ]
+    "images": []
    },
    "options": [],
    "marks": 4,
@@ -186232,13 +186178,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "If $ f(x) = \\dfrac{2^{x}}{2^{x} + \\sqrt{2}}$,$ x \\in \\mathbb{R}$, then $\\sum_{k=1}^{81} f\\left(\\dfrac{k}{82}\\right)$ is equal to",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/functions/q182_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q182"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -186321,13 +186261,7 @@
    "type": "numerical",
    "stem": {
     "latex": "Let $f(x)=\\begin{cases}3x,&x<0\\\\ \\min\\{1+x+[x],\\,x+2[x]\\},&0\\le x\\le2\\\\ 5,&x>2\\end{cases}$ where $[\\cdot]$ denotes greatest integer function. If $\\alpha$ and $\\beta$ are the number of points, where $f$ is not continuous and is not differentiable, respectively, then $\\alpha+\\beta$ equals ______.",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/continuity-and-differentiability/q138_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q138"
-     }
-    ]
+    "images": []
    },
    "options": [],
    "marks": 4,
@@ -186474,13 +186408,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "If the midpoint of a chord of the ellipse $\\dfrac{x^{2}}{9} + \\dfrac{y^{2}}{4} = 1$ is$(\\sqrt{2},\\,4/3)$, and the length of the chord is $\\dfrac{2\\sqrt{\\alpha}}{3}$, then $\\alpha $ is:",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/ellipse/q106_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q106"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -186743,13 +186671,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Two parabolas have the same focus$(4,3)$ and their directrices are the $ x$-axis and the $ y$-axis respectively. If these parabolas intersect at the points $A$ and $ B$, then$(AB)^{2}$ is equal to:",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/parabola/q121_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q121"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -186801,13 +186723,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Given below are two statements:\n\nStatement (I): In partition chromatography, stationary phase is thin film of liquid present in the inert support.\n\nStatement (II): In paper chromatography, the material of paper acts as a stationary phase.\nIn the light of the above statements,\n\nchoose the correct answer from the options given below:",
-    "images": [
-     {
-      "path": "assets/chapters/chemistry/practical-chemistry/q138_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q138"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -219355,13 +219271,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Two parabolas have the same focus$(4,3)$ and their directrices are the $ x$-axis and the $ y$-axis respectively. If these parabolas intersect at the points $A$ and $ B$, then$(AB)^{2}$ is equal to:",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/parabola/q121_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q121"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -287428,13 +287338,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Given below are two statements:\n\nStatement I:$\\mathrm{CH_3-O-CH_2-Cl}$ will undergo $S_N 1$ reaction though it is a primary halide.\n\nStatement II: Neopentyl chloride $\\mathrm{(CH_3)_3 C-CH_2-Cl}$ will not undergo $S_N 2$ reaction very easily though it is a primary halide.\n In the light of the above statements, choose the most appropriate answer from the options given below:",
-    "images": [
-     {
-      "path": "assets/full_papers/2025/jee-main-2025-22-jan-shift-1/q42_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "Neopentyl chloride structure for Statement II"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -291410,13 +291314,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Given below are two statements:\n\nStatement I:$\\mathrm{Et_2 N{-}CH_2 CH_2 Cl}$ will undergo alkaline hydrolysis at a faster rate than $\\mathrm{Et_2 CH{-}CH_2 CH_2 Cl}$.\n\nStatement II: In $\\mathrm{Et_2 N{-}CH_2 CH_2 Cl}$, intramolecular substitution takes place first by involving lone pair of electrons on nitrogen.\nIn the light of the above statements, choose the most appropriate answer from the options given below",
-    "images": [
-     {
-      "path": "assets/full_papers/2025/jee-main-2025-28-jan-shift-1/q40_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "Structures of Et2N-CH2CH2Cl and Et2CH-CH2CH2Cl referenced in statements"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -292129,13 +292027,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "The purification method based on the following physical transformation is:$\\mathrm{Solid\\,(X)} \\xrightarrow{\\mathrm{Heat}} \\mathrm{Vapour\\,(X)} \\xrightarrow{\\mathrm{Cool}} \\mathrm{Solid\\,(X)}$",
-    "images": [
-     {
-      "path": "assets/full_papers/2025/jee-main-2025-28-jan-shift-2/q31_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "Solid (X) --Heat--> Vapour (X) --Cool--> Solid (X)"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -297258,13 +297150,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Which of the following statements are correct, if the threshold frequency of caesium is $5.16\\times 10^{14}\\ \\mathrm{Hz}$?\nA. When Cs is placed inside a vacuum chamber with an ammeter connected to it and yellow light is focused on Cs the ammeter shows the presence of current.\nB. When the brightness of the yellow light is dimmed, the value of the current in the ammeter is reduced.\nC. When a red light is used instead of the yellow light, the current produced is higher with respect to the yellow light.\nD. When a blue light is used, the ammeter shows the formation of current.\nE. When a white light is used, the ammeter shows formation of current.\n\nChoose the correct answer from the options given below:",
-    "images": [
-     {
-      "path": "assets/full_papers/2025/jee-main-2025-7-apr-shift-1/q26_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "Visible spectrum wavelength axis marked 400, 500, 600, 700, 750 nm"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -360864,13 +360750,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Which of the following statements are correct, if the threshold frequency of caesium is $5.16\\times 10^{14}\\ \\mathrm{Hz}$?\nA. When Cs is placed inside a vacuum chamber with an ammeter connected to it and yellow light is focused on Cs the ammeter shows the presence of current.\nB. When the brightness of the yellow light is dimmed, the value of the current in the ammeter is reduced.\nC. When a red light is used instead of the yellow light, the current produced is higher with respect to the yellow light.\nD. When a blue light is used, the ammeter shows the formation of current.\nE. When a white light is used, the ammeter shows formation of current.\n\nChoose the correct answer from the options given below:",
-    "images": [
-     {
-      "path": "assets/full_papers/2025/jee-main-2025-7-apr-shift-1/q26_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "Visible spectrum wavelength axis marked 400, 500, 600, 700, 750 nm"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -370413,13 +370293,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "If the midpoint of a chord of the ellipse $\\dfrac{x^{2}}{9} + \\dfrac{y^{2}}{4} = 1$ is$(\\sqrt{2},\\,4/3)$, and the length of the chord is $\\dfrac{2\\sqrt{\\alpha}}{3}$, then $\\alpha $ is:",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/ellipse/q106_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q106"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -371821,13 +371695,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "If $ f(x) = \\dfrac{2^{x}}{2^{x} + \\sqrt{2}}$,$ x \\in \\mathbb{R}$, then $\\sum_{k=1}^{81} f\\left(\\dfrac{k}{82}\\right)$ is equal to",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/functions/q182_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q182"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -372866,13 +372734,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Let one focus of the hyperbola $ H:\\dfrac{x^{2}}{a^{2}}-\\dfrac{y^{2}}{b^{2}}=1$ be at$(\\sqrt{10},0)$ and the corresponding directrix be $ x=\\dfrac{9}{\\sqrt{10}}$. If $e$ and $l$ respectively are the eccentricity and the length of the latus rectum of $ H$, then $9(e^{2}+l)$ is equal to:",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/hyperbola/q085_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q85"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -373680,13 +373542,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "If $\\displaystyle\\lim_{x \\to \\infty}\\left(\\left(\\dfrac{e}{1-e}\\right)\\left(\\dfrac{1}{e} - \\dfrac{x}{1+x}\\right)\\right)^{x} = \\alpha$, then the value of $\\dfrac{\\log_{e}\\alpha}{1 + \\log_{e}\\alpha}$ equals:",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/limits/q125_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q125"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -400933,13 +400789,7 @@
    "type": "numerical",
    "stem": {
     "latex": "Let $f(x)=\\begin{cases}3x,&x<0\\\\ \\min\\{1+x+[x],\\,x+2[x]\\},&0\\le x\\le2\\\\ 5,&x>2\\end{cases}$ where $[\\cdot]$ denotes greatest integer function. If $\\alpha$ and $\\beta$ are the number of points, where $f$ is not continuous and is not differentiable, respectively, then $\\alpha+\\beta$ equals ______.",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/continuity-and-differentiability/q138_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q138"
-     }
-    ]
+    "images": []
    },
    "options": [],
    "marks": 4,
@@ -1265612,13 +1265462,7 @@
    "type": "numerical",
    "stem": {
     "latex": "Let $y=y(x)$ be the solution of the differential equation $2\\cos x\\dfrac{dy}{dx}=\\sin2x-4y\\sin x$, $x\\in\\left(0,\\dfrac{\\pi}{2}\\right)$. If $y\\left(\\dfrac{\\pi}{3}\\right)=0$, then $y'\\left(\\dfrac{\\pi}{4}\\right)+y\\left(\\dfrac{\\pi}{4}\\right)$ is equal to ______.",
-    "images": [
-     {
-      "path": "assets/chapters/mathematics/differential-equations/q221_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q221"
-     }
-    ]
+    "images": []
    },
    "options": [],
    "marks": 4,
@@ -1292753,13 +1292597,7 @@
    "type": "numerical",
    "stem": {
     "latex": "$20\\,\\mathrm{mL}$ of $2\\,\\mathrm{M}$ $\\mathrm{NaOH}$ solution is added to $400\\,\\mathrm{mL}$ of $0.5\\,\\mathrm{M}$ $\\mathrm{NaOH}$ solution. The final concentration of the solution is ______ $\\times 10^{-2}\\,\\mathrm{M}$. (Nearest integer)",
-    "images": [
-     {
-      "path": "assets/chapters/chemistry/some-basic-concepts-of-chemistry/q145_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "stem for Q145"
-     }
-    ]
+    "images": []
    },
    "options": [],
    "marks": 4,
