@@ -49,7 +49,8 @@ export type AdvancedPublicQuestion = {
   position: number;
   number: number;
   subject: string;
-  section: number;
+  /** A number in JEE Advanced. "A" or "B" in NEET papers that have two sections, else null. */
+  section: number | string | null;
   type: AdvancedType;
   passageId: string | null;
   stem: string;

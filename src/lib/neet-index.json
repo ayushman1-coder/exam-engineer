@@ -1,0 +1,491 @@
+{
+ "version": 1,
+ "papers": [
+  {
+   "id": "neet-2026-re",
+   "exam": "NEET",
+   "year": 2026,
+   "title": "NEET 2026 (Re-Exam)",
+   "session": "NEET (UG) 2026 Re-Exam, 21 June 2026, Code 50",
+   "questions": 178,
+   "marks": 712,
+   "durationSeconds": 11700,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 43,
+     "marks": 172
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 45,
+     "marks": 180
+    },
+    "zoology": {
+     "questions": 45,
+     "marks": 180
+    }
+   },
+   "types": {
+    "single_correct": 166,
+    "match_following": 12
+   },
+   "bonus": 4,
+   "missing": 2
+  },
+  {
+   "id": "neet-2025",
+   "exam": "NEET",
+   "year": 2025,
+   "title": "NEET 2025",
+   "session": "NEET (UG) 2025, 4 May 2025, Code 45",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "biology": {
+     "questions": 90,
+     "marks": 360
+    }
+   },
+   "types": {
+    "single_correct": 163,
+    "match_following": 17
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "neet-2024",
+   "exam": "NEET",
+   "year": 2024,
+   "title": "NEET 2024",
+   "session": "NEET (UG) 2024, 5 May 2024, Code Q1",
+   "questions": 200,
+   "marks": 720,
+   "durationSeconds": 12000,
+   "sectionB": true,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 50,
+     "marks": 180
+    },
+    "zoology": {
+     "questions": 50,
+     "marks": 180
+    }
+   },
+   "types": {
+    "single_correct": 161,
+    "match_following": 39
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "neet-2023",
+   "exam": "NEET",
+   "year": 2023,
+   "title": "NEET 2023",
+   "session": "NEET (UG) 2023, 7 May 2023",
+   "questions": 200,
+   "marks": 720,
+   "durationSeconds": 12000,
+   "sectionB": true,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 50,
+     "marks": 180
+    },
+    "zoology": {
+     "questions": 50,
+     "marks": 180
+    }
+   },
+   "types": {
+    "single_correct": 180,
+    "match_following": 20
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "neet-2022",
+   "exam": "NEET",
+   "year": 2022,
+   "title": "NEET 2022",
+   "session": "NEET (UG) 2022, 17 July 2022, Code Q1",
+   "questions": 200,
+   "marks": 720,
+   "durationSeconds": 12000,
+   "sectionB": true,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 50,
+     "marks": 180
+    },
+    "zoology": {
+     "questions": 50,
+     "marks": 180
+    }
+   },
+   "types": {
+    "match_following": 13,
+    "single_correct": 187
+   },
+   "bonus": 1,
+   "missing": 0
+  },
+  {
+   "id": "neet-2021",
+   "exam": "NEET",
+   "year": 2021,
+   "title": "NEET 2021",
+   "session": "NEET (UG) 2021, 12 September 2021, Code M1",
+   "questions": 200,
+   "marks": 720,
+   "durationSeconds": 12000,
+   "sectionB": true,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 50,
+     "marks": 180
+    },
+    "zoology": {
+     "questions": 50,
+     "marks": 180
+    }
+   },
+   "types": {
+    "single_correct": 177,
+    "match_following": 23
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "neet-2020",
+   "exam": "NEET",
+   "year": 2020,
+   "title": "NEET 2020",
+   "session": "NEET (UG) 2020, 13 September 2020, Code E1",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 57,
+     "marks": 228
+    },
+    "zoology": {
+     "questions": 33,
+     "marks": 132
+    }
+   },
+   "types": {
+    "single_correct": 163,
+    "match_following": 17
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "neet-2019",
+   "exam": "NEET",
+   "year": 2019,
+   "title": "NEET 2019",
+   "session": "NEET (UG) 2019, 5 May 2019, Code P1",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 56,
+     "marks": 224
+    },
+    "zoology": {
+     "questions": 34,
+     "marks": 136
+    }
+   },
+   "types": {
+    "single_correct": 170,
+    "match_following": 10
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "neet-2018",
+   "exam": "NEET",
+   "year": 2018,
+   "title": "NEET 2018",
+   "session": "NEET (UG) 2018, 6 May 2018, Code AA/KK/PP/XX",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 58,
+     "marks": 232
+    },
+    "zoology": {
+     "questions": 32,
+     "marks": 128
+    }
+   },
+   "types": {
+    "single_correct": 171,
+    "match_following": 9
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "neet-2017",
+   "exam": "NEET",
+   "year": 2017,
+   "title": "NEET 2017",
+   "session": "NEET (UG) 2017, 7 May 2017, Code A/P/W",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 57,
+     "marks": 228
+    },
+    "zoology": {
+     "questions": 33,
+     "marks": 132
+    }
+   },
+   "types": {
+    "single_correct": 177,
+    "match_following": 3
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "neet-2016-phase-1",
+   "exam": "NEET",
+   "year": 2016,
+   "title": "NEET 2016 Phase 1",
+   "session": "Phase 1 (1 May 2016), Code A/P/W",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 57,
+     "marks": 228
+    },
+    "zoology": {
+     "questions": 33,
+     "marks": 132
+    }
+   },
+   "types": {
+    "single_correct": 176,
+    "match_following": 4
+   },
+   "bonus": 1,
+   "missing": 0
+  },
+  {
+   "id": "neet-2016-phase-2",
+   "exam": "NEET",
+   "year": 2016,
+   "title": "NEET 2016 Phase 2",
+   "session": "Phase 2 (24 July 2016), Code AA/PP/WW",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 55,
+     "marks": 220
+    },
+    "zoology": {
+     "questions": 35,
+     "marks": 140
+    }
+   },
+   "types": {
+    "single_correct": 175,
+    "match_following": 5
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2015",
+   "exam": "AIPMT",
+   "year": 2015,
+   "title": "AIPMT 2015 (Re-test)",
+   "session": "Re-test (25 July 2015), Code A",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 59,
+     "marks": 236
+    },
+    "zoology": {
+     "questions": 31,
+     "marks": 124
+    }
+   },
+   "types": {
+    "single_correct": 178,
+    "match_following": 2
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2014",
+   "exam": "AIPMT",
+   "year": 2014,
+   "title": "AIPMT 2014",
+   "session": "",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 45,
+     "marks": 180
+    },
+    "zoology": {
+     "questions": 45,
+     "marks": 180
+    }
+   },
+   "types": {
+    "single_correct": 178,
+    "match_following": 2
+   },
+   "bonus": 2,
+   "missing": 0
+  }
+ ]
+}

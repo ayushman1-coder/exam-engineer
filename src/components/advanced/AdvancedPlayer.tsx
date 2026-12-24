@@ -28,6 +28,9 @@ import type {
 import { apiGet, apiSend } from "@/lib/client-api";
 
 type Mode = "practice" | "test";
+/** Which section the paper belongs to. NEET papers use the same player. */
+export type Exam = "advanced" | "neet";
+const EXAM_NAME: Record<Exam, string> = { advanced: "JEE Advanced", neet: "NEET" };
 
 /** What the player shows: one paper, or one chapter with questions from many papers. */
 type QuestionSet = Pick<AdvancedPublicPaper, "passages" | "questions"> & {
@@ -65,7 +68,11 @@ function freshTest(seconds: number): TestState {
   };
 }
 
-async function loadSet(id: string, chapter: boolean): Promise<QuestionSet> {
+async function loadSet(id: string, chapter: boolean, exam: Exam): Promise<QuestionSet> {
+  if (exam === "neet") {
+    const { paper: p } = await apiGet<{ paper: AdvancedPublicPaper & { title: string } }>(`/api/neet/papers/${id}`);
+    return p;
+  }
   if (chapter) {
     const { chapter: c } = await apiGet<{ chapter: AdvancedPublicChapter }>(`/api/advanced/chapters/${id}`);
     return { ...c, title: c.name, durationSeconds: 0 };
@@ -74,7 +81,15 @@ async function loadSet(id: string, chapter: boolean): Promise<QuestionSet> {
   return { ...p, title: `JEE Advanced ${p.year} Paper ${p.paper}` };
 }
 
-export function AdvancedPlayer({ mode, chapter = false }: { mode: Mode; chapter?: boolean }) {
+export function AdvancedPlayer({
+  mode,
+  chapter = false,
+  exam = "advanced",
+}: {
+  mode: Mode;
+  chapter?: boolean;
+  exam?: Exam;
+}) {
   const { id } = useParams<{ id: string }>();
   const router = useRouter();
   const isTest = mode === "test";
@@ -96,7 +111,7 @@ export function AdvancedPlayer({ mode, chapter = false }: { mode: Mode; chapter?
 
   useEffect(() => {
     let live = true;
-    loadSet(id, chapter)
+    loadSet(id, chapter, exam)
       .then((loaded) => {
         if (!live) return;
         const saved = isTest ? loadTest(id) : loadPractice(id);
@@ -116,7 +131,7 @@ export function AdvancedPlayer({ mode, chapter = false }: { mode: Mode; chapter?
     return () => {
       live = false;
     };
-  }, [id, isTest, chapter]);
+  }, [id, isTest, chapter, exam]);
 
   const q = paper?.questions[index];
   const submitted = Boolean(test?.submitted);
@@ -134,7 +149,7 @@ export function AdvancedPlayer({ mode, chapter = false }: { mode: Mode; chapter?
   const loadReport = useCallback(
     async (state: TestState) => {
       const { result: marked } = await apiSend<{ result: AdvancedSubmitResult }>(
-        `/api/advanced/papers/${id}/submit`,
+        `/api/${exam}/papers/${id}/submit`,
         "POST",
         { responses: state.responses },
       );
@@ -142,7 +157,7 @@ export function AdvancedPlayer({ mode, chapter = false }: { mode: Mode; chapter?
       setResults(marked.results);
       return marked;
     },
-    [id],
+    [id, exam],
   );
 
   // Reopening a finished test: build the report again from the saved answers.
@@ -163,7 +178,7 @@ export function AdvancedPlayer({ mode, chapter = false }: { mode: Mode; chapter?
       setError(null);
       try {
         const { result: checked } = await apiSend<{ result: AdvancedResult }>(
-          `/api/advanced/papers/${paperId}/check`,
+          `/api/${exam}/papers/${paperId}/check`,
           "POST",
           { questionId, response: answer },
         );
@@ -175,7 +190,7 @@ export function AdvancedPlayer({ mode, chapter = false }: { mode: Mode; chapter?
         setBusy(false);
       }
     },
-    [],
+    [exam],
   );
 
   // Practice: a question checked earlier shows its solution again.
@@ -313,8 +328,8 @@ export function AdvancedPlayer({ mode, chapter = false }: { mode: Mode; chapter?
     return (
       <div className="space-y-3 p-6">
         <p className="text-danger">{error}</p>
-        <Link href={chapter ? "/advanced/chapters" : "/advanced"} className="btn btn-secondary">
-          {chapter ? "All JEE Advanced chapters" : "All JEE Advanced papers"}
+        <Link href={chapter ? `/${exam}/chapters` : `/${exam}`} className="btn btn-secondary">
+          {chapter ? `All ${EXAM_NAME[exam]} chapters` : `All ${EXAM_NAME[exam]} papers`}
         </Link>
       </div>
     );
@@ -375,7 +390,7 @@ export function AdvancedPlayer({ mode, chapter = false }: { mode: Mode; chapter?
                 {busy ? "Submitting…" : "Submit"}
               </button>
             ) : null}
-            <button type="button" className="btn btn-ghost text-sm" onClick={() => router.push(chapter ? "/advanced/chapters" : `/advanced/${id}`)}>
+            <button type="button" className="btn btn-ghost text-sm" onClick={() => router.push(chapter ? `/${exam}/chapters` : `/${exam}/${id}`)}>
               Exit
             </button>
           </div>

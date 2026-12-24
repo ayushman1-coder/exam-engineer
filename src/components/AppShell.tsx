@@ -10,6 +10,7 @@ const NAV = [
   { href: "/dashboard", label: "Dashboard" },
   { href: "/years", label: "PYQ by Year" },
   { href: "/advanced", label: "JEE Advanced" },
+  { href: "/neet", label: "NEET" },
   { href: "/chapters", label: "Chapter Practice" },
   { href: "/custom-test", label: "Custom Test" },
   { href: "/revision", label: "Revision Centre" },
@@ -23,7 +24,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const { theme, toggle } = useTheme();
   const [open, setOpen] = useState(false);
   const hideChrome =
-    pathname?.startsWith("/attempt/") || /^\/advanced\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname || "");
+    pathname?.startsWith("/attempt/") || /^\/(advanced|neet)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname || "");
   const isHome = pathname === "/";
 
   if (hideChrome) return <>{children}</>;
