@@ -476,7 +476,7 @@ export default function AttemptClient() {
         onClose={() => setReportOpen(false)}
       />
 
-      <div className="mx-auto grid max-w-7xl gap-4 px-4 py-4 lg:grid-cols-[1fr_300px]">
+      <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)] gap-4 px-4 py-4 lg:grid-cols-[minmax(0,1fr)_300px]">
         <div className="space-y-4">
           {subjectSections.length > 1 ? (
             <div className="flex flex-wrap gap-2">

@@ -131,6 +131,14 @@ function repairLatex(src: string): string {
   return cleaned.trim();
 }
 
+/** Row height for tables, so fractions in neighbouring rows do not touch. */
+function rowStretch(src: string): string {
+  if (!/\\begin\{array\}/.test(src)) return "1";
+  if (/\\dfrac/.test(src)) return "2.2";
+  if (/\\frac|\\xrightarrow|\\int|\\sum/.test(src)) return "1.7";
+  return "1.25";
+}
+
 function renderLatex(src: string, displayMode: boolean) {
   const cleaned = repairLatex(src);
   if (!cleaned) return "";
@@ -141,6 +149,7 @@ function renderLatex(src: string, displayMode: boolean) {
       strict: "ignore",
       trust: false,
       macros: {
+        "\\arraystretch": rowStretch(cleaned),
         "\\R": "\\mathbb{R}",
         "\\N": "\\mathbb{N}",
         "\\Z": "\\mathbb{Z}",
@@ -267,6 +276,14 @@ function structureProse(text: string): string {
   // OCR often uses LaTeX \\ as a row break between stem statements.
   t = t.replace(/\\\\\s*/g, "\n");
 
+  // "Match List-I with List-II" is one sentence: hide its list names (U+0001)
+  // from the header rules below, which start a new line at every "List-I".
+  t = t.replace(
+    /\s*\b(Match\s+(?:the\s+)?(?:(?:items?|entries)\s+(?:of|in|from)\s+)?)([LC])((?:ist|olumn)\b)/gi,
+    "\n\n$1$2\u0001$3",
+  );
+  t = t.replace(/(\u0001[^\n]{0,80}?\bwith\s+(?:the\s+)?(?:[a-z]+\s+(?:of|in|from)\s+)?)([LC])((?:ist|olumn)\b)/gi, "$1$2\u0001$3");
+
   t = t.replace(/\s*(Statement\s*[-–:]?\s*I{1,3}\s*:)/gi, "\n\n$1");
   t = t.replace(/\s*(Assertion\s*\(?\s*A\s*\)?\s*:)/gi, "\n\n$1");
   t = t.replace(/\s*(Reason\s*\(?\s*R\s*\)?\s*:)/gi, "\n\n$1");
@@ -296,7 +313,7 @@ function structureProse(text: string): string {
   t = t.replace(/List[- ]*I[l1]\b/g, "List-II");
   // Do NOT .trim() — joinParts feeds fragments like "\n\nB. " after $…$, and
   // trimming those newlines collapses A/B/C stem lists onto one line.
-  return t.replace(/\n{3,}/g, "\n\n");
+  return t.replace(/\u0001/g, "").replace(/\n{3,}/g, "\n\n");
 }
 
 function proseToHtml(text: string): string {
@@ -313,6 +330,9 @@ function joinParts(parts: Part[]): string {
     if (part.type === "text") {
       let html = proseToHtml(part.value);
       const prevPart = parts[i - 1];
+      // A display block already starts and ends its own line.
+      if (prevPart?.type === "math" && prevPart.display) html = html.replace(/^(?:\s|<br\/>)+/, "");
+      if (parts[i + 1]?.type === "math" && parts[i + 1]!.display) html = html.replace(/(?:\s|<br\/>)+$/, "");
       // Insert a space when math is glued to the next word mid-line, but NEVER
       // strip leading <br/> — that collapses "A./B./C." stem lists after $…$.
       if (
@@ -400,7 +420,7 @@ export function MathText({
     }
 
     if (looksLikeProse(src) && !looksLikeLatexBlock(src)) {
-      return proseToHtml(src);
+      return proseToHtml(src).replace(/^(?:<br\/>)+/, "");
     }
 
     if (looksLikeLatexBlock(src) || /\\[a-zA-Z]+/.test(src)) {
