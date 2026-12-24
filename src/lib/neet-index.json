@@ -792,6 +792,37 @@
    "missing": 0
   },
   {
+   "id": "aipmt-2007-mains",
+   "exam": "AIPMT",
+   "year": 2007,
+   "title": "AIPMT 2007 Mains",
+   "session": "AIPMT 2007 Mains (written paper)",
+   "questions": 39,
+   "marks": 0,
+   "durationSeconds": 7200,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 10,
+     "marks": 0
+    },
+    "chemistry": {
+     "questions": 10,
+     "marks": 0
+    },
+    "biology": {
+     "questions": 19,
+     "marks": 0
+    }
+   },
+   "types": {
+    "descriptive": 39
+   },
+   "bonus": 0,
+   "missing": 0,
+   "written": true
+  },
+  {
    "id": "aipmt-2006-prelims",
    "exam": "AIPMT",
    "year": 2006,

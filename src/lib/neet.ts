@@ -31,6 +31,8 @@ export type NeetPaperInfo = {
   bonus: number;
   /** Questions left out because the paper copy was incomplete. */
   missing: number;
+  /** A written (descriptive) paper: model answers only, no marking and no timed test. */
+  written?: boolean;
 };
 
 export type NeetPack = AdvancedPack & { exam: string; title: string; session: string; sourceNote: string };

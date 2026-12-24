@@ -123,6 +123,10 @@ body {
 .adv-text ol { list-style: decimal; padding-left: 1.4rem; }
 .adv-text .katex { font-size: 1.08em; }
 .adv-text .katex-display { margin: 0.6rem 0; padding: 0.2rem 0; }
+/* Tables (match lists, data tables, model answers) scroll sideways on narrow screens. */
+.adv-text table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 0.95em; }
+.adv-text th, .adv-text td { border: 1px solid var(--border); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; overflow-wrap: normal; min-width: 2.5rem; }
+.adv-text th { background: color-mix(in oklab, var(--brand) 6%, transparent); font-weight: 600; }
 .adv-figure {
   display: block;
   height: auto;

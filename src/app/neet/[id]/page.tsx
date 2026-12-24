@@ -15,13 +15,24 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 function rules(info: NeetPaperInfo) {
+  if (info.written) {
+    return [
+      "This was a written (descriptive) paper. Write your own answer to each question, then open the model answer to compare. Answers are not marked on this site.",
+    ];
+  }
   const list = ["Every question has one correct option: +4 for a correct answer, −1 for a wrong one, 0 if left blank."];
   if (info.sectionB) {
     list.push(
       `Each subject has Section A (35 questions, all compulsory) and Section B (15 questions). In Section B only the first ${SECTION_B_LIMIT} questions you answer are marked.`,
     );
   }
-  if (info.bonus) list.push("A question dropped from the official key gives +4 to everyone.");
+  if (info.bonus) {
+    list.push(
+      info.bonus === 1
+        ? "One question is a bonus (dropped from the key or with no correct option): it gives +4 to everyone."
+        : `${info.bonus} questions are bonus (dropped from the key or with no correct option): each gives +4 to everyone.`,
+    );
+  }
   return list;
 }
 
@@ -39,11 +50,22 @@ export default async function NeetPaperPage({ params }: Props) {
           <h1 className="font-[family-name:var(--font-source-serif)] text-3xl font-semibold">{info.title}</h1>
           {info.session ? <p className="mt-1 text-muted">{info.session}</p> : null}
           <p className="mt-1 text-muted">
-            {info.questions} questions · {info.marks} marks · {durationText(info.durationSeconds)}
+            {info.written
+              ? `${info.questions} written questions with model answers`
+              : `${info.questions} questions · ${info.marks} marks · ${durationText(info.durationSeconds)}`}
           </p>
           <PaperProgress id={info.id} total={info.questions} />
         </div>
-        <TestLauncher info={info} base="/neet" rules={rules(info)} />
+        {info.written ? (
+          <div className="space-y-2">
+            <Link href={`/neet/${info.id}/practice`} className="btn btn-primary">
+              Read questions and model answers
+            </Link>
+            <p className="text-sm text-muted">{rules(info)[0]}</p>
+          </div>
+        ) : (
+          <TestLauncher info={info} base="/neet" rules={rules(info)} />
+        )}
         <div>
           <h2 className="mb-2 font-semibold">Practise one subject</h2>
           <div className="grid gap-2 text-sm sm:grid-cols-2 lg:grid-cols-4">
@@ -55,7 +77,7 @@ export default async function NeetPaperPage({ params }: Props) {
               >
                 <div className="font-semibold capitalize">{subject}</div>
                 <div className="mt-1 text-muted">
-                  {s.questions} questions · {s.marks} marks
+                  {info.written ? `${s.questions} questions` : `${s.questions} questions · ${s.marks} marks`}
                 </div>
               </Link>
             ))}
@@ -67,7 +89,7 @@ export default async function NeetPaperPage({ params }: Props) {
             {rules(info).slice(1).map((rule) => (
               <li key={rule}>{rule}</li>
             ))}
-            <li>
+            <li hidden={info.written}>
               {Object.entries(info.types)
                 .map(([type, count]) => `${TYPE_LABEL[type as AdvancedType]}: ${count}`)
                 .join(" · ")}

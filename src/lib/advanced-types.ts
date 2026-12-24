@@ -5,7 +5,9 @@ export type AdvancedType =
   | "numerical"
   | "match_following"
   | "matrix_match"
-  | "assertion_reason";
+  | "assertion_reason"
+  /** Written (descriptive) question: no options, compared with a model answer. */
+  | "descriptive";
 
 export const TYPE_LABEL: Record<AdvancedType, string> = {
   single_correct: "Single correct",
@@ -15,6 +17,7 @@ export const TYPE_LABEL: Record<AdvancedType, string> = {
   match_following: "Match the lists",
   matrix_match: "Matrix match",
   assertion_reason: "Assertion and reason",
+  descriptive: "Written answer",
 };
 
 export type AdvancedImage = { url: string; alt: string; w: number; h: number };
