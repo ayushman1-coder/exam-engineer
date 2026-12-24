@@ -39,6 +39,8 @@ export function cleanAdvancedResponse(raw: unknown): AdvancedResponse {
 function score(q: AdvancedQuestion, r: AdvancedResponse): { outcome: AdvancedOutcome; marks: number } {
   const { full, negative, partial, perRow } = q.marking;
   if (q.cancelled) return { outcome: "cancelled", marks: q.cancelled === "bonus" ? full : 0 };
+  // Written answers are not marked: the model answer is shown for self-checking.
+  if (q.type === "descriptive") return { outcome: "unattempted", marks: 0 };
 
   if (q.answer.matches) {
     const rows = Object.entries(q.answer.matches);

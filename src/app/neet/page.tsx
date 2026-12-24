@@ -18,8 +18,9 @@ export default function NeetPage() {
         <h1 className="font-[family-name:var(--font-source-serif)] text-3xl font-semibold">NEET</h1>
         <p className="mt-1 max-w-2xl text-muted">
           NEET (UG) and AIPMT papers from {years.at(-1)} to {years[0]}: {papers.length} papers,{" "}
-          {questions.toLocaleString("en-IN")} questions, each with a solution. A correct answer gets +4 and a
-          wrong one −1. The exam was called AIPMT up to 2015.
+          {questions.toLocaleString("en-IN")} questions, each with a solution. In the objective papers a correct
+          answer gets +4 and a wrong one −1. The exam was called AIPMT up to 2015 (in 2013 it was held as NEET).
+          Up to 2012 it had two stages, Prelims and Mains; the early Mains papers were written (descriptive).
         </p>
       </div>
       <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
@@ -37,7 +38,7 @@ export default function NeetPage() {
                   >
                     <div className="font-semibold">{p.title}</div>
                     <div className="text-sm text-muted">
-                      {p.questions} questions · {p.marks} marks
+                      {p.written ? `${p.questions} written questions` : `${p.questions} questions · ${p.marks} marks`}
                     </div>
                     <PaperProgress id={p.id} total={p.questions} />
                   </Link>

@@ -95,6 +95,7 @@ export function AdvancedQuestionView({
   const chosen = response.options || [];
   const right = result?.answer.options?.flat() || [];
   const isNumber = q.type === "integer" || q.type === "numerical";
+  const written = q.type === "descriptive";
   const lists = q.match ? (["list_1", "list_2", "list_3"] as const).filter((k) => q.match![k]?.length) : [];
   const listName = (k: (typeof lists)[number]) => {
     const roman = { list_1: "I", list_2: "II", list_3: "III" }[k];
@@ -132,7 +133,7 @@ export function AdvancedQuestionView({
             </span>
           ) : null}
           <span className="font-medium">{TYPE_LABEL[q.type]}</span>
-          <span>{markingText(q.marking)}</span>
+          <span>{written ? "Write your answer, then compare it with the model answer" : markingText(q.marking)}</span>
         </div>
         {passage ? (
           <div className="mb-4 rounded-lg border border-border bg-[color-mix(in_oklab,var(--brand)_5%,transparent)] p-4">
@@ -280,7 +281,15 @@ export function AdvancedQuestionView({
         </div>
       ) : null}
 
-      {result ? (
+      {result && written ? (
+        <div className="panel rounded-xl p-4 sm:p-5">
+          {result.note ? <p className="mb-2 text-sm text-muted">{result.note}</p> : null}
+          <h3 className="mb-2 font-semibold">Model answer</h3>
+          <AdvancedText text={result.solution} />
+        </div>
+      ) : null}
+
+      {result && !written ? (
         <div className="panel rounded-xl p-4 sm:p-5">
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
             <span className={clsx("font-semibold", OUTCOME[result.outcome].tone)}>

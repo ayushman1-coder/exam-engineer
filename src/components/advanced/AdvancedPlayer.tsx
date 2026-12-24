@@ -513,7 +513,12 @@ export function AdvancedPlayer({
             <button type="button" className="btn btn-secondary" disabled={previous == null} onClick={() => go(previous!)}>
               Previous
             </button>
-            {!isTest && !result ? (
+            {!isTest && !result && q.type === "descriptive" ? (
+              <button type="button" className="btn btn-primary" disabled={busy} onClick={() => check(q.id, q.paperId || id, {})}>
+                Show model answer
+              </button>
+            ) : null}
+            {!isTest && !result && q.type !== "descriptive" ? (
               <>
                 <button
                   type="button"
@@ -528,7 +533,7 @@ export function AdvancedPlayer({
                 </button>
               </>
             ) : null}
-            {!isTest && result ? (
+            {!isTest && result && q.type !== "descriptive" ? (
               <button type="button" className="btn btn-ghost" onClick={resetQuestion}>
                 Try again
               </button>
