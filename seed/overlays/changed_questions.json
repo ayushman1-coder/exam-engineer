@@ -20934,10 +20934,10 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Identify the product in the following reaction: 3-acetyl benz aldehyde $\\xrightarrow{\\mathrm{Zn-Hg/HCl}}$ Product",
+    "latex": "Identify the product in the following reaction: 3-acetyl benz aldehyde$\\xrightarrow{\\mathrm{Zn-Hg/HCl}}$Product",
     "images": [
      {
-      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-1/q47_stem_figure.jpg",
+      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-1/q47_stem_figure_v9.png",
       "role": "stem_figure",
       "alt": "Benzene with CHO and meta-COCH3 under Clemmensen reduction"
      }
@@ -20948,7 +20948,7 @@
      "label": "A",
      "latex": "",
      "image": {
-      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-1/q47_option_A.jpg",
+      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-1/q47_option_A_v9.png",
       "role": "option_figure",
       "alt": "m-xylene (1,3-dimethylbenzene)"
      }
@@ -20957,7 +20957,7 @@
      "label": "B",
      "latex": "",
      "image": {
-      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-1/q47_option_B.jpg",
+      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-1/q47_option_B_v9.png",
       "role": "option_figure",
       "alt": "1-methyl-3-ethylbenzene"
      }
@@ -20966,7 +20966,7 @@
      "label": "C",
      "latex": "",
      "image": {
-      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-1/q47_option_C.jpg",
+      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-1/q47_option_C_v9.png",
       "role": "option_figure",
       "alt": "3-acetylbenzyl alcohol"
      }
@@ -20975,7 +20975,7 @@
      "label": "D",
      "latex": "",
      "image": {
-      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-1/q47_option_D.jpg",
+      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-1/q47_option_D_v9.png",
       "role": "option_figure",
       "alt": "3-methylacetophenone"
      }
@@ -20989,11 +20989,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (A).\n\nClemmensen reduction ($Zn-Hg$ and concentrated $HCl$) reduces the $C=O$ group of aldehydes as well as ketones to a $CH_{2}$ group.\n\nThe reactant is 3-acetylbenzaldehyde. Its $-CHO$ group becomes $-CH_{3}$ and its $-COCH_{3}$ group becomes $-CH_{2}CH_{3}$:\n\n$OHC-C_{6}H_{4}-COCH_{3}Zn-Hg,HClCH_{3}-C_{6}H_{4}-CH_{2}CH_{3}$\n\nThe product is 1-ethyl-3-methylbenzene (3-ethyltoluene), with no oxygen left. Options (B) and (D) are alcohols, products of hydride reduction rather than Clemmensen reduction, and option (C) leaves the ketone unreduced.\n\nHence, the correct option is (A).",
+    "latex": "Correct option: (A).\n\n$\\mathrm{Zn{-}Hg/HCl}$ (Clemmensen reduction) changes the $\\mathrm{C=O}$ group of an aldehyde or a ketone into $\\mathrm{CH_{2}}$.\n\nIn 3-acetylbenzaldehyde:\n\n$\\mathrm{-CHO\\rightarrow-CH_{3}}$\n\n$\\mathrm{-COC\\vec{H}_{3}-CH_{2}CH_{3}}$\n\nSo the product is 1-ethyl-3-methylbenzene, which has no oxygen atom.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-4th-april-morning-shift/lv0vyuqn"
+    "source": "worked"
    },
    "source_pages": [
     120
@@ -44774,45 +44773,29 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "DNA molecule contains $4 $bases whose structure are shown below. One of the structures is not correct, identify the incorrect base structure.",
+    "latex": "DNA molecule contains$4$bases whose structure are shown below. One of the structures is not correct, identify the incorrect base structure.",
     "images": []
    },
    "options": [
     {
      "label": "A",
      "latex": "",
-     "image": {
-      "path": "assets/chapters/chemistry/biomolecules/q168_option_A.jpg",
-      "role": "option_figure",
-      "alt": "Option A"
-     }
+     "image": "assets/full_papers/2024/jee-main-2024-06-apr-shift-1/q49_option_A_v9.png"
     },
     {
      "label": "B",
      "latex": "",
-     "image": {
-      "path": "assets/chapters/chemistry/biomolecules/q168_option_B.jpg",
-      "role": "option_figure",
-      "alt": "Option B"
-     }
+     "image": "assets/full_papers/2024/jee-main-2024-06-apr-shift-1/q49_option_B_v9.png"
     },
     {
      "label": "C",
      "latex": "",
-     "image": {
-      "path": "assets/chapters/chemistry/biomolecules/q168_option_C.jpg",
-      "role": "option_figure",
-      "alt": "Option C"
-     }
+     "image": "assets/full_papers/2024/jee-main-2024-06-apr-shift-1/q49_option_C_v9.png"
     },
     {
      "label": "D",
      "latex": "",
-     "image": {
-      "path": "assets/chapters/chemistry/biomolecules/q168_option_D.jpg",
-      "role": "option_figure",
-      "alt": "Option D"
-     }
+     "image": "assets/full_papers/2024/jee-main-2024-06-apr-shift-1/q49_option_D_v9.png"
     }
    ],
    "marks": 4,
@@ -44823,11 +44806,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (B).\n\nDNA contains the bases adenine, guanine, cytosine and thymine.\n\n a pyrimidine-2,4-dione with a methyl group on C-5. It is correct.\n\n It is correct; it is not uracil, which has a C=O group, not an $NH_{2}$ group, at C-4.\n\n It is correct.\n\nStructure (B) has the six-membered ring of guanine (2-amino-6-oxopurine), but it carries a methyl group on C-8 of the five-membered ring, where guanine has only a hydrogen. This is 8-methylguanine, not a DNA base, so (D) is the incorrect structure.\n\nHence, the correct option is (B).",
+    "latex": "Correct option: (B).\n\nDNA contains the bases adenine, guanine, cytosine and thymine.\n\n(A) is thymine: a pyrimidine-2,4-dione with a methyl group on C-5. It is correct.\n\n(B) has the ring system of guanine (2-amino-6-oxopurine), but it carries a methyl group on C-8 of the five-membered ring. Guanine has only a hydrogen atom there. So this structure is not correct.\n\n(C) is cytosine (4-aminopyrimidin-2-one). It is correct.\n\n(D) is adenine (6-aminopurine). It is correct.\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-6th-april-morning-shift/lvc58ep5"
+    "source": "worked"
    },
    "source_pages": [
     102
@@ -67965,7 +67947,7 @@
    "section": null,
    "type": "numerical",
    "stem": {
-    "latex": "The number of halo benzene s from the following that can be prepared by s and meyer'sreactionis F C 1 Br At IⅡI IⅢ IV",
+    "latex": "The number of halobenzenes from the following that can be prepared by Sandmeyer's reaction is ______. (I) fluorobenzene, (II) chlorobenzene, (III) bromobenzene, (IV) iodobenzene, (V) astatobenzene",
     "images": [
      {
       "path": "assets/full_papers/2024/jee-main-2024-05-apr-shift-1/q58_stem_figure_v9.png",
@@ -68020,7 +68002,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $2$.\n\nIn Sandmeyer's reaction a benzenediazonium salt is treated with a copper(I) halide in the corresponding halogen acid:\n\n$\\mathrm{C_6H_5N_2^+Cl^-\\xrightarrow{CuCl/HCl}C_6H_5Cl+N_2}$\n\n$\\mathrm{C_6H_5N_2^+Br^-\\xrightarrow{CuBr/HBr}C_6H_5Br+N_2}$\n\nIodobenzene is obtained by warming the diazonium salt with KI, without a copper(I) salt. Fluorobenzene is made by the Balz-Schiemann reaction (heating $\\mathrm{C_6H_5N_2^+BF_4^-}$). Astatobenzene is not prepared in this way.\n\nSo only chlorobenzene and bromobenzene, 2 halobenzenes, are prepared by Sandmeyer's reaction.\n\nHence, the answer is 2.",
+    "latex": "Answer: $2$.\n\nIn Sandmeyer's reaction a benzenediazonium salt is treated with a copper(I) halide in the halogen acid:\n\n$\\mathrm{C_{6}H_{5}N_{2}^{+}Cl^{-}\\xrightarrow{Cu_{2}Cl_{2}/HCl}C_{6}H_{5}Cl+N_{2}}$\n\n$\\mathrm{C_{6}H_{5}N_{2}^{+}Cl^{-}\\xrightarrow{Cu_{2}Br_{2}/HBr}C_{6}H_{5}Br+N_{2}}$\n\nIodobenzene is made by warming the diazonium salt with $\\mathrm{KI}$, and fluorobenzene by the Balz–Schiemann reaction (heating $\\mathrm{C_{6}H_{5}N_{2}^{+}BF_{4}^{-}}$). Astatobenzene is not made in this way.\n\nSo only chlorobenzene (II) and bromobenzene (III) are prepared by Sandmeyer's reaction.\n\nHence, the answer is 2.",
     "status": "ready",
     "images": [],
     "source": "worked"
@@ -180051,7 +180033,7 @@
    "section": "B",
    "type": "numerical",
    "stem": {
-    "latex": "The number of halo benzene s from the following that can be prepared by s and meyer'sreactionis F C 1 Br At IⅡI IⅢ IV",
+    "latex": "The number of halobenzenes from the following that can be prepared by Sandmeyer's reaction is ______. (I) fluorobenzene, (II) chlorobenzene, (III) bromobenzene, (IV) iodobenzene, (V) astatobenzene",
     "images": [
      {
       "path": "assets/full_papers/2024/jee-main-2024-05-apr-shift-1/q58_stem_figure_v9.png",
@@ -180106,7 +180088,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $2$.\n\nIn Sandmeyer's reaction a benzenediazonium salt is treated with a copper(I) halide in the corresponding halogen acid:\n\n$\\mathrm{C_6H_5N_2^+Cl^-\\xrightarrow{CuCl/HCl}C_6H_5Cl+N_2}$\n\n$\\mathrm{C_6H_5N_2^+Br^-\\xrightarrow{CuBr/HBr}C_6H_5Br+N_2}$\n\nIodobenzene is obtained by warming the diazonium salt with KI, without a copper(I) salt. Fluorobenzene is made by the Balz-Schiemann reaction (heating $\\mathrm{C_6H_5N_2^+BF_4^-}$). Astatobenzene is not prepared in this way.\n\nSo only chlorobenzene and bromobenzene, 2 halobenzenes, are prepared by Sandmeyer's reaction.\n\nHence, the answer is 2.",
+    "latex": "Answer: $2$.\n\nIn Sandmeyer's reaction a benzenediazonium salt is treated with a copper(I) halide in the halogen acid:\n\n$\\mathrm{C_{6}H_{5}N_{2}^{+}Cl^{-}\\xrightarrow{Cu_{2}Cl_{2}/HCl}C_{6}H_{5}Cl+N_{2}}$\n\n$\\mathrm{C_{6}H_{5}N_{2}^{+}Cl^{-}\\xrightarrow{Cu_{2}Br_{2}/HBr}C_{6}H_{5}Br+N_{2}}$\n\nIodobenzene is made by warming the diazonium salt with $\\mathrm{KI}$, and fluorobenzene by the Balz–Schiemann reaction (heating $\\mathrm{C_{6}H_{5}N_{2}^{+}BF_{4}^{-}}$). Astatobenzene is not made in this way.\n\nSo only chlorobenzene (II) and bromobenzene (III) are prepared by Sandmeyer's reaction.\n\nHence, the answer is 2.",
     "status": "ready",
     "images": [],
     "source": "worked"
@@ -180686,11 +180668,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (B).\n\nDNA contains the bases adenine, guanine, cytosine and thymine.\n\nStructure (A) is thymine (5-methyluracil): a pyrimidine-2,4-dione with a methyl group on C-5. It is correct.\n\nStructure (B) is cytosine (4-aminopyrimidin-2-one). It is correct; it is not uracil, which has a C=O group, not an $NH_{2}$ group, at C-4.\n\nStructure (C) is adenine (6-aminopurine) with a hydrogen on C-8. It is correct.\n\nStructure (D) has the six-membered ring of guanine (2-amino-6-oxopurine), but it carries a methyl group on C-8 of the five-membered ring, where guanine has only a hydrogen. This is 8-methylguanine, not a DNA base, so (D) is the incorrect structure.\n\nHence, the correct option is (B).",
+    "latex": "Correct option: (B).\n\nDNA contains the bases adenine, guanine, cytosine and thymine.\n\n(A) is thymine: a pyrimidine-2,4-dione with a methyl group on C-5. It is correct.\n\n(B) has the ring system of guanine (2-amino-6-oxopurine), but it carries a methyl group on C-8 of the five-membered ring. Guanine has only a hydrogen atom there. So this structure is not correct.\n\n(C) is cytosine (4-aminopyrimidin-2-one). It is correct.\n\n(D) is adenine (6-aminopurine). It is correct.\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-6th-april-morning-shift/lvc58ep5"
+    "source": "worked"
    },
    "source_pages": [
     17
@@ -262126,10 +262107,10 @@
    "section": null,
    "type": "mcq_single",
    "stem": {
-    "latex": "Three voltmeters, all having different internal resistances are joined as shown in figure. When some potential difference is applied across $ A $ and $ B $, their readings are $ V_{1}$, $ V_{2}$ and $ V_{3}$. Choose the correct option.",
+    "latex": "Three voltmeters, all having different internal resistances are joined as shown in figure. When some potential difference is applied across$A$and$B$, their readings are$V_{1}$,$V_{2}$and$V_{3}$. Choose the correct option.",
     "images": [
      {
-      "path": "assets/full_papers/2024/jee-main-2024-27-jan-shift-2/q11_stem_figure.png",
+      "path": "assets/full_papers/2024/jee-main-2024-27-jan-shift-2/q11_stem_figure_v9.png",
       "role": "stem_figure",
       "alt": "Circuit with voltmeters V1, V2 in series parallel to V3 between A and B"
      }
@@ -262143,7 +262124,7 @@
     },
     {
      "label": "B",
-     "latex": "$V_{1} \\neq V_{3} - V_{2}$",
+     "latex": "$V_{1} \\neq V_{3}-V_{2}$",
      "image": null
     },
     {
@@ -262165,11 +262146,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $V_{1} + V_{2} = V_{3}$ (D).\n\nFrom KVL,\n\n$V_{1}+V_{2}-V_{3}=0\\Rightarrow V_{1}+V_{2}=V_{3}$",
+    "latex": "Correct option: $V_{1} + V_{2} = V_{3}$ (D).\n\n$V_{1}$ and $V_{2}$ are in series and this branch is in parallel with $V_{3}$, so both branches have the potential difference $V_{AB}$.\n\n$V_{1}+V_{2}=V_{AB}$ and $V_{3}=V_{AB}$\n\nSo $V_{1}+V_{2}=V_{3}$, whatever the resistances of the voltmeters are.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-27th-january-evening-shift/jaoe38c1lscpfh6i"
+    "source": "worked"
    },
    "source_pages": [
     164
@@ -349897,13 +349877,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Consider the following elements (A′ and B′ are in one period; C′ is below A′ and D′ is below B′ in the same groups).\n\n$\\begin{array}{c|cc}&\\rightarrow\\text{Period}&\\\\ \\hline\\text{Group}&A'&B'\\\\ \\downarrow&C'&D'\\end{array}$\n\nWhich of the following is/are true about $A',B',C'$ and $D'$?\n\nA. Order of atomic radii: $B'<A'<D'<C'$\n\nB. Order of metallic character: $B'<A'<D'<C'$\n\nC. Size of the element: $D'<C'<B'<A'$\n\nD. Order of ionic radii: $B'^{+}<A'^{+}<D'^{+}<C'^{+}$",
-    "images": [
-     {
-      "path": "assets/full_papers/2024/jee-main-2024-31-jan-shift-2/q33_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "2x2 periodic fragment A' B' / C' D'"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -414163,11 +414137,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: Statement I is correct and Statement II is incorrect (D).\n\n$V_{0}=\\dfrac{h}{e}f-\\dfrac{h}{e}f_{0}\\Rightarrow=\\dfrac{h}{e}∵(f_{0})_{1}<(f_{0})_{2}∴(S-II∴$",
+    "latex": "Correct option: Statement I is correct and Statement II is incorrect (D).\n\nFrom Einstein's equation, $eV_{0}=h\\nu-h\\nu_{0}$, so $V_{0}=\\dfrac{h}{e}\\nu-\\dfrac{h}{e}\\nu_{0}$.\n\nThe slope of the graph is $\\dfrac{h}{e}$. Statement I is correct.\n\nThe graph of $M_{1}$ meets the frequency axis at a smaller threshold frequency: $\\nu_{01}<\\nu_{02}$.\n\n$K_{max}=h\\nu-h\\nu_{0}$, so for the same $\\nu$ the photoelectrons from $M_{1}$ have the greater kinetic energy. Statement II is incorrect.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-5th-april-morning-shift/lv7v4rdv"
+    "source": "worked"
    },
    "source_pages": [
     7
@@ -447469,13 +447442,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "An element$\\Delta\\vec{l}=\\Delta x\\,\\hat{i}$is placed at the origin and carries a large current$I=10\\,\\mathrm{A}$. The magnetic field on the$y$-axis at a distance of$0.5\\,\\mathrm{m}$from the elements$\\Delta x$of$1\\,\\mathrm{cm}$length is:",
-    "images": [
-     {
-      "path": "assets/full_papers/2024/jee-main-2024-06-apr-shift-1/q13_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "Current element Δx at origin; point P on +y axis at 0.5 m"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -451723,11 +451690,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $4.5\\, \\mathrm{kg}$ (B).\n\nFor M block\n\n$10g\\sin 53^{\\circ}-\\mu(10g)\\cos 53^{\\circ}-T=10\\times2T=80-15-20T=45N$\n\nFor $m$ block\n\n$T-mg\\sin 37^{\\circ}-\\mu mg\\cos 37^{\\circ}=m\\times245=10mm=4.5kg$",
+    "latex": "Correct option: $4.5\\, \\mathrm{kg}$ (B).\n\nThe block $M=10\\,\\mathrm{kg}$ moves down the $53^{\\circ}$ plane with $a=2\\,\\mathrm{m\\,s^{-2}}$:\n\n$Mg\\sin53^{\\circ}-\\mu Mg\\cos53^{\\circ}-T=Ma$\n\n$100\\times0.8-0.25\\times100\\times0.6-T=10\\times2$\n\n$80-15-T=20\\Rightarrow T=45\\,\\mathrm{N}$\n\nThe block $m$ moves up the $37^{\\circ}$ plane:\n\n$T-mg\\sin37^{\\circ}-\\mu mg\\cos37^{\\circ}=ma$\n\n$45-6m-2m=2m\\Rightarrow10m=45\\Rightarrow m=4.5\\,\\mathrm{kg}$\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-31st-january-morning-shift/jaoe38c1lse65jrw"
+    "source": "worked"
    },
    "source_pages": [
     3
@@ -471670,9 +471636,9 @@
     "latex": "In the given arrangement of a doubly inclined plane two blocks of masses$M$and$m$are placed. The blocks are connected by a light string passing over an ideal pulley as shown. The coefficient of friction between the surface of the plane and the blocks is$0.25$. The value of$m$, for which$M=10\\,\\mathrm{kg}$will move down with an acceleration of$2\\,\\mathrm{ms}^{-2}$, is: (take$g=10\\,\\mathrm{ms}^{-2}$and$\\tan 37^{\\circ}=\\dfrac{3}{4}$)",
     "images": [
      {
-      "path": "assets/chapters/physics/laws-of-motion/q151_stem_figure.png",
+      "path": "assets/full_papers/2024/jee-main-2024-31-jan-shift-1/q06_stem_figure_v9.png",
       "role": "stem_figure",
-      "alt": "blocks M and m on 53 and 37 degree inclines"
+      "alt": "Double incline: M on 53°, m on 37°, pulley at top"
      }
     ]
    },
@@ -471706,9 +471672,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "For $M$: $T=45\\,\\mathrm{N}$. For $m$: $45=10m\\Rightarrow m=4.5\\,\\mathrm{kg}$.",
+    "latex": "Correct option: $4.5\\, \\mathrm{kg}$ (B).\n\nThe block $M=10\\,\\mathrm{kg}$ moves down the $53^{\\circ}$ plane with $a=2\\,\\mathrm{m\\,s^{-2}}$:\n\n$Mg\\sin53^{\\circ}-\\mu Mg\\cos53^{\\circ}-T=Ma$\n\n$100\\times0.8-0.25\\times100\\times0.6-T=10\\times2$\n\n$80-15-T=20\\Rightarrow T=45\\,\\mathrm{N}$\n\nThe block $m$ moves up the $37^{\\circ}$ plane:\n\n$T-mg\\sin37^{\\circ}-\\mu mg\\cos37^{\\circ}=ma$\n\n$45-6m-2m=2m\\Rightarrow10m=45\\Rightarrow m=4.5\\,\\mathrm{kg}$\n\nHence, the correct option is (B).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     107
@@ -472308,13 +472275,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "An element$\\Delta\\vec{l}=\\Delta x\\,\\hat{i}$is placed at the origin and carries a large current$I=10\\,\\mathrm{A}$. The magnetic field on the$y$-axis at a distance of$0.5\\,\\mathrm{m}$from the elements$\\Delta x$of$1\\,\\mathrm{cm}$length is:",
-    "images": [
-     {
-      "path": "assets/full_papers/2024/jee-main-2024-06-apr-shift-1/q13_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "Current element Δx at origin; point P on +y axis at 0.5 m"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -482488,11 +482449,10 @@
     "tolerance": 0
    },
    "solution": {
-    "latex": "Answer: $2$.\n\nDeactivating toward SEAr: electron-withdrawing groups such as $-\\mathrm{COOCH_{3}}$ ($-M/-I$).\nActivating: $-\\mathrm{NHCOCH_{3}}$, $-\\mathrm{OH}$, alkyl, etc.\nAmong the listed groups, exactly two are deactivating.",
+    "latex": "Answer: $2$.\n\nA group that withdraws electrons from the ring ($-R$ or strong $-I$ effect) is deactivating. A group whose atom joined to the ring has a lone pair gives electrons by the $+R$ effect and is activating.\n\n$\\mathrm{-COOCH_{3}}$: deactivating ($-R$)\n\n$\\mathrm{-NHCOCH_{3}}$: activating ($+R$ of N)\n\n$\\mathrm{-NHCH_{3}}$: activating ($+R$ of N)\n\n$\\mathrm{-C\\equiv N}$: deactivating ($-R$)\n\n$\\mathrm{-OCH_{3}}$: activating ($+R$ of O)\n\nSo two groups are deactivating.\n\nHence, the answer is 2.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-1st-february-morning-shift/lsbmymu0"
+    "source": "worked"
    },
    "source_pages": [
     18
@@ -488372,11 +488332,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (D).\n\nConjugate base is more stable due to more resonance of negative charge.",
+    "latex": "Correct option: (D).\n\nThe most acidic hydrogen is the one whose removal gives the most stable carbanion.\n\n(D) is hexane-2,4-dione. Its C-3 has two hydrogen atoms and lies between two $\\mathrm{C=O}$ groups. When $\\mathrm{H^{+}}$ leaves C-3, the negative charge is shared with both oxygen atoms:\n\n$\\mathrm{CH_{3}{-}CO{-}\\overset{-}{C}H{-}CO{-}CH_{2}CH_{3}}$\n\nIn the other three compounds no $\\mathrm{CH_{2}}$ group lies between two $\\mathrm{C=O}$ groups, so the charge is shared with only one oxygen atom from an $\\alpha$ carbon.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-27th-january-morning-shift/jaoe38c1lsc52f3g"
+    "source": "worked"
    },
    "source_pages": [
     14
@@ -490823,11 +490782,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $V_{1} + V_{2} = V_{3}$ (D).\n\nFrom KVL,\n\n$V_{1}+V_{2}-V_{3}=0\\Rightarrow V_{1}+V_{2}=V_{3}$",
+    "latex": "Correct option: $V_{1} + V_{2} = V_{3}$ (D).\n\n$V_{1}$ and $V_{2}$ are in series and this branch is in parallel with $V_{3}$, so both branches have the potential difference $V_{AB}$.\n\n$V_{1}+V_{2}=V_{AB}$ and $V_{3}=V_{AB}$\n\nSo $V_{1}+V_{2}=V_{3}$, whatever the resistances of the voltmeters are.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-27th-january-evening-shift/jaoe38c1lscpfh6i"
+    "source": "worked"
    },
    "source_pages": [
     4
@@ -491265,11 +491223,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $3$.\n\n$\\dfrac{\\mu_{0}i}{2R_{2}}(\\dfrac{\\pi}{2\\pi})⊗+\\dfrac{\\mu_{0}i}{2R_{1}}(\\dfrac{\\pi}{2\\pi})⊗\\dfrac{\\mu_{0}i}{4R_{2}}+\\dfrac{\\mu_{0}i}{4R_{1}}⊗\\dfrac{4\\pi\\times10^{-7}\\times4}{4\\times4\\pi}+\\dfrac{4\\pi\\times10^{-7}\\times4}{4\\times2\\pi}=3\\times10^{-7}=\\alpha\\times10^{-7}\\alpha=3$",
+    "latex": "Answer: $3$.\n\nEach semicircular wire of radius $R$ gives a field $B=\\dfrac{\\mu_{0}I}{4R}$ at $O$. The straight parts pass through the line of $O$, so they give no field. The two fields have the same direction.\n\n$B_{1}=\\dfrac{4\\pi\\times10^{-7}\\times4}{4\\times2\\pi}=2\\times10^{-7}\\,\\mathrm{T}$\n\n$B_{2}=\\dfrac{4\\pi\\times10^{-7}\\times4}{4\\times4\\pi}=1\\times10^{-7}\\,\\mathrm{T}$\n\n$B=B_{1}+B_{2}=3\\times10^{-7}\\,\\mathrm{T}$, so $\\alpha=3$.\n\nHence, the answer is 3.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-27th-january-evening-shift/jaoe38c1lscq0w1e"
+    "source": "worked"
    },
    "source_pages": [
     9
@@ -492426,11 +492383,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $5$.\n\nChiral carbons are marked by,\n\nChecking each compound:\n\n1. 2-Methylcyclohexan-1-one: C-2 is chiral.\n\n2. Cyclopentane-1,3-dione: no chiral carbon.\n\n3. $CH_{3}-CH_{2}-C∗H(NO_{2})-COOH$: chiral.\n\n4. $CH_{3}-CH_{2}-CHBr-CH_{2}-CH_{3}$: not chiral (C-3 carries two identical ethyl groups).\n\n5. $CH_{3}-C∗H(I)-CH_{2}-NO_{2}$: chiral.\n\n6. $CH_{3}-CH_{2}-C∗H(OH)-CH_{2}OH$: chiral.\n\n7. $CH_{3}-C∗H(I)-C∗H(I)-C_{2}H_{5}$: two chiral carbons.\n\nThe question counts compounds, not chiral carbon atoms: 5 compounds (1, 3, 5, 6, 7) contain a chiral carbon. (The total number of chiral carbon atoms would be 6.)",
+    "latex": "Answer: $5$.\n\nA chiral carbon is joined to four different groups.\n\n1. 2-Methylcyclohexanone: C-2 is chiral.\n\n2. Cyclopentane-1,3-dione: no chiral carbon.\n\n3. $\\mathrm{CH_{3}{-}CH_{2}{-}CH(NO_{2}){-}COOH}$: the carbon with $\\mathrm{NO_{2}}$ is chiral.\n\n4. $\\mathrm{CH_{3}{-}CH_{2}{-}CHBr{-}CH_{2}{-}CH_{3}}$: no chiral carbon, because the carbon with Br has two ethyl groups.\n\n5. $\\mathrm{CH_{3}{-}CH(I){-}CH_{2}{-}NO_{2}}$: the carbon with I is chiral.\n\n6. $\\mathrm{CH_{3}{-}CH_{2}{-}CH(OH){-}CH_{2}OH}$: the carbon with OH is chiral.\n\n7. $\\mathrm{CH_{3}{-}CH(I){-}CH(I){-}C_{2}H_{5}}$: both carbons with I are chiral.\n\nSo five compounds (1, 3, 5, 6 and 7) have a chiral carbon atom.\n\nHence, the answer is 5.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-27th-january-evening-shift/jaoe38c1lscs5lq4"
+    "source": "worked"
    },
    "source_pages": [
     19
@@ -495025,11 +494981,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (C).\n\nSince $-N¨H^{2}$ group is $o/p$ directing hence arenium ion will not be formed by attack at meta position i.e.\n\nHence Answer is (4).",
+    "latex": "Correct option: (C).\n\nThe $\\mathrm{-NH_{2}}$ group is ortho and para directing. In bromination $\\mathrm{Br^{+}}$ joins the ortho or the para carbon atom, and in these arenium ions the positive charge can be shared by nitrogen.\n\n(A) and (D) are resonance forms of the ion made by attack at the ortho position, and (B) is a form of the ion made by attack at the para position.\n\n(C) has $\\mathrm{Br}$ on the meta carbon atom. The charge is not shared by nitrogen, so this ion is not formed.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-29th-january-morning-shift/jaoe38c1lsfjcqir"
+    "source": "worked"
    },
    "source_pages": [
     14
@@ -511651,13 +511606,7 @@
    "type": "mcq_single",
    "stem": {
     "latex": "Consider the following elements (A′ and B′ are in one period; C′ is below A′ and D′ is below B′ in the same groups).\n\n$\\begin{array}{c|cc}&\\rightarrow\\text{Period}&\\\\ \\hline\\text{Group}&A'&B'\\\\ \\downarrow&C'&D'\\end{array}$\n\nWhich of the following is/are true about $A',B',C'$ and $D'$?\n\nA. Order of atomic radii: $B'<A'<D'<C'$\n\nB. Order of metallic character: $B'<A'<D'<C'$\n\nC. Size of the element: $D'<C'<B'<A'$\n\nD. Order of ionic radii: $B'^{+}<A'^{+}<D'^{+}<C'^{+}$",
-    "images": [
-     {
-      "path": "assets/full_papers/2024/jee-main-2024-31-jan-shift-2/q33_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "2x2 periodic fragment A' B' / C' D'"
-     }
-    ]
+    "images": []
    },
    "options": [
     {
@@ -511960,11 +511909,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (C).\n\nD⁺ adds to the CH carbon, giving a planar tertiary carbocation; Cl⁻ attacks it from either face, so both diastereomers (C: D and Cl cis, D: D and Cl trans) are formed, each as a racemate. Both options are accepted.",
+    "latex": "Correct option: (C).\n\n$\\mathrm{D{-}Cl}$ adds to the double bond by Markovnikov's rule.\n\n$\\mathrm{D^{+}}$ joins the $\\mathrm{CH}$ carbon of 1-methylcyclopentene, because this gives the more stable tertiary carbocation on the carbon with $\\mathrm{CH_{3}}$.\n\n$\\mathrm{Cl^{-}}$ then joins this tertiary carbon. So in the product $\\mathrm{D}$ is on the $\\mathrm{CH}$ carbon and $\\mathrm{Cl}$ is on the carbon that has $\\mathrm{CH_{3}}$.\n\nOnly (C) has this arrangement.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-31st-january-evening-shift/jaoe38c1lsd8qgsn"
+    "source": "worked"
    },
    "source_pages": [
     16
@@ -516224,11 +516172,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (A).\n\nClemmensen reduction ($Zn-Hg$ and concentrated $HCl$) reduces the $C=O$ group of aldehydes as well as ketones to a $CH_{2}$ group.\n\nThe reactant is 3-acetylbenzaldehyde. Its $-CHO$ group becomes $-CH_{3}$ and its $-COCH_{3}$ group becomes $-CH_{2}CH_{3}$:\n\n$OHC-C_{6}H_{4}-COCH_{3}Zn-Hg,HClCH_{3}-C_{6}H_{4}-CH_{2}CH_{3}$\n\nThe product is 1-ethyl-3-methylbenzene (3-ethyltoluene), with no oxygen left. Options (B) and (D) are alcohols, products of hydride reduction rather than Clemmensen reduction, and option (C) leaves the ketone unreduced.\n\nHence, the correct option is (A).",
+    "latex": "Correct option: (A).\n\n$\\mathrm{Zn{-}Hg/HCl}$ (Clemmensen reduction) changes the $\\mathrm{C=O}$ group of an aldehyde or a ketone into $\\mathrm{CH_{2}}$.\n\nIn 3-acetylbenzaldehyde:\n\n$\\mathrm{-CHO\\rightarrow-CH_{3}}$\n\n$\\mathrm{-COC\\vec{H}_{3}-CH_{2}CH_{3}}$\n\nSo the product is 1-ethyl-3-methylbenzene, which has no oxygen atom.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-4th-april-morning-shift/lv0vyuqn"
+    "source": "worked"
    },
    "source_pages": [
     16
@@ -518425,11 +518372,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (C).\n\nThe dynamic resistance $r_{d}=\\dfrac{\\Delta V}{\\Delta I}$ is measured on the forward characteristic, so the diode must be forward biased: its anode (triangle) must be connected towards the positive terminal (longer plate) of the cell.\n\n(A): the shorter, negative plate is joined to the anode of $D_{4}$ and the longer, positive plate reaches its cathode through $R$, so $D_{4}$ is reverse biased.\n\n(B): the longer, positive plate is earthed and the shorter, negative plate feeds the anode of $D_{1}$ through $R$, while its cathode is earthed; the anode is at $-5$, so $D_{1}$ is reverse biased.\n\n(C): the source is drawn with two plates of equal length, so it marks no positive terminal and the circuit shows no definite forward bias.\n\n(D): the longer, positive plate feeds the anode of $D_{2}$ through $R$, and the negative plate and the cathode are both earthed; the anode is at $+5$, so $D_{2}$ is forward biased.\n\nHence, the correct option is (C).",
+    "latex": "Correct option: (C).\n\nThe dynamic resistance $r_{d}=\\dfrac{\\Delta V}{\\Delta I}$ is found from the forward characteristic of the diode. So the p-side of the diode (the triangle) must be joined to the positive terminal (the longer plate) of a d.c. source.\n\n(A) The source is drawn with two equal plates, so it is not a d.c. cell that fixes the bias of $D_{3}$.\n\n(B) The shorter (negative) plate is connected to the p-side of $D_{1}$ through $R$, so $D_{1}$ is reverse biased.\n\n(C) The longer (positive) plate is connected to the p-side of $D_{2}$ through $R$ and the n-side is earthed, so $D_{2}$ is forward biased.\n\n(D) The longer (positive) plate is connected to the n-side of $D_{4}$ through $R$, so $D_{4}$ is reverse biased.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-4th-april-evening-shift/lv2es3ds"
+    "source": "worked"
    },
    "source_pages": [
     7
@@ -518484,7 +518430,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: OR-gate (D).\n\n$A$\n $B$\n $y$\n\n 0\n 0\n 0\n\n 1\n 0\n 1\n\n 0\n 1\n 1\n\n 1\n 1\n 1\n\nBoth inputs are inverted and fed to a NAND gate: $Y=\\overline{\\bar{A}\\cdot \\bar{B}}=A+B$ (De Morgan's theorem), which gives the truth table above.\n\nSo, $Y=A+B$, i.e. an OR gate.\n\nHence, the correct option is (D).",
+    "latex": "Correct option: OR-gate (D).\n\nBoth inputs are inverted and then fed to a NAND gate:\n\n$Y=\\overline{\\bar{A}\\cdot\\bar{B}}$\n\nBy De Morgan's theorem, $Y=A+B$.\n\n$\\begin{array}{c|c|c}A&B&Y\\\\ \\hline 0&0&0\\\\ 0&1&1\\\\ 1&0&1\\\\ 1&1&1\\end{array}$\n\nThis is the truth table of the OR gate.\n\nHence, the correct option is (D).",
     "status": "ready",
     "images": [],
     "source": "worked"
@@ -522232,11 +522178,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (A).\n\nChlorobenzene is hydrolysed by $NaOH$ at 623 K and 300 atm (Dow process) to sodium phenoxide, X:\n\n$C_{6}H_{5}Cl+2NaOH\\rightarrow C_{6}H_{5}ONa+NaCl+H_{2}O$\n\nAcidification with $HCl$ gives phenol, Y:\n\n$C_{6}H_{5}ONa+HCl\\rightarrow C_{6}H_{5}OH+NaCl$\n\nThe $-OH$ group strongly activates the ring, so concentrated $HNO_{3}$ nitrates both ortho positions and the para position, giving 2,4,6-trinitrophenol (picric acid), Z:\n\n$C_{6}H_{5}OH+3HNO_{3}\\rightarrow C_{6}H_{2}(NO_{2})_{3}OH+3H_{2}O$\n\nDilute $HNO_{3}$ at low temperature would give only o- and p-nitrophenol (options C and A).\n\nHence, the correct option is (A).",
+    "latex": "Correct option: (A).\n\nChlorobenzene is hydrolysed by $\\mathrm{NaOH}$ at 623 K and 300 atm (Dow process) and the product is acidified:\n\n$\\mathrm{C_{6}H_{5}Cl+2NaOH\\rightarrow C_{6}H_{5}ONa+NaCl+H_{2}O}$ (X is sodium phenoxide)\n\n$\\mathrm{C_{6}H_{5}ONa+HCl\\rightarrow C_{6}H_{5}OH+NaCl}$ (Y is phenol)\n\nThe $\\mathrm{-OH}$ group activates the ring strongly, so concentrated $\\mathrm{HNO_{3}}$ nitrates both ortho positions and the para position:\n\n$\\mathrm{C_{6}H_{5}OH+3HNO_{3}\\rightarrow C_{6}H_{2}(NO_{2})_{3}OH+3H_{2}O}$\n\nZ is 2,4,6-trinitrophenol (picric acid).\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-5th-april-morning-shift/lv7v4rbz"
+    "source": "worked"
    },
    "source_pages": [
     17
@@ -528792,11 +528737,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: (A).\n\nCompound given is option (3) is metamer of compound \"$X$\".",
+    "latex": "Correct option: (A).\n\nMetamers have the same molecular formula and the same functional group but different groups on the two sides of the functional group.\n\nX is N-phenylcyclohexanecarboxamide: a cyclohexyl group on the $\\mathrm{C=O}$ side and a phenyl group on the $\\mathrm{NH}$ side of the $\\mathrm{-CO-NH-}$ group.\n\nIn (A) the two groups are exchanged: it has phenyl on the $\\mathrm{C=O}$ side and cyclohexyl on the $\\mathrm{NH}$ side (N-cyclohexylbenzamide). The formula $\\mathrm{C_{13}H_{17}NO}$ and the amide group are the same, so it is a metamer of X.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-6th-april-morning-shift/lvc58eo1"
+    "source": "worked"
    },
    "source_pages": [
     13
@@ -529379,13 +529323,7 @@
    "type": "numerical",
    "stem": {
     "latex": "Number of molecules from the following which can exhibit hydrogen bonding is ______ (nearest integer)$\\mathrm{CH}_{3}\\mathrm{OH}$,$\\mathrm{H}_{2}\\mathrm{O}$,$\\mathrm{C}_{2}\\mathrm{H}_{6}$,$\\mathrm{C}_{6}\\mathrm{H}_{6}$,$o$-nitrophenol,$\\mathrm{HF}$,$\\mathrm{NH}_{3}$",
-    "images": [
-     {
-      "path": "assets/full_papers/2024/jee-main-2024-06-apr-shift-1/q52_stem_figure_v9.png",
-      "role": "stem_figure",
-      "alt": "o-nitrophenol structure among listed molecules"
-     }
-    ]
+    "images": []
    },
    "options": [],
    "marks": 4,
@@ -534464,11 +534402,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $\\dfrac{V_{a}}{V_{d}} = \\dfrac{V_{b}}{V_{c}}$ (B).\n\n$P_{a}V_{a}=P_{b}V_{b}P_{c}V_{c}=P_{d}V_{d}$\n\nIsotherms a-b and d-c: $T_{a}=T_{b}$ and $T_{c}=T_{d}$.\n\n$T_{a}V^{\\gamma-1}_{a}=T_{d}V^{\\gamma-1}_{d}T_{b}V^{\\gamma-1}_{b}=T_{c}V^{\\gamma-1}_{c}$\n\nAdiabats a-d and b-c ($TV^{\\gamma-1}=$ constant). Hence\n\n$\\left(\\dfrac{V_{a}}{V_{d}}\\right)^{\\gamma-1}=\\dfrac{T_{d}}{T_{a}}\\left(\\dfrac{V_{b}}{V_{c}}\\right)^{\\gamma-1}=\\dfrac{T_{c}}{T_{b}}=\\dfrac{T_{d}}{T_{a}}\\Rightarrow\\dfrac{V_{a}}{V_{d}}=\\dfrac{V_{b}}{V_{c}}$",
+    "latex": "Correct option: $\\dfrac{V_{a}}{V_{d}} = \\dfrac{V_{b}}{V_{c}}$ (B).\n\n$a$ and $b$ lie on one isotherm and $d$ and $c$ on the other: $T_{a}=T_{b}$ and $T_{d}=T_{c}$\n\nFor the adiabatic path between $a$ and $d$:\n\n$T_{a}V_{a}^{\\gamma-1}=T_{d}V_{d}^{\\gamma-1}\\Rightarrow\\left(\\dfrac{V_{a}}{V_{d}}\\right)^{\\gamma-1}=\\dfrac{T_{d}}{T_{a}}$\n\nFor the adiabatic path between $b$ and $c$:\n\n$T_{b}V_{b}^{\\gamma-1}=T_{c}V_{c}^{\\gamma-1}\\Rightarrow\\left(\\dfrac{V_{b}}{V_{c}}\\right)^{\\gamma-1}=\\dfrac{T_{c}}{T_{b}}=\\dfrac{T_{d}}{T_{a}}$\n\nThe right-hand sides are equal, so $\\dfrac{V_{a}}{V_{d}}=\\dfrac{V_{b}}{V_{c}}$\n\nHence, the correct option is (B).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-8th-april-morning-shift/lv5gt50w"
+    "source": "worked"
    },
    "source_pages": [
     3
@@ -535516,7 +535453,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: One (C).\n\nA carbon atom is classified by the number of other carbon atoms joined to it.\n\n$1^{\\circ}$ carbon: joined to one carbon atom\n\n$2^{\\circ}$ carbon: joined to two carbon atoms\n\n$3^{\\circ}$ carbon: joined to three carbon atoms\n\n$4^{\\circ}$ carbon: joined to four carbon atoms\n\nChecking every carbon of the given compound in this way, only one carbon atom is joined to exactly two other carbon atoms.\n\nSo the number of $2^{\\circ}$ carbon atoms is one.\n\nHence, the correct option is (C).",
+    "latex": "Correct option: One (C).\n\nCount the carbon atoms joined to each carbon atom of the compound $\\mathrm{(CH_{3})_{2}CH{-}CH_{2}{-}CH(CH_{3})_{2}}$.\n\nThe four $\\mathrm{CH_{3}}$ carbons are joined to one carbon atom each: $1^{\\circ}$.\n\nThe two $\\mathrm{C(CH_{3})H}$ carbons are joined to three carbon atoms each: $3^{\\circ}$.\n\nThe middle $\\mathrm{CH_{2}}$ carbon is joined to two carbon atoms: $2^{\\circ}$.\n\nSo there is only one $2^{\\circ}$ carbon atom.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
     "source": "worked"
@@ -536143,11 +536080,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $55$.\n\n$V_{1}=10LV_{2}=100LW=-nRT\\ln \\dfrac{V_{2}}{V_{1}}=-1\\times0.08206\\times291.15\\times2.303\\log \\dfrac{100}{10}=-55L∴=55L$",
+    "latex": "Answer: $55$.\n\nFrom the figure, $V_{1}=10\\,\\mathrm{L}$ and $V_{2}=100\\,\\mathrm{L}$.\n\n$T=18+273.15=291.15\\,\\mathrm{K}$\n\nFor a reversible isothermal expansion:\n\n$W=-nRT\\ln\\dfrac{V_{2}}{V_{1}}=-1\\times0.08206\\times291.15\\times2.303\\log\\dfrac{100}{10}=-55\\,\\mathrm{L\\,atm}$\n\nThe work done by the gas is $55\\,\\mathrm{L\\,atm}$, so $x=55$.\n\nHence, the answer is 55.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-8th-april-morning-shift/lv5gt4tb"
+    "source": "worked"
    },
    "source_pages": [
     18
@@ -542341,11 +542277,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $(\\mathrm{I})>(\\mathrm{II})>(\\mathrm{III})$ (A).\n\nFirstly higher the number of bonds or say complete octet higher will be stability, then the negative charge situated over more electronegative element more will be stability. Hence, overall order of stability is I > II > III.",
+    "latex": "Correct option: $(\\mathrm{I})>(\\mathrm{II})>(\\mathrm{III})$ (A).\n\nStructure I has no separation of charge and has the largest number of covalent bonds, and every atom has a complete octet. It is the most stable.\n\nStructures II and III have separated charges. In II the negative charge is on the more electronegative atom (oxygen), while in III it is on carbon and the positive charge is on oxygen. So II is more stable than III.\n\nThe order is $\\mathrm{I>II>III}$.\n\nHence, the correct option is (A).",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-9th-april-morning-shift/luz2v4dp"
+    "source": "worked"
    },
    "source_pages": [
     11
@@ -1173361,7 +1173296,7 @@
     "latex": "Two different adiabatic paths for the same gas intersect two isothermal curves as shown in$P$–$V$diagram. The relation between the ratio$\\dfrac{V_{a}}{V_{d}}$and the ratio$\\dfrac{V_{b}}{V_{c}}$is:",
     "images": [
      {
-      "path": "assets/full_papers/2024/jee-main-2024-08-apr-shift-1/q09_stem_figure.png",
+      "path": "assets/full_papers/2024/jee-main-2024-08-apr-shift-1/q09_stem_figure_v9.png",
       "role": "stem_figure",
       "alt": "P-V diagram with two isotherms and two adiabats intersecting at a,b,c,d with Va,Vd,Vb,Vc"
      }
@@ -1173397,9 +1173332,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $\\dfrac{V_{a}}{V_{d}} = \\dfrac{V_{b}}{V_{c}}$ (B).\n\n$P_{a}V_{a}=P_{b}V_{b}P_{c}V_{c}=P_{d}V_{d}$\n\nIsotherms a-b and d-c: $T_{a}=T_{b}$ and $T_{c}=T_{d}$.\n\n$T_{a}V^{\\gamma-1}_{a}=T_{d}V^{\\gamma-1}_{d}T_{b}V^{\\gamma-1}_{b}=T_{c}V^{\\gamma-1}_{c}$\n\nAdiabats a-d and b-c ($TV^{\\gamma-1}=$ constant). Hence\n\n$\\left(\\dfrac{V_{a}}{V_{d}}\\right)^{\\gamma-1}=\\dfrac{T_{d}}{T_{a}}\\left(\\dfrac{V_{b}}{V_{c}}\\right)^{\\gamma-1}=\\dfrac{T_{c}}{T_{b}}=\\dfrac{T_{d}}{T_{a}}\\Rightarrow\\dfrac{V_{a}}{V_{d}}=\\dfrac{V_{b}}{V_{c}}$",
+    "latex": "Correct option: $\\dfrac{V_{a}}{V_{d}} = \\dfrac{V_{b}}{V_{c}}$ (B).\n\n$a$ and $b$ lie on one isotherm and $d$ and $c$ on the other: $T_{a}=T_{b}$ and $T_{d}=T_{c}$\n\nFor the adiabatic path between $a$ and $d$:\n\n$T_{a}V_{a}^{\\gamma-1}=T_{d}V_{d}^{\\gamma-1}\\Rightarrow\\left(\\dfrac{V_{a}}{V_{d}}\\right)^{\\gamma-1}=\\dfrac{T_{d}}{T_{a}}$\n\nFor the adiabatic path between $b$ and $c$:\n\n$T_{b}V_{b}^{\\gamma-1}=T_{c}V_{c}^{\\gamma-1}\\Rightarrow\\left(\\dfrac{V_{b}}{V_{c}}\\right)^{\\gamma-1}=\\dfrac{T_{c}}{T_{b}}=\\dfrac{T_{d}}{T_{a}}$\n\nThe right-hand sides are equal, so $\\dfrac{V_{a}}{V_{d}}=\\dfrac{V_{b}}{V_{c}}$\n\nHence, the correct option is (B).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     95
@@ -1178247,7 +1178183,7 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: One (C).\n\nA carbon atom is classified by the number of other carbon atoms joined to it.\n\n$1^{\\circ}$ carbon: joined to one carbon atom\n\n$2^{\\circ}$ carbon: joined to two carbon atoms\n\n$3^{\\circ}$ carbon: joined to three carbon atoms\n\n$4^{\\circ}$ carbon: joined to four carbon atoms\n\nChecking every carbon of the given compound in this way, only one carbon atom is joined to exactly two other carbon atoms.\n\nSo the number of $2^{\\circ}$ carbon atoms is one.\n\nHence, the correct option is (C).",
+    "latex": "Correct option: One (C).\n\nCount the carbon atoms joined to each carbon atom of the compound $\\mathrm{(CH_{3})_{2}CH{-}CH_{2}{-}CH(CH_{3})_{2}}$.\n\nThe four $\\mathrm{CH_{3}}$ carbons are joined to one carbon atom each: $1^{\\circ}$.\n\nThe two $\\mathrm{C(CH_{3})H}$ carbons are joined to three carbon atoms each: $3^{\\circ}$.\n\nThe middle $\\mathrm{CH_{2}}$ carbon is joined to two carbon atoms: $2^{\\circ}$.\n\nSo there is only one $2^{\\circ}$ carbon atom.\n\nHence, the correct option is (C).",
     "status": "ready",
     "images": [],
     "source": "worked"
@@ -1178326,7 +1178262,7 @@
     "latex": "Relative stability of the contributing structures is:",
     "images": [
      {
-      "path": "assets/full_papers/2024/jee-main-2024-09-apr-shift-1/q35_stem_figure.png",
+      "path": "assets/full_papers/2024/jee-main-2024-09-apr-shift-1/q35_stem_figure_v9.png",
       "role": "stem_figure",
       "alt": "Three resonance structures of propenal labeled I, II, III"
      }
@@ -1178362,9 +1178298,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Correct option: $(\\mathrm{I})>(\\mathrm{II})>(\\mathrm{III})$ (A).\n\nFirstly higher the number of bonds or say complete octet higher will be stability, then the negative charge situated over more electronegative element more will be stability. Hence, overall order of stability is I > II > III.",
+    "latex": "Correct option: $(\\mathrm{I})>(\\mathrm{II})>(\\mathrm{III})$ (A).\n\nStructure I has no separation of charge and has the largest number of covalent bonds, and every atom has a complete octet. It is the most stable.\n\nStructures II and III have separated charges. In II the negative charge is on the more electronegative atom (oxygen), while in III it is on carbon and the positive charge is on oxygen. So II is more stable than III.\n\nThe order is $\\mathrm{I>II>III}$.\n\nHence, the correct option is (A).",
     "status": "ready",
-    "images": []
+    "images": [],
+    "source": "worked"
    },
    "source_pages": [
     126
@@ -1266525,11 +1266462,10 @@
     "tolerance": 0
    },
    "solution": {
-    "latex": "Answer: $2$.\n\nDeactivating toward SEAr: electron-withdrawing groups such as $-\\mathrm{COOCH_{3}}$ ($-M/-I$).\nActivating: $-\\mathrm{NHCOCH_{3}}$, $-\\mathrm{OH}$, alkyl, etc.\nAmong the listed groups, exactly two are deactivating.",
+    "latex": "Answer: $2$.\n\nA group that withdraws electrons from the ring ($-R$ or strong $-I$ effect) is deactivating. A group whose atom joined to the ring has a lone pair gives electrons by the $+R$ effect and is activating.\n\n$\\mathrm{-COOCH_{3}}$: deactivating ($-R$)\n\n$\\mathrm{-NHCOCH_{3}}$: activating ($+R$ of N)\n\n$\\mathrm{-NHCH_{3}}$: activating ($+R$ of N)\n\n$\\mathrm{-C\\equiv N}$: deactivating ($-R$)\n\n$\\mathrm{-OCH_{3}}$: activating ($+R$ of O)\n\nSo two groups are deactivating.\n\nHence, the answer is 2.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-1st-february-morning-shift/lsbmymu0"
+    "source": "worked"
    },
    "source_pages": [
     93
@@ -1301409,11 +1301345,10 @@
     "tolerance": null
    },
    "solution": {
-    "latex": "Answer: $55$.\n\n$V_{1}=10LV_{2}=100LW=-nRT\\ln \\dfrac{V_{2}}{V_{1}}=-1\\times0.08206\\times291.15\\times2.303\\log \\dfrac{100}{10}=-55L∴=55L$",
+    "latex": "Answer: $55$.\n\nFrom the figure, $V_{1}=10\\,\\mathrm{L}$ and $V_{2}=100\\,\\mathrm{L}$.\n\n$T=18+273.15=291.15\\,\\mathrm{K}$\n\nFor a reversible isothermal expansion:\n\n$W=-nRT\\ln\\dfrac{V_{2}}{V_{1}}=-1\\times0.08206\\times291.15\\times2.303\\log\\dfrac{100}{10}=-55\\,\\mathrm{L\\,atm}$\n\nThe work done by the gas is $55\\,\\mathrm{L\\,atm}$, so $x=55$.\n\nHence, the answer is 55.",
     "status": "ready",
     "images": [],
-    "source": "examside",
-    "sarthaks_url": "https://questions.examside.com/past-years/year-wise/jee/jee-main/jee-main-2024-online-8th-april-morning-shift/lv5gt4tb"
+    "source": "worked"
    },
    "source_pages": [
     67
@@ -1373816,7 +1373751,75 @@
    "year": 2026,
    "shift": 2,
    "session_label": "21 Jan, Shift 2"
+  },
+  {
+   "id": "physics:semiconductors:q204",
+   "q_no": 204,
+   "subject": "physics",
+   "section": null,
+   "type": "mcq_single",
+   "stem": {
+    "latex": "Which of the diode circuit shows correct biasing used for the measurement of dynamic resistance of p-n junction diode:",
+    "images": []
+   },
+   "options": [
+    {
+     "label": "A",
+     "latex": "",
+     "image": {
+      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-2/q19_option_A_v9.png",
+      "role": "option_figure",
+      "alt": "q19 option A"
+     }
+    },
+    {
+     "label": "B",
+     "latex": "",
+     "image": {
+      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-2/q19_option_B_v9.png",
+      "role": "option_figure",
+      "alt": "q19 option B"
+     }
+    },
+    {
+     "label": "C",
+     "latex": "",
+     "image": {
+      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-2/q19_option_C_v9.png",
+      "role": "option_figure",
+      "alt": "q19 option C"
+     }
+    },
+    {
+     "label": "D",
+     "latex": "",
+     "image": {
+      "path": "assets/full_papers/2024/jee-main-2024-04-apr-shift-2/q19_option_D_v9.png",
+      "role": "option_figure",
+      "alt": "q19 option D"
+     }
+    }
+   ],
+   "marks": 4,
+   "negative_marks": 1,
+   "answer": {
+    "correct_option": "C",
+    "correct_value": null,
+    "tolerance": null
+   },
+   "solution": {
+    "latex": "Correct option: (C).\n\nThe dynamic resistance $r_{d}=\\dfrac{\\Delta V}{\\Delta I}$ is found from the forward characteristic of the diode. So the p-side of the diode (the triangle) must be joined to the positive terminal (the longer plate) of a d.c. source.\n\n(A) The source is drawn with two equal plates, so it is not a d.c. cell that fixes the bias of $D_{3}$.\n\n(B) The shorter (negative) plate is connected to the p-side of $D_{1}$ through $R$, so $D_{1}$ is reverse biased.\n\n(C) The longer (positive) plate is connected to the p-side of $D_{2}$ through $R$ and the n-side is earthed, so $D_{2}$ is forward biased.\n\n(D) The longer (positive) plate is connected to the n-side of $D_{4}$ through $R$, so $D_{4}$ is reverse biased.\n\nHence, the correct option is (C).",
+    "status": "ready",
+    "images": [],
+    "source": "worked"
+   },
+   "source_pages": [
+    113
+   ],
+   "year": 2024,
+   "shift": 2,
+   "session_label": "04 Apr, Shift 2"
   }
  ],
- "count": 27766
+ "count": 27767
 }
