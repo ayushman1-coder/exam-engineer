@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { TestLauncher } from "@/components/advanced/TestLauncher";
 import { advancedPaperInfo } from "@/lib/advanced";
+import { durationText } from "@/lib/duration";
 import { TYPE_LABEL, type AdvancedType } from "@/lib/advanced-types";
 
 type Props = { params: Promise<{ id: string }> };
@@ -28,7 +29,7 @@ export default async function AdvancedPaperPage({ params }: Props) {
             JEE Advanced {info.year} Paper {info.paper}
           </h1>
           <p className="mt-1 text-muted">
-            {info.questions} questions · {info.marks} marks · {info.durationSeconds / 3600} hours
+            {info.questions} questions · {info.marks} marks · {durationText(info.durationSeconds)}
           </p>
           <PaperProgress id={info.id} total={info.questions} />
         </div>

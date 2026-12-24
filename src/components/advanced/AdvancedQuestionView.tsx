@@ -125,6 +125,12 @@ export function AdvancedQuestionView({
             Q{number ?? q.number}
           </span>
           {source ? <span className="font-medium text-fg">{source}</span> : null}
+          {typeof q.section === "string" ? (
+            <span className="font-medium text-fg">
+              Section {q.section}
+              {q.section === "B" ? " (any 10 of 15 are marked)" : ""}
+            </span>
+          ) : null}
           <span className="font-medium">{TYPE_LABEL[q.type]}</span>
           <span>{markingText(q.marking)}</span>
         </div>

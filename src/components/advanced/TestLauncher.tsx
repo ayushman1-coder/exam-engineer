@@ -4,19 +4,31 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { loadTest, type TestState } from "@/lib/advanced-progress";
-import type { AdvancedPaperInfo } from "@/lib/advanced-types";
+import { durationText } from "@/lib/duration";
+
+type PaperFacts = { id: string; questions: number; marks: number; durationSeconds: number };
 
 /** Practice and test buttons. The instructions come before a new test starts. */
-export function TestLauncher({ info }: { info: AdvancedPaperInfo }) {
+export function TestLauncher({
+  info,
+  base = "/advanced",
+  rules,
+}: {
+  info: PaperFacts;
+  /** Where the paper's pages are: /advanced or /neet. */
+  base?: string;
+  /** Marking rules for the instructions. JEE Advanced's are used when left out. */
+  rules?: string[];
+}) {
   const router = useRouter();
   const [saved, setSaved] = useState<TestState | null>(null);
   const [open, setOpen] = useState(false);
   useEffect(() => setSaved(loadTest(info.id)), [info.id]);
-  const testUrl = `/advanced/${info.id}/test`;
+  const testUrl = `${base}/${info.id}/test`;
   return (
     <>
       <div className="flex flex-wrap gap-3">
-        <Link href={`/advanced/${info.id}/practice`} className="btn btn-primary">
+        <Link href={`${base}/${info.id}/practice`} className="btn btn-primary">
           Practice mode
         </Link>
         <button
@@ -37,9 +49,15 @@ export function TestLauncher({ info }: { info: AdvancedPaperInfo }) {
             <h2 className="font-[family-name:var(--font-source-serif)] text-2xl font-semibold">Test instructions</h2>
             <ul className="mt-4 list-disc space-y-2 pl-5 text-sm">
               <li>
-                {info.questions} questions, {info.marks} marks, {info.durationSeconds / 3600} hours.
+                {info.questions} questions, {info.marks} marks, {durationText(info.durationSeconds)}.
               </li>
-              <li>The marks for a correct and a wrong answer are written above each question. They can change from section to section.</li>
+              {(
+                rules || [
+                  "The marks for a correct and a wrong answer are written above each question. They can change from section to section.",
+                ]
+              ).map((rule) => (
+                <li key={rule}>{rule}</li>
+              ))}
               <li>Your answer is saved as soon as you choose it. Use Clear answer to leave a question blank.</li>
               <li>The timer keeps running if you close the page. The test is submitted when the time ends.</li>
             </ul>

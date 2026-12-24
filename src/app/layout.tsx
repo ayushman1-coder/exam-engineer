@@ -19,9 +19,9 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "Exam Engineer — JEE Main and JEE Advanced Practice",
+  title: "Exam Engineer — JEE Main, JEE Advanced and NEET Practice",
   description:
-    "Practise JEE Main and JEE Advanced previous year questions by year and chapter, create custom tests, simulate exams, and analyse performance.",
+    "Practise JEE Main, JEE Advanced and NEET previous year questions by year and chapter, create custom tests, simulate exams, and analyse performance.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
