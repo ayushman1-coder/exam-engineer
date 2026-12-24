@@ -486,6 +486,370 @@
    },
    "bonus": 2,
    "missing": 0
+  },
+  {
+   "id": "neet-2013",
+   "exam": "NEET",
+   "year": 2013,
+   "title": "NEET 2013",
+   "session": "NEET (UG) 2013, 5 May 2013, Code W",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 45,
+     "marks": 180
+    },
+    "zoology": {
+     "questions": 45,
+     "marks": 180
+    }
+   },
+   "types": {
+    "single_correct": 180
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2012-prelims",
+   "exam": "AIPMT",
+   "year": 2012,
+   "title": "AIPMT 2012 Prelims",
+   "session": "AIPMT 2012 Preliminary, Code B",
+   "questions": 200,
+   "marks": 800,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 200
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 200
+    },
+    "biology": {
+     "questions": 100,
+     "marks": 400
+    }
+   },
+   "types": {
+    "single_correct": 200
+   },
+   "bonus": 1,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2012-mains",
+   "exam": "AIPMT",
+   "year": 2012,
+   "title": "AIPMT 2012 Mains",
+   "session": "AIPMT 2012 Mains, Code A, 13 May 2012",
+   "questions": 120,
+   "marks": 480,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 30,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 30,
+     "marks": 120
+    },
+    "biology": {
+     "questions": 60,
+     "marks": 240
+    }
+   },
+   "types": {
+    "single_correct": 120
+   },
+   "bonus": 1,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2011-prelims",
+   "exam": "AIPMT",
+   "year": 2011,
+   "title": "AIPMT 2011 Prelims",
+   "session": "AIPMT 2011 Preliminary, Code A",
+   "questions": 200,
+   "marks": 800,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 200
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 200
+    },
+    "biology": {
+     "questions": 100,
+     "marks": 400
+    }
+   },
+   "types": {
+    "single_correct": 200
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2011-mains",
+   "exam": "AIPMT",
+   "year": 2011,
+   "title": "AIPMT 2011 Mains",
+   "session": "AIPMT 2011 Mains, Code C, 15 May 2011",
+   "questions": 120,
+   "marks": 480,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 30,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 30,
+     "marks": 120
+    },
+    "biology": {
+     "questions": 60,
+     "marks": 240
+    }
+   },
+   "types": {
+    "single_correct": 120
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2010-prelims",
+   "exam": "AIPMT",
+   "year": 2010,
+   "title": "AIPMT 2010 Prelims",
+   "session": "AIPMT 2010 Preliminary, Code A",
+   "questions": 200,
+   "marks": 800,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 200
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 200
+    },
+    "biology": {
+     "questions": 100,
+     "marks": 400
+    }
+   },
+   "types": {
+    "single_correct": 200
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2010-mains",
+   "exam": "AIPMT",
+   "year": 2010,
+   "title": "AIPMT 2010 Mains",
+   "session": "AIPMT 2010 Mains, Code C",
+   "questions": 120,
+   "marks": 480,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 30,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 30,
+     "marks": 120
+    },
+    "biology": {
+     "questions": 60,
+     "marks": 240
+    }
+   },
+   "types": {
+    "single_correct": 120
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2009-prelims",
+   "exam": "AIPMT",
+   "year": 2009,
+   "title": "AIPMT 2009 Prelims",
+   "session": "AIPMT 2009 Preliminary",
+   "questions": 200,
+   "marks": 800,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 200
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 200
+    },
+    "biology": {
+     "questions": 100,
+     "marks": 400
+    }
+   },
+   "types": {
+    "single_correct": 200
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2008-prelims",
+   "exam": "AIPMT",
+   "year": 2008,
+   "title": "AIPMT 2008 Prelims",
+   "session": "AIPMT 2008 Preliminary",
+   "questions": 200,
+   "marks": 800,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 200
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 200
+    },
+    "biology": {
+     "questions": 100,
+     "marks": 400
+    }
+   },
+   "types": {
+    "single_correct": 200
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2007-prelims",
+   "exam": "AIPMT",
+   "year": 2007,
+   "title": "AIPMT 2007 Prelims",
+   "session": "AIPMT 2007 Preliminary",
+   "questions": 200,
+   "marks": 800,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 200
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 200
+    },
+    "biology": {
+     "questions": 100,
+     "marks": 400
+    }
+   },
+   "types": {
+    "single_correct": 200
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2006-prelims",
+   "exam": "AIPMT",
+   "year": 2006,
+   "title": "AIPMT 2006 Prelims",
+   "session": "AIPMT 2006 Preliminary",
+   "questions": 200,
+   "marks": 800,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 200
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 200
+    },
+    "biology": {
+     "questions": 100,
+     "marks": 400
+    }
+   },
+   "types": {
+    "single_correct": 200
+   },
+   "bonus": 0,
+   "missing": 0
+  },
+  {
+   "id": "aipmt-2005-prelims",
+   "exam": "AIPMT",
+   "year": 2005,
+   "title": "AIPMT 2005 Prelims",
+   "session": "AIPMT 2005 Preliminary",
+   "questions": 200,
+   "marks": 800,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 50,
+     "marks": 200
+    },
+    "chemistry": {
+     "questions": 50,
+     "marks": 200
+    },
+    "biology": {
+     "questions": 100,
+     "marks": 400
+    }
+   },
+   "types": {
+    "single_correct": 200
+   },
+   "bonus": 1,
+   "missing": 0
   }
  ]
 }
