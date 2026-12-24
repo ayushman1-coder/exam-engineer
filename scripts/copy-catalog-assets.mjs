@@ -13,6 +13,8 @@ import { gunzipSync, gzipSync } from "node:zlib";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = path.join(ROOT, "seed", "catalog");
 const DEST = path.join(ROOT, "public", "__catalog");
+// JEE Advanced packs live outside seed/catalog because build-catalog.mjs rebuilds that folder.
+const ADVANCED_SRC = path.join(ROOT, "seed", "advanced", "papers");
 
 function decodeTree(dir) {
   for (const name of readdirSync(dir)) {
@@ -65,6 +67,9 @@ export function copyCatalogAssets() {
   mkdirSync(path.dirname(DEST), { recursive: true });
   cpSync(SRC, DEST, { recursive: true });
   decodeTree(DEST);
+  if (existsSync(ADVANCED_SRC)) {
+    cpSync(ADVANCED_SRC, path.join(DEST, "advanced"), { recursive: true });
+  }
 }
 
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);

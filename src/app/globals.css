@@ -113,3 +113,24 @@ body {
 .btn-danger { background: color-mix(in oklab, var(--danger) 12%, var(--bg-elevated)); color: var(--danger); border-color: color-mix(in oklab, var(--danger) 35%, var(--border)); }
 
 .katex-display { overflow-x: auto; overflow-y: hidden; }
+
+/* JEE Advanced content */
+.adv-text { line-height: 1.75; overflow-wrap: anywhere; }
+.adv-text > * + * { margin-top: 0.75rem; }
+/* A long equation scrolls inside its own line, not the whole page. */
+.adv-text > p, .adv-text li { overflow-x: auto; overflow-y: hidden; padding-block: 0.15rem; }
+.adv-text ul { list-style: disc; padding-left: 1.4rem; }
+.adv-text ol { list-style: decimal; padding-left: 1.4rem; }
+.adv-text .katex { font-size: 1.08em; }
+.adv-text .katex-display { margin: 0.6rem 0; padding: 0.2rem 0; }
+.adv-figure {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  margin: 0.6rem 0;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  background: #fff;
+}
+.adv-option .adv-text { line-height: 1.5; }
+.adv-option .adv-figure { margin: 0.1rem 0; }

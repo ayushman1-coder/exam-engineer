@@ -6,7 +6,7 @@ export default function HomePage() {
       <div className="relative z-10 flex min-h-[78vh] flex-col justify-end gap-8 px-6 py-12 md:justify-center md:px-12 md:py-16">
         <div className="max-w-3xl">
           <p className="mb-3 text-sm font-semibold tracking-[0.18em] text-accent uppercase">
-            JEE Main PYQ Platform
+            JEE Main and JEE Advanced PYQ Platform
           </p>
           <h1 className="font-[family-name:var(--font-source-serif)] text-5xl leading-[1.05] font-semibold tracking-tight text-fg md:text-7xl">
             Exam Engineer
@@ -20,7 +20,10 @@ export default function HomePage() {
               Open dashboard
             </Link>
             <Link href="/years" className="btn btn-secondary">
-              Browse by year
+              JEE Main by year
+            </Link>
+            <Link href="/advanced" className="btn btn-secondary">
+              JEE Advanced papers
             </Link>
             <Link href="/chapters" className="btn btn-ghost">
               Chapter practice

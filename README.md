@@ -1,10 +1,11 @@
 # Exam Engineer
 
-JEE Main previous-year question practice: year papers, chapter practice, custom tests, exam mode, bookmarks, and analytics — with typed text + LaTeX worked solutions where available.
+JEE Main and JEE Advanced previous-year question practice: year papers, chapter practice, custom tests, exam mode, bookmarks, and analytics — with typed text + LaTeX worked solutions where available.
 
 ## Features
 
 - Practice by year or chapter (Physics, Chemistry, Mathematics)
+- JEE Advanced (`/advanced`): Paper 1 and Paper 2 from 2007 to 2026, practice mode and a timed test with the marking of each year
 - Custom tests and full exam simulation
 - Instant practice feedback and answer keys after submit
 - Bookmarks, revision, and performance analytics
@@ -58,6 +59,8 @@ In Cloudflare → Workers / Pages → Settings → Variables, set at least:
 
 Year lists, chapter lists, papers, and practice can load from the built-in question catalog when Postgres is unavailable. Set `DATABASE_URL` when you want saved guest history, bookmarks, and analytics. After a database is connected, run migrate + seed once so those tables are filled.
 
+JEE Advanced does not use the database: its progress is kept in the visitor's browser.
+
 Optional environment variables:
 
 | Variable | Purpose |
@@ -71,6 +74,7 @@ Optional environment variables:
 
 - `seed/bank.json.gz` — question bank
 - `seed/overlays/changed_questions.json` — solution / content overlay applied at seed time
+- `seed/advanced/papers/` — one pack per JEE Advanced paper (questions, answers, solutions). The build copies them to `public/__catalog/advanced`, which visitors cannot open. The paper list is `src/lib/advanced-index.json`, and the figures are in `seed/assets-critical/advanced/`
 - `seed/assets-critical/` — figure and option images (copied to `public/assets` on build/start)
 
 ## License
