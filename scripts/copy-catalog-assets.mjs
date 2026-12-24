@@ -15,6 +15,7 @@ const SRC = path.join(ROOT, "seed", "catalog");
 const DEST = path.join(ROOT, "public", "__catalog");
 // JEE Advanced packs live outside seed/catalog because build-catalog.mjs rebuilds that folder.
 const ADVANCED_SRC = path.join(ROOT, "seed", "advanced", "papers");
+const ADVANCED_CHAPTERS = path.join(ROOT, "src", "lib", "advanced-chapters.json");
 
 function decodeTree(dir) {
   for (const name of readdirSync(dir)) {
@@ -57,6 +58,42 @@ function ensureQuestionsLite() {
   writeFileSync(dest, gzipSync(Buffer.from(JSON.stringify({ questions }))));
 }
 
+/**
+ * One pack per JEE Advanced chapter, collected from the paper packs. Answers are
+ * left out: the player checks each question against its own paper.
+ */
+function buildAdvancedChapters() {
+  const passages = new Map();
+  const questions = new Map();
+  for (const name of readdirSync(ADVANCED_SRC)) {
+    const pack = JSON.parse(gunzipSync(readFileSync(path.join(ADVANCED_SRC, name))).toString("utf8"));
+    for (const [id, passage] of Object.entries(pack.passages)) passages.set(id, passage);
+    for (const { answer, solution, note, cancelled, ...question } of pack.questions) {
+      questions.set(question.id, { ...question, paperId: pack.id });
+    }
+  }
+  const dest = path.join(DEST, "advanced", "chapters");
+  mkdirSync(dest, { recursive: true });
+  for (const chapter of JSON.parse(readFileSync(ADVANCED_CHAPTERS, "utf8")).chapters) {
+    const list = chapter.questions.map((id) => {
+      const question = questions.get(id);
+      if (!question) throw new Error(`advanced-chapters.json: ${id} is unknown or listed twice`);
+      questions.delete(id);
+      return question;
+    });
+    const used = [...new Set(list.map((q) => q.passageId).filter(Boolean))];
+    const pack = {
+      id: chapter.id,
+      subject: chapter.subject,
+      name: chapter.name,
+      passages: Object.fromEntries(used.map((id) => [id, passages.get(id)])),
+      questions: list,
+    };
+    writeFileSync(path.join(dest, `${chapter.id}.json.gz`), gzipSync(Buffer.from(JSON.stringify(pack))));
+  }
+  if (questions.size) console.warn(`${questions.size} JEE Advanced questions have no chapter`);
+}
+
 export function copyCatalogAssets() {
   if (!existsSync(SRC)) {
     console.warn("catalog assets skipped: seed/catalog is missing");
@@ -69,6 +106,7 @@ export function copyCatalogAssets() {
   decodeTree(DEST);
   if (existsSync(ADVANCED_SRC)) {
     cpSync(ADVANCED_SRC, path.join(DEST, "advanced"), { recursive: true });
+    buildAdvancedChapters();
   }
 }
 

@@ -77,12 +77,18 @@ export function AdvancedQuestionView({
   response,
   onChange,
   result,
+  number,
+  source,
 }: {
   question: AdvancedPublicQuestion;
   passage?: AdvancedPassage | null;
   response: AdvancedResponse;
   onChange: (next: AdvancedResponse) => void;
   result?: AdvancedResult | null;
+  /** Shown in place of the number printed in the paper. */
+  number?: number;
+  /** The paper that the question comes from. */
+  source?: string;
 }) {
   const locked = Boolean(result);
   const multi = q.type === "multiple_correct";
@@ -116,8 +122,9 @@ export function AdvancedQuestionView({
       <div className="panel rounded-xl p-4 sm:p-5">
         <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted">
           <span className="rounded bg-[color-mix(in_oklab,var(--brand)_12%,transparent)] px-2 py-0.5 font-semibold text-brand-ink">
-            Q{q.number}
+            Q{number ?? q.number}
           </span>
+          {source ? <span className="font-medium text-fg">{source}</span> : null}
           <span className="font-medium">{TYPE_LABEL[q.type]}</span>
           <span>{markingText(q.marking)}</span>
         </div>

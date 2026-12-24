@@ -23,7 +23,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const { theme, toggle } = useTheme();
   const [open, setOpen] = useState(false);
   const hideChrome =
-    pathname?.startsWith("/attempt/") || /^\/advanced\/[^/]+\/(practice|test)$/.test(pathname || "");
+    pathname?.startsWith("/attempt/") || /^\/advanced\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname || "");
   const isHome = pathname === "/";
 
   if (hideChrome) return <>{children}</>;

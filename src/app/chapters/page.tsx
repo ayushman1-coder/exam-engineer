@@ -53,8 +53,12 @@ export default function ChaptersPage() {
           Chapter-wise Practice
         </h1>
         <p className="mt-1 text-muted">
-          Choose Physics, Chemistry or Mathematics, then open a chapter to practise.
+          Choose Physics, Chemistry or Mathematics, then open a chapter to practise. These are JEE Main
+          questions.
         </p>
+        <Link href="/advanced/chapters" className="mt-2 inline-block text-sm font-medium text-brand">
+          JEE Advanced chapter-wise PYQs →
+        </Link>
       </div>
       <div className="flex flex-wrap gap-2">
         {(subjects.length ? subjects : ["physics", "chemistry", "mathematics"]).map((s) => (

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AdvancedTabs } from "@/components/advanced/AdvancedTabs";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { advancedPapers } from "@/lib/advanced";
 
@@ -22,6 +23,7 @@ export default function AdvancedPage() {
           called IIT-JEE.
         </p>
       </div>
+      <AdvancedTabs active="years" />
       <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
         {years.map((year) => (
           <section key={year} className="panel rounded-xl p-4">

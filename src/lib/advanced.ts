@@ -2,7 +2,14 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { gunzipSync } from "node:zlib";
 import indexJson from "./advanced-index.json";
-import type { AdvancedPack, AdvancedPaperInfo, AdvancedPublicPaper } from "./advanced-types";
+import chaptersJson from "./advanced-chapters.json";
+import type {
+  AdvancedChapterInfo,
+  AdvancedPack,
+  AdvancedPaperInfo,
+  AdvancedPublicChapter,
+  AdvancedPublicPaper,
+} from "./advanced-types";
 
 const papers = (indexJson as { papers: AdvancedPaperInfo[] }).papers;
 const cache = new Map<string, Promise<AdvancedPack>>();
@@ -16,8 +23,21 @@ export function advancedPaperInfo(id: string): AdvancedPaperInfo | null {
   return papers.find((p) => p.id === id) || null;
 }
 
-async function readBytes(id: string): Promise<Buffer> {
-  const name = `${id}.json.gz`;
+const chapters: AdvancedChapterInfo[] = chaptersJson.chapters.map(({ questions, ...chapter }) => ({
+  ...chapter,
+  questions: questions.length,
+}));
+
+export function advancedChapters(): AdvancedChapterInfo[] {
+  return chapters;
+}
+
+export function advancedChapterInfo(id: string): AdvancedChapterInfo | null {
+  return chapters.find((c) => c.id === id) || null;
+}
+
+/** `name` is a file under seed/advanced/papers, or a chapter pack made by the build. */
+async function readBytes(name: string): Promise<Buffer> {
   for (const file of [
     path.join(process.cwd(), "seed", "advanced", "papers", name),
     path.join(process.cwd(), "public", "__catalog", "advanced", name),
@@ -35,7 +55,7 @@ async function readBytes(id: string): Promise<Buffer> {
   );
   if (!response.ok) {
     await response.body?.cancel();
-    throw new Error(`JEE Advanced paper not found: ${id}`);
+    throw new Error(`JEE Advanced file not found: ${name}`);
   }
   return Buffer.from(await response.arrayBuffer());
 }
@@ -45,7 +65,7 @@ export async function advancedPack(id: string): Promise<AdvancedPack | null> {
   if (!advancedPaperInfo(id)) return null;
   let pending = cache.get(id);
   if (!pending) {
-    pending = readBytes(id).then((buf) => JSON.parse(gunzipSync(buf).toString("utf8")) as AdvancedPack);
+    pending = readBytes(`${id}.json.gz`).then((buf) => JSON.parse(gunzipSync(buf).toString("utf8")) as AdvancedPack);
     cache.set(id, pending);
     if (cache.size > CACHE_LIMIT) cache.delete(cache.keys().next().value!);
   }
@@ -55,6 +75,13 @@ export async function advancedPack(id: string): Promise<AdvancedPack | null> {
     cache.delete(id);
     throw err;
   }
+}
+
+/** Questions of one chapter, without answers. */
+export async function advancedChapter(id: string): Promise<AdvancedPublicChapter | null> {
+  if (!advancedChapterInfo(id)) return null;
+  const bytes = await readBytes(`chapters/${id}.json.gz`);
+  return JSON.parse(gunzipSync(bytes).toString("utf8")) as AdvancedPublicChapter;
 }
 
 /** Remove answers, solutions and answer notes before the paper goes to the browser. */

@@ -57,6 +57,8 @@ export type AdvancedPublicQuestion = {
   options: AdvancedOption[];
   match: Record<string, AdvancedOption[]> | null;
   marking: AdvancedMarking;
+  /** Set in chapter packs, where questions come from many papers. */
+  paperId?: string;
 };
 
 export type AdvancedQuestion = AdvancedPublicQuestion & {
@@ -89,6 +91,16 @@ export type AdvancedPaperInfo = {
   durationSeconds: number;
   subjects: Record<string, { questions: number; marks: number }>;
   types: Partial<Record<AdvancedType, number>>;
+};
+
+export type AdvancedChapterInfo = { id: string; subject: string; name: string; questions: number };
+
+export type AdvancedPublicChapter = {
+  id: string;
+  subject: string;
+  name: string;
+  passages: Record<string, AdvancedPassage>;
+  questions: AdvancedPublicQuestion[];
 };
 
 export type AdvancedResponse = {

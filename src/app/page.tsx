@@ -26,7 +26,10 @@ export default function HomePage() {
               JEE Advanced papers
             </Link>
             <Link href="/chapters" className="btn btn-ghost">
-              Chapter practice
+              JEE Main by chapter
+            </Link>
+            <Link href="/advanced/chapters" className="btn btn-ghost">
+              JEE Advanced by chapter
             </Link>
           </div>
           <p className="mt-6 max-w-lg text-xs text-muted">
