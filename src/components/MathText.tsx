@@ -18,11 +18,12 @@ function toMathrmFormula(token: string): string {
 
 /**
  * Convert plain chem formulas in prose to KaTeX (K2CO3 → $\mathrm{K_2CO_3}$).
- * Skips regions that are already math-delimited.
+ * Skips regions that are already math-delimited, and \\begin{…}…\\end{…} tables:
+ * adding `$` inside a table splits it and the raw code is shown.
  */
 function sanitizeChemFormulas(src: string): string {
   if (!src) return src;
-  const parts = src.split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$|\\\([\s\S]+?\\\)|\\\[[\s\S]+?\\\])/g);
+  const parts = src.split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$|\\\([\s\S]+?\\\)|\\\[[\s\S]+?\\\]|\\begin\{[a-zA-Z*]+\}[\s\S]+?\\end\{[a-zA-Z*]+\})/g);
   return parts
     .map((part, i) => {
       if (i % 2 === 1) return part; // already math
