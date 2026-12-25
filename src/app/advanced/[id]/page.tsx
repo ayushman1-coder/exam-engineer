@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { TestLauncher } from "@/components/advanced/TestLauncher";
+import { Sketch } from "@/components/Sketch";
 import { PaperPage } from "@/components/PaperPage";
 import { advancedPaperInfo } from "@/lib/advanced";
 import { durationText } from "@/lib/duration";
@@ -21,6 +22,8 @@ export default async function AdvancedPaperPage({ params }: Props) {
   if (!info) notFound();
   return (
     <PaperPage
+      tone="advanced"
+      sketch={<Sketch name="incline" />}
       title={`JEE Advanced ${info.year} Paper ${info.paper}`}
       back={{ href: "/advanced", label: "All JEE Advanced papers" }}
       facts={`${info.questions} questions, ${info.marks} marks, ${durationText(info.durationSeconds)}`}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Sketch } from "@/components/Sketch";
 import { PaperPage } from "@/components/PaperPage";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { TestLauncher } from "@/components/advanced/TestLauncher";
@@ -57,6 +58,8 @@ export default async function NeetPaperPage({ params }: Props) {
   ];
   return (
     <PaperPage
+      tone="neet"
+      sketch={<Sketch name="helix" />}
       title={info.title}
       back={{ href: "/neet", label: "All NEET papers" }}
       facts={

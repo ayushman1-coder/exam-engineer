@@ -10,6 +10,7 @@ import { marks, subjectLabel } from "@/lib/labels";
 import { useAttempts } from "@/lib/use-attempts";
 import { AttemptRows } from "./AttemptRows";
 import { EmptyState } from "./EmptyState";
+import { StudyDays } from "./StudyDays";
 import { Loading } from "./ui/Loading";
 
 type Set = { id: string; name: string; href: string; total: number };
@@ -34,11 +35,14 @@ export function DashboardView({ sets }: { sets: Set[] }) {
   const right = stats.correct + used.reduce((n, s) => n + (s.summary.right || 0), 0);
   if (!attempts.length && !used.length) {
     return (
+      <div className="space-y-6">
+      <StudyDays />
       <EmptyState
         title="Nothing here yet"
         body="Practise a chapter or take a paper. Your answers, scores and the questions you got wrong will collect on this page."
         action={{ href: "/", label: "Choose a paper" }}
       />
+      </div>
     );
   }
   const open = attempts.filter((a) => a.status === "in_progress");
@@ -46,6 +50,7 @@ export function DashboardView({ sets }: { sets: Set[] }) {
 
   return (
     <div className="space-y-10">
+      <StudyDays />
       <dl className="flex flex-wrap gap-x-12 gap-y-5">
         {[
           ["Questions checked", checked.toLocaleString("en-IN")],
@@ -131,7 +136,7 @@ export function SubjectBars({ subjects }: { subjects: DeviceStats["subjects"] })
       {subjects.map((s) => {
         const pct = Math.round((s.correct / s.solved) * 100);
         return (
-          <li key={s.subject}>
+          <li key={s.subject} data-tone={s.subject}>
             <div className="flex justify-between">
               <span className="font-semibold">{subjectLabel(s.subject)}</span>
               <span>
@@ -139,7 +144,7 @@ export function SubjectBars({ subjects }: { subjects: DeviceStats["subjects"] })
               </span>
             </div>
             <div className="mt-1.5 h-2.5 overflow-hidden rounded-full bg-border">
-              <div className="h-full rounded-full bg-brand-fill" style={{ width: `${pct}%` }} />
+              <div className="h-full rounded-full bg-tone" style={{ width: `${pct}%` }} />
             </div>
           </li>
         );

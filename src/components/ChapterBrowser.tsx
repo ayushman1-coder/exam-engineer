@@ -5,13 +5,50 @@ import { useEffect, useState } from "react";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { count, subjectLabel } from "@/lib/labels";
 
-export type ChapterItem = { id: string; subject: string; name: string; questions: number; href: string };
+export type ChapterItem = {
+  id: string;
+  subject: string;
+  name: string;
+  questions: number;
+  href: string;
+  /** Questions in each recent year, oldest first. */
+  recent: number[];
+};
+
+/** Small bars: how many questions came each year. */
+function YearBars({ recent, from, to }: { recent: number[]; from: number; to: number }) {
+  const top = Math.max(1, ...recent);
+  return (
+    <span
+      role="img"
+      aria-label={`Questions a year, ${from} to ${to}: ${recent.join(", ")}`}
+      title={recent.map((n, i) => `${from + i}: ${n}`).join("\n")}
+      className="flex h-8 w-20 shrink-0 items-end gap-0.5"
+    >
+      {recent.map((n, i) => (
+        <span key={i} className="flex-1 rounded-t-[2px] bg-tone" style={{ height: n ? `${Math.max(12, (n / top) * 100)}%` : "2px", opacity: n ? 1 : 0.35 }} />
+      ))}
+    </span>
+  );
+}
 
 /** Chapters of one subject at a time, with a box that finds a chapter by name in all of them. */
-export function ChapterBrowser({ chapters, showProgress = false }: { chapters: ChapterItem[]; showProgress?: boolean }) {
+export function ChapterBrowser({
+  chapters,
+  from,
+  to,
+  showProgress = false,
+}: {
+  chapters: ChapterItem[];
+  /** First and last year of the bars. */
+  from: number;
+  to: number;
+  showProgress?: boolean;
+}) {
   const subjects = [...new Set(chapters.map((c) => c.subject))];
   const [subject, setSubject] = useState(subjects[0]!);
   const [find, setFind] = useState("");
+  const [sort, setSort] = useState<"syllabus" | "asked">("syllabus");
 
   useEffect(() => {
     const wanted = new URLSearchParams(window.location.search).get("subject");
@@ -25,42 +62,64 @@ export function ChapterBrowser({ chapters, showProgress = false }: { chapters: C
   }
 
   const words = find.trim().toLowerCase();
-  const list = chapters.filter((c) => (words ? c.name.toLowerCase().includes(words) : c.subject === subject));
+  const recentTotal = (c: ChapterItem) => c.recent.reduce((n, x) => n + x, 0);
+  const list = chapters
+    .filter((c) => (words ? c.name.toLowerCase().includes(words) : c.subject === subject))
+    .sort((a, b) => (sort === "asked" ? recentTotal(b) - recentTotal(a) : 0));
 
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-center gap-3">
         <div role="group" aria-label="Subject" className="flex flex-wrap gap-2">
           {subjects.map((s) => (
-            <button key={s} type="button" className="chip" aria-pressed={!words && s === subject} onClick={() => choose(s)}>
+            <button key={s} type="button" data-tone={s} className="chip" aria-pressed={!words && s === subject} onClick={() => choose(s)}>
               {subjectLabel(s)}
             </button>
           ))}
         </div>
-        <input
-          type="search"
-          value={find}
-          onChange={(e) => setFind(e.target.value)}
-          className="field sm:ml-auto sm:w-64"
-          placeholder="Find a chapter"
-          aria-label="Find a chapter"
-        />
+        <div className="flex gap-2 max-sm:w-full sm:ml-auto">
+          <select
+            aria-label="Order"
+            value={sort}
+            onChange={(e) => setSort(e.target.value as typeof sort)}
+            className="field w-auto"
+          >
+            <option value="syllabus">A to Z</option>
+            <option value="asked">Most asked</option>
+          </select>
+          <input
+            type="search"
+            value={find}
+            onChange={(e) => setFind(e.target.value)}
+            className="field sm:w-52"
+            placeholder="Find a chapter"
+            aria-label="Find a chapter"
+          />
+        </div>
       </div>
       {list.length ? (
-        <ul className="-mx-3.5 grid gap-x-6 md:grid-cols-2">
-          {list.map((c) => (
-            <li key={c.id}>
-              <Link href={c.href} className="row">
-                <span>
-                  <span className="font-semibold">{c.name}</span>
-                  {words ? <span className="text-muted">, {subjectLabel(c.subject)}</span> : null}
-                  {showProgress ? <PaperProgress id={c.id} total={c.questions} /> : null}
-                </span>
-                <span className="shrink-0 text-muted">{count(c.questions, "question")}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <>
+          <p className="text-sm text-muted">
+            The bars show how many questions came each year, {from} to {to}.
+          </p>
+          <ul className="grid gap-2 md:grid-cols-2">
+            {list.map((c) => (
+              <li key={c.id} data-tone={c.subject}>
+                <Link href={c.href} className="row panel h-full min-h-18">
+                  <span className="min-w-0">
+                    <span className="block leading-snug font-semibold">{c.name}</span>
+                    <span className="block text-sm text-muted">
+                      {words ? `${subjectLabel(c.subject)}, ` : ""}
+                      {count(c.questions, "question")}
+                    </span>
+                    {showProgress ? <PaperProgress id={c.id} total={c.questions} /> : null}
+                  </span>
+                  <YearBars recent={c.recent} from={from} to={to} />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
       ) : (
         <p>No chapter has “{find.trim()}” in its name. Try a shorter word.</p>
       )}

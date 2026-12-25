@@ -1,64 +1,123 @@
 @import "tailwindcss";
 @import "katex/dist/katex.min.css";
 @import "@fontsource-variable/archivo/wdth.css";
+@import "@fontsource/kalam/latin-400.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 /*
- * Design system: the OMR answer sheet.
- * - ink: text, and the pencil that fills a chosen bubble
- * - pen: ballpoint blue, for links and actions
- * - print: the rose ink that blank answer sheets are printed in. Home and lists
- *   only, never on question screens, where red means a wrong answer.
- * Surfaces are flat. Only layers above the page (dialogs, drawers) have a shadow.
+ * Design system: the classroom.
+ * - .board is the green chalkboard. It holds the menu and the top of every page,
+ *   in both themes, and everything on it uses the chalk colours of the dark theme.
+ * - The light theme is the notebook under the board. The dark theme keeps
+ *   the green board and puts warm charcoal under it, never navy or black.
+ * - Marigold is for the main action. Each subject has one colour, everywhere.
+ *   Green and red keep their exam meaning: correct and wrong.
+ * - Surfaces are flat. Only dialogs and drawers have a shadow.
  */
 :root {
-  --bg: #f3f4f9;
+  --bg: #f3f7f4;
   --bg-elevated: #ffffff;
-  --fg: #1b1f2e;
-  --muted: #565d73;
-  --border: #d6dae6;
-  --control: #868da3;
-  --brand: #2438c9;
-  --brand-fill: #2438c9;
-  --brand-ink: #1a2a9e;
-  --brand-tint: #e8ebfd;
-  --print: #b83a6d;
-  --print-tint: #fbe9f0;
-  --danger: #b92c22;
-  --ok: #1b7a46;
-  --warn: #8f5b00;
-  --palette-not-visited: #dfe2ec;
-  --palette-not-answered: #c62f2f;
-  --palette-answered: #2b7d3b;
-  --palette-marked: #7a2a9b;
-  --palette-answered-marked: #1c62b9;
-  --shadow: 0 16px 48px rgb(27 31 46 / 0.22);
+  --fg: #15241e;
+  --muted: #50625a;
+  --border: #d2ddd6;
+  --control: #7b8d84;
+  --brand: #11614a;
+  --brand-fill: #ffc53d;
+  --brand-on: #211800;
+  --brand-tint: #e5efe9;
+  --picked: #fff3d1;
+  --danger: #bd3027;
+  --ok: #177744;
+  --warn: #8a5a00;
+  --physics: #2360c4;
+  --physics-tint: #e2ecfc;
+  --chemistry: #b42f77;
+  --chemistry-tint: #fbe4ef;
+  --mathematics: #a84a04;
+  --mathematics-tint: #fde9d8;
+  --biology: #47761b;
+  --biology-tint: #e7f3da;
+  --main: #8a5a00;
+  --main-tint: #fff0c9;
+  --advanced: #bb4025;
+  --advanced-tint: #fde5de;
+  --neet: #0b6b7d;
+  --neet-tint: #d9f0f3;
+  --palette-not-visited: #dbe5df;
+  --palette-not-answered: #c43a30;
+  --palette-answered: #22804a;
+  --palette-marked: #7a3b96;
+  --palette-answered-marked: #1d62b5;
+  --shadow: 0 16px 48px rgb(12 32 24 / 0.24);
 }
 
-.dark {
-  --bg: #12141d;
-  --bg-elevated: #1c1f2c;
-  --fg: #eceef6;
-  --muted: #a6adc2;
-  --border: #323850;
-  --control: #7e86a0;
-  --brand: #a3b0ff;
-  --brand-fill: #4a5dea;
-  --brand-ink: #c3ccff;
-  --brand-tint: #272d52;
-  --print: #f08db2;
-  --print-tint: #33202c;
-  --danger: #ff8a7d;
-  --ok: #5fd394;
-  --warn: #f0b95a;
-  --palette-not-visited: #3a4058;
-  --palette-not-answered: #b93232;
-  --palette-answered: #2c7a3c;
-  --palette-marked: #8a3fac;
-  --palette-answered-marked: #2a6bc0;
+.dark,
+.board {
+  color-scheme: dark;
+  --bg: #1b1c1a;
+  --bg-elevated: #272926;
+  --fg: #f3f0e4;
+  --muted: #b7bab0;
+  --border: #3d403b;
+  --control: #8a8e85;
+  --brand: #ffd571;
+  --brand-fill: #ffcb52;
+  --brand-on: #211800;
+  --brand-tint: #33372f;
+  --picked: #3d3a22;
+  --danger: #ff9d8f;
+  --ok: #7fdda6;
+  --warn: #ffcf70;
+  --physics: #94c2ff;
+  --physics-tint: #20384b;
+  --chemistry: #ffa5cd;
+  --chemistry-tint: #452e3b;
+  --mathematics: #ffb884;
+  --mathematics-tint: #463423;
+  --biology: #bfe48c;
+  --biology-tint: #30431f;
+  --main: #ffd571;
+  --main-tint: #40391f;
+  --advanced: #ffae9a;
+  --advanced-tint: #462f28;
+  --neet: #86dfe4;
+  --neet-tint: #1c4144;
+  --palette-not-visited: #464a44;
+  --palette-not-answered: #bf3f36;
+  --palette-answered: #2a7f4c;
+  --palette-marked: #8c4fa8;
+  --palette-answered-marked: #2f6fbb;
   --shadow: 0 16px 48px rgb(0 0 0 / 0.5);
 }
+
+.board {
+  --ledge: #b07d4b;
+  --palette-not-visited: #356051;
+  --bg: #17382e;
+  --bg-elevated: #20483c;
+  --border: #356051;
+  --control: #7fa294;
+  --muted: #b9cfc4;
+  --brand-tint: #265244;
+  background: var(--bg);
+  color: var(--fg);
+}
+.dark .board {
+  --ledge: #7a5534;
+  --bg: #143a2e;
+  --bg-elevated: #1d4a3c;
+  --border: #2f6150;
+  --brand-tint: #245345;
+}
+
+[data-tone="physics"] { --tone: var(--physics); --tone-tint: var(--physics-tint); }
+[data-tone="chemistry"] { --tone: var(--chemistry); --tone-tint: var(--chemistry-tint); }
+[data-tone="mathematics"] { --tone: var(--mathematics); --tone-tint: var(--mathematics-tint); }
+[data-tone="biology"], [data-tone="botany"], [data-tone="zoology"] { --tone: var(--biology); --tone-tint: var(--biology-tint); }
+[data-tone="main"] { --tone: var(--main); --tone-tint: var(--main-tint); }
+[data-tone="advanced"] { --tone: var(--advanced); --tone-tint: var(--advanced-tint); }
+[data-tone="neet"] { --tone: var(--neet); --tone-tint: var(--neet-tint); }
 
 @theme inline {
   --color-background: var(--bg);
@@ -70,14 +129,15 @@
   --color-control: var(--control);
   --color-brand: var(--brand);
   --color-brand-fill: var(--brand-fill);
-  --color-brand-ink: var(--brand-ink);
+  --color-brand-on: var(--brand-on);
   --color-brand-tint: var(--brand-tint);
-  --color-print: var(--print);
-  --color-print-tint: var(--print-tint);
+  --color-tone: var(--tone, var(--fg));
+  --color-tone-tint: var(--tone-tint, var(--brand-tint));
   --color-danger: var(--danger);
   --color-ok: var(--ok);
   --color-warn: var(--warn);
   --font-sans: "Archivo Variable", system-ui, sans-serif;
+  --font-hand: "Kalam", cursive;
   --font-display: "Archivo Variable", system-ui, sans-serif;
 }
 
@@ -116,8 +176,8 @@
   }
   .btn:active:not(:disabled) { scale: 0.96; }
   .btn:disabled { opacity: 0.45; cursor: not-allowed; }
-  .btn-primary { background: var(--brand-fill); color: #fff; }
-  .btn-primary:hover:not(:disabled) { background: color-mix(in oklab, var(--brand-fill) 84%, #000); }
+  .btn-primary { background: var(--brand-fill); color: var(--brand-on); }
+  .btn-primary:hover:not(:disabled) { background: color-mix(in oklab, var(--brand-fill) 88%, #b86a00); }
   .btn-secondary { background: var(--bg-elevated); border-color: var(--control); }
   .btn-secondary:hover:not(:disabled) { border-color: var(--brand); color: var(--brand); }
   .btn-ghost { background: transparent; }
@@ -165,7 +225,9 @@
     transition: background-color 120ms, border-color 120ms;
   }
   .chip:hover { border-color: var(--brand); }
-  .chip[aria-pressed="true"] { background: var(--fg); border-color: var(--fg); color: var(--bg-elevated); font-weight: 620; }
+  .chip[aria-pressed="true"] { background: var(--tone, var(--fg)); border-color: var(--tone, var(--fg)); color: var(--bg-elevated); font-weight: 620; }
+
+  .chip[data-tone="main"][aria-pressed="true"] { background: var(--brand-fill); border-color: var(--brand-fill); color: var(--brand-on); }
 
   /* The answer bubble. Filled means chosen, everywhere on the site. */
   .bubble {
@@ -188,6 +250,9 @@
   .bubble[data-state="good"] { background: var(--palette-answered); border-color: var(--palette-answered); color: #fff; }
   .bubble[data-state="bad"] { background: var(--palette-not-answered); border-color: var(--palette-not-answered); color: #fff; }
 
+  /* The year at the start of a row, in the colour of its exam. */
+  .year { background: var(--tone-tint); color: var(--tone); font-family: var(--font-display); font-weight: 800; }
+
   .option {
     display: flex;
     width: 100%;
@@ -201,7 +266,7 @@
     transition: background-color 120ms, box-shadow 120ms;
   }
   .option:not(:disabled):hover { box-shadow: inset 0 0 0 1px var(--control); }
-  .option[data-state="on"] { box-shadow: inset 0 0 0 2px var(--fg); }
+  .option[data-state="on"] { background: var(--picked); box-shadow: inset 0 0 0 2px var(--fg); }
   .option[data-state="good"] { background: color-mix(in oklab, var(--ok) 10%, var(--bg-elevated)); box-shadow: inset 0 0 0 2px var(--ok); }
   .option[data-state="bad"] { background: color-mix(in oklab, var(--danger) 8%, var(--bg-elevated)); box-shadow: inset 0 0 0 2px var(--danger); }
 
@@ -220,15 +285,29 @@
 
   .skeleton { border-radius: 0.5rem; background: color-mix(in oklab, var(--fg) 8%, transparent); }
 
-  /* Home: the answer sheet that opens papers. */
-  .omr { background: var(--bg-elevated); border-radius: 0.375rem; }
-  .omr-track {
-    background: repeating-linear-gradient(to bottom, var(--fg) 0 0.375rem, transparent 0.375rem 1.5rem);
+  /* The answer sheet that opens papers: one colour for each exam. */
+  .omr .bubble { width: 2.375rem; height: 2.375rem; border-color: var(--tone); color: var(--tone); }
+  .omr .bubble[data-state="on"],
+  .omr a:hover .bubble,
+  .omr a:focus-visible .bubble { background: var(--tone); border-color: var(--tone); color: var(--bg-elevated); }
+
+  /* Runs to both edges of the window without making the page wider. */
+  .bleed {
+    background: none;
+    border-image: linear-gradient(var(--bg) calc(100% - 0.5rem), var(--ledge) 0) fill 0 / 0 / 0 100vmax;
   }
-  .omr .bubble { width: 2.375rem; height: 2.375rem; border-color: var(--print); color: var(--print); }
-  .omr .bubble[data-state="on"] { background: var(--fg); border-color: var(--fg); color: var(--bg-elevated); }
-  .omr a:hover .bubble, .omr a:focus-visible .bubble { background: var(--fg); border-color: var(--fg); color: var(--bg-elevated); }
+
+  /* Sticks of chalk on the ledge of the board. */
+  .chalks { display: flex; gap: 0.75rem; position: absolute; right: 0; bottom: 0.5rem; }
+  .chalks span { width: 2.25rem; height: 0.4rem; border-radius: 2px 3px 3px 2px; background: var(--tone, var(--fg)); }
+
+  .sketch { overflow: visible; }
+  .sketch text { font-family: var(--font-hand); fill: var(--fg); }
+
+  .tick path { stroke-dasharray: 1; animation: draw 420ms ease-out both; }
 }
+
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }

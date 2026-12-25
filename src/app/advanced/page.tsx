@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
+import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { SectionTabs } from "@/components/ui/SectionTabs";
 import { advancedPapers } from "@/lib/advanced";
@@ -16,16 +17,16 @@ export default function AdvancedPage() {
   const questions = papers.reduce((sum, p) => sum + p.questions, 0);
   return (
     <div className="space-y-6">
-      <PageHeader title="JEE Advanced papers">
+      <PageHeader title="JEE Advanced papers" sketch={<Sketch name="incline" />}>
         Paper 1 and Paper 2 of every year from {years.at(-1)} to {years[0]}: {questions.toLocaleString("en-IN")}{" "}
         questions, each with a solution. The exam was called IIT-JEE until 2012.
       </PageHeader>
       <SectionTabs set="advanced" active="/advanced" />
       <ul className="grid gap-3 lg:grid-cols-2">
         {years.map((year) => (
-          <li key={year} className="panel flex items-center gap-1 rounded-xl p-2 sm:gap-3">
-            <h2 className="w-16 shrink-0 pl-2 sm:w-20 sm:pl-3 sm:text-2xl">{year}</h2>
-            <div className="grid flex-1 grid-cols-2">
+          <li key={year} data-tone="advanced" className="panel flex items-stretch gap-1 overflow-hidden rounded-xl sm:gap-3">
+            <h2 className="year w-18 shrink-0 content-center px-3 sm:w-26 sm:px-4 sm:text-3xl">{year}</h2>
+            <div className="grid flex-1 grid-cols-2 py-2 pr-2">
               {papers
                 .filter((p) => p.year === year)
                 .sort((a, b) => a.paper - b.paper)

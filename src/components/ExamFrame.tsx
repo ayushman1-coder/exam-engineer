@@ -12,6 +12,7 @@ import { enterFullscreen, leaveFullscreen, useCanFullscreen, useIsFullscreen } f
  */
 export function ExamFrame({
   title,
+  tone,
   kind,
   position,
   timer,
@@ -25,6 +26,8 @@ export function ExamFrame({
   children,
 }: {
   title: string;
+  /** The subject of the question: its colour runs under the header. */
+  tone?: string;
   kind: string;
   /** "12 of 75" */
   position: string;
@@ -49,7 +52,7 @@ export function ExamFrame({
 
   return (
     <div className="flex min-h-dvh flex-col">
-      <header className="panel sticky top-0 z-30 border-b border-border">
+      <header className="board sticky top-0 z-30" data-tone={tone}>
         <div className="mx-auto flex min-h-16 max-w-7xl items-center gap-1 px-1.5 py-2 sm:gap-3 sm:px-4">
           <button type="button" className="btn btn-ghost btn-icon" onClick={onExit} aria-label="Exit">
             <X aria-hidden size={22} />
@@ -81,6 +84,7 @@ export function ExamFrame({
           </button>
           {headerAction}
         </div>
+        <div aria-hidden className="h-1 bg-tone transition-colors duration-300" />
       </header>
 
       <div className="mx-auto grid w-full max-w-7xl flex-1 grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] lg:px-4">
@@ -136,7 +140,7 @@ export function SubjectButtons({
     <div className="-mx-4 overflow-x-auto px-4 [scrollbar-width:none] lg:mx-0 lg:px-0">
       <div className="flex min-w-max gap-2">
         {items.map((s) => (
-          <button key={s.key} type="button" aria-pressed={s.active} className="chip" onClick={() => onPick(s.key)}>
+          <button key={s.key} type="button" data-tone={s.key.toLowerCase()} aria-pressed={s.active} className="chip" onClick={() => onPick(s.key)}>
             {s.label} <span className="opacity-75">{s.count}</span>
           </button>
         ))}

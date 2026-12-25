@@ -46,6 +46,7 @@ export function FilterPanel({
               key={opt.value}
               type="button"
               onClick={() => toggle(opt.value)}
+              data-tone={opt.value}
               aria-pressed={on}
               className="chip"
             >
