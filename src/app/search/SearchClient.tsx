@@ -1,64 +1,121 @@
 "use client";
 
-
-import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { MathText } from "@/components/MathText";
-import { EmptyState } from "@/components/EmptyState";
+import { Suspense, useEffect, useState } from "react";
+import { QuestionPreview } from "@/components/QuestionPreview";
+import { Loading } from "@/components/ui/Loading";
+import { PageHeader } from "@/components/ui/PageHeader";
+import { apiGet } from "@/lib/client-api";
+import { count } from "@/lib/labels";
+import { startAttempt } from "@/lib/start-attempt";
+import { useRouter } from "next/navigation";
+
+type Hit = { id: string; subject_id: string; chapter_name: string | null; year: number | null; stem_latex: string };
 
 function SearchInner() {
   const sp = useSearchParams();
+  const router = useRouter();
   const [q, setQ] = useState(sp.get("q") || "");
-  const [results, setResults] = useState<any[]>([]);
+  const [done, setDone] = useState<{ q: string; total: number; hits: Hit[] } | null>(null);
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  async function run(query = q) {
-    if (!query.trim()) return;
+  async function run(query: string) {
+    const text = query.trim();
+    if (text.length < 2) return setError("Type at least two letters.");
     setLoading(true);
-    const res = await fetch(`/api/search?q=${encodeURIComponent(query)}`);
-    const data = await res.json();
-    setResults(data.results || data.questions || []);
-    setLoading(false);
+    setError(null);
+    window.history.replaceState(null, "", `?q=${encodeURIComponent(text)}`);
+    try {
+      const d = await apiGet<{ total: number; questions: Hit[] }>(`/api/search?q=${encodeURIComponent(text)}`);
+      setDone({ q: text, total: d.total, hits: d.questions || [] });
+    } catch {
+      setError("Search is not working right now. Please try again.");
+    } finally {
+      setLoading(false);
+    }
   }
 
   useEffect(() => {
-    if (sp.get("q")) run(sp.get("q") || "");
+    const first = sp.get("q");
+    if (first) void run(first);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  async function open(ids: string[], title: string) {
+    setError(null);
+    try {
+      router.push(
+        await startAttempt({ mode: "practice", sourceType: "custom", title, questionIds: ids, count: ids.length, order: "q_no" }),
+      );
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "The question did not open. Please try again.");
+    }
+  }
+
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="font-[family-name:var(--font-source-serif)] text-3xl font-semibold">Question Search</h1>
-        <p className="mt-1 text-muted">Search by keywords, question ID, chapter, year or subject terms.</p>
-      </div>
+      <PageHeader title="Search">Find JEE Main questions by a word or phrase from the question.</PageHeader>
       <form
-        className="flex flex-wrap gap-2"
+        role="search"
+        className="flex max-w-2xl gap-2"
         onSubmit={(e) => {
           e.preventDefault();
-          run();
+          void run(q);
         }}
       >
-        <input value={q} onChange={(e) => setQ(e.target.value)} className="min-w-[240px] flex-1 rounded-md border border-border bg-elevated px-3 py-2" placeholder="e.g. capacitance OR jee-main-2021..." />
-        <button className="btn btn-primary" type="submit">Search</button>
+        <input
+          type="search"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          className="field"
+          placeholder="For example, capacitor"
+          aria-label="Search questions"
+          autoFocus
+        />
+        <button className="btn btn-primary" type="submit" disabled={loading}>
+          Search
+        </button>
       </form>
-      {loading ? <p className="text-muted">Searching…</p> : null}
-      {!loading && !results.length ? <EmptyState title="No results" body="Try another keyword or a question id." /> : null}
-      <div className="space-y-3">
-        {results.map((item) => (
-          <div key={item.id} className="panel rounded-xl p-4">
-            <div className="text-xs text-muted">{item.id} · {item.subject_id} · {item.year || "—"}</div>
-            <div className="mt-2 text-sm"><MathText latex={(item.stem_latex || "").slice(0, 320)} /></div>
-          </div>
-        ))}
-      </div>
+      {error ? (
+        <p role="alert" className="text-danger">
+          {error}
+        </p>
+      ) : null}
+      {loading ? <Loading label="Searching" /> : null}
+      {!loading && done ? (
+        done.hits.length ? (
+          <>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <p aria-live="polite">
+                {count(done.total, "question")} with “{done.q}”
+                {done.total > done.hits.length ? `. Showing the first ${done.hits.length}` : ""}.
+              </p>
+              <button type="button" className="btn btn-secondary" onClick={() => open(done.hits.map((h) => h.id), `Search, ${done.q}`)}>
+                Practise these {done.hits.length}
+              </button>
+            </div>
+            <ul className="space-y-3">
+              {done.hits.map((h) => (
+                <QuestionPreview key={h.id} question={h}>
+                  <button type="button" className="btn btn-ghost -mt-2 -mr-2 px-3 text-brand" onClick={() => open([h.id], `Search, ${done.q}`)}>
+                    Open
+                  </button>
+                </QuestionPreview>
+              ))}
+            </ul>
+          </>
+        ) : (
+          <p aria-live="polite">No question has “{done.q}” in it. Try one word, or a different spelling.</p>
+        )
+      ) : null}
     </div>
   );
 }
 
 export default function SearchClient() {
   return (
-    <Suspense fallback={<p className="text-muted">Loading search…</p>}>
+    <Suspense fallback={<Loading label="Loading search" />}>
       <SearchInner />
     </Suspense>
   );

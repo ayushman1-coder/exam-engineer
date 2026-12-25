@@ -1,20 +1,29 @@
 "use client";
 
-
+import clsx from "clsx";
+import { ArrowLeft, ArrowRight, Bookmark, Download, Flag } from "lucide-react";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { ExamFrame, SubjectButtons, useArrowKeys } from "@/components/ExamFrame";
+import { MathText } from "@/components/MathText";
 import { OptionList } from "@/components/OptionList";
 import { QuestionCard } from "@/components/QuestionCard";
-import {
-  PaletteLegend,
-  QuestionPalette,
-} from "@/components/QuestionPalette";
+import { PALETTE_COLORS, PALETTE_LEGEND, PaletteLegend, QuestionPalette } from "@/components/QuestionPalette";
 import { ReportDialog } from "@/components/ReportDialog";
 import { Timer } from "@/components/Timer";
-import { MathText } from "@/components/MathText";
+import { Dialog } from "@/components/ui/Dialog";
+import { Loading } from "@/components/ui/Loading";
+import {
+  isDeviceBookmarked,
+  loadAttemptState,
+  rememberAttemptResponse,
+  rememberSubjects,
+  setDeviceBookmark,
+} from "@/lib/attempt-state";
+import { formatPct } from "@/lib/client-api";
+import { marks, subjectLabel } from "@/lib/labels";
 import { downloadAttemptPdf } from "@/lib/pdf-report";
-import { loadAttemptState, rememberAttemptResponse } from "@/lib/attempt-state";
 
 type AttemptQuestion = {
   id: string;
@@ -40,7 +49,9 @@ export default function AttemptClient() {
   const [error, setError] = useState<string | null>(null);
   const [reportOpen, setReportOpen] = useState(false);
   const [confirmSubmit, setConfirmSubmit] = useState(false);
-  const [activeSubject, setActiveSubject] = useState<string>("physics");
+  const [paletteOpen, setPaletteOpen] = useState(false);
+  // Bookmarks live in the browser's storage: this draws the button again after a change.
+  const [, setBookmarkChanges] = useState(0);
   const startedRef = useRef(0);
   const currentIdRef = useRef<string | null>(null);
   const submittingRef = useRef(false);
@@ -58,6 +69,7 @@ export default function AttemptClient() {
     const json = await res.json();
     if (!res.ok) throw new Error(json.error || "Failed to load attempt");
     rememberAttemptResponse(id, json);
+    rememberSubjects((json.items || []).map((i: any) => [i.question?.id, i.question?.subject_id]));
     setData(json);
     return json;
   }, [id]);
@@ -292,15 +304,20 @@ export default function AttemptClient() {
   }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   async function toggleBookmark() {
-    if (!current) return;
-    const method = q?.bookmarked ? "DELETE" : "POST";
+    if (!q) return;
+    const on = !bookmarked;
+    if (!setDeviceBookmark(q, on) && on) {
+      setError("The bookmark was not saved. Your browser is blocking storage for this site");
+      return;
+    }
+    setBookmarkChanges((n) => n + 1);
+    // Also kept on the server when it has a database.
     await fetch("/api/bookmarks", {
-      method,
+      method: on ? "POST" : "DELETE",
       credentials: "include",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ questionId: current.question_id }),
-    });
-    await reload();
+      body: JSON.stringify({ questionId: q.id }),
+    }).catch(() => undefined);
   }
 
   async function downloadPdf() {
@@ -358,37 +375,37 @@ export default function AttemptClient() {
     });
   }
 
-  const palette = useMemo(
-    () =>
-      questions.map((x) => ({
-        position: x.position,
-        status: x.status,
-        subjectId: x.question?.subject_id ?? null,
-      })),
-    [questions],
+  const bookmarked = Boolean(q && (q.bookmarked || isDeviceBookmarked(q.id)));
+
+  const go = (position: number) => {
+    setPaletteOpen(false);
+    void jump(position);
+    window.scrollTo({ top: 0 });
+  };
+  useArrowKeys(
+    () => index > 0 && !busy && go(index),
+    () => index < questions.length - 1 && !busy && go(index + 2),
   );
 
-  const subjectSections = useMemo(() => {
-    const order = ["physics", "chemistry", "mathematics"];
-    return order
-      .map((id) => ({
-        id,
-        label: id.charAt(0).toUpperCase() + id.slice(1),
-        items: questions.filter((q) => (q.question?.subject_id || "").toLowerCase() === id),
-      }))
-      .filter((s) => s.items.length > 0);
-  }, [questions]);
-
-  useEffect(() => {
-    const sub = (current?.question?.subject_id || "").toLowerCase();
-    if (sub) setActiveSubject(sub);
-  }, [current?.question?.subject_id]);
-
   if (error && !data) {
-    return <div className="p-6 text-danger">{error}</div>;
+    return (
+      <div className="mx-auto max-w-xl p-6">
+        <h1>This set could not be opened</h1>
+        <p className="mt-2">
+          {error}. Sets open only in the browser where they were started, and the oldest ones are removed to save space.
+        </p>
+        <Link href="/years" className="btn btn-primary mt-5">
+          Choose a paper
+        </Link>
+      </div>
+    );
   }
   if (!data || !current || !q) {
-    return <div className="p-6 text-muted">Loading attempt…</div>;
+    return (
+      <div className="p-6">
+        <Loading label="Loading questions" />
+      </div>
+    );
   }
 
   const stemImages = (q.assets || [])
@@ -396,277 +413,295 @@ export default function AttemptClient() {
     .map((a: any, i: number) => ({
       url: a.url,
       // Practice attempts use position 1…N — don't show paper Q numbers in alt text.
-      alt:
-        a.alt && !/^figure for q\d+/i.test(String(a.alt))
-          ? a.alt
-          : i === 0
-            ? "Figure"
-            : `Figure ${i + 1}`,
+      alt: a.alt && !/^figure for q\d+/i.test(String(a.alt)) ? a.alt : i === 0 ? "Figure" : `Figure ${i + 1}`,
     }));
 
-  return (
-    <div className="min-h-screen bg-background">
-      <header className="sticky top-0 z-30 border-b border-border bg-[color-mix(in_oklab,var(--bg-elevated)_90%,transparent)] backdrop-blur">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3">
-          <div>
-            <div className="text-xs tracking-wide text-muted uppercase">{attempt.mode} mode</div>
-            <div className="font-semibold">{attempt.title}</div>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            {isTest && !submitted ? (
-              <Timer endsAt={attempt.expires_at} onExpire={onExpire} />
-            ) : null}
-            <span className="text-sm text-muted capitalize">
-              {(q.subject_id || "section").replace(/_/g, " ")} · Q {current.position}/
-              {questions.length}
-            </span>
-            {!submitted && isTest ? (
-              <button className="btn btn-primary" disabled={busy} onClick={() => submit(false)} type="button">
-                Submit
-              </button>
-            ) : null}
-            {!submitted && isPractice ? (
-              <button className="btn btn-secondary" disabled={busy} onClick={() => submit(false)} type="button">
-                Finish practice
-              </button>
-            ) : null}
-            {submitted ? (
-              <>
-                <button className="btn btn-secondary" onClick={downloadPdf} type="button">
-                  Download PDF
-                </button>
-                <Link href="/history" className="btn btn-ghost">
-                  History
-                </Link>
-              </>
-            ) : null}
-            <button className="btn btn-ghost" onClick={() => router.push("/dashboard")} type="button">
-              Exit
-            </button>
-          </div>
-        </div>
-      </header>
+  const sections = ["physics", "chemistry", "mathematics"]
+    .map((key) => ({ key, items: questions.filter((x) => (x.question?.subject_id || "").toLowerCase() === key) }))
+    .filter((s) => s.items.length > 0);
+  const isDone = (x: AttemptQuestion) =>
+    x.is_correct != null || (x.selected_option != null && x.selected_option !== "") || x.numerical_value != null;
+  const doneCount = questions.filter(isDone).length;
+  // Once answers are out, the list shows right and wrong instead of the exam states.
+  const showsMarks = isPractice || submitted;
+  const colourOf = (x: AttemptQuestion) =>
+    showsMarks
+      ? x.is_correct === true
+        ? PALETTE_COLORS.answered!
+        : x.is_correct === false
+          ? PALETTE_COLORS.not_answered!
+          : PALETTE_COLORS.not_visited!
+      : PALETTE_COLORS[x.status] || PALETTE_COLORS.not_visited!;
+  const legend = showsMarks
+    ? [
+        { colour: PALETTE_COLORS.answered!, label: "Correct" },
+        { colour: PALETTE_COLORS.not_answered!, label: "Incorrect" },
+        { colour: PALETTE_COLORS.not_visited!, label: submitted ? "Not attempted" : "Not checked yet" },
+      ]
+    : PALETTE_LEGEND.map((row) => ({ colour: PALETTE_COLORS[row.status]!, label: row.label }));
 
-      {confirmSubmit ? (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4">
-          <div className="panel w-full max-w-md rounded-xl p-5">
-            <h2 className="font-[family-name:var(--font-source-serif)] text-xl font-semibold">
-              {isPractice ? "Finish practice?" : "Submit test?"}
-            </h2>
-            <p className="mt-2 text-sm text-muted">
-              {isPractice
-                ? "This ends the practice session and saves your result to history. You can still review answers you already checked."
-                : "You cannot change answers after submission. Unanswered questions will be marked unattempted."}
-            </p>
-            <div className="mt-4 flex justify-end gap-2">
-              <button className="btn btn-ghost" type="button" onClick={() => setConfirmSubmit(false)}>
-                Cancel
-              </button>
-              <button className="btn btn-primary" type="button" disabled={busy} onClick={() => submit(true)}>
-                {isPractice ? "Finish" : "Confirm submit"}
-              </button>
-            </div>
-          </div>
-        </div>
-      ) : null}
-
-      <ReportDialog
-        open={reportOpen}
-        questionId={current.question_id}
-        onClose={() => setReportOpen(false)}
+  const palette = (
+    <>
+      <p className="font-semibold">
+        {doneCount} of {questions.length} {isPractice ? "checked" : "answered"}
+      </p>
+      <PaletteLegend rows={legend} />
+      <QuestionPalette
+        onPick={(key) => go(Number(key))}
+        groups={(sections.length ? sections : [{ key: "", items: questions }]).map((section) => ({
+          label: sections.length > 1 ? subjectLabel(section.key) : undefined,
+          items: section.items.map((x) => ({
+            key: String(x.position),
+            text: x.position,
+            name: `Question ${x.position}`,
+            colour: colourOf(x),
+            current: x.position === current.position,
+          })),
+        }))}
       />
+    </>
+  );
 
-      <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)] gap-4 px-4 py-4 lg:grid-cols-[minmax(0,1fr)_300px]">
-        <div className="space-y-4">
-          {subjectSections.length > 1 ? (
-            <div className="flex flex-wrap gap-2">
-              {subjectSections.map((section) => (
-                <button
-                  key={section.id}
-                  type="button"
-                  className={
-                    activeSubject === section.id ? "btn btn-primary" : "btn btn-ghost"
-                  }
-                  onClick={() => {
-                    setActiveSubject(section.id);
-                    const first = section.items[0];
-                    if (first) void jump(first.position);
-                  }}
-                >
-                  {section.label}
-                  <span className="ml-2 text-xs opacity-80">({section.items.length})</span>
-                </button>
-              ))}
-            </div>
-          ) : null}
+  const checked = Boolean(
+    feedback && reveal && (current.selected_option != null || current.numerical_value != null || submitted),
+  );
+  const last = index >= questions.length - 1;
+  const nextButton = (primary: boolean) => (
+    <button
+      type="button"
+      className={clsx("btn ml-auto", primary ? "btn-primary" : "btn-secondary")}
+      disabled={busy || last}
+      onClick={() => go(current.position + 1)}
+    >
+      Next <ArrowRight aria-hidden size={18} />
+    </button>
+  );
 
-          <QuestionCard
-            qNo={current.position}
-            subject={q.subject_id}
-            chapter={q.chapter_name}
-            type={q.type}
-            stem={q.stem_latex}
-            images={stemImages}
-          />
-
-          {q.type === "numerical" ? (
-            <div className="panel rounded-xl p-4">
-              <label className="text-sm font-medium">
-                Numerical answer
-                <input
-                  value={numerical}
-                  disabled={submitted || practiceLocked}
-                  onChange={(e) => setNumerical(e.target.value)}
-                  className="mt-2 w-full max-w-xs rounded-md border border-border bg-elevated px-3 py-2"
-                  inputMode="decimal"
-                />
-              </label>
-            </div>
-          ) : (
-            <OptionList
-              options={q.options || []}
-              selected={selected}
-              disabled={submitted || practiceLocked}
-              onSelect={setSelected}
-              revealCorrect={Boolean(feedback) && reveal && current.selected_option != null}
-              correctOption={feedback?.correctOption}
-            />
-          )}
-
-          {feedback && reveal && (current.selected_option != null || current.numerical_value != null || submitted) ? (
-            <div className="panel rounded-xl p-4 text-sm">
-              <div
-                className={
-                  feedback.isCorrect
-                    ? "font-semibold text-ok"
-                    : feedback.isCorrect === false
-                      ? "font-semibold text-danger"
-                      : "font-semibold text-muted"
-                }
-              >
-                {feedback.isCorrect === true
-                  ? "Correct"
-                  : feedback.isCorrect === false
-                    ? "Incorrect"
-                    : submitted
-                      ? "Not graded / unattempted"
-                      : "Answer recorded"}
-              </div>
-              {feedback.correctOption ? (
-                <div className="mt-1">Correct option: {feedback.correctOption}</div>
-              ) : null}
-              {feedback.correctValue != null ? (
-                <div className="mt-1">Correct value: {feedback.correctValue}</div>
-              ) : null}
-              {feedback.solution ? (
-                <div className="mt-3">
-                  <div className="font-medium">Solution</div>
-                  <MathText latex={feedback.solution} />
-                </div>
-              ) : (
-                <div className="mt-2 text-muted">
-                  Detailed solution not available in the dataset yet.
-                </div>
-              )}
-            </div>
-          ) : null}
-
-          {submitted ? (
-            <div className="panel rounded-xl p-4">
-              <h2 className="font-semibold">Result</h2>
-              <p className="mt-2 text-sm">
-                Marks {attempt.marks_obtained ?? 0}/{attempt.total_marks ?? 0} · Accuracy{" "}
-                {attempt.accuracy == null ? "—" : `${Number(attempt.accuracy).toFixed(1)}%`} ·
-                Correct {attempt.correct_count} · Incorrect {attempt.incorrect_count} · Unattempted{" "}
-                {attempt.unattempted_count}
-              </p>
-            </div>
-          ) : null}
-
-          <div className="flex flex-wrap gap-2">
-            <button
-              className="btn btn-secondary"
-              disabled={busy || index === 0}
-              onClick={() => jump(current.position - 1)}
-              type="button"
-            >
-              Previous
+  return (
+    <>
+      <ExamFrame
+        title={attempt.title}
+        kind={submitted ? "Result" : isTest ? "Timed test" : "Practice"}
+        position={`${current.position} of ${questions.length}`}
+        timer={isTest && !submitted ? <Timer endsAt={attempt.expires_at} onExpire={onExpire} /> : null}
+        headerAction={
+          submitted ? (
+            <button type="button" className="btn btn-secondary px-3" onClick={downloadPdf} aria-label="Download PDF report">
+              <Download aria-hidden size={18} /> <span className="max-sm:hidden">PDF report</span>
             </button>
-            {isPractice ? (
-              <button
-                className="btn btn-primary"
-                disabled={busy || !canCheckPractice}
-                onClick={() => saveAnswer({})}
-                type="button"
-                title="Check this answer and stay on this question"
-              >
-                Submit
-              </button>
+          ) : (
+            <button
+              type="button"
+              className={clsx("btn px-3 sm:px-4", isTest ? "btn-primary" : "btn-secondary")}
+              disabled={busy}
+              onClick={() => submit(false)}
+            >
+              {isTest ? "Submit" : "Finish"}
+            </button>
+          )
+        }
+        onExit={() => router.push(attempt.paper_id ? `/papers/${attempt.paper_id}` : "/dashboard")}
+        sections={
+          <SubjectButtons
+            onPick={(key) => go(sections.find((s) => s.key === key)!.items[0]!.position)}
+            items={sections.map((s) => ({
+              key: s.key,
+              label: subjectLabel(s.key),
+              count: s.items.length,
+              active: (q.subject_id || "").toLowerCase() === s.key,
+            }))}
+          />
+        }
+        palette={palette}
+        paletteOpen={paletteOpen}
+        onPaletteOpen={setPaletteOpen}
+        actions={
+          <>
+            <button
+              type="button"
+              className="btn btn-secondary btn-icon"
+              disabled={busy || index === 0}
+              onClick={() => go(current.position - 1)}
+              aria-label="Previous question"
+            >
+              <ArrowLeft aria-hidden size={20} />
+            </button>
+            {submitted || practiceLocked ? (
+              nextButton(true)
+            ) : isPractice ? (
+              <>
+                <button
+                  type="button"
+                  className="btn btn-primary max-sm:flex-1"
+                  disabled={busy || !canCheckPractice}
+                  onClick={() => saveAnswer({})}
+                >
+                  Check answer
+                </button>
+                {nextButton(false)}
+              </>
             ) : (
               <>
                 <button
-                  className="btn btn-primary"
-                  disabled={busy || submitted}
-                  onClick={() => saveAnswer({ andNext: true })}
                   type="button"
+                  className="btn btn-secondary px-3 sm:px-4"
+                  disabled={busy}
+                  onClick={() => saveAnswer({ markForReview: true, andNext: true })}
                 >
-                  Save & Next
+                  Mark for review
                 </button>
                 <button
-                  className="btn btn-ghost"
-                  disabled={busy || submitted}
-                  onClick={() => saveAnswer({ markForReview: true, andNext: true })}
                   type="button"
-                  title="Mark for review and go to next question"
+                  className="btn btn-ghost px-3 max-sm:order-last max-sm:w-full"
+                  disabled={busy || (selected == null && numerical === "")}
+                  onClick={() => saveAnswer({ clear: true })}
                 >
-                  Mark for review & Next
+                  Clear answer
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-primary ml-auto max-sm:flex-1"
+                  disabled={busy}
+                  onClick={() => saveAnswer({ andNext: true })}
+                >
+                  {last ? "Save" : "Save and next"}
                 </button>
               </>
             )}
-            <button
-              className="btn btn-secondary"
-              disabled={busy || index >= questions.length - 1}
-              onClick={() => jump(current.position + 1)}
-              type="button"
-            >
-              Next
-            </button>
-            {!isPractice || !practiceLocked ? (
-              <button
-                className="btn btn-ghost"
-                disabled={busy || submitted || practiceLocked}
-                onClick={() => saveAnswer({ clear: true })}
-                type="button"
-              >
-                Clear
-              </button>
-            ) : null}
-            <button className="btn btn-ghost" onClick={toggleBookmark} type="button">
-              {q.bookmarked ? "Remove bookmark" : "Bookmark"}
-            </button>
-            <button className="btn btn-danger" onClick={() => setReportOpen(true)} type="button">
-              Report
-            </button>
-          </div>
-          {error ? <p className="text-sm text-danger">{error}</p> : null}
-        </div>
+          </>
+        }
+      >
+        {submitted ? (
+          <section className="panel rounded-xl p-4 sm:p-6">
+            <h2>Your score</h2>
+            <p className="mt-1 font-display text-4xl font-extrabold">
+              {marks(attempt.marks_obtained)}{" "}
+              <span className="text-xl font-semibold text-muted">out of {attempt.total_marks ?? 0}</span>
+            </p>
+            <dl className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
+              {[
+                ["Correct", attempt.correct_count],
+                ["Incorrect", attempt.incorrect_count],
+                ["Not attempted", attempt.unattempted_count],
+                ["Accuracy", formatPct(attempt.accuracy)],
+              ].map(([name, value]) => (
+                <div key={name}>
+                  <dt className="text-sm text-muted">{name}</dt>
+                  <dd className="font-display text-xl font-bold">{value}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-4">Open any question to see its answer and solution.</p>
+          </section>
+        ) : null}
 
-        <aside className="space-y-3">
-          <QuestionPalette
-            items={palette}
-            current={current.position}
-            onJump={jump}
-            groupBySubject={subjectSections.length > 1}
-            activeSubject={activeSubject}
-            onSubjectChange={(subject) => {
-              setActiveSubject(subject);
-              const first = subjectSections.find((s) => s.id === subject)?.items[0];
-              if (first) void jump(first.position);
-            }}
+        <QuestionCard
+          qNo={current.position}
+          subject={q.subject_id}
+          chapter={q.chapter_name}
+          type={q.type}
+          stem={q.stem_latex}
+          images={stemImages}
+          tools={
+            <>
+              <button
+                type="button"
+                className="btn btn-ghost btn-icon"
+                aria-pressed={bookmarked}
+                aria-label={bookmarked ? "Remove bookmark" : "Bookmark this question"}
+                title={bookmarked ? "Remove bookmark" : "Bookmark this question"}
+                onClick={toggleBookmark}
+              >
+                <Bookmark aria-hidden size={20} fill={bookmarked ? "currentColor" : "none"} />
+              </button>
+              <button
+                type="button"
+                className="btn btn-ghost btn-icon"
+                aria-label="Report a mistake in this question"
+                title="Report a mistake"
+                onClick={() => setReportOpen(true)}
+              >
+                <Flag aria-hidden size={20} />
+              </button>
+            </>
+          }
+        />
+
+        {q.type === "numerical" ? (
+          <label className="panel block rounded-xl p-4 font-semibold sm:px-6">
+            Your answer
+            <input
+              value={numerical}
+              disabled={submitted || practiceLocked}
+              onChange={(e) => setNumerical(e.target.value)}
+              className="field mt-2 max-w-xs text-lg font-normal"
+              inputMode="decimal"
+              autoComplete="off"
+              placeholder="Enter a number"
+            />
+          </label>
+        ) : (
+          <OptionList
+            options={q.options || []}
+            selected={selected}
+            disabled={submitted || practiceLocked}
+            onSelect={setSelected}
+            revealCorrect={Boolean(feedback) && reveal && (current.selected_option != null || submitted)}
+            correctOption={feedback?.correctOption}
           />
-          <PaletteLegend />
-        </aside>
-      </div>
-    </div>
+        )}
+
+        {checked ? (
+          <section className="panel rounded-xl p-4 sm:p-6" aria-live="polite">
+            <h2
+              className={
+                feedback.isCorrect ? "text-ok" : feedback.isCorrect === false ? "text-danger" : undefined
+              }
+            >
+              {feedback.isCorrect === true ? "Correct" : feedback.isCorrect === false ? "Incorrect" : "Not attempted"}
+            </h2>
+            {feedback.correctOption ? <p className="mt-1">Correct option: {feedback.correctOption}</p> : null}
+            {feedback.correctValue != null ? <p className="mt-1">Correct answer: {feedback.correctValue}</p> : null}
+            {feedback.solution ? (
+              <div className="mt-5">
+                <h3>Solution</h3>
+                <div className="mt-2 max-w-[78ch] overflow-x-auto leading-7">
+                  <MathText latex={feedback.solution} />
+                </div>
+              </div>
+            ) : (
+              <p className="mt-2">A worked solution is not available for this question yet.</p>
+            )}
+          </section>
+        ) : null}
+
+        {error ? (
+          <p className="text-danger" role="alert">
+            {error}
+          </p>
+        ) : null}
+      </ExamFrame>
+
+      <Dialog
+        open={confirmSubmit}
+        onClose={() => setConfirmSubmit(false)}
+        title={isPractice ? "Finish practice?" : "Submit test?"}
+      >
+        <p className="mt-2">
+          {isPractice
+            ? `You checked ${doneCount} of ${questions.length} questions. You can still read every solution afterwards.`
+            : `You answered ${doneCount} of ${questions.length} questions. You cannot change answers after you submit.`}
+        </p>
+        <div className="mt-6 flex justify-end gap-2">
+          <button className="btn btn-ghost" type="button" onClick={() => setConfirmSubmit(false)}>
+            Keep going
+          </button>
+          <button className="btn btn-primary" type="button" disabled={busy} onClick={() => submit(true)}>
+            {isPractice ? "Finish practice" : "Submit test"}
+          </button>
+        </div>
+      </Dialog>
+      <ReportDialog open={reportOpen} questionId={current.question_id} onClose={() => setReportOpen(false)} />
+    </>
   );
 }

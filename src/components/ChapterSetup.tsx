@@ -1,0 +1,66 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useState } from "react";
+import { count } from "@/lib/labels";
+import { startAttempt } from "@/lib/start-attempt";
+import { FilterPanel } from "./FilterPanel";
+import { SetSize } from "./SetSize";
+
+/** Choose years and a number of questions from one JEE Main chapter, then start. */
+export function ChapterSetup({ id, title, yearCounts }: { id: string; title: string; yearCounts: Record<string, number> }) {
+  const router = useRouter();
+  const all = Object.keys(yearCounts).sort((a, b) => Number(b) - Number(a));
+  const [years, setYears] = useState<string[]>([]);
+  const [size, setSize] = useState(20);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const available = (years.length ? years : all).reduce((n, y) => n + (yearCounts[y] || 0), 0);
+  const take = Math.min(size, available, 100);
+
+  async function start(mode: "practice" | "test") {
+    setBusy(true);
+    setError(null);
+    try {
+      router.push(
+        await startAttempt({
+          mode,
+          sourceType: "chapter",
+          title,
+          count: take,
+          order: "random",
+          durationSeconds: mode === "test" ? Math.max(take * 2 * 60, 600) : null,
+          filter: { chapterIds: [id], years: years.length ? years.map(Number) : undefined },
+        }),
+      );
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "The questions did not open. Please try again.");
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="panel max-w-3xl space-y-6 rounded-xl p-5 sm:p-6">
+      <SetSize value={size} onChange={setSize} max={100} />
+      <div>
+        <FilterPanel title="Years" options={all.map((y) => ({ value: y, label: y }))} selected={years} onChange={setYears} />
+        <p className="mt-2 text-sm text-muted">
+          {years.length ? `${count(available, "question")} in these years` : `All years, ${count(available, "question")}`}
+        </p>
+      </div>
+      <div className="flex flex-wrap items-center gap-2">
+        <button type="button" className="btn btn-primary" disabled={busy || !take} onClick={() => start("practice")}>
+          Practise {count(take, "question")}
+        </button>
+        <button type="button" className="btn btn-secondary" disabled={busy || !take} onClick={() => start("test")}>
+          Take as a {Math.max(take * 2, 10)}-minute test
+        </button>
+      </div>
+      {error ? (
+        <p role="alert" className="text-danger">
+          {error}
+        </p>
+      ) : null}
+    </div>
+  );
+}

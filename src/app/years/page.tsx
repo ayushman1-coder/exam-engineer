@@ -1,58 +1,35 @@
-"use client";
-
+import type { Metadata } from "next";
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import { EmptyState } from "@/components/EmptyState";
+import { PageHeader } from "@/components/ui/PageHeader";
+import { SectionTabs } from "@/components/ui/SectionTabs";
+import { catalogYears } from "@/lib/catalog";
+import { count } from "@/lib/labels";
+
+export const metadata: Metadata = {
+  title: "JEE Main papers by year — Exam Engineer",
+  description: "Every JEE Main and AIEEE paper by year, date and shift, with answers and solutions.",
+};
 
 export default function YearsPage() {
-  const [years, setYears] = useState<any[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    fetch("/api/meta/years", { credentials: "include" })
-      .then(async (r) => {
-        const d = await r.json();
-        if (!r.ok) throw new Error(d.error || "Failed to load years");
-        setYears(d.years || []);
-      })
-      .catch((e) => setError(String(e.message || e)))
-      .finally(() => setLoading(false));
-  }, []);
-
+  const years = catalogYears();
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="font-[family-name:var(--font-source-serif)] text-3xl font-semibold">
-          PYQ by Year
-        </h1>
-        <p className="mt-1 text-muted">
-          Browse official JEE Main papers by year, session, date and shift.
-        </p>
-      </div>
-      {error ? <p className="text-sm text-danger">{error}</p> : null}
-      {loading ? (
-        <p className="text-muted">Loading years…</p>
-      ) : error ? null : !years.length ? (
-        <EmptyState title="No papers yet" body="Import the PYQ dataset to populate years." />
-      ) : (
-        <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-          {years.map((y) => (
-            <Link
-              key={y.year}
-              href={`/years/${y.year}`}
-              className="panel rounded-xl p-4 transition hover:-translate-y-0.5"
-            >
-              <div className="font-[family-name:var(--font-source-serif)] text-3xl font-semibold">
-                {y.year}
-              </div>
-              <div className="mt-2 text-sm text-muted">
-                {y.paperCount} papers · {y.questionCount} questions
-              </div>
+      <PageHeader title="JEE Main papers">
+        Choose a year, then the date and shift. The exam was called AIEEE until 2012.
+      </PageHeader>
+      <SectionTabs set="main" active="/years" />
+      <ul className="-mx-3.5 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
+        {years.map((y) => (
+          <li key={y.year}>
+            <Link href={`/years/${y.year}`} className="row">
+              <span className="font-display text-2xl font-bold">{y.year}</span>
+              <span className="text-right text-muted">
+                {count(y.paperCount, "paper")}, {count(y.questionCount, "question")}
+              </span>
             </Link>
-          ))}
-        </div>
-      )}
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

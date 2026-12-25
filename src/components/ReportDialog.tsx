@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import { Dialog } from "./ui/Dialog";
 
 const CATEGORIES = [
-  "Wrong answer key",
-  "Typo / OCR error",
+  "Wrong answer",
+  "Typing mistake",
   "Missing figure",
   "Incorrect solution",
   "Other",
@@ -26,8 +27,6 @@ export function ReportDialog({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  if (!open) return null;
-
   async function submit() {
     setBusy(true);
     setError(null);
@@ -42,31 +41,25 @@ export function ReportDialog({
           details: details.trim() || null,
         }),
       });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || "Could not submit report");
+      if (!res.ok) throw new Error("The report was not sent. Reports are not available right now.");
       onSubmitted?.();
       onClose();
       setDetails("");
     } catch (e) {
-      setError(e instanceof Error ? e.message : "Could not submit report");
+      setError(e instanceof Error ? e.message : "The report was not sent");
     } finally {
       setBusy(false);
     }
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4">
-      <div className="panel w-full max-w-md rounded-xl p-5 shadow-lg" role="dialog" aria-modal="true">
-        <h2 className="font-[family-name:var(--font-source-serif)] text-xl font-semibold">
-          Report question
-        </h2>
-        <p className="mt-1 text-xs text-muted">ID: {questionId}</p>
-        <label className="mt-4 block text-sm">
-          Category
+    <Dialog open={open} onClose={onClose} title="Report this question">
+        <label className="mt-4 block font-semibold">
+          What is wrong?
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value)}
-            className="mt-1 w-full rounded-md border border-border bg-elevated px-3 py-2"
+            className="field mt-1"
           >
             {CATEGORIES.map((c) => (
               <option key={c} value={c}>
@@ -75,26 +68,25 @@ export function ReportDialog({
             ))}
           </select>
         </label>
-        <label className="mt-3 block text-sm">
+        <label className="mt-4 block font-semibold">
           Details (optional)
           <textarea
             value={details}
             onChange={(e) => setDetails(e.target.value)}
             rows={4}
-            className="mt-1 w-full rounded-md border border-border bg-elevated px-3 py-2"
+            className="field mt-1"
             placeholder="Describe what looks wrong…"
           />
         </label>
         {error ? <p className="mt-2 text-sm text-danger">{error}</p> : null}
-        <div className="mt-4 flex justify-end gap-2">
+        <div className="mt-6 flex justify-end gap-2">
           <button type="button" className="btn btn-ghost" onClick={onClose} disabled={busy}>
             Cancel
           </button>
-          <button type="button" className="btn btn-danger" onClick={submit} disabled={busy}>
-            {busy ? "Sending…" : "Submit report"}
+          <button type="button" className="btn btn-primary" onClick={submit} disabled={busy}>
+            {busy ? "Sending…" : "Send report"}
           </button>
         </div>
-      </div>
-    </div>
+    </Dialog>
   );
 }

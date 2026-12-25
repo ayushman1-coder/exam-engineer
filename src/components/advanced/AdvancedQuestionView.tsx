@@ -1,6 +1,7 @@
 "use client";
 
 import clsx from "clsx";
+import { Check } from "lucide-react";
 import { AdvancedText } from "./AdvancedText";
 import { TYPE_LABEL } from "@/lib/advanced-types";
 import type {
@@ -22,7 +23,7 @@ export function markingText(m: AdvancedMarking) {
     parts.push(`${signed(m.perRow.correct)} for each correct row`);
   }
   if (m.partial.length) parts.push("partial marks for some correct options and no wrong one");
-  return parts.join(" · ");
+  return parts.join(", ");
 }
 
 function ItemBody({ item }: { item: AdvancedOption }) {
@@ -120,29 +121,30 @@ export function AdvancedQuestionView({
 
   return (
     <div className="space-y-4">
-      <div className="panel rounded-xl p-4 sm:p-5">
-        <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted">
-          <span className="rounded bg-[color-mix(in_oklab,var(--brand)_12%,transparent)] px-2 py-0.5 font-semibold text-brand-ink">
-            Q{number ?? q.number}
-          </span>
-          {source ? <span className="font-medium text-fg">{source}</span> : null}
-          {typeof q.section === "string" ? (
-            <span className="font-medium text-fg">
-              Section {q.section}
-              {q.section === "B" ? " (any 10 of 15 are marked)" : ""}
-            </span>
-          ) : null}
-          <span className="font-medium">{TYPE_LABEL[q.type]}</span>
-          <span>{written ? "Write your answer, then compare it with the model answer" : markingText(q.marking)}</span>
+      <div className="panel rounded-xl p-4 sm:p-6">
+        <div className="mb-3">
+          <h2>Question {number ?? q.number}</h2>
+          <p className="text-sm text-muted">
+            {[
+              source,
+              typeof q.section === "string"
+                ? `Section ${q.section}${q.section === "B" ? " (any 10 of 15 are marked)" : ""}`
+                : null,
+              TYPE_LABEL[q.type],
+              written ? "Write your answer, then compare it with the model answer" : markingText(q.marking),
+            ]
+              .filter(Boolean)
+              .join(". ")}
+          </p>
         </div>
         {passage ? (
-          <div className="mb-4 rounded-lg border border-border bg-[color-mix(in_oklab,var(--brand)_5%,transparent)] p-4">
-            <div className="mb-2 text-sm font-semibold">Passage</div>
+          <div className="mb-5 rounded-lg bg-background p-4">
+            <h3 className="mb-2">Passage</h3>
             <AdvancedText text={passage.text} images={passage.images} />
             {passage.note ? <p className="mt-3 text-xs text-muted">{passage.note}</p> : null}
           </div>
         ) : null}
-        <AdvancedText text={q.stem} images={q.images} className="text-[1.05rem]" />
+        <AdvancedText text={q.stem} images={q.images} className="max-w-[78ch] text-lg" />
         {lists.length ? (
           <div className={clsx("mt-4 grid grid-cols-1 gap-3", lists.length === 3 ? "md:grid-cols-3" : "sm:grid-cols-2")}>
             {lists.map((k) => (
@@ -163,6 +165,7 @@ export function AdvancedQuestionView({
             const on = chosen.includes(opt.key);
             const good = locked && right.includes(opt.key);
             const bad = locked && on && !good && !result?.cancelled;
+            const state = good ? "good" : bad ? "bad" : on ? "on" : undefined;
             return (
               <button
                 key={opt.key}
@@ -171,25 +174,13 @@ export function AdvancedQuestionView({
                 aria-checked={on}
                 disabled={locked}
                 onClick={() => pick(opt.key)}
-                className={clsx(
-                  "adv-option flex w-full items-start gap-3 rounded-xl border px-3 py-2.5 text-left transition",
-                  on
-                    ? "border-brand bg-[color-mix(in_oklab,var(--brand)_10%,transparent)]"
-                    : "border-border bg-elevated",
-                  good && "border-ok bg-[color-mix(in_oklab,var(--ok)_12%,transparent)]",
-                  bad && "border-danger bg-[color-mix(in_oklab,var(--danger)_10%,transparent)]",
-                )}
+                className="adv-option option"
+                data-state={state}
               >
-                <span
-                  className={clsx(
-                    "inline-flex h-7 w-7 shrink-0 items-center justify-center border text-sm font-semibold",
-                    multi ? "rounded-md" : "rounded-full",
-                    on ? "border-brand bg-brand text-white" : "border-border",
-                  )}
-                >
+                <span className={clsx("bubble", multi && "bubble-square")} data-state={state}>
                   {opt.key}
                 </span>
-                <div className="min-w-0 flex-1 overflow-x-auto overflow-y-hidden pt-0.5">
+                <div className="min-w-0 flex-1 self-center overflow-x-auto overflow-y-hidden text-[1.0625rem]">
                   <ItemBody item={opt} />
                 </div>
               </button>
@@ -229,12 +220,12 @@ export function AdvancedQuestionView({
                           disabled={locked}
                           onClick={() => toggleCell(r.key, c.key)}
                           className={clsx(
-                            "h-10 w-10 rounded-md border text-base font-bold",
-                            on ? "bg-brand text-white" : "bg-elevated",
-                            good ? "border-ok ring-2 ring-ok" : on ? "border-brand" : "border-border",
+                            "size-11 rounded-md border text-base font-bold",
+                            on ? "bg-fg text-elevated" : "bg-elevated",
+                            good ? "border-ok ring-2 ring-ok" : on ? "border-fg" : "border-control",
                           )}
                         >
-                          {on ? "✓" : ""}
+                          {on ? <Check aria-hidden size={20} className="mx-auto" /> : null}
                         </button>
                       </td>
                     );
@@ -275,26 +266,24 @@ export function AdvancedQuestionView({
                 const v = e.target.value.replace(/[^0-9.,+\-−]/g, "").slice(0, 16);
                 onChange(v ? { value: v } : {});
               }}
-              className="w-full rounded-md border border-border bg-elevated px-3 py-2 disabled:opacity-80"
+              className="field text-lg"
             />
           </div>
         </div>
       ) : null}
 
       {result && written ? (
-        <div className="panel rounded-xl p-4 sm:p-5">
+        <div className="panel rounded-xl p-4 sm:p-6">
           {result.note ? <p className="mb-2 text-sm text-muted">{result.note}</p> : null}
-          <h3 className="mb-2 font-semibold">Model answer</h3>
+          <h3 className="mb-2">Model answer</h3>
           <AdvancedText text={result.solution} />
         </div>
       ) : null}
 
       {result && !written ? (
-        <div className="panel rounded-xl p-4 sm:p-5">
+        <div className="panel rounded-xl p-4 sm:p-6">
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <span className={clsx("font-semibold", OUTCOME[result.outcome].tone)}>
-              {OUTCOME[result.outcome].label}
-            </span>
+            <h2 className={OUTCOME[result.outcome].tone}>{OUTCOME[result.outcome].label}</h2>
             <span className="text-sm text-muted">Marks: {signed(result.marks)}</span>
           </div>
           <div className="mt-2">
@@ -308,7 +297,7 @@ export function AdvancedQuestionView({
             </p>
           ) : null}
           {result.note ? <p className="mt-2 text-sm text-muted">{result.note}</p> : null}
-          <h3 className="mt-4 mb-2 font-semibold">Solution</h3>
+          <h3 className="mt-5 mb-2">Solution</h3>
           <AdvancedText text={result.solution} />
         </div>
       ) : null}

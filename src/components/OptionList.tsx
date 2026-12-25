@@ -1,6 +1,5 @@
 "use client";
 
-import clsx from "clsx";
 import { MathText } from "./MathText";
 
 /** True when latex is usable on its own (not empty / placeholder OCR). */
@@ -29,7 +28,7 @@ export function OptionList({
   disabled?: boolean;
 }) {
   return (
-    <div className="grid gap-1.5">
+    <div className="grid gap-2" role="radiogroup" aria-label="Choose one option">
       {options.map((opt) => {
         const isSelected = selected === opt.label;
         // "A,B" means that both options are accepted.
@@ -39,37 +38,36 @@ export function OptionList({
         const showLatex = hasUsableLatex(opt.latex);
         // Prefer text latex when usable; if latex is empty/broken, show the option figure.
         const showImage = Boolean(opt.image_url) && !showLatex;
+        const state = isCorrect ? "good" : isWrong ? "bad" : isSelected ? "on" : undefined;
         return (
           <button
             key={opt.label}
             type="button"
             disabled={disabled}
             onClick={() => onSelect?.(opt.label)}
-            className={clsx(
-              "flex w-full items-start gap-3 rounded-xl border px-3 py-2.5 text-left transition",
-              isSelected ? "border-brand bg-[color-mix(in_oklab,var(--brand)_10%,transparent)]" : "border-border bg-elevated",
-              isCorrect && "border-ok bg-[color-mix(in_oklab,var(--ok)_12%,transparent)]",
-              isWrong && "border-danger bg-[color-mix(in_oklab,var(--danger)_10%,transparent)]",
-            )}
+            role="radio"
+            aria-checked={isSelected}
+            className="option"
+            data-state={state}
           >
-            <span className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-border text-sm font-semibold">
+            <span className="bubble" data-state={state}>
               {opt.label}
             </span>
-            <div className="min-w-0 flex-1 leading-snug [&_.katex-display]:my-0 [&_.math-display]:my-1 [&_.math-display]:overflow-x-auto [&_.katex]:text-[0.95em]">
+            <div className="min-w-0 flex-1 self-center text-[1.0625rem] leading-snug [&_.katex-display]:my-0 [&_.math-display]:my-1 [&_.math-display]:overflow-x-auto [&_.katex]:text-[0.95em]">
               {showLatex ? <MathText latex={opt.latex!} /> : null}
               {showImage ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
                   src={opt.image_url!}
                   alt={`Option ${opt.label}`}
-                  className="mt-1 max-h-48 max-w-full rounded border border-border bg-white p-2"
+                  className="mt-1 max-h-48 max-w-full rounded bg-white p-2"
                   onError={(e) => {
                     (e.currentTarget as HTMLImageElement).style.display = "none";
                   }}
                 />
               ) : null}
               {!showLatex && !showImage ? (
-                <span className="text-sm text-muted">Option image unavailable</span>
+                <span className="text-sm text-muted">This option’s picture is missing</span>
               ) : null}
             </div>
           </button>
