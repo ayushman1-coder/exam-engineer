@@ -219,7 +219,7 @@ function packFileNames(id: string) {
   return encoded === decoded ? [encoded] : [encoded, decoded];
 }
 
-async function readLocalFile(relPath: string): Promise<Buffer | null> {
+export async function readLocalFile(relPath: string): Promise<Buffer | null> {
   const candidates = [
     path.join(process.cwd(), "seed", "catalog", relPath),
     path.join(process.cwd(), "public", "__catalog", relPath),
@@ -242,7 +242,7 @@ async function readLocalPack(kind: "papers" | "chapters", id: string): Promise<B
   return null;
 }
 
-async function readAssetFile(relPath: string): Promise<Buffer | null> {
+export async function readAssetFile(relPath: string): Promise<Buffer | null> {
   try {
     const { getCloudflareContext } = await import("@opennextjs/cloudflare");
     const assets = getCloudflareContext().env.ASSETS;
@@ -285,7 +285,10 @@ async function readPack(kind: "papers" | "chapters", id: string): Promise<Questi
     const parsed = JSON.parse(gunzipSync(buf).toString("utf8")) as {
       questions: QuestionDetail[];
     };
-    return parsed.questions || [];
+    // A wrong numerical answer costs a mark only since 2022.
+    return (parsed.questions || []).map((q) =>
+      q.type === "numerical" ? { ...q, negative_marks: (q.year ?? 0) >= 2022 ? 1 : 0 } : q,
+    );
   })();
   packCache.set(key, pending);
   if (packCache.size > PACK_CACHE_LIMIT) {

@@ -2,10 +2,12 @@
 
 import clsx from "clsx";
 import { Check } from "lucide-react";
+import { MathText } from "@/components/MathText";
 import { AdvancedText } from "./AdvancedText";
 import { TYPE_LABEL } from "@/lib/advanced-types";
 import type {
   AdvancedAnswer,
+  AdvancedImage,
   AdvancedMarking,
   AdvancedOption,
   AdvancedPassage,
@@ -26,8 +28,33 @@ export function markingText(m: AdvancedMarking) {
   return parts.join(", ");
 }
 
-function ItemBody({ item }: { item: AdvancedOption }) {
-  return <AdvancedText text={item.text || ""} images={item.image ? [item.image] : undefined} />;
+/** Question text of any exam. JEE Main text goes through its own clean-up. */
+function RichText({
+  text,
+  images,
+  format,
+  className,
+}: {
+  text: string;
+  images?: AdvancedImage[];
+  format?: "main";
+  className?: string;
+}) {
+  if (format !== "main") return <AdvancedText text={text} images={images} className={className} />;
+  return (
+    <div className={clsx("overflow-x-auto leading-7 [&_.math-display]:max-w-full", className)}>
+      {text ? <MathText latex={text} /> : null}
+      {images?.map((img) => (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img key={img.url} src={img.url} alt={img.alt} className="adv-figure max-h-96 w-auto" />
+      ))}
+    </div>
+  );
+}
+
+function ItemBody({ item, format }: { item: AdvancedOption; format?: "main" }) {
+  if (!item.text && !item.image) return <span className="text-muted">This option’s picture is missing</span>;
+  return <RichText text={item.text || ""} images={item.image ? [item.image] : undefined} format={format} />;
 }
 
 function ListColumn({ title, items }: { title: string; items: AdvancedOption[] }) {
@@ -144,7 +171,7 @@ export function AdvancedQuestionView({
             {passage.note ? <p className="mt-3 text-xs text-muted">{passage.note}</p> : null}
           </div>
         ) : null}
-        <AdvancedText text={q.stem} images={q.images} className="max-w-[78ch] text-lg" />
+        <RichText format={q.format} text={q.stem} images={q.images} className="max-w-[78ch] text-lg" />
         {lists.length ? (
           <div className={clsx("mt-4 grid grid-cols-1 gap-3", lists.length === 3 ? "md:grid-cols-3" : "sm:grid-cols-2")}>
             {lists.map((k) => (
@@ -181,7 +208,7 @@ export function AdvancedQuestionView({
                   {opt.key}
                 </span>
                 <div className="min-w-0 flex-1 self-center overflow-x-auto overflow-y-hidden text-[1.0625rem]">
-                  <ItemBody item={opt} />
+                  <ItemBody item={opt} format={q.format} />
                 </div>
               </button>
             );
@@ -298,7 +325,7 @@ export function AdvancedQuestionView({
           ) : null}
           {result.note ? <p className="mt-2 text-sm text-muted">{result.note}</p> : null}
           <h3 className="mt-5 mb-2">Solution</h3>
-          <AdvancedText text={result.solution} />
+          <RichText format={q.format} text={result.solution} />
         </div>
       ) : null}
     </div>

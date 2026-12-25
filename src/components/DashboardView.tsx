@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { deviceBookmarks, deviceIncorrectIds, deviceStats, type DeviceStats } from "@/lib/attempt-state";
 import { loadSummary, type PaperSummary } from "@/lib/advanced-progress";
+import { customSetHref, loadCustomSets } from "@/lib/custom-sets";
 import { formatDuration } from "@/lib/client-api";
 import { marks, subjectLabel } from "@/lib/labels";
 import { useAttempts } from "@/lib/use-attempts";
@@ -22,7 +23,8 @@ export function DashboardView({ sets }: { sets: Set[] }) {
 
   useEffect(() => {
     setStats(deviceStats());
-    setUsed(sets.map((s) => ({ ...s, summary: loadSummary(s.id) })).filter((s) => s.summary.checked || s.summary.lastTest));
+    const custom = loadCustomSets().map((s) => ({ id: s.id, name: s.title, href: customSetHref(s), total: s.ids.length }));
+    setUsed([...custom, ...sets].map((s) => ({ ...s, summary: loadSummary(s.id) })).filter((s) => s.summary.checked || s.summary.lastTest));
     setSaved({ wrong: deviceIncorrectIds().length, bookmarks: deviceBookmarks().length });
   }, [sets]);
 
@@ -68,7 +70,7 @@ export function DashboardView({ sets }: { sets: Set[] }) {
       <div className="grid items-start gap-10 lg:grid-cols-2">
         {used.length ? (
           <section>
-            <h2 className="mb-3">JEE Advanced and NEET</h2>
+            <h2 className="mb-3">JEE Advanced, NEET and mixed tests</h2>
             <ul className="panel rounded-xl p-2">
               {used.slice(0, 8).map((s) => (
                 <li key={s.id}>

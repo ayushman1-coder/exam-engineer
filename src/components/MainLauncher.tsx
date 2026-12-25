@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { deviceAttempts, type DeviceAttempt } from "@/lib/attempt-state";
+import { enterFullscreenIfWanted, leaveFullscreen } from "@/lib/fullscreen";
 import { startAttempt } from "@/lib/start-attempt";
 import { ModeChoice } from "./PaperPage";
 import { Dialog } from "./ui/Dialog";
@@ -21,6 +22,7 @@ export function MainLauncher({ paperId, title, seconds, rules }: { paperId: stri
   const saved = (mode: string) => unfinished.find((a) => a.mode === mode);
 
   async function start(mode: "practice" | "test") {
+    enterFullscreenIfWanted();
     setBusy(true);
     setError(null);
     try {
@@ -35,6 +37,7 @@ export function MainLauncher({ paperId, title, seconds, rules }: { paperId: stri
         }),
       );
     } catch (e) {
+      leaveFullscreen();
       setError(e instanceof Error ? e.message : "The paper did not open. Please try again.");
       setBusy(false);
       setOpen(false);
@@ -46,7 +49,10 @@ export function MainLauncher({ paperId, title, seconds, rules }: { paperId: stri
     return (
       <div className="flex flex-wrap gap-2">
         {last ? (
-          <button type="button" className="btn btn-primary" onClick={() => router.push(`/attempt/${last.id}`)}>
+          <button type="button" className="btn btn-primary" onClick={() => {
+              enterFullscreenIfWanted();
+              router.push(`/attempt/${last.id}`);
+            }}>
             Continue {mode}
           </button>
         ) : null}

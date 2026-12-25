@@ -1,16 +1,7 @@
 "use client";
 
+import { hasUsableLatex } from "@/lib/option-text";
 import { MathText } from "./MathText";
-
-/** True when latex is usable on its own (not empty / placeholder OCR). */
-function hasUsableLatex(latex: string | null | undefined): boolean {
-  const t = (latex || "").trim();
-  if (!t) return false;
-  if (/^(image|figure|see\s*figure|diagram|\.+\s*)$/i.test(t)) return false;
-  // lone option letter leftovers
-  if (/^[A-D]$/i.test(t)) return false;
-  return true;
-}
 
 export function OptionList({
   options,

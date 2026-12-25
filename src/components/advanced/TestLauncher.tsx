@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { Dialog } from "@/components/ui/Dialog";
 import { ModeChoice } from "@/components/PaperPage";
 import { loadSummary, loadTest, type TestState } from "@/lib/advanced-progress";
+import { enterFullscreenIfWanted } from "@/lib/fullscreen";
 import { durationText } from "@/lib/duration";
 
 type PaperFacts = { id: string; questions: number; marks: number; durationSeconds: number };
@@ -30,12 +31,15 @@ export function TestLauncher({
     setSaved(loadTest(info.id));
     setPractised(Boolean(loadSummary(info.id).checked));
   }, [info.id]);
-  const testUrl = `${base}/${info.id}/test`;
+  const openTest = () => {
+    enterFullscreenIfWanted();
+    router.push(`${base}/${info.id}/test`);
+  };
   return (
     <>
       <ModeChoice
         practice={
-          <Link href={`${base}/${info.id}/practice`} className="btn btn-primary">
+          <Link href={`${base}/${info.id}/practice`} className="btn btn-primary" onClick={enterFullscreenIfWanted}>
             {practised ? "Continue practice" : "Start practice"}
           </Link>
         }
@@ -43,7 +47,7 @@ export function TestLauncher({
           <button
             type="button"
             className="btn btn-primary"
-            onClick={() => (saved ? router.push(testUrl) : setOpen(true))}
+            onClick={() => (saved ? openTest() : setOpen(true))}
           >
             {saved?.submitted ? "See your result" : saved ? "Continue test" : "Start test"}
           </button>
@@ -68,7 +72,7 @@ export function TestLauncher({
           <button type="button" className="btn btn-ghost" onClick={() => setOpen(false)}>
             Cancel
           </button>
-          <button type="button" className="btn btn-primary" onClick={() => router.push(testUrl)}>
+          <button type="button" className="btn btn-primary" onClick={openTest}>
             Start test
           </button>
         </div>

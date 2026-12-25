@@ -3,8 +3,10 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { count } from "@/lib/labels";
+import { enterFullscreenIfWanted, leaveFullscreen } from "@/lib/fullscreen";
 import { startAttempt } from "@/lib/start-attempt";
 import { FilterPanel } from "./FilterPanel";
+import { FullscreenChoice } from "./FullscreenChoice";
 import { SetSize } from "./SetSize";
 
 /** Choose years and a number of questions from one JEE Main chapter, then start. */
@@ -19,6 +21,7 @@ export function ChapterSetup({ id, title, yearCounts }: { id: string; title: str
   const take = Math.min(size, available, 100);
 
   async function start(mode: "practice" | "test") {
+    enterFullscreenIfWanted();
     setBusy(true);
     setError(null);
     try {
@@ -34,6 +37,7 @@ export function ChapterSetup({ id, title, yearCounts }: { id: string; title: str
         }),
       );
     } catch (e) {
+      leaveFullscreen();
       setError(e instanceof Error ? e.message : "The questions did not open. Please try again.");
       setBusy(false);
     }
@@ -48,6 +52,7 @@ export function ChapterSetup({ id, title, yearCounts }: { id: string; title: str
           {years.length ? `${count(available, "question")} in these years` : `All years, ${count(available, "question")}`}
         </p>
       </div>
+      <FullscreenChoice />
       <div className="flex flex-wrap items-center gap-2">
         <button type="button" className="btn btn-primary" disabled={busy || !take} onClick={() => start("practice")}>
           Practise {count(take, "question")}
