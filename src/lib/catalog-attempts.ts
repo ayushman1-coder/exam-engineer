@@ -15,6 +15,8 @@ export type CatalogAttemptState = {
   items: AttemptQuestionRow[];
 };
 
+/** Attempts kept by this server instance. Oldest entries go first, so it cannot grow without limit. */
+const MAX_REMEMBERED = 500;
 const memory = new Map<string, CatalogAttemptState>();
 
 function paletteStatus(attempted: boolean, marked: boolean): PaletteStatus {
@@ -34,11 +36,16 @@ function shuffle<T>(items: T[]): T[] {
 }
 
 export function rememberCatalogAttempt(state: CatalogAttemptState) {
+  memory.delete(state.attempt.id);
   memory.set(state.attempt.id, state);
+  while (memory.size > MAX_REMEMBERED) memory.delete(memory.keys().next().value!);
 }
 
 export function readCatalogAttempt(id: string, guestId: string, incoming?: CatalogAttemptState | null) {
-  const state = incoming?.attempt?.id === id ? incoming : memory.get(id);
+  const known = memory.get(id);
+  // A state sent by the browser must never replace another guest's attempt.
+  if (known && known.attempt.guest_id !== guestId) return null;
+  const state = incoming?.attempt?.id === id ? incoming : known;
   if (!state || state.attempt.guest_id !== guestId || state.attempt.id !== id) return null;
   rememberCatalogAttempt(state);
   return state;

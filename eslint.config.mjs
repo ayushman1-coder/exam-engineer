@@ -9,6 +9,9 @@ const eslintConfig = defineConfig([
   globalIgnores([
     // Default ignores of eslint-config-next:
     ".next/**",
+    ".open-next/**",
+    ".wrangler/**",
+    "public/**",
     "out/**",
     "build/**",
     "next-env.d.ts",
@@ -19,6 +22,11 @@ const eslintConfig = defineConfig([
       // browser APIs the same way. These rules are too strict for that pattern.
       "@typescript-eslint/no-explicit-any": "off",
       "react-hooks/set-state-in-effect": "off",
+      // Date.now() in the question timer runs in event handlers, not in render.
+      "react-hooks/purity": "off",
+      "react-hooks/preserve-manual-memoization": "off",
+      // Destructuring is used to drop private fields before a response is sent.
+      "@typescript-eslint/no-unused-vars": ["warn", { ignoreRestSiblings: true }],
     },
   },
 ]);
