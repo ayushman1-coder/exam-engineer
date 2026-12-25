@@ -1,117 +1,109 @@
 "use client";
 
+import clsx from "clsx";
+import { Atom, BookOpenText, ChartColumn, Leaf, Moon, Search, SlidersHorizontal, Sun } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import clsx from "clsx";
-import { useState } from "react";
 import { useTheme } from "./ThemeProvider";
 
 const NAV = [
-  { href: "/dashboard", label: "Dashboard" },
-  { href: "/years", label: "PYQ by Year" },
-  { href: "/advanced", label: "JEE Advanced" },
-  { href: "/neet", label: "NEET" },
-  { href: "/chapters", label: "Chapter Practice" },
-  { href: "/custom-test", label: "Custom Test" },
-  { href: "/revision", label: "Revision Centre" },
-  { href: "/bookmarks", label: "Bookmarks" },
-  { href: "/analytics", label: "Analytics" },
-  { href: "/history", label: "Test History" },
+  { href: "/years", label: "JEE Main", icon: BookOpenText, also: ["/chapters", "/papers"] },
+  { href: "/advanced", label: "JEE Advanced", short: "Advanced", icon: Atom, also: [] },
+  { href: "/neet", label: "NEET", icon: Leaf, also: [] },
+  { href: "/custom-test", label: "Custom test", short: "Custom", icon: SlidersHorizontal, also: [] },
+  {
+    href: "/dashboard",
+    label: "My progress",
+    short: "Progress",
+    icon: ChartColumn,
+    also: ["/history", "/revision", "/bookmarks", "/analytics", "/reports"],
+  },
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
-  const pathname = usePathname();
+  const pathname = usePathname() || "/";
   const { theme, toggle } = useTheme();
-  const [open, setOpen] = useState(false);
-  const hideChrome =
-    pathname?.startsWith("/attempt/") || /^\/(advanced|neet)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname || "");
-  const isHome = pathname === "/";
+  const inQuestionScreen =
+    pathname.startsWith("/attempt/") || /^\/(advanced|neet)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname);
+  if (inQuestionScreen) return <>{children}</>;
 
-  if (hideChrome) return <>{children}</>;
+  const under = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
+  const isActive = (item: (typeof NAV)[number]) => [item.href, ...item.also].some(under);
 
   return (
-    <div className="min-h-screen">
-      <header className="sticky top-0 z-40 border-b border-border bg-[color-mix(in_oklab,var(--bg-elevated)_88%,transparent)] backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3">
-          <div className="flex items-center gap-3">
-            {/* .btn sets display itself, so the wrapper hides it on wide screens. */}
-            <div className="xl:hidden">
-              <button
-                className="btn btn-ghost"
-                onClick={() => setOpen((v) => !v)}
-                aria-label="Menu"
-              >
-                Menu
-              </button>
-            </div>
-            <Link
-              href="/"
-              className="font-[family-name:var(--font-source-serif)] text-xl font-semibold tracking-tight whitespace-nowrap text-brand-ink"
-            >
-              Exam Engineer
-            </Link>
-          </div>
-          <nav className="hidden items-center gap-0.5 xl:flex">
-            {NAV.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={clsx(
-                  "rounded-md px-2 py-1.5 text-sm font-medium whitespace-nowrap transition",
-                  pathname === item.href || pathname?.startsWith(`${item.href}/`)
-                    ? "bg-brand text-white"
-                    : "text-muted hover:bg-[color-mix(in_oklab,var(--brand)_10%,transparent)] hover:text-fg",
-                )}
-              >
-                {item.label}
-              </Link>
-            ))}
-            <Link href="/search" className="btn btn-ghost text-sm">
-              Search
-            </Link>
-            <button className="btn btn-secondary text-sm" onClick={toggle} type="button">
-              {theme === "dark" ? "Light" : "Dark"}
-            </button>
-          </nav>
-        </div>
-        {open ? (
-          <div className="border-t border-border px-4 py-3 xl:hidden">
-            <div className="flex flex-col gap-1">
+    <div className="flex min-h-dvh flex-col">
+      <a href="#main" className="btn btn-primary absolute top-2 left-2 z-50 -translate-y-20 focus:translate-y-0">
+        Skip to content
+      </a>
+      <header className="panel sticky top-0 z-40 border-b border-border">
+        <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-4">
+          <Link href="/" className="font-display text-xl font-extrabold tracking-tight whitespace-nowrap [font-stretch:110%]">
+            Exam Engineer
+          </Link>
+          <nav aria-label="Main" className="hidden h-full md:block">
+            <ul className="flex h-full">
               {NAV.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="rounded-md px-2 py-2 text-sm"
-                  onClick={() => setOpen(false)}
-                >
-                  {item.label}
-                </Link>
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    aria-current={isActive(item) ? "page" : undefined}
+                    className={clsx(
+                      "flex h-full items-center border-y-3 border-t-transparent px-2.5 font-semibold whitespace-nowrap lg:px-3.5",
+                      isActive(item) ? "border-b-fg" : "border-b-transparent text-muted hover:text-fg",
+                    )}
+                  >
+                    {item.label}
+                  </Link>
+                </li>
               ))}
-              <Link
-                href="/search"
-                className="rounded-md px-2 py-2 text-sm"
-                onClick={() => setOpen(false)}
-              >
-                Search
-              </Link>
-              <button className="btn btn-secondary mt-2 w-fit text-sm" onClick={toggle} type="button">
-                {theme === "dark" ? "Light" : "Dark"}
-              </button>
-            </div>
+            </ul>
+          </nav>
+          <div className="ml-auto flex">
+            <Link href="/search" className="btn btn-ghost btn-icon" aria-label="Search questions">
+              <Search aria-hidden size={20} />
+            </Link>
+            <button
+              type="button"
+              className="btn btn-ghost btn-icon"
+              onClick={toggle}
+              aria-label={theme === "dark" ? "Use light colours" : "Use dark colours"}
+            >
+              {theme === "dark" ? <Sun aria-hidden size={20} /> : <Moon aria-hidden size={20} />}
+            </button>
           </div>
-        ) : null}
-      </header>
-      {!isHome ? (
-        <div className="mx-auto max-w-7xl px-4 pt-3">
-          <p className="rounded-md border border-border bg-elevated px-3 py-2 text-xs text-muted">
-            No login in Version 1. Progress, bookmarks and test history are saved to an anonymous
-            guest ID on this browser/device.
-          </p>
         </div>
-      ) : null}
-      <main className={clsx("mx-auto max-w-7xl px-4", isHome ? "py-4 md:py-6" : "py-6")}>
+      </header>
+
+      <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 max-md:pb-28">
         {children}
       </main>
+
+      {/* Phones: the same five places, within reach of the thumb. */}
+      <nav
+        aria-label="Main"
+        className="panel fixed inset-x-0 bottom-0 z-40 border-t border-border pb-[env(safe-area-inset-bottom)] md:hidden"
+      >
+        <ul className="grid grid-cols-5">
+          {NAV.map((item) => {
+            const active = isActive(item);
+            return (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  aria-current={active ? "page" : undefined}
+                  className={clsx(
+                    "flex h-16 flex-col items-center justify-center gap-1 text-xs font-semibold",
+                    active ? "text-brand" : "text-muted",
+                  )}
+                >
+                  <item.icon aria-hidden size={22} />
+                  {item.short || item.label}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </nav>
     </div>
   );
 }

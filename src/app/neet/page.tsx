@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
+import { PageHeader } from "@/components/ui/PageHeader";
 import { neetPapers } from "@/lib/neet";
 
 export const metadata: Metadata = {
@@ -14,39 +15,31 @@ export default function NeetPage() {
   const questions = papers.reduce((sum, p) => sum + p.questions, 0);
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="font-[family-name:var(--font-source-serif)] text-3xl font-semibold">NEET</h1>
-        <p className="mt-1 max-w-2xl text-muted">
-          NEET (UG) and AIPMT papers from {years.at(-1)} to {years[0]}: {papers.length} papers,{" "}
-          {questions.toLocaleString("en-IN")} questions, each with a solution. In the objective papers a correct
-          answer gets +4 and a wrong one −1. The exam was called AIPMT up to 2015 (in 2013 it was held as NEET).
-          Up to 2012 it had two stages, Prelims and Mains; the early Mains papers were written (descriptive).
-        </p>
-      </div>
-      <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+      <PageHeader title="NEET papers">
+        NEET (UG) and AIPMT papers from {years.at(-1)} to {years[0]}: {questions.toLocaleString("en-IN")} questions,
+        each with a solution. The exam was called AIPMT until 2015, except in 2013. Until 2012 it had two stages,
+        Prelims and Mains.
+      </PageHeader>
+      <ul className="grid items-start gap-3 lg:grid-cols-2">
         {years.map((year) => (
-          <section key={year} className="panel rounded-xl p-4">
-            <h2 className="font-[family-name:var(--font-source-serif)] text-2xl font-semibold">{year}</h2>
-            <div className="mt-3 grid gap-2">
+          <li key={year} id={`y${year}`} className="panel flex scroll-mt-24 items-start gap-1 rounded-xl p-2 sm:gap-3">
+            <h2 className="w-16 shrink-0 pt-3 pl-2 sm:w-20 sm:pt-2.5 sm:pl-3 sm:text-2xl">{year}</h2>
+            <div className="flex-1">
               {papers
                 .filter((p) => p.year === year)
                 .map((p) => (
-                  <Link
-                    key={p.id}
-                    href={`/neet/${p.id}`}
-                    className="rounded-lg border border-border bg-elevated p-3 transition hover:border-brand"
-                  >
-                    <div className="font-semibold">{p.title}</div>
-                    <div className="text-sm text-muted">
-                      {p.written ? `${p.questions} written questions` : `${p.questions} questions · ${p.marks} marks`}
-                    </div>
+                  <Link key={p.id} href={`/neet/${p.id}`} className="row block">
+                    <span className="block font-semibold">{p.title}</span>
+                    <span className="block text-sm text-muted">
+                      {p.written ? `${p.questions} written questions` : `${p.questions} questions, ${p.marks} marks`}
+                    </span>
                     <PaperProgress id={p.id} total={p.questions} />
                   </Link>
                 ))}
             </div>
-          </section>
+          </li>
         ))}
-      </div>
+      </ul>
     </div>
   );
 }

@@ -1,12 +1,16 @@
 "use client";
 
 import clsx from "clsx";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { ExamFrame, SubjectButtons, useArrowKeys } from "@/components/ExamFrame";
 import { AdvancedQuestionView } from "./AdvancedQuestionView";
-import { PALETTE_COLORS } from "@/components/QuestionPalette";
+import { PALETTE_COLORS, PALETTE_LEGEND, PaletteLegend, QuestionPalette } from "@/components/QuestionPalette";
 import { Timer } from "@/components/Timer";
+import { Dialog } from "@/components/ui/Dialog";
+import { Loading } from "@/components/ui/Loading";
 import {
   loadPractice,
   loadTest,
@@ -26,6 +30,7 @@ import type {
   AdvancedSubmitResult,
 } from "@/lib/advanced-types";
 import { apiGet, apiSend } from "@/lib/client-api";
+import { marks, subjectLabel as label } from "@/lib/labels";
 
 type Mode = "practice" | "test";
 /** Which section the paper belongs to. NEET papers use the same player. */
@@ -54,7 +59,6 @@ const OUTCOME_COLORS: Record<AdvancedOutcome, string> = {
 };
 
 const isAnswered = (r?: AdvancedResponse) => Boolean(r && (r.options?.length || r.value || r.matches));
-const label = (subject: string) => subject.charAt(0).toUpperCase() + subject.slice(1);
 const errorText = (e: unknown) => (e instanceof Error ? e.message : "Something went wrong");
 
 function freshTest(seconds: number): TestState {
@@ -107,7 +111,6 @@ export function AdvancedPlayer({
   const [confirm, setConfirm] = useState<"submit" | "reset" | null>(null);
   const [showPalette, setShowPalette] = useState(false);
   const submitting = useRef(false);
-  const topRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     let live = true;
@@ -217,7 +220,7 @@ export function AdvancedPlayer({
     setShowPalette(false);
     setError(null);
     if (isTest && !submitted) setTest((t) => t && { ...t, visited: { ...t.visited, [target.id]: true } });
-    topRef.current?.scrollIntoView({ block: "start" });
+    window.scrollTo({ top: 0 });
   }
 
   function applyFilter(next: Filter) {
@@ -273,7 +276,7 @@ export function AdvancedPlayer({
       });
       window.scrollTo({ top: 0 });
     } catch (e) {
-      setError(`${errorText(e)}. Your answers are saved. Please press Submit again.`);
+      setError(`${errorText(e)}. Your answers are saved. Press Submit again.`);
     } finally {
       setBusy(false);
       submitting.current = false;
@@ -324,298 +327,304 @@ export function AdvancedPlayer({
     return OUTCOME_COLORS[outcome || "unattempted"];
   }
 
+  useArrowKeys(
+    () => previous != null && go(previous),
+    () => next != null && go(next),
+  );
+
   if (error && !paper) {
     return (
-      <div className="space-y-3 p-6">
-        <p className="text-danger">{error}</p>
-        <Link href={chapter ? `/${exam}/chapters` : `/${exam}`} className="btn btn-secondary">
+      <div className="mx-auto max-w-xl p-6">
+        <h1>These questions could not be opened</h1>
+        <p className="mt-2">{error}.</p>
+        <Link href={chapter ? `/${exam}/chapters` : `/${exam}`} className="btn btn-primary mt-5">
           {chapter ? `All ${EXAM_NAME[exam]} chapters` : `All ${EXAM_NAME[exam]} papers`}
         </Link>
       </div>
     );
   }
-  if (!paper || !q || (isTest && !test)) return <p className="p-6 text-muted">Loading questions…</p>;
+  if (!paper || !q || (isTest && !test)) {
+    return (
+      <div className="p-6">
+        <Loading label="Loading questions" />
+      </div>
+    );
+  }
 
   const answeredCount = paper.questions.filter((x) => isAnswered(responses[x.id])).length;
   const checkedCount = Object.keys(practice.checked).length;
   const passage = q.passageId ? paper.passages[q.passageId] : null;
-  const legend: Array<[string, string]> =
+  const written = q.type === "descriptive";
+  const legend =
     isTest && !submitted
-      ? [
-          [PALETTE_COLORS.not_visited!, "Not visited"],
-          [PALETTE_COLORS.not_answered!, "Not answered"],
-          [PALETTE_COLORS.answered!, "Answered"],
-          [PALETTE_COLORS.marked_for_review!, "Marked for review"],
-          [PALETTE_COLORS.answered_marked_for_review!, "Answered and marked"],
-        ]
+      ? PALETTE_LEGEND.map((row) => ({ colour: PALETTE_COLORS[row.status]!, label: row.label }))
       : [
-          [OUTCOME_COLORS.correct, "Correct"],
-          [OUTCOME_COLORS.partial, "Partly correct"],
-          [OUTCOME_COLORS.incorrect, "Incorrect"],
-          [OUTCOME_COLORS.unattempted, isTest ? "Not attempted" : "Not checked yet"],
-          [OUTCOME_COLORS.cancelled, "Cancelled question"],
+          { colour: OUTCOME_COLORS.correct, label: "Correct" },
+          { colour: OUTCOME_COLORS.partial, label: "Partly correct" },
+          { colour: OUTCOME_COLORS.incorrect, label: "Incorrect" },
+          { colour: OUTCOME_COLORS.cancelled, label: "Cancelled" },
+          { colour: OUTCOME_COLORS.unattempted, label: isTest ? "Not attempted" : "Not checked yet" },
         ];
 
-  return (
-    <div className="min-h-screen bg-background">
-      <header className="sticky top-0 z-30 border-b border-border bg-[color-mix(in_oklab,var(--bg-elevated)_92%,transparent)] backdrop-blur">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-2.5">
-          <div>
-            <div className="text-xs text-muted">
-              {chapter
-                ? "JEE Advanced chapter practice"
-                : isTest
-                  ? submitted
-                    ? "Test result"
-                    : "Test mode"
-                  : "Practice mode"}
-            </div>
-            <div className="font-semibold">{paper.title}</div>
-          </div>
-          <div className="flex flex-wrap items-center gap-2">
-            {isTest && !submitted ? <Timer endsAt={test!.endsAt} onExpire={submit} /> : null}
-            {/* .btn sets display itself, so the wrapper hides it on wide screens. */}
-            <div className="lg:hidden">
-              <button
-                type="button"
-                className="btn btn-secondary text-sm"
-                aria-expanded={showPalette}
-                onClick={() => setShowPalette((v) => !v)}
-              >
-                Questions
-              </button>
-            </div>
-            {isTest && !submitted ? (
-              <button type="button" className="btn btn-primary text-sm" disabled={busy} onClick={() => setConfirm("submit")}>
-                {busy ? "Submitting…" : "Submit"}
-              </button>
-            ) : null}
-            <button type="button" className="btn btn-ghost text-sm" onClick={() => router.push(chapter ? `/${exam}/chapters` : `/${exam}/${id}`)}>
-              Exit
-            </button>
-          </div>
-        </div>
-      </header>
-
-      {confirm ? (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/45 p-4">
-          <div className="panel w-full max-w-md rounded-xl p-5" role="dialog" aria-modal="true">
-            <h2 className="font-[family-name:var(--font-source-serif)] text-xl font-semibold">
-              {confirm === "submit" ? "Submit test?" : isTest ? "Take this test again?" : "Start again?"}
-            </h2>
-            <p className="mt-2 text-sm text-muted">
-              {confirm === "submit"
-                ? `You answered ${answeredCount} of ${paper.questions.length} questions. You cannot change answers after you submit.`
-                : `Your saved answers for this ${chapter ? "chapter" : "paper"} will be cleared.`}
-            </p>
-            <div className="mt-4 flex justify-end gap-2">
-              <button type="button" className="btn btn-ghost" onClick={() => setConfirm(null)}>
-                Cancel
-              </button>
-              <button type="button" className="btn btn-primary" onClick={confirm === "submit" ? submit : restart}>
-                {confirm === "submit" ? "Submit" : "Clear and start"}
-              </button>
-            </div>
-          </div>
-        </div>
+  const palette = (
+    <>
+      <p className="font-semibold">
+        {isTest
+          ? `${answeredCount} of ${paper.questions.length} answered`
+          : `${checkedCount} of ${paper.questions.length} checked`}
+      </p>
+      <PaletteLegend rows={legend} />
+      <QuestionPalette
+        onPick={(key) => go(Number(key))}
+        groups={subjects.map(([subject, list]) => ({
+          label: chapter ? undefined : label(subject),
+          items: (filtered || list).map((i) => {
+            const x = paper.questions[i]!;
+            const n = chapter ? i + 1 : x.number;
+            return {
+              key: String(i),
+              text: n,
+              name: chapter ? `Question ${n}` : `${label(subject)} question ${n}`,
+              colour: colour(x.id),
+              current: i === index,
+            };
+          }),
+        }))}
+      />
+      {!isTest && checkedCount ? (
+        <button
+          type="button"
+          className="btn btn-secondary w-full"
+          onClick={() => {
+            setShowPalette(false);
+            setConfirm("reset");
+          }}
+        >
+          Clear this practice
+        </button>
       ) : null}
+    </>
+  );
 
-      <div className="mx-auto grid max-w-7xl gap-4 px-4 py-4 lg:grid-cols-[minmax(0,1fr)_300px]">
-        <main className="min-w-0 space-y-4">
-          {submitted && report ? (
-            <section className="panel rounded-xl p-4 sm:p-5">
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <div>
-                  <h1 className="text-sm text-muted">Your score</h1>
-                  <div className="font-[family-name:var(--font-source-serif)] text-4xl font-semibold">
-                    {report.marks} <span className="text-xl text-muted">/ {report.total}</span>
-                  </div>
-                </div>
-                <button type="button" className="btn btn-secondary text-sm" onClick={() => setConfirm("reset")}>
-                  Take it again
-                </button>
-              </div>
-              <div className="mt-4 overflow-x-auto">
-                <table className="w-full min-w-[30rem] text-left text-sm">
-                  <thead className="text-muted">
-                    <tr>
-                      {["Subject", "Marks", "Correct", "Partly correct", "Incorrect", "Not attempted"].map((h) => (
-                        <th key={h} className="border-b border-border py-2 pr-3 font-medium">
-                          {h}
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {report.subjects.map((s) => (
-                      <tr key={s.subject}>
-                        <td className="py-2 pr-3 font-medium">{label(s.subject)}</td>
-                        <td className="py-2 pr-3">
-                          {s.marks} / {s.total}
-                        </td>
-                        <td className="py-2 pr-3">{s.correct}</td>
-                        <td className="py-2 pr-3">{s.partial}</td>
-                        <td className="py-2 pr-3">{s.incorrect}</td>
-                        <td className="py-2 pr-3">{s.unattempted}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              <p className="mt-3 text-sm text-muted">
-                Open any question below or in the question list to see its answer and solution.
-              </p>
-            </section>
-          ) : null}
-          {submitted && !report ? <p className="text-muted">Loading your result…</p> : null}
+  const nextButton = (primary: boolean) => (
+    <button
+      type="button"
+      className={clsx("btn ml-auto", primary ? "btn-primary" : "btn-secondary")}
+      disabled={next == null}
+      onClick={() => go(next!)}
+    >
+      Next <ArrowRight aria-hidden size={18} />
+    </button>
+  );
 
-          <div ref={topRef} className="flex scroll-mt-36 flex-wrap gap-2">
-            {chapter ? <ChapterFilter questions={paper.questions} filter={filter} onChange={applyFilter} /> : null}
-            {(chapter ? [] : subjects).map(([subject, list]) => (
-              <button
-                key={subject}
-                type="button"
-                className={clsx("btn text-sm", q.subject === subject ? "btn-primary" : "btn-ghost")}
-                onClick={() => go(list[0]!)}
-              >
-                {label(subject)} <span className="font-normal opacity-80">({list.length})</span>
-              </button>
-            ))}
-          </div>
-
-          {shown.length ? (
-            <AdvancedQuestionView
-              key={q.id}
-              question={q}
-              passage={passage}
-              response={response}
-              onChange={setResponse}
-              result={result}
-              number={chapter ? index + 1 : undefined}
-              source={chapter ? `JEE Advanced ${paperName(q.paperId!)}, Q${q.number}` : undefined}
-            />
-          ) : (
-            <div className="panel rounded-xl p-5">
-              <p>No question matches these filters.</p>
-              <button type="button" className="btn btn-secondary mt-3" onClick={() => applyFilter(NO_FILTER)}>
-                Show all questions
-              </button>
-            </div>
-          )}
-
-          {error ? (
-            <p className="text-sm text-danger" role="alert">
-              {error}
-            </p>
-          ) : null}
-
-          <div className={clsx("flex flex-wrap gap-2 pb-6", !shown.length && "hidden")}>
-            <button type="button" className="btn btn-secondary" disabled={previous == null} onClick={() => go(previous!)}>
-              Previous
+  return (
+    <>
+      <ExamFrame
+        title={paper.title}
+        kind={
+          chapter ? "JEE Advanced chapter practice" : isTest ? (submitted ? "Test result" : "Timed test") : "Practice"
+        }
+        position={`${index + 1} of ${paper.questions.length}`}
+        timer={isTest && !submitted ? <Timer endsAt={test!.endsAt} onExpire={submit} /> : null}
+        headerAction={
+          isTest && !submitted ? (
+            <button
+              type="button"
+              className="btn btn-primary px-3 sm:px-4"
+              disabled={busy}
+              onClick={() => setConfirm("submit")}
+            >
+              Submit
             </button>
-            {!isTest && !result && q.type === "descriptive" ? (
-              <button type="button" className="btn btn-primary" disabled={busy} onClick={() => check(q.id, q.paperId || id, {})}>
-                Show model answer
-              </button>
-            ) : null}
-            {!isTest && !result && q.type !== "descriptive" ? (
-              <>
-                <button
-                  type="button"
-                  className="btn btn-primary"
-                  disabled={busy || !isAnswered(response)}
-                  onClick={() => check(q.id, q.paperId || id, response)}
-                >
-                  Check answer
-                </button>
-                <button type="button" className="btn btn-ghost" disabled={busy} onClick={() => check(q.id, q.paperId || id, {})}>
-                  Show solution
-                </button>
-              </>
-            ) : null}
-            {!isTest && result && q.type !== "descriptive" ? (
-              <button type="button" className="btn btn-ghost" onClick={resetQuestion}>
-                Try again
-              </button>
-            ) : null}
+          ) : null
+        }
+        onExit={() => router.push(chapter ? `/${exam}/chapters` : `/${exam}/${id}`)}
+        sections={
+          chapter ? (
+            <div className="flex flex-wrap gap-2">
+              <ChapterFilter questions={paper.questions} filter={filter} onChange={applyFilter} />
+            </div>
+          ) : (
+            <SubjectButtons
+              onPick={(key) => go(subjects.find(([s]) => s === key)![1][0]!)}
+              items={subjects.map(([subject, list]) => ({
+                key: subject,
+                label: label(subject),
+                count: list.length,
+                active: q.subject === subject,
+              }))}
+            />
+          )
+        }
+        palette={palette}
+        paletteOpen={showPalette}
+        onPaletteOpen={setShowPalette}
+        actions={
+          <>
+            <button
+              type="button"
+              className="btn btn-secondary btn-icon"
+              disabled={previous == null}
+              onClick={() => go(previous!)}
+              aria-label="Previous question"
+            >
+              <ArrowLeft aria-hidden size={20} />
+            </button>
             {isTest && !submitted ? (
               <>
-                <button type="button" className="btn btn-ghost" onClick={markAndNext}>
-                  {test!.marked[q.id] ? "Remove review mark" : "Mark for review and next"}
+                <button type="button" className="btn btn-secondary px-3 sm:px-4" onClick={markAndNext}>
+                  {test!.marked[q.id] ? "Remove mark" : "Mark for review"}
                 </button>
                 <button
                   type="button"
-                  className="btn btn-ghost"
+                  className="btn btn-ghost px-3 max-sm:order-last max-sm:w-full"
                   disabled={!isAnswered(response)}
                   onClick={() => setResponse({})}
                 >
                   Clear answer
                 </button>
+                {nextButton(true)}
               </>
-            ) : null}
-            <button
-              type="button"
-              className={clsx("btn", isTest || result ? "btn-primary" : "btn-secondary")}
-              disabled={next == null}
-              onClick={() => go(next!)}
-            >
-              Next
+            ) : isTest || result ? (
+              <>
+                {!isTest && !written ? (
+                  <button type="button" className="btn btn-ghost" onClick={resetQuestion}>
+                    Try again
+                  </button>
+                ) : null}
+                {nextButton(true)}
+              </>
+            ) : (
+              <>
+                {written ? (
+                  <button
+                    type="button"
+                    className="btn btn-primary"
+                    disabled={busy}
+                    onClick={() => check(q.id, q.paperId || id, {})}
+                  >
+                    Show model answer
+                  </button>
+                ) : (
+                  <>
+                    <button
+                      type="button"
+                      className="btn btn-primary max-sm:flex-1"
+                      disabled={busy || !isAnswered(response)}
+                      onClick={() => check(q.id, q.paperId || id, response)}
+                    >
+                      Check answer
+                    </button>
+                    <button
+                      type="button"
+                      className="btn btn-ghost px-3 max-sm:order-last max-sm:w-full"
+                      disabled={busy}
+                      onClick={() => check(q.id, q.paperId || id, {})}
+                    >
+                      Show solution
+                    </button>
+                  </>
+                )}
+                {nextButton(false)}
+              </>
+            )}
+          </>
+        }
+      >
+        {submitted && report ? (
+          <section className="panel rounded-xl p-4 sm:p-6">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <h2>Your score</h2>
+                <p className="mt-1 font-display text-4xl font-extrabold">
+                  {marks(report.marks)} <span className="text-xl font-semibold text-muted">out of {report.total}</span>
+                </p>
+              </div>
+              <button type="button" className="btn btn-secondary" onClick={() => setConfirm("reset")}>
+                Take it again
+              </button>
+            </div>
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full min-w-[34rem] text-left">
+                <thead className="text-sm text-muted">
+                  <tr>
+                    {["Subject", "Marks", "Correct", "Partly correct", "Incorrect", "Not attempted"].map((h) => (
+                      <th key={h} scope="col" className="border-b border-border py-2 pr-3 font-semibold">
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {report.subjects.map((s) => (
+                    <tr key={s.subject}>
+                      <th scope="row" className="py-2 pr-3 font-semibold">
+                        {label(s.subject)}
+                      </th>
+                      <td className="py-2 pr-3">
+                        {marks(s.marks)} of {s.total}
+                      </td>
+                      <td className="py-2 pr-3">{s.correct}</td>
+                      <td className="py-2 pr-3">{s.partial}</td>
+                      <td className="py-2 pr-3">{s.incorrect}</td>
+                      <td className="py-2 pr-3">{s.unattempted}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3">Open any question to see its answer and solution.</p>
+          </section>
+        ) : null}
+        {submitted && !report ? <Loading label="Loading your result" rows={2} /> : null}
+
+        {shown.length ? (
+          <AdvancedQuestionView
+            key={q.id}
+            question={q}
+            passage={passage}
+            response={response}
+            onChange={setResponse}
+            result={result}
+            number={chapter ? index + 1 : undefined}
+            source={chapter ? `JEE Advanced ${paperName(q.paperId!)}, question ${q.number}` : undefined}
+          />
+        ) : (
+          <div className="panel rounded-xl p-5">
+            <p>No question matches these filters.</p>
+            <button type="button" className="btn btn-primary mt-4" onClick={() => applyFilter(NO_FILTER)}>
+              Show all questions
             </button>
           </div>
-        </main>
+        )}
 
-        <aside className={clsx("space-y-3 max-lg:order-first", !showPalette && "max-lg:hidden")}>
-          <div className="panel space-y-4 rounded-xl p-3 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
-            <div className="text-sm text-muted">
-              {isTest
-                ? `${answeredCount} of ${paper.questions.length} answered`
-                : `${checkedCount} of ${paper.questions.length} checked`}
-            </div>
-            {subjects.map(([subject, list]) => (
-              <div key={subject}>
-                {chapter ? null : <div className="mb-2 text-sm font-semibold">{label(subject)}</div>}
-                <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-10 lg:grid-cols-6">
-                  {(filtered || list).map((i) => {
-                    const x = paper.questions[i]!;
-                    const plain = colour(x.id) === PALETTE_COLORS.not_visited;
-                    return (
-                      <button
-                        key={x.id}
-                        type="button"
-                        aria-label={chapter ? `Question ${i + 1}` : `${label(subject)} question ${x.number}`}
-                        aria-current={i === index}
-                        onClick={() => go(i)}
-                        className={clsx(
-                          "h-9 rounded-md text-sm font-semibold",
-                          plain ? "text-fg" : "text-white",
-                          i === index && "ring-2 ring-brand ring-offset-1 ring-offset-elevated",
-                        )}
-                        style={{ background: colour(x.id) }}
-                      >
-                        {chapter ? i + 1 : x.number}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-            ))}
-            <ul className="space-y-1 border-t border-border pt-3 text-xs text-muted">
-              {legend.map(([bg, text]) => (
-                <li key={text} className="flex items-center gap-2">
-                  <span className="h-3 w-3 rounded-sm" style={{ background: bg }} />
-                  {text}
-                </li>
-              ))}
-            </ul>
-            {!isTest && checkedCount ? (
-              <button type="button" className="btn btn-ghost w-full text-sm" onClick={() => setConfirm("reset")}>
-                Clear this practice
-              </button>
-            ) : null}
-          </div>
-        </aside>
-      </div>
-    </div>
+        {error ? (
+          <p className="text-danger" role="alert">
+            {error}
+          </p>
+        ) : null}
+      </ExamFrame>
+
+      <Dialog
+        open={confirm != null}
+        onClose={() => setConfirm(null)}
+        title={confirm === "submit" ? "Submit test?" : isTest ? "Take this test again?" : "Clear this practice?"}
+      >
+        <p className="mt-2">
+          {confirm === "submit"
+            ? `You answered ${answeredCount} of ${paper.questions.length} questions. You cannot change answers after you submit.`
+            : `Your saved answers for this ${chapter ? "chapter" : "paper"} will be removed.`}
+        </p>
+        <div className="mt-6 flex justify-end gap-2">
+          <button type="button" className="btn btn-ghost" onClick={() => setConfirm(null)}>
+            Cancel
+          </button>
+          <button type="button" className="btn btn-primary" onClick={confirm === "submit" ? submit : restart}>
+            {confirm === "submit" ? "Submit test" : isTest ? "Start again" : "Clear answers"}
+          </button>
+        </div>
+      </Dialog>
+    </>
   );
 }
 
@@ -649,7 +658,7 @@ function ChapterFilter({
       aria-label={name}
       value={filter[key]}
       onChange={(e) => onChange({ ...filter, [key]: e.target.value })}
-      className="h-10 max-w-full rounded-md border border-border bg-elevated px-3 text-sm"
+      className="field w-auto max-w-full"
     >
       {options.map(([value, text]) => (
         <option key={value} value={value}>

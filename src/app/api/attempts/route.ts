@@ -108,10 +108,12 @@ export async function POST(req: Request) {
         sourceType: data.sourceType,
         title: data.title,
         paperId: data.paperId,
+        questionIds: data.questionIds,
         filter: {
           chapterIds: filter.chapterIds,
           years: filter.years,
           subjectIds: filter.subjectIds,
+          types: filter.types,
           bookmarked: Boolean(raw.bookmarked),
           onlyIncorrect: Boolean(raw.onlyIncorrect),
           onlyUnattempted: Boolean(raw.onlyUnattempted),

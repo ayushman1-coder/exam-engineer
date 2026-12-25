@@ -57,10 +57,12 @@ export async function createCatalogAttempt(input: {
   sourceType: "paper" | "chapter" | "custom" | "revision" | "bookmark";
   title: string;
   paperId?: string | null;
+  questionIds?: string[];
   filter?: {
     chapterIds?: string[];
     years?: number[];
     subjectIds?: string[];
+    types?: string[];
     bookmarked?: boolean;
     onlyIncorrect?: boolean;
     onlyUnattempted?: boolean;
@@ -84,12 +86,19 @@ export async function createCatalogAttempt(input: {
         subject === "physics" ? 1 : subject === "chemistry" ? 2 : subject === "mathematics" ? 3 : 4;
       return rank(a.subject_id) - rank(b.subject_id) || (a.q_no ?? 0) - (b.q_no ?? 0) || a.id.localeCompare(b.id);
     });
+  } else if (input.questionIds?.length) {
+    questions = await catalogQuestionsByIds(input.questionIds);
+    if (input.order !== "q_no") questions = shuffle(questions);
   } else if (input.filter?.chapterIds?.length) {
     const years = input.filter.years;
     for (const chapterId of input.filter.chapterIds) {
       const rows = await catalogChapterQuestions(chapterId);
       questions.push(
-        ...rows.filter((q) => !years?.length || (q.year != null && years.includes(q.year))),
+        ...rows.filter(
+          (q) =>
+            (!years?.length || (q.year != null && years.includes(q.year))) &&
+            (!input.filter?.types?.length || input.filter.types.includes(q.type)),
+        ),
       );
     }
     if (input.order !== "q_no") questions = shuffle(questions);
@@ -98,6 +107,7 @@ export async function createCatalogAttempt(input: {
       chapterIds: input.filter?.chapterIds,
       years: input.filter?.years,
       subjectIds: input.filter?.subjectIds,
+      types: input.filter?.types,
       limit: 500,
       order: input.order ?? "original",
     });
@@ -108,7 +118,8 @@ export async function createCatalogAttempt(input: {
     if (input.order !== "q_no") questions = shuffle(questions);
   }
 
-  const want = Math.min(Math.max(input.count ?? (input.paperId ? 500 : 30), 1), 500);
+  const asked = input.questionIds?.length ? questions.length : undefined;
+  const want = Math.min(Math.max(asked ?? input.count ?? (input.paperId ? 500 : 30), 1), 500);
   const selected = input.paperId ? questions : questions.slice(0, want);
   if (!input.paperId && selected.length < want) {
     throw new AttemptError(`Insufficient questions: need ${want}, found ${selected.length}`, 400);

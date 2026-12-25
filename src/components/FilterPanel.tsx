@@ -36,9 +36,9 @@ export function FilterPanel({
   }
 
   return (
-    <div className={clsx("space-y-2", className)}>
-      {title ? <div className="text-sm font-medium">{title}</div> : null}
-      <div className={clsx("flex flex-wrap gap-2", dense && "max-h-48 overflow-auto")}>
+    <fieldset className={clsx("min-w-0", className)}>
+      {title ? <legend className="mb-2 font-semibold">{title}</legend> : null}
+      <div className={clsx("flex flex-wrap gap-2", dense && "max-h-56 overflow-auto")}>
         {options.map((opt) => {
           const on = selected.includes(opt.value);
           return (
@@ -46,13 +46,14 @@ export function FilterPanel({
               key={opt.value}
               type="button"
               onClick={() => toggle(opt.value)}
-              className={clsx("btn text-xs capitalize", on ? "btn-primary" : "btn-ghost")}
+              aria-pressed={on}
+              className="chip"
             >
               {opt.label}
             </button>
           );
         })}
       </div>
-    </div>
+    </fieldset>
   );
 }

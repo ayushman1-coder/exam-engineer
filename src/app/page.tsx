@@ -1,53 +1,103 @@
 import Link from "next/link";
+import { OmrSheet, type SheetBubble, type SheetRow } from "@/components/OmrSheet";
+import { ResumeLink } from "@/components/ResumeLink";
+import { advancedChapters, advancedPapers } from "@/lib/advanced";
+import { catalogChapters, catalogPaperList } from "@/lib/catalog";
+import { subjectLabel } from "@/lib/labels";
+import { neetPapers } from "@/lib/neet";
+
+function sheetRows(): SheetRow[] {
+  const main = catalogPaperList({});
+  const advanced = advancedPapers();
+  const neet = neetPapers();
+  const years = [...new Set([...main, ...advanced, ...neet].map((p) => p.year))].sort((a, b) => b - a);
+  return years.map((year) => {
+    const inMain = main.filter((p) => p.year === year);
+    const inNeet = neet.filter((p) => p.year === year);
+    const paper = (n: number): SheetBubble => {
+      const p = advanced.find((x) => x.year === year && x.paper === n);
+      return p
+        ? { mark: String(n), name: `JEE Advanced ${year} Paper ${n}`, href: `/advanced/${p.id}`, ids: [p.id], kind: "device" }
+        : null;
+    };
+    return {
+      year,
+      bubbles: [
+        inMain.length
+          ? { mark: "M", name: `JEE Main ${year}`, href: `/years/${year}`, ids: inMain.map((p) => p.id), kind: "main" }
+          : null,
+        paper(1),
+        paper(2),
+        inNeet.length
+          ? {
+              mark: "N",
+              name: `NEET ${year}`,
+              href: inNeet.length === 1 ? `/neet/${inNeet[0]!.id}` : `/neet#y${year}`,
+              ids: inNeet.map((p) => p.id),
+              kind: "device",
+            }
+          : null,
+      ],
+    };
+  });
+}
 
 export default function HomePage() {
+  const sum = (list: Array<{ questions?: number; question_count?: number }>) =>
+    list.reduce((n, p) => n + (p.questions ?? p.question_count ?? 0), 0);
+  const total = sum(catalogPaperList({})) + sum(advancedPapers()) + sum(neetPapers());
+  const chapters = [
+    ...["physics", "chemistry", "mathematics"].map((s) => ({
+      href: `/chapters?subject=${s}`,
+      name: `JEE Main ${subjectLabel(s)}`,
+      chapters: catalogChapters(s).length,
+    })),
+    { href: "/advanced/chapters", name: "JEE Advanced, all subjects", chapters: advancedChapters().length },
+  ];
+
   return (
-    <section className="exam-grid relative overflow-hidden rounded-2xl border border-border panel">
-      <div className="relative z-10 flex min-h-[78vh] flex-col justify-end gap-8 px-6 py-12 md:justify-center md:px-12 md:py-16">
-        <div className="max-w-3xl">
-          <p className="mb-3 text-sm font-semibold tracking-[0.18em] text-accent uppercase">
-            JEE Main, JEE Advanced and NEET PYQ Platform
-          </p>
-          <h1 className="font-[family-name:var(--font-source-serif)] text-5xl leading-[1.05] font-semibold tracking-tight text-fg md:text-7xl">
-            Exam Engineer
+    <div className="space-y-14">
+      <section className="grid gap-8 xl:grid-cols-[23rem_minmax(0,1fr)] xl:gap-10">
+        <div className="space-y-5 xl:pt-4">
+          <h1 className="text-[clamp(2.25rem,1.7rem+2.2vw,3.125rem)] leading-[1.08] font-extrabold">
+            <span className="block">Fill a bubble.</span> <span className="block">Start a paper.</span>
           </h1>
-          <p className="mt-5 max-w-xl text-lg text-muted md:text-xl">
-            Year-wise papers, chapter practice, custom tests and a real exam simulator — built on
-            the full previous-year question archive.
+          <p className="max-w-[46ch] text-lg">
+            {total.toLocaleString("en-IN")} previous-year questions from JEE Main, JEE Advanced and NEET, with worked
+            solutions. Practise at your own pace or sit the full paper against the clock.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/dashboard" className="btn btn-primary">
-              Open dashboard
-            </Link>
-            <Link href="/years" className="btn btn-secondary">
-              JEE Main by year
-            </Link>
-            <Link href="/advanced" className="btn btn-secondary">
-              JEE Advanced papers
-            </Link>
-            <Link href="/neet" className="btn btn-secondary">
-              NEET papers
-            </Link>
-            <Link href="/chapters" className="btn btn-ghost">
-              JEE Main by chapter
-            </Link>
-            <Link href="/advanced/chapters" className="btn btn-ghost">
-              JEE Advanced by chapter
-            </Link>
-          </div>
-          <p className="mt-6 max-w-lg text-xs text-muted">
-            Guest mode: progress stays on this browser/device. No login in Version 1.
+          <p className="max-w-[46ch]">
+            Free to use, with no sign-up. Papers you have started stay filled in on this browser.
           </p>
+          <ResumeLink />
         </div>
-      </div>
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-70"
-        style={{
-          background:
-            "radial-gradient(circle at 70% 30%, color-mix(in oklab, var(--brand) 22%, transparent), transparent 45%), radial-gradient(circle at 20% 80%, color-mix(in oklab, var(--accent) 18%, transparent), transparent 40%)",
-        }}
-      />
-    </section>
+        <OmrSheet rows={sheetRows()} />
+      </section>
+
+      <section className="grid gap-10 md:grid-cols-2">
+        <div>
+          <h2>One chapter at a time</h2>
+          <ul className="mt-3 -ml-3.5">
+            {chapters.map((c) => (
+              <li key={c.href}>
+                <Link href={c.href} className="row">
+                  <span className="font-semibold">{c.name}</span>
+                  <span className="text-muted">{c.chapters} chapters</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h2>Your own test</h2>
+          <p className="mt-3 max-w-[46ch]">
+            Pick the chapters and years you want to revise, set the number of questions and the time, and start.
+          </p>
+          <Link href="/custom-test" className="btn btn-primary mt-5">
+            Build a custom test
+          </Link>
+        </div>
+      </section>
+    </div>
   );
 }

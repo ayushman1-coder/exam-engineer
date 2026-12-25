@@ -1,96 +1,85 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { PageHeader } from "@/components/ui/PageHeader";
+import { SectionTabs } from "@/components/ui/SectionTabs";
+import { deviceIncorrectIds } from "@/lib/attempt-state";
+import { count } from "@/lib/labels";
+import { startAttempt } from "@/lib/start-attempt";
+import { useBookmarks } from "@/lib/use-bookmarks";
 
-const SETS = [
-  {
-    key: "incorrect" as const,
-    label: "Incorrect notebook",
-    body: "Retry questions you previously got wrong.",
-    filter: { onlyIncorrectForGuest: true },
-  },
-  {
-    key: "bookmark" as const,
-    label: "Bookmarked",
-    body: "Practise from your bookmark list.",
-    filter: { bookmarkedGuestId: true },
-  },
-  {
-    key: "unattempted" as const,
-    label: "Unattempted",
-    body: "Fill gaps on questions you have not tried.",
-    filter: { onlyUnattemptedForGuest: true },
-  },
-  {
-    key: "weak" as const,
-    label: "Weak chapters",
-    body: "Open chapter analytics, then practise the weakest ones.",
-    href: "/analytics",
-  },
-];
+const MAX = 30;
 
 export default function RevisionPage() {
   const router = useRouter();
+  const { items } = useBookmarks();
+  const [wrong, setWrong] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  useEffect(() => setWrong(deviceIncorrectIds()), []);
 
-  async function start(filter: Record<string, unknown>, title: string) {
+  async function start(ids: string[], title: string) {
     setBusy(true);
     setError(null);
-    const res = await fetch("/api/attempts", {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      credentials: "include",
-      body: JSON.stringify({
-        mode: "practice",
-        sourceType: "revision",
-        title,
-        count: 20,
-        order: "random",
-        filter,
-      }),
-    });
-    const data = await res.json();
-    setBusy(false);
-    if (!res.ok) {
-      setError(data.error || "Could not start revision set");
-      return;
+    try {
+      router.push(
+        await startAttempt({
+          mode: "practice",
+          sourceType: "revision",
+          title,
+          questionIds: ids.slice(0, MAX),
+          count: Math.min(ids.length, MAX),
+          order: "random",
+        }),
+      );
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "The questions did not open. Please try again.");
+      setBusy(false);
     }
-    router.push(`/attempt/${data.attempt.id}`);
   }
+
+  const sets = [
+    {
+      title: "Questions you got wrong",
+      body: "A question leaves this list once you answer it correctly.",
+      empty: "Nothing to retry. Questions you answer wrongly will wait here.",
+      ids: wrong,
+      name: "Revision, wrong answers",
+    },
+    {
+      title: "Bookmarked questions",
+      body: "The questions you saved while practising.",
+      empty: "No bookmarks yet. Press the bookmark button beside a question to save it.",
+      ids: (items || []).map((q) => q.id),
+      name: "Revision, bookmarks",
+    },
+  ];
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="font-[family-name:var(--font-source-serif)] text-3xl font-semibold">
-          Revision Centre
-        </h1>
-        <p className="mt-1 text-muted">
-          Retry incorrect, bookmarked or unattempted questions from your guest history.
-        </p>
-      </div>
+      <PageHeader title="Revision">
+        Go back to JEE Main questions that need another look, up to {MAX} at a time.
+      </PageHeader>
+      <SectionTabs set="progress" active="/revision" />
       <div className="grid gap-3 md:grid-cols-2">
-        {SETS.map((item) => (
-          <button
-            key={item.key}
-            className="panel rounded-xl p-5 text-left transition hover:-translate-y-0.5"
-            disabled={busy}
-            type="button"
-            onClick={() => {
-              if ("href" in item && item.href) {
-                router.push(item.href);
-                return;
-              }
-              start(item.filter!, `Revision · ${item.label}`);
-            }}
-          >
-            <div className="font-semibold">{item.label}</div>
-            <div className="mt-2 text-sm text-muted">{item.body}</div>
-          </button>
+        {sets.map((s) => (
+          <section key={s.title} className="panel flex flex-col items-start rounded-xl p-5 sm:p-6">
+            <h2>{s.title}</h2>
+            <p className="mt-1 mb-5 max-w-[44ch]">{s.ids.length ? s.body : s.empty}</p>
+            {s.ids.length ? (
+              <button type="button" className="btn btn-primary mt-auto" disabled={busy} onClick={() => start(s.ids, s.name)}>
+                Practise {count(Math.min(s.ids.length, MAX), "question")}
+              </button>
+            ) : null}
+          </section>
         ))}
       </div>
-      {error ? <p className="text-sm text-danger">{error}</p> : null}
+      {error ? (
+        <p role="alert" className="text-danger">
+          {error}
+        </p>
+      ) : null}
     </div>
   );
 }

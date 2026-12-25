@@ -1,49 +1,63 @@
 @import "tailwindcss";
 @import "katex/dist/katex.min.css";
+@import "@fontsource-variable/archivo/wdth.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/*
+ * Design system: the OMR answer sheet.
+ * - ink: text, and the pencil that fills a chosen bubble
+ * - pen: ballpoint blue, for links and actions
+ * - print: the rose ink that blank answer sheets are printed in. Home and lists
+ *   only, never on question screens, where red means a wrong answer.
+ * Surfaces are flat. Only layers above the page (dialogs, drawers) have a shadow.
+ */
 :root {
-  --bg: #f4f7fb;
+  --bg: #f3f4f9;
   --bg-elevated: #ffffff;
-  --fg: #142033;
-  --muted: #5b6b7c;
-  --border: #d7e0ea;
-  --brand: #0b5fff;
-  --brand-ink: #073aa0;
-  --accent: #0f8b8d;
-  --danger: #c0392b;
-  --ok: #1f7a4d;
-  --warn: #b7791f;
-  /* NTA-style palette: clearly distinct states */
-  --palette-not-visited: #cfd8dc;
-  --palette-not-answered: #ef5350;
-  --palette-answered: #43a047;
-  --palette-marked: #8e24aa;
-  --palette-answered-marked: #1e88e5;
-  --grid: rgba(20, 32, 51, 0.05);
-  --shadow: 0 10px 30px rgba(20, 32, 51, 0.06);
+  --fg: #1b1f2e;
+  --muted: #565d73;
+  --border: #d6dae6;
+  --control: #868da3;
+  --brand: #2438c9;
+  --brand-fill: #2438c9;
+  --brand-ink: #1a2a9e;
+  --brand-tint: #e8ebfd;
+  --print: #b83a6d;
+  --print-tint: #fbe9f0;
+  --danger: #b92c22;
+  --ok: #1b7a46;
+  --warn: #8f5b00;
+  --palette-not-visited: #dfe2ec;
+  --palette-not-answered: #c62f2f;
+  --palette-answered: #2b7d3b;
+  --palette-marked: #7a2a9b;
+  --palette-answered-marked: #1c62b9;
+  --shadow: 0 16px 48px rgb(27 31 46 / 0.22);
 }
 
 .dark {
-  --bg: #0b1220;
-  --bg-elevated: #121a2a;
-  --fg: #e8eef7;
-  --muted: #9aabbd;
-  --border: #243247;
-  --brand: #4c8dff;
-  --brand-ink: #9bbcff;
-  --accent: #2bb6b8;
-  --danger: #ff6b5a;
-  --ok: #3ecf8e;
-  --warn: #f0b429;
-  --palette-not-visited: #37474f;
-  --palette-not-answered: #c62828;
-  --palette-answered: #2e7d32;
-  --palette-marked: #6a1b9a;
-  --palette-answered-marked: #1565c0;
-  --grid: rgba(232, 238, 247, 0.04);
-  --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  --bg: #12141d;
+  --bg-elevated: #1c1f2c;
+  --fg: #eceef6;
+  --muted: #a6adc2;
+  --border: #323850;
+  --control: #7e86a0;
+  --brand: #a3b0ff;
+  --brand-fill: #4a5dea;
+  --brand-ink: #c3ccff;
+  --brand-tint: #272d52;
+  --print: #f08db2;
+  --print-tint: #33202c;
+  --danger: #ff8a7d;
+  --ok: #5fd394;
+  --warn: #f0b95a;
+  --palette-not-visited: #3a4058;
+  --palette-not-answered: #b93232;
+  --palette-answered: #2c7a3c;
+  --palette-marked: #8a3fac;
+  --palette-answered-marked: #2a6bc0;
+  --shadow: 0 16px 48px rgb(0 0 0 / 0.5);
 }
 
 @theme inline {
@@ -53,64 +67,172 @@
   --color-elevated: var(--bg-elevated);
   --color-muted: var(--muted);
   --color-border: var(--border);
+  --color-control: var(--control);
   --color-brand: var(--brand);
+  --color-brand-fill: var(--brand-fill);
   --color-brand-ink: var(--brand-ink);
-  --color-accent: var(--accent);
+  --color-brand-tint: var(--brand-tint);
+  --color-print: var(--print);
+  --color-print-tint: var(--print-tint);
   --color-danger: var(--danger);
   --color-ok: var(--ok);
   --color-warn: var(--warn);
-  --font-sans: var(--font-ibm-plex);
-  --font-display: var(--font-source-serif);
+  --font-sans: "Archivo Variable", system-ui, sans-serif;
+  --font-display: "Archivo Variable", system-ui, sans-serif;
 }
 
-* { box-sizing: border-box; }
-
-html, body {
-  min-height: 100%;
+@layer base {
+  body {
+    min-height: 100dvh;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+  }
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; }
+  h1 { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem); font-weight: 720; font-stretch: 108%; letter-spacing: -0.015em; }
+  h2 { font-size: 1.25rem; font-weight: 680; font-stretch: 104%; }
+  h3 { font-size: 1.0625rem; font-weight: 660; }
+  p { text-wrap: pretty; }
+  button:not(:disabled), select, summary { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+  dialog { color: inherit; }
 }
 
-body {
-  margin: 0;
-  background:
-    radial-gradient(1200px 500px at 10% -10%, color-mix(in oklab, var(--brand) 16%, transparent), transparent 60%),
-    radial-gradient(900px 400px at 90% 0%, color-mix(in oklab, var(--accent) 14%, transparent), transparent 55%),
-    linear-gradient(180deg, var(--bg), color-mix(in oklab, var(--bg) 92%, var(--brand) 8%));
-  background-attachment: fixed;
-  color: var(--fg);
-  font-family: var(--font-ibm-plex), "IBM Plex Sans", sans-serif;
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding: 0.5rem 1.125rem;
+    border: 1px solid transparent;
+    border-radius: 0.5rem;
+    font-weight: 620;
+    line-height: 1.2;
+    text-align: center;
+    transition: background-color 120ms, border-color 120ms, scale 120ms;
+  }
+  .btn:active:not(:disabled) { scale: 0.96; }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: var(--brand-fill); color: #fff; }
+  .btn-primary:hover:not(:disabled) { background: color-mix(in oklab, var(--brand-fill) 84%, #000); }
+  .btn-secondary { background: var(--bg-elevated); border-color: var(--control); }
+  .btn-secondary:hover:not(:disabled) { border-color: var(--brand); color: var(--brand); }
+  .btn-ghost { background: transparent; }
+  .btn-ghost:hover:not(:disabled) { background: color-mix(in oklab, var(--fg) 8%, transparent); }
+  .btn-icon { padding: 0; width: 2.75rem; flex: none; }
+
+  .field {
+    display: block;
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--control);
+    border-radius: 0.5rem;
+    background: var(--bg-elevated);
+    color: var(--fg);
+  }
+  .field::placeholder { color: var(--muted); }
+
+  /* A flat sheet of paper on the desk. */
+  .panel { background: var(--bg-elevated); }
+
+  .link { color: var(--brand); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  .link:hover { text-decoration-thickness: 2px; }
+
+  /* A row that opens something: chapters, papers, attempts. */
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 3rem;
+    padding: 0.625rem 0.875rem;
+    border-radius: 0.5rem;
+    transition: background-color 120ms;
+  }
+  a.row:hover, button.row:hover { background: var(--brand-tint); }
+
+  .chip {
+    min-height: 2.5rem;
+    padding: 0.35rem 0.875rem;
+    border: 1px solid var(--control);
+    border-radius: 99px;
+    background: var(--bg-elevated);
+    font-size: 0.9375rem;
+    transition: background-color 120ms, border-color 120ms;
+  }
+  .chip:hover { border-color: var(--brand); }
+  .chip[aria-pressed="true"] { background: var(--fg); border-color: var(--fg); color: var(--bg-elevated); font-weight: 620; }
+
+  /* The answer bubble. Filled means chosen, everywhere on the site. */
+  .bubble {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 2.125rem;
+    height: 2.125rem;
+    border: 1.5px solid var(--control);
+    border-radius: 99px;
+    font-family: var(--font-display);
+    font-size: 0.9375rem;
+    font-weight: 640;
+    line-height: 1;
+    transition: background-color 120ms, border-color 120ms, color 120ms;
+  }
+  .bubble-square { border-radius: 0.5rem; }
+  .bubble[data-state="on"] { background: var(--fg); border-color: var(--fg); color: var(--bg-elevated); }
+  .bubble[data-state="good"] { background: var(--palette-answered); border-color: var(--palette-answered); color: #fff; }
+  .bubble[data-state="bad"] { background: var(--palette-not-answered); border-color: var(--palette-not-answered); color: #fff; }
+
+  .option {
+    display: flex;
+    width: 100%;
+    align-items: flex-start;
+    gap: 0.875rem;
+    padding: 0.75rem 0.875rem;
+    border-radius: 0.625rem;
+    background: var(--bg-elevated);
+    text-align: left;
+    box-shadow: inset 0 0 0 1px var(--border);
+    transition: background-color 120ms, box-shadow 120ms;
+  }
+  .option:not(:disabled):hover { box-shadow: inset 0 0 0 1px var(--control); }
+  .option[data-state="on"] { box-shadow: inset 0 0 0 2px var(--fg); }
+  .option[data-state="good"] { background: color-mix(in oklab, var(--ok) 10%, var(--bg-elevated)); box-shadow: inset 0 0 0 2px var(--ok); }
+  .option[data-state="bad"] { background: color-mix(in oklab, var(--danger) 8%, var(--bg-elevated)); box-shadow: inset 0 0 0 2px var(--danger); }
+
+  .dialog {
+    width: min(34rem, calc(100vw - 2rem));
+    max-height: calc(100dvh - 2rem);
+    margin: auto;
+    padding: 1.5rem;
+    overflow-y: auto;
+    border: 0;
+    border-radius: 0.875rem;
+    background: var(--bg-elevated);
+    box-shadow: var(--shadow);
+  }
+  .dialog::backdrop { background: rgb(18 20 29 / 0.55); }
+
+  .skeleton { border-radius: 0.5rem; background: color-mix(in oklab, var(--fg) 8%, transparent); }
+
+  /* Home: the answer sheet that opens papers. */
+  .omr { background: var(--bg-elevated); border-radius: 0.375rem; }
+  .omr-track {
+    background: repeating-linear-gradient(to bottom, var(--fg) 0 0.375rem, transparent 0.375rem 1.5rem);
+  }
+  .omr .bubble { width: 2.375rem; height: 2.375rem; border-color: var(--print); color: var(--print); }
+  .omr .bubble[data-state="on"] { background: var(--fg); border-color: var(--fg); color: var(--bg-elevated); }
+  .omr a:hover .bubble, .omr a:focus-visible .bubble { background: var(--fg); border-color: var(--fg); color: var(--bg-elevated); }
 }
 
-.exam-grid {
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-  background-size: 28px 28px;
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
-
-.panel {
-  background: color-mix(in oklab, var(--bg-elevated) 92%, transparent);
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow);
-  backdrop-filter: blur(8px);
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
-  border-radius: 0.55rem;
-  padding: 0.55rem 0.95rem;
-  font-weight: 600;
-  border: 1px solid transparent;
-  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
-}
-.btn:hover { transform: translateY(-1px); }
-.btn-primary { background: var(--brand); color: white; }
-.btn-primary:hover { background: var(--brand-ink); }
-.btn-secondary { background: var(--bg-elevated); color: var(--fg); border-color: var(--border); }
-.btn-ghost { background: transparent; color: var(--fg); border-color: var(--border); }
-.btn-danger { background: color-mix(in oklab, var(--danger) 12%, var(--bg-elevated)); color: var(--danger); border-color: color-mix(in oklab, var(--danger) 35%, var(--border)); }
 
 .katex-display { overflow-x: auto; overflow-y: hidden; }
 
@@ -126,7 +248,7 @@ body {
 /* Tables (match lists, data tables, model answers) scroll sideways on narrow screens. */
 .adv-text table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 0.95em; }
 .adv-text th, .adv-text td { border: 1px solid var(--border); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; overflow-wrap: normal; min-width: 2.5rem; }
-.adv-text th { background: color-mix(in oklab, var(--brand) 6%, transparent); font-weight: 600; }
+.adv-text th { background: var(--bg); font-weight: 600; }
 .adv-figure {
   display: block;
   height: auto;

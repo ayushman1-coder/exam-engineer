@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { sql, sqlOne } from "@/lib/db";
+import { databaseReady, sql, sqlOne } from "@/lib/db";
 import {
   GuestQuotaError,
   clientKeyFromRequest,
@@ -11,7 +11,8 @@ import { getQuestionsByIds } from "@/lib/questions";
 
 export async function GET() {
   const guestId = await getOptionalGuestId();
-  if (!guestId) return json({ bookmarks: [] });
+  // Without a database, bookmarks live only in the browser.
+  if (!guestId || !(await databaseReady())) return json({ bookmarks: [] });
   const rows = await sql<{ question_id: string; created_at: string }>(
     `select question_id, created_at::text from bookmarks where guest_id=$1 order by created_at desc`,
     [guestId],
@@ -26,6 +27,7 @@ export async function GET() {
 export async function POST(req: Request) {
   const bad = requireSameOrigin(req);
   if (bad) return bad;
+  if (!(await databaseReady())) return json({ ok: true, savedOnServer: false });
   let guestId: string;
   try {
     guestId = await getOrCreateGuestId({ clientKey: clientKeyFromRequest(req) });
@@ -56,6 +58,7 @@ export async function POST(req: Request) {
 export async function DELETE(req: Request) {
   const bad = requireSameOrigin(req);
   if (bad) return bad;
+  if (!(await databaseReady())) return json({ ok: true, savedOnServer: false });
   const guestId = await getOptionalGuestId();
   if (!guestId) return jsonError("No guest session", 401);
   let body: unknown;

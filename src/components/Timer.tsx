@@ -53,17 +53,16 @@ export function Timer({
   const urgent = left <= 5 * 60;
   return (
     <div
-      className="rounded-md border border-border bg-elevated px-3 py-1.5 font-mono text-sm font-semibold"
+      role="timer"
+      aria-label="Time left"
+      className="font-display text-lg font-bold whitespace-nowrap sm:text-xl"
       style={
         urgent
-          ? {
-              color: "var(--danger)",
-              borderColor: "color-mix(in oklab, var(--danger) 40%, var(--border))",
-            }
+          ? { color: "var(--danger)" }
           : undefined
       }
     >
-      {String(h).padStart(2, "0")}:{String(m).padStart(2, "0")}:{String(s).padStart(2, "0")}
+      {h}:{String(m).padStart(2, "0")}:{String(s).padStart(2, "0")}
     </div>
   );
 }

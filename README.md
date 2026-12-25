@@ -12,7 +12,7 @@ A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-yea
 - **JEE Advanced** – Paper 1 and Paper 2 from 2007 to 2026, chapter-wise practice, and timed tests that use each year's marking scheme
 - **NEET and AIPMT** – year-wise papers in practice and test mode
 - **Custom tests** – choose subjects, chapters, years and duration
-- **Progress** – bookmarks, revision, history and analytics
+- **Progress** – bookmarks, revision, history and analytics, kept in the browser
 - **No sign-up** – visitors practise in a guest session
 
 ## Tech stack
@@ -59,6 +59,18 @@ scripts/          Import, seed and build scripts
 seed/             Question bank, paper packs and figures
 ```
 
+## Design system
+
+The look comes from the OMR answer sheet. Tokens and shared classes are in `src/app/globals.css`.
+
+- **Ink** (`--fg`) is for text and for a chosen bubble
+- **Pen** (`--brand`) is for links and actions
+- **Print** (`--print`) is the rose of a blank answer sheet, for the home page only
+- Red and green mean wrong and correct, nothing else
+- Archivo is the only typeface, and icons come from Lucide
+- `src/components/ui/` holds page headers, tabs, dialogs and loading states
+- `src/components/ExamFrame.tsx` is the question screen of every exam
+
 ## Configuration
 
 Copy `.env.example` to `.env.local` for local settings. Never commit real values.
@@ -70,7 +82,7 @@ Copy `.env.example` to `.env.local` for local settings. Never commit real values
 | `DATABASE_URL` | Postgres connection string for saved history, bookmarks and analytics |
 | `PYQ_TESTING_MODE` | Turns guest limits off when set to `1`, `true`, `on` or `yes`. Leave unset in production |
 
-Without `DATABASE_URL`, papers and chapters load from the built-in catalog. JEE Advanced and NEET progress is kept in the visitor's browser.
+Without `DATABASE_URL`, papers and chapters load from the built-in catalog. Progress is kept in the visitor's browser.
 
 ## Deployment
 

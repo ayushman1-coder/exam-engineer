@@ -21,7 +21,7 @@ async function catalogSearch(q: string, limit: number, offset: number) {
     limit,
     questions: listed.questions.map((question) => ({
       ...catalogQuestionListItem(question),
-      stem_latex: (question.stem_latex || "").slice(0, 240),
+      stem_latex: (question.stem_latex || "").slice(0, 900),
     })),
   });
 }
@@ -66,7 +66,7 @@ export async function GET(req: Request) {
       stem_latex: string;
     }>(
       `select q.id, q.subject_id, q.chapter_id, c.name as chapter_name,
-              q.year, q.type, q.q_no, left(q.stem_latex, 240) as stem_latex
+              q.year, q.type, q.q_no, left(q.stem_latex, 900) as stem_latex
        from questions q
        left join chapters c on c.id = q.chapter_id
        where q.id = any($1)`,
