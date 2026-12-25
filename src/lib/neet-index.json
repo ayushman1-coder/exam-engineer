@@ -7,14 +7,14 @@
    "year": 2026,
    "title": "NEET 2026 (Re-Exam)",
    "session": "NEET (UG) 2026 Re-Exam, 21 June 2026, Code 50",
-   "questions": 178,
-   "marks": 712,
+   "questions": 180,
+   "marks": 720,
    "durationSeconds": 11700,
    "sectionB": false,
    "subjects": {
     "physics": {
-     "questions": 43,
-     "marks": 172
+     "questions": 45,
+     "marks": 180
     },
     "chemistry": {
      "questions": 45,
@@ -30,11 +30,46 @@
     }
    },
    "types": {
-    "single_correct": 166,
+    "single_correct": 168,
     "match_following": 12
    },
-   "bonus": 4,
-   "missing": 2
+   "bonus": 1,
+   "missing": 0
+  },
+  {
+   "id": "neet-2026-cancelled",
+   "exam": "NEET",
+   "year": 2026,
+   "title": "NEET 2026 (3 May, cancelled)",
+   "session": "NEET (UG) 2026, 3 May 2026, Code 11 (exam cancelled by NTA)",
+   "questions": 180,
+   "marks": 720,
+   "durationSeconds": 10800,
+   "sectionB": false,
+   "subjects": {
+    "physics": {
+     "questions": 45,
+     "marks": 180
+    },
+    "chemistry": {
+     "questions": 45,
+     "marks": 180
+    },
+    "botany": {
+     "questions": 45,
+     "marks": 180
+    },
+    "zoology": {
+     "questions": 45,
+     "marks": 180
+    }
+   },
+   "types": {
+    "single_correct": 151,
+    "match_following": 29
+   },
+   "bonus": 0,
+   "missing": 0
   },
   {
    "id": "neet-2025",
