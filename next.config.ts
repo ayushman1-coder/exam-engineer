@@ -17,8 +17,22 @@ spawnSync(process.execPath, [path.join(ROOT, "scripts/copy-catalog-assets.mjs")]
   stdio: "inherit",
 });
 
+// Sent with every response. Files served straight from public/ get the same set
+// from public/_headers.
+const SECURITY_HEADERS = [
+  {
+    key: "Content-Security-Policy",
+    value: "frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'",
+  },
+  { key: "X-Frame-Options", value: "DENY" },
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+  { key: "Strict-Transport-Security", value: "max-age=31536000" },
+];
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  poweredByHeader: false,
   serverExternalPackages: ["@electric-sql/pglite", "pg"],
   // Cache Components hang on the Cloudflare Workers runtime (OpenNext / workerd).
   cacheComponents: false,
@@ -36,6 +50,7 @@ const nextConfig: NextConfig = {
   // seed/ lives outside public/ and must never be HTTP-reachable.
   async headers() {
     return [
+      { source: "/((?!api/media/).*)", headers: SECURITY_HEADERS },
       {
         source: "/seed/:path*",
         headers: [{ key: "X-Robots-Tag", value: "noindex" }],

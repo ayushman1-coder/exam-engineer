@@ -263,8 +263,8 @@ export function assertSameOrigin(req: Request): boolean {
 }
 
 /**
- * Soft rate-limit key. Prefer platform peer IPs that are typically overwritten
- * (x-real-ip / cf-connecting-ip). For x-forwarded-for, use the rightmost hop
+ * Soft rate-limit key. cf-connecting-ip comes first: Cloudflare always sets it
+ * itself, while a visitor can send their own x-real-ip. For x-forwarded-for, use the rightmost hop
  * (closest to our edge) — the leftmost value is client-spoofable.
  */
 export function clientKeyFromRequest(req: Request): string {
@@ -277,5 +277,5 @@ export function clientKeyFromRequest(req: Request): string {
       .map((s) => s.trim())
       .filter(Boolean) ?? [];
   const fwd = fwdParts.length ? fwdParts[fwdParts.length - 1] : undefined;
-  return real || cf || fwd || "unknown";
+  return cf || real || fwd || "unknown";
 }

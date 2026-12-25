@@ -1,4 +1,4 @@
-import { existsSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { sqlOne } from "@/lib/db";
 
@@ -14,8 +14,19 @@ const MIME: Record<string, string> = {
   ".svg": "image/svg+xml",
 };
 
+// Images only: an SVG opened directly must not be able to run scripts.
+const SAFE_HEADERS = {
+  "x-content-type-options": "nosniff",
+  "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+};
+
 function normalizeAssetPath(parts: string[]): string | null {
-  const joined = parts.map((p) => decodeURIComponent(p)).join("/");
+  let joined: string;
+  try {
+    joined = parts.map((p) => decodeURIComponent(p)).join("/");
+  } catch {
+    return null; // malformed percent-encoding
+  }
   const normalized = joined.replace(/^\/+/, "");
   if (!normalized || normalized.includes("..") || normalized.includes("\0")) return null;
   const withPrefix = normalized.startsWith("assets/") ? normalized : `assets/${normalized}`;
@@ -43,6 +54,7 @@ export async function GET(
     return new Response(asBody(raw), {
       status: 200,
       headers: {
+        ...SAFE_HEADERS,
         "content-type": MIME[ext] || "application/octet-stream",
         "cache-control": "public, max-age=86400, stale-while-revalidate=604800",
         "content-length": String(raw.byteLength),
@@ -53,7 +65,7 @@ export async function GET(
   const row = await sqlOne<{ content: Buffer | null; path: string }>(
     `select content, path from assets where path=$1 or path=$2 limit 1`,
     [publicPath, publicPath.replace(/^assets\//, "")],
-  );
+  ).catch(() => null); // no database: treat as missing
   if (!row?.content) return new Response("Not found", { status: 404 });
 
   const ext = path.extname(row.path || publicPath).toLowerCase();
@@ -63,6 +75,7 @@ export async function GET(
   return new Response(asBody(raw), {
     status: 200,
     headers: {
+      ...SAFE_HEADERS,
       "content-type": MIME[ext] || "application/octet-stream",
       "cache-control": "public, max-age=86400, stale-while-revalidate=604800",
       "content-length": String(raw.byteLength),

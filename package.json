@@ -8,8 +8,9 @@
     "prebuild": "node scripts/build-catalog.mjs && node scripts/copy-catalog-assets.mjs",
     "start": "node scripts/extract-assets.mjs && next start --port 3850",
     "lint": "eslint",
+    "typecheck": "tsc --noEmit",
     "migrate": "node scripts/migrate.mjs",
-    "import": "env -u DATABASE_URL node scripts/import-pyq.mjs",
+    "import": "env -u DATABASE_URL node scripts/import-bank.mjs",
     "db:reset": "rm -rf .data/pglite && npm run import",
     "extract-assets": "node scripts/extract-assets.mjs",
     "seed": "node scripts/seed.mjs",
@@ -49,5 +50,15 @@
     "typescript": "^5",
     "wrangler": "^4.176.0"
   },
-  "description": "JEE Main previous-year question practice with typed solutions"
+  "description": "Practice platform for JEE Main, JEE Advanced and NEET previous-year questions",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayushman1-coder/exam-engineer.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "terser": "^5.51.4"
+  }
 }

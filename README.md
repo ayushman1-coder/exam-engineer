@@ -1,82 +1,100 @@
 # Exam Engineer
 
-JEE Main and JEE Advanced previous-year question practice: year papers, chapter practice, custom tests, exam mode, bookmarks, and analytics — with typed text + LaTeX worked solutions where available.
+[![CI](https://github.com/ayushman1-coder/exam-engineer/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushman1-coder/exam-engineer/actions/workflows/ci.yml)
+
+A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-year questions, with timed tests, worked solutions and performance analytics.
+
+**Live site:** https://exam-engineer.ayushmany845.workers.dev
 
 ## Features
 
-- Practice by year or chapter (Physics, Chemistry, Mathematics)
-- JEE Advanced (`/advanced`): Paper 1 and Paper 2 from 2007 to 2026, practice mode and a timed test with the marking of each year, and chapter-wise practice (`/advanced/chapters`)
-- Custom tests and full exam simulation
-- Instant practice feedback and answer keys after submit
-- Bookmarks, revision, and performance analytics
-- Guest sessions (no account required)
+- **JEE Main** – practice by year or by chapter in Physics, Chemistry and Mathematics
+- **JEE Advanced** – Paper 1 and Paper 2 from 2007 to 2026, chapter-wise practice, and timed tests that use each year's marking scheme
+- **NEET and AIPMT** – year-wise papers in practice and test mode
+- **Custom tests** – choose subjects, chapters, years and duration
+- **Progress** – bookmarks, revision, history and analytics
+- **No sign-up** – visitors practise in a guest session
 
-## Stack
+## Tech stack
 
-- Next.js (App Router), TypeScript, Tailwind CSS
-- PostgreSQL in production (`DATABASE_URL`)
-- Local development uses PGlite (`.data/pglite`)
-- KaTeX for math rendering
+| Layer | Technology |
+|---|---|
+| Framework | Next.js (App Router), React, TypeScript |
+| Styling | Tailwind CSS |
+| Math | KaTeX |
+| Database | PostgreSQL in production, PGlite in local development |
+| Hosting | Cloudflare Workers through OpenNext |
 
-## Setup
+## Getting started
+
+You need Node.js 22 or newer.
 
 ```bash
-npm install
+git clone https://github.com/ayushman1-coder/exam-engineer.git
+cd exam-engineer
+npm ci
 npm run import   # load the question bank into the local database
 npm run dev      # http://localhost:3850
 ```
 
-Production build:
+### Scripts
 
-```bash
-export DATABASE_URL=postgres://...
-npm run build
-npm start
+| Command | What it does |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run lint` | Run ESLint |
+| `npm run typecheck` | Run the TypeScript compiler without output |
+| `npm run build` | Build the app, then migrate and seed if `DATABASE_URL` is set |
+| `npm run preview` | Build and run the Cloudflare Worker locally |
+| `npm run db:reset` | Recreate the local database |
+
+## Project structure
+
+```
+src/app/          Pages and API routes
+src/components/   Interface components
+src/lib/          Data access, marking, guest sessions, shared types
+migrations/       SQL schema migrations
+scripts/          Import, seed and build scripts
+seed/             Question bank, paper packs and figures
 ```
 
-## Production (Cloudflare)
+## Configuration
 
-Live site: **https://exam-engineer.ayushmany845.workers.dev**
-
-Cloudflare Workers Builds deploys this app from GitHub. The production source is `ayushman1-coder/exam-engineer` on branch `main`. Pushes to `main` start a new production build.
-
-| Setting | Value |
-|---|---|
-| Git repository | `ayushman1-coder/exam-engineer` |
-| Production branch | `main` |
-| Build command | `npx opennextjs-cloudflare build` |
-| Deploy command | `npx wrangler deploy` |
-
-`npm run build` only creates the Next.js output. Cloudflare needs the OpenNext build, which writes `.open-next/worker.js`.
-
-In Cloudflare → Workers / Pages → Settings → Variables, set at least:
-
-| Variable | Value |
-|---|---|
-| `APP_URL` | `https://exam-engineer.ayushmany845.workers.dev` |
-| `PUBLIC_APP_ORIGIN` | `https://exam-engineer.ayushmany845.workers.dev` |
-| `DATABASE_URL` | your Postgres connection string |
-
-Year lists, chapter lists, papers, and practice can load from the built-in question catalog when Postgres is unavailable. Set `DATABASE_URL` when you want saved guest history, bookmarks, and analytics. After a database is connected, run migrate + seed once so those tables are filled.
-
-JEE Advanced does not use the database: its progress is kept in the visitor's browser.
-
-Optional environment variables:
+Copy `.env.example` to `.env.local` for local settings. Never commit real values.
 
 | Variable | Purpose |
 |---|---|
-| `DATABASE_URL` | Postgres connection string for saved history, bookmarks, and analytics |
-| `APP_URL` / `PUBLIC_APP_ORIGIN` | Canonical public origin for CSRF checks |
-| `APP_ALLOWED_ORIGINS` | Extra comma-separated allowed origins |
-| `PYQ_TESTING_MODE` | Disable guest quotas when set (any value except `0` / `false` / `off`) |
+| `APP_URL`, `PUBLIC_APP_ORIGIN` | Public address of the site, used for cross-site request checks |
+| `APP_ALLOWED_ORIGINS` | Extra allowed origins, separated by commas |
+| `DATABASE_URL` | Postgres connection string for saved history, bookmarks and analytics |
+| `PYQ_TESTING_MODE` | Turns guest limits off when set to `1`, `true`, `on` or `yes`. Leave unset in production |
 
-## Data layout
+Without `DATABASE_URL`, papers and chapters load from the built-in catalog. JEE Advanced and NEET progress is kept in the visitor's browser.
 
-- `seed/bank.json.gz` — question bank
-- `seed/overlays/changed_questions.json` — solution / content overlay applied at seed time
-- `seed/advanced/papers/` — one pack per JEE Advanced paper (questions, answers, solutions). The build copies them to `public/__catalog/advanced`, which visitors cannot open. The paper list is `src/lib/advanced-index.json`, the chapter of every question is in `src/lib/advanced-chapters.json` (the build makes one pack per chapter from it), and the figures are in `seed/assets-critical/advanced/`
-- `seed/assets-critical/` — figure and option images (copied to `public/assets` on build/start)
+## Deployment
+
+Cloudflare Workers Builds deploys every push to `main`.
+
+| Setting | Value |
+|---|---|
+| Build command | `npx opennextjs-cloudflare build` |
+| Deploy command | `npx wrangler deploy` |
+
+Set the variables above in the Cloudflare dashboard. Store `DATABASE_URL` as an encrypted secret.
+
+## Data
+
+- `seed/bank.json.gz` – JEE Main question bank
+- `seed/overlays/` – corrections and solutions applied over the bank
+- `seed/catalog/` – catalog generated from the two above by `scripts/build-catalog.mjs`
+- `seed/advanced/papers/`, `seed/neet/papers/` – one pack per paper
+- `seed/assets-critical/` – figures, copied to `public/assets` during the build
+
+## Security
+
+See [SECURITY.md](SECURITY.md) to report a vulnerability.
 
 ## License
 
-Private project files — retain your own license terms before redistributing the question content.
+No open-source license is granted for this repository. Exam names, question papers and other third-party material belong to their respective owners.

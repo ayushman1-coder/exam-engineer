@@ -1,4 +1,4 @@
--- JEE Main PYQ Practice Platform — core schema (Phase 1+)
+-- Exam Engineer — core schema (Phase 1+)
 
 create table if not exists subjects (
   id text primary key,

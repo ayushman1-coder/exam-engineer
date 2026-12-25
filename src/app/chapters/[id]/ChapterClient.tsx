@@ -133,7 +133,7 @@ export default function ChapterClient() {
       let attemptId: string;
       try {
         attemptId = await attemptOnce();
-      } catch (first) {
+      } catch {
         // One retry for flaky gateway / cold DB.
         await new Promise((r) => setTimeout(r, 800));
         attemptId = await attemptOnce();

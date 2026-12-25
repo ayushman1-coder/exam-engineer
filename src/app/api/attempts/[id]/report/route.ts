@@ -9,7 +9,7 @@ import {
   type CatalogAttemptState,
 } from "@/lib/catalog-attempts";
 import { getOptionalGuestId } from "@/lib/guest";
-import { json, jsonError } from "@/lib/http";
+import { json, jsonError, requireSameOrigin } from "@/lib/http";
 import { databaseReady, sql } from "@/lib/db";
 
 export async function GET(
@@ -137,6 +137,8 @@ export async function POST(
   req: Request,
   ctx: { params: Promise<{ id: string }> },
 ) {
+  const forbidden = requireSameOrigin(req);
+  if (forbidden) return forbidden;
   const { id } = await ctx.params;
   const guestId = await getOptionalGuestId();
   if (!guestId) return jsonError("No guest session", 401);
