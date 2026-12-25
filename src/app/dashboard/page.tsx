@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DashboardView } from "@/components/DashboardView";
+import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { SectionTabs } from "@/components/ui/SectionTabs";
 import { advancedChapters, advancedPapers } from "@/lib/advanced";
@@ -25,7 +26,7 @@ export default function DashboardPage() {
   ];
   return (
     <div className="space-y-6">
-      <PageHeader title="My progress">
+      <PageHeader title="My progress" sketch={<Sketch name="graph" />}>
         Saved in this browser only. Clearing your browser data, or using another device, starts it afresh.
       </PageHeader>
       <SectionTabs set="progress" active="/dashboard" />

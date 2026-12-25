@@ -11,6 +11,7 @@ import { OptionList } from "@/components/OptionList";
 import { QuestionCard } from "@/components/QuestionCard";
 import { PALETTE_COLORS, PALETTE_LEGEND, PaletteLegend, QuestionPalette } from "@/components/QuestionPalette";
 import { ReportDialog } from "@/components/ReportDialog";
+import { Tick } from "@/components/Tick";
 import { Timer } from "@/components/Timer";
 import { Dialog } from "@/components/ui/Dialog";
 import { Loading } from "@/components/ui/Loading";
@@ -21,6 +22,7 @@ import {
   rememberSubjects,
   setDeviceBookmark,
 } from "@/lib/attempt-state";
+import { logAnswers } from "@/lib/day-log";
 import { formatPct } from "@/lib/client-api";
 import { marks, subjectLabel } from "@/lib/labels";
 import { downloadAttemptPdf } from "@/lib/pdf-report";
@@ -245,6 +247,7 @@ export default function AttemptClient() {
       return;
     }
     rememberAttemptResponse(id, json);
+    if (isPractice) logAnswers(1);
     startedRef.current = Date.now();
     await reload();
     setBusy(false);
@@ -292,6 +295,7 @@ export default function AttemptClient() {
         return;
       }
       rememberAttemptResponse(id, json);
+      if (isTest) logAnswers(questions.filter((x) => x.selected_option || x.numerical_value != null).length);
       await reload();
     } finally {
       setBusy(false);
@@ -481,6 +485,7 @@ export default function AttemptClient() {
     <>
       <ExamFrame
         title={attempt.title}
+        tone={q.subject_id}
         kind={submitted ? "Result" : isTest ? "Timed test" : "Practice"}
         position={`${current.position} of ${questions.length}`}
         timer={isTest && !submitted ? <Timer endsAt={attempt.expires_at} onExpire={onExpire} /> : null}
@@ -654,10 +659,12 @@ export default function AttemptClient() {
         {checked ? (
           <section className="panel rounded-xl p-4 sm:p-6" aria-live="polite">
             <h2
-              className={
-                feedback.isCorrect ? "text-ok" : feedback.isCorrect === false ? "text-danger" : undefined
-              }
+              className={clsx(
+                "flex items-center gap-2 text-2xl",
+                feedback.isCorrect ? "text-ok" : feedback.isCorrect === false ? "text-danger" : undefined,
+              )}
             >
+              {feedback.isCorrect ? <Tick /> : null}
               {feedback.isCorrect === true ? "Correct" : feedback.isCorrect === false ? "Incorrect" : "Not attempted"}
             </h2>
             {feedback.correctOption ? <p className="mt-1">Correct option: {feedback.correctOption}</p> : null}

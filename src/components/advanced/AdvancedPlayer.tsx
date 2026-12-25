@@ -30,6 +30,7 @@ import type {
   AdvancedSubmitResult,
 } from "@/lib/advanced-types";
 import { apiGet, apiSend } from "@/lib/client-api";
+import { logAnswers } from "@/lib/day-log";
 import { loadCustomSet } from "@/lib/custom-sets";
 import { marks, subjectLabel as label } from "@/lib/labels";
 
@@ -188,7 +189,7 @@ export function AdvancedPlayer({
   }, [test, report, loadReport]);
 
   const check = useCallback(
-    async (questionId: string, paperId: string, answer: AdvancedResponse) => {
+    async (questionId: string, paperId: string, answer: AdvancedResponse, isNew = true) => {
       setBusy(true);
       setError(null);
       try {
@@ -198,6 +199,7 @@ export function AdvancedPlayer({
           { questionId, response: answer },
         );
         setResults((all) => ({ ...all, [questionId]: checked }));
+        if (isNew) logAnswers(1);
         setPractice((p) => ({ ...p, checked: { ...p.checked, [questionId]: checked.outcome } }));
       } catch (e) {
         setError(errorText(e));
@@ -211,7 +213,7 @@ export function AdvancedPlayer({
   // Practice: a question checked earlier shows its solution again.
   const needsSolution = Boolean(!isTest && q && practice.checked[q.id] && !results[q.id]);
   useEffect(() => {
-    if (needsSolution && q) void check(q.id, q.paperId || id, practice.responses[q.id] || {});
+    if (needsSolution && q) void check(q.id, q.paperId || id, practice.responses[q.id] || {}, false);
   }, [needsSolution, q?.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   function setResponse(next: AdvancedResponse) {
@@ -282,6 +284,7 @@ export function AdvancedPlayer({
     setError(null);
     try {
       const marked = await loadReport(test);
+      logAnswers(Object.keys(test.responses).length);
       setTest({
         ...test,
         submitted: { at: new Date().toISOString(), marks: marked.marks, total: marked.total },
@@ -433,6 +436,7 @@ export function AdvancedPlayer({
     <>
       <ExamFrame
         title={paper.title}
+        tone={q.subject}
         kind={
           chapter ? "JEE Advanced chapter practice" : isTest ? (submitted ? "Test result" : "Timed test") : "Practice"
         }

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CustomTestForm, type CustomChapter } from "@/components/CustomTestForm";
+import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { advancedChapters, advancedPapers } from "@/lib/advanced";
 import { catalogFilters } from "@/lib/catalog";
@@ -30,7 +31,7 @@ export default function CustomTestPage() {
   const years = new Set([...catalogFilters().years, ...advancedPapers().map((p) => p.year), ...neetPapers().map((p) => p.year)]);
   return (
     <div className="space-y-6">
-      <PageHeader title="Custom test">
+      <PageHeader title="Custom test" sketch={<Sketch name="mix" />}>
         Build a test from JEE Main, JEE Advanced and NEET questions. Leave a choice empty to include everything in it.
       </PageHeader>
       <CustomTestForm chapters={sharedChapters()} years={[...years].sort((a, b) => b - a).map(String)} />

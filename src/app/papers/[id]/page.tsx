@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MainLauncher } from "@/components/MainLauncher";
+import { Sketch } from "@/components/Sketch";
 import { PaperPage } from "@/components/PaperPage";
 import { catalogPaper } from "@/lib/catalog";
 import { durationText } from "@/lib/duration";
@@ -25,6 +26,8 @@ export default async function Page({ params }: Props) {
   const numerical = subjects.reduce((n, s) => n + s.numerical, 0);
   return (
     <PaperPage
+      tone="main"
+      sketch={<Sketch name="lens" />}
       title={name}
       back={{ href: `/years/${paper.year}`, label: `JEE Main ${paper.year}` }}
       facts={`${sittingLabel(paper)}, ${count(paper.question_count, "question")}, ${durationText(SECONDS)}`}

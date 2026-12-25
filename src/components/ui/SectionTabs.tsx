@@ -31,7 +31,7 @@ export function SectionTabs({ set, active }: { set: keyof typeof SETS; active: s
               aria-current={t.href === active ? "page" : undefined}
               className={clsx(
                 "-mb-px flex min-h-11 items-center border-b-3 font-semibold",
-                t.href === active ? "border-fg" : "border-transparent text-muted hover:text-fg",
+                t.href === active ? "border-brand-fill" : "border-transparent text-muted hover:text-fg",
               )}
             >
               {t.label}

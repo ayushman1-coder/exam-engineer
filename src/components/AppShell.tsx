@@ -42,7 +42,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <a href="#main" className="btn btn-primary absolute top-2 left-2 z-50 -translate-y-20 focus:translate-y-0">
         Skip to content
       </a>
-      <header className="panel sticky top-0 z-40 border-b border-border">
+      <header className="board sticky top-0 z-40 border-b border-border">
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-4">
           <Link href="/" className="font-display text-xl font-extrabold tracking-tight whitespace-nowrap [font-stretch:110%]">
             Exam Engineer
@@ -56,7 +56,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     aria-current={isActive(item) ? "page" : undefined}
                     className={clsx(
                       "flex h-full items-center border-y-3 border-t-transparent px-2.5 font-semibold whitespace-nowrap lg:px-3.5",
-                      isActive(item) ? "border-b-fg" : "border-b-transparent text-muted hover:text-fg",
+                      isActive(item) ? "border-b-brand-fill" : "border-b-transparent text-muted hover:text-fg",
                     )}
                   >
                     {item.label}
@@ -99,11 +99,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={clsx(
-                    "flex h-16 flex-col items-center justify-center gap-1 text-xs font-semibold",
-                    active ? "text-brand" : "text-muted",
+                    "flex h-16 flex-col items-center justify-center gap-0.5 text-xs font-semibold",
+                    active ? "text-fg" : "text-muted",
                   )}
                 >
-                  <item.icon aria-hidden size={22} />
+                  <span className={clsx("flex h-7 w-12 items-center justify-center rounded-full", active && "bg-brand-fill text-brand-on")}>
+                    <item.icon aria-hidden size={21} />
+                  </span>
                   {item.short || item.label}
                 </Link>
               </li>

@@ -2,6 +2,7 @@
 
 import clsx from "clsx";
 import { Check } from "lucide-react";
+import { Tick } from "@/components/Tick";
 import { MathText } from "@/components/MathText";
 import { AdvancedText } from "./AdvancedText";
 import { TYPE_LABEL } from "@/lib/advanced-types";
@@ -310,7 +311,7 @@ export function AdvancedQuestionView({
       {result && !written ? (
         <div className="panel rounded-xl p-4 sm:p-6">
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <h2 className={OUTCOME[result.outcome].tone}>{OUTCOME[result.outcome].label}</h2>
+            <h2 className={clsx("flex items-center gap-2 text-2xl", OUTCOME[result.outcome].tone)}>{result.outcome === "correct" ? <Tick /> : null}{OUTCOME[result.outcome].label}</h2>
             <span className="text-sm text-muted">Marks: {signed(result.marks)}</span>
           </div>
           <div className="mt-2">

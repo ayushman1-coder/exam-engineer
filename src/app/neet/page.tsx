@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
+import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { neetPapers } from "@/lib/neet";
 
@@ -15,16 +16,16 @@ export default function NeetPage() {
   const questions = papers.reduce((sum, p) => sum + p.questions, 0);
   return (
     <div className="space-y-6">
-      <PageHeader title="NEET papers">
+      <PageHeader title="NEET papers" sketch={<Sketch name="helix" />}>
         NEET (UG) and AIPMT papers from {years.at(-1)} to {years[0]}: {questions.toLocaleString("en-IN")} questions,
         each with a solution. The exam was called AIPMT until 2015, except in 2013. Until 2012 it had two stages,
         Prelims and Mains.
       </PageHeader>
-      <ul className="grid items-start gap-3 lg:grid-cols-2">
+      <ul className="grid gap-3 lg:grid-cols-2">
         {years.map((year) => (
-          <li key={year} id={`y${year}`} className="panel flex scroll-mt-24 items-start gap-1 rounded-xl p-2 sm:gap-3">
-            <h2 className="w-16 shrink-0 pt-3 pl-2 sm:w-20 sm:pt-2.5 sm:pl-3 sm:text-2xl">{year}</h2>
-            <div className="flex-1">
+          <li key={year} data-tone="neet" id={`y${year}`} className="panel flex scroll-mt-24 items-stretch gap-1 overflow-hidden rounded-xl sm:gap-3">
+            <h2 className="year w-18 shrink-0 px-3 pt-4 sm:w-26 sm:px-4 sm:pt-3 sm:text-3xl">{year}</h2>
+            <div className="flex-1 py-2 pr-2">
               {papers
                 .filter((p) => p.year === year)
                 .map((p) => (

@@ -62,13 +62,14 @@ seed/             Question bank, paper packs and figures
 
 ## Design system
 
-The look comes from the OMR answer sheet. Tokens and shared classes are in `src/app/globals.css`.
+The look comes from the coaching classroom: a green chalkboard with coloured chalk, and a notebook under it. Tokens and shared classes are in `src/app/globals.css`.
 
-- **Ink** (`--fg`) is for text and for a chosen bubble
-- **Pen** (`--brand`) is for links and actions
-- **Print** (`--print`) is the rose of a blank answer sheet, for the home page only
-- Red and green mean wrong and correct, nothing else
-- Archivo is the only typeface, and icons come from Lucide
+- **Board** (`.board`) holds the menu and the top of every page in both themes
+- **Marigold** (`--brand-fill`) is for the main action
+- Every subject and every exam has one colour. Set `data-tone="physics"` on an element and use `text-tone`, `bg-tone` or `bg-tone-tint` inside it
+- Green and red mean correct and wrong, nothing else
+- `src/components/Sketch.tsx` draws the chalk diagrams with rough.js, on the server only
+- Archivo is the typeface. Kalam is only for writing on the board. Icons come from Lucide
 - `src/components/ui/` holds page headers, tabs, dialogs and loading states
 - `src/components/ExamFrame.tsx` is the question screen of every exam
 

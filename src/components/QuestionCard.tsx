@@ -21,12 +21,14 @@ export function QuestionCard({
   tools?: React.ReactNode;
 }) {
   return (
-    <section className="panel rounded-xl p-4 sm:p-6">
+    <section className="panel rounded-xl p-4 sm:p-6" data-tone={subject || undefined}>
       <div className="mb-3 flex items-start justify-between gap-3">
         <div>
           {qNo != null ? <h2>Question {qNo}</h2> : null}
           <p className="text-sm text-muted">
-            {[subjectLabel(subject), chapterLabel(chapter), questionTypeLabel(type).toLowerCase()].filter(Boolean).join(", ")}
+            {subject ? <span className="font-semibold text-tone">{subjectLabel(subject)}</span> : null}
+            {subject && (chapter || type) ? ", " : null}
+            {[chapterLabel(chapter), questionTypeLabel(type).toLowerCase()].filter(Boolean).join(", ")}
           </p>
         </div>
         {tools ? <div className="-mt-1.5 -mr-2 flex">{tools}</div> : null}
