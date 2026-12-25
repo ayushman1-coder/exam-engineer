@@ -63,6 +63,10 @@ export type AdvancedPublicQuestion = {
   marking: AdvancedMarking;
   /** Set in chapter packs, where questions come from many papers. */
   paperId?: string;
+  /** Set in custom tests: where the question comes from, in words. */
+  source?: string;
+  /** JEE Main text needs the clean-up in MathText. The other exams are clean Markdown. */
+  format?: "main";
 };
 
 export type AdvancedQuestion = AdvancedPublicQuestion & {

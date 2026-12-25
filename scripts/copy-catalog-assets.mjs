@@ -96,6 +96,58 @@ function buildAdvancedChapters() {
   if (questions.size) console.warn(`${questions.size} JEE Advanced questions have no chapter`);
 }
 
+/**
+ * One small row for every question of every exam, so a custom test can be picked
+ * without opening each paper: [exam, id, pack, subject, chapter, year, type].
+ * Written, cancelled and keyless questions are left out: they cannot be marked.
+ */
+const CUSTOM_TYPE = {
+  mcq_single: "one",
+  assert_reason: "one",
+  single_correct: "one",
+  assertion_reason: "one",
+  match_following: "one",
+  mcq_multi: "many",
+  multiple_correct: "many",
+  numerical: "number",
+  integer: "number",
+  matrix_match: "matrix",
+};
+function buildCustomIndex() {
+  const read = (file) => JSON.parse(gunzipSync(readFileSync(file)).toString("utf8")).questions || [];
+  const rows = [];
+  for (const kind of ["papers", "chapters"]) {
+    const dir = path.join(SRC, kind);
+    for (const name of readdirSync(dir)) {
+      if (!name.endsWith(".json.gz")) continue;
+      for (const q of read(path.join(dir, name))) {
+        const type = CUSTOM_TYPE[q.type];
+        if (!type || (q.type === "numerical" ? q.correct_value == null : !q.correct_option)) continue;
+        const pack = q.id.replace(/:q\d+$/i, "");
+        // JEE Advanced uses the same chapter ids, except this one.
+        const chapter = kind === "chapters" ? pack.replace(":", "-").replace(/^chemistry-thermodynamics-c$/, "chemistry-thermodynamics") : null;
+        rows.push(["main", q.id, pack, q.subject_id, chapter, q.year, type]);
+      }
+    }
+  }
+  const chapterOf = new Map();
+  for (const c of JSON.parse(readFileSync(ADVANCED_CHAPTERS, "utf8")).chapters) {
+    for (const id of c.questions) chapterOf.set(id, c.id);
+  }
+  for (const [exam, dir] of [["advanced", ADVANCED_SRC], ["neet", NEET_SRC]]) {
+    for (const name of readdirSync(dir)) {
+      const pack = JSON.parse(gunzipSync(readFileSync(path.join(dir, name))).toString("utf8"));
+      for (const q of pack.questions) {
+        const type = CUSTOM_TYPE[q.type];
+        if (!type || q.cancelled) continue;
+        const subject = q.subject === "botany" || q.subject === "zoology" ? "biology" : q.subject;
+        rows.push([exam, q.id, pack.id, subject, chapterOf.get(q.id) ?? null, pack.year, type]);
+      }
+    }
+  }
+  writeFileSync(path.join(DEST, "custom-index.json.gz"), gzipSync(Buffer.from(JSON.stringify(rows))));
+}
+
 export function copyCatalogAssets() {
   if (!existsSync(SRC)) {
     console.warn("catalog assets skipped: seed/catalog is missing");
@@ -111,6 +163,7 @@ export function copyCatalogAssets() {
     buildAdvancedChapters();
   }
   if (existsSync(NEET_SRC)) cpSync(NEET_SRC, path.join(DEST, "neet"), { recursive: true });
+  if (existsSync(ADVANCED_SRC) && existsSync(NEET_SRC)) buildCustomIndex();
 }
 
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);

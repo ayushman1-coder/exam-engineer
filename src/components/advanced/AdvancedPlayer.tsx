@@ -30,12 +30,13 @@ import type {
   AdvancedSubmitResult,
 } from "@/lib/advanced-types";
 import { apiGet, apiSend } from "@/lib/client-api";
+import { loadCustomSet } from "@/lib/custom-sets";
 import { marks, subjectLabel as label } from "@/lib/labels";
 
 type Mode = "practice" | "test";
-/** Which section the paper belongs to. NEET papers use the same player. */
-export type Exam = "advanced" | "neet";
-const EXAM_NAME: Record<Exam, string> = { advanced: "JEE Advanced", neet: "NEET" };
+/** Which section the paper belongs to. NEET papers and custom tests use the same player. */
+export type Exam = "advanced" | "neet" | "custom";
+const EXAM_NAME: Record<Exam, string> = { advanced: "JEE Advanced", neet: "NEET", custom: "Custom test" };
 
 /** What the player shows: one paper, or one chapter with questions from many papers. */
 type QuestionSet = Pick<AdvancedPublicPaper, "passages" | "questions"> & {
@@ -73,6 +74,14 @@ function freshTest(seconds: number): TestState {
 }
 
 async function loadSet(id: string, chapter: boolean, exam: Exam): Promise<QuestionSet> {
+  if (exam === "custom") {
+    const set = loadCustomSet(id);
+    if (!set) {
+      throw new Error("Custom tests open only in the browser where they were made, and this one is not saved here");
+    }
+    const body = await apiSend<Pick<QuestionSet, "passages" | "questions">>("/api/custom/questions", "POST", { ids: set.ids });
+    return { ...body, title: set.title, durationSeconds: set.seconds };
+  }
   if (exam === "neet") {
     const { paper: p } = await apiGet<{ paper: AdvancedPublicPaper & { title: string } }>(`/api/neet/papers/${id}`);
     return p;
@@ -97,6 +106,9 @@ export function AdvancedPlayer({
   const { id } = useParams<{ id: string }>();
   const router = useRouter();
   const isTest = mode === "test";
+  const custom = exam === "custom";
+  // These sets are numbered from 1: their questions come from many papers.
+  const renumber = chapter || custom;
   const [paper, setPaper] = useState<QuestionSet | null>(null);
   const [practice, setPractice] = useState<PracticeState>({ responses: {}, checked: {} });
   const [test, setTest] = useState<TestState | null>(null);
@@ -152,9 +164,9 @@ export function AdvancedPlayer({
   const loadReport = useCallback(
     async (state: TestState) => {
       const { result: marked } = await apiSend<{ result: AdvancedSubmitResult }>(
-        `/api/${exam}/papers/${id}/submit`,
+        exam === "custom" ? "/api/custom/submit" : `/api/${exam}/papers/${id}/submit`,
         "POST",
-        { responses: state.responses },
+        { responses: state.responses, ids: exam === "custom" ? loadCustomSet(id)?.ids : undefined },
       );
       setReport(marked);
       setResults(marked.results);
@@ -181,7 +193,7 @@ export function AdvancedPlayer({
       setError(null);
       try {
         const { result: checked } = await apiSend<{ result: AdvancedResult }>(
-          `/api/${exam}/papers/${paperId}/check`,
+          exam === "custom" ? "/api/custom/check" : `/api/${exam}/papers/${paperId}/check`,
           "POST",
           { questionId, response: answer },
         );
@@ -337,8 +349,8 @@ export function AdvancedPlayer({
       <div className="mx-auto max-w-xl p-6">
         <h1>These questions could not be opened</h1>
         <p className="mt-2">{error}.</p>
-        <Link href={chapter ? `/${exam}/chapters` : `/${exam}`} className="btn btn-primary mt-5">
-          {chapter ? `All ${EXAM_NAME[exam]} chapters` : `All ${EXAM_NAME[exam]} papers`}
+        <Link href={custom ? "/custom-test" : chapter ? `/${exam}/chapters` : `/${exam}`} className="btn btn-primary mt-5">
+          {custom ? "Build a custom test" : chapter ? `All ${EXAM_NAME[exam]} chapters` : `All ${EXAM_NAME[exam]} papers`}
         </Link>
       </div>
     );
@@ -380,7 +392,7 @@ export function AdvancedPlayer({
           label: chapter ? undefined : label(subject),
           items: (filtered || list).map((i) => {
             const x = paper.questions[i]!;
-            const n = chapter ? i + 1 : x.number;
+            const n = renumber ? i + 1 : x.number;
             return {
               key: String(i),
               text: n,
@@ -438,7 +450,7 @@ export function AdvancedPlayer({
             </button>
           ) : null
         }
-        onExit={() => router.push(chapter ? `/${exam}/chapters` : `/${exam}/${id}`)}
+        onExit={() => router.push(custom ? "/custom-test" : chapter ? `/${exam}/chapters` : `/${exam}/${id}`)}
         sections={
           chapter ? (
             <div className="flex flex-wrap gap-2">
@@ -586,8 +598,8 @@ export function AdvancedPlayer({
             response={response}
             onChange={setResponse}
             result={result}
-            number={chapter ? index + 1 : undefined}
-            source={chapter ? `JEE Advanced ${paperName(q.paperId!)}, question ${q.number}` : undefined}
+            number={renumber ? index + 1 : undefined}
+            source={chapter ? `JEE Advanced ${paperName(q.paperId!)}, question ${q.number}` : q.source}
           />
         ) : (
           <div className="panel rounded-xl p-5">
@@ -613,7 +625,7 @@ export function AdvancedPlayer({
         <p className="mt-2">
           {confirm === "submit"
             ? `You answered ${answeredCount} of ${paper.questions.length} questions. You cannot change answers after you submit.`
-            : `Your saved answers for this ${chapter ? "chapter" : "paper"} will be removed.`}
+            : `Your saved answers for this ${chapter ? "chapter" : custom ? "test" : "paper"} will be removed.`}
         </p>
         <div className="mt-6 flex justify-end gap-2">
           <button type="button" className="btn btn-ghost" onClick={() => setConfirm(null)}>

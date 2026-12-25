@@ -4,6 +4,8 @@ import clsx from "clsx";
 import { Atom, BookOpenText, ChartColumn, Leaf, Moon, Search, SlidersHorizontal, Sun } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect } from "react";
+import { leaveFullscreen } from "@/lib/fullscreen";
 import { useTheme } from "./ThemeProvider";
 
 const NAV = [
@@ -24,7 +26,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || "/";
   const { theme, toggle } = useTheme();
   const inQuestionScreen =
-    pathname.startsWith("/attempt/") || /^\/(advanced|neet)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname);
+    pathname.startsWith("/attempt/") || /^\/(advanced|neet|custom-test)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname);
+  // Full screen belongs to the question screen only.
+  useEffect(() => {
+    if (!inQuestionScreen) return;
+    return leaveFullscreen;
+  }, [inQuestionScreen]);
   if (inQuestionScreen) return <>{children}</>;
 
   const under = (href: string) => pathname === href || pathname.startsWith(`${href}/`);

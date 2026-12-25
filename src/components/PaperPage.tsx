@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FullscreenChoice } from "@/components/FullscreenChoice";
 import { PageHeader } from "@/components/ui/PageHeader";
 
 /** One paper: what it is, how to take it, and what is in it. The same for every exam. */
@@ -69,7 +70,8 @@ export function PaperPage({
 /** Practice and timed test, side by side, each saying what it does. */
 export function ModeChoice({ practice, test }: { practice: React.ReactNode; test: React.ReactNode }) {
   return (
-    <div className="grid gap-3 md:grid-cols-2">
+    <div className="space-y-3">
+      <div className="grid gap-3 md:grid-cols-2">
       <section className="panel flex flex-col items-start rounded-xl p-5 sm:p-6">
         <h2>Practice</h2>
         <p className="mt-1 mb-5 max-w-[44ch]">Check each answer and read its solution straight away. No time limit.</p>
@@ -82,6 +84,8 @@ export function ModeChoice({ practice, test }: { practice: React.ReactNode; test
         </p>
         <div className="mt-auto">{test}</div>
       </section>
+    </div>
+      <FullscreenChoice />
     </div>
   );
 }

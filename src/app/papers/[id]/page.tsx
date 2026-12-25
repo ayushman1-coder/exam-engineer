@@ -36,7 +36,7 @@ export default async function Page({ params }: Props) {
           rules={[
             `${count(paper.question_count, "question")} in ${durationText(SECONDS)}.`,
             "Options: 4 marks for a correct answer, 1 mark taken off for a wrong one.",
-            ...(numerical ? ["Numerical answers: 4 marks for a correct answer, nothing taken off for a wrong one."] : []),
+            ...(numerical ? [`Numerical answers: 4 marks for a correct answer, ${paper.year >= 2022 ? "1 mark" : "nothing"} taken off for a wrong one.`] : []),
           ]}
         />
       }

@@ -1,8 +1,9 @@
 "use client";
 
 import clsx from "clsx";
-import { LayoutGrid, X } from "lucide-react";
+import { LayoutGrid, Maximize, Minimize, X } from "lucide-react";
 import { useEffect, useRef } from "react";
+import { enterFullscreen, leaveFullscreen, useCanFullscreen, useIsFullscreen } from "@/lib/fullscreen";
 
 /**
  * The screen around a question, shared by every exam: title and timer on top,
@@ -38,6 +39,8 @@ export function ExamFrame({
   children: React.ReactNode;
 }) {
   const drawer = useRef<HTMLDialogElement>(null);
+  const canFullscreen = useCanFullscreen();
+  const isFullscreen = useIsFullscreen();
   useEffect(() => {
     const el = drawer.current;
     if (paletteOpen && el && !el.open) el.showModal();
@@ -47,7 +50,7 @@ export function ExamFrame({
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="panel sticky top-0 z-30 border-b border-border">
-        <div className="mx-auto flex min-h-16 max-w-7xl items-center gap-2 px-2 py-2 sm:gap-3 sm:px-4">
+        <div className="mx-auto flex min-h-16 max-w-7xl items-center gap-1 px-1.5 py-2 sm:gap-3 sm:px-4">
           <button type="button" className="btn btn-ghost btn-icon" onClick={onExit} aria-label="Exit">
             <X aria-hidden size={22} />
           </button>
@@ -56,6 +59,17 @@ export function ExamFrame({
             <p className="truncate text-sm text-muted">{kind}</p>
           </div>
           {timer}
+          {canFullscreen ? (
+            <button
+              type="button"
+              className="btn btn-ghost btn-icon"
+              onClick={isFullscreen ? leaveFullscreen : enterFullscreen}
+              aria-label={isFullscreen ? "Leave full screen" : "Full screen"}
+              title={isFullscreen ? "Leave full screen" : "Full screen"}
+            >
+              {isFullscreen ? <Minimize aria-hidden size={20} /> : <Maximize aria-hidden size={20} />}
+            </button>
+          ) : null}
           <button
             type="button"
             className="btn btn-secondary px-3 lg:hidden"
