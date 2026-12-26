@@ -31,7 +31,7 @@ export function chapterLabel(name: string | null | undefined) {
     .join(" ");
 }
 
-export function shiftLabel(shift: number | null | undefined) {
+function shiftLabel(shift: number | null | undefined) {
   if (shift == null) return "Full paper";
   if (shift === 1) return "Morning shift";
   if (shift === 2) return "Afternoon shift";

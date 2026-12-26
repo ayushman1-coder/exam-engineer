@@ -1,11 +1,11 @@
 import { customIdsSchema, customQuestions, publicQuestion } from "@/lib/custom";
-import { json, jsonError, requireSameOrigin } from "@/lib/http";
+import { json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 
 /** The questions of a custom test, without answers. */
 export async function POST(req: Request) {
   const denied = requireSameOrigin(req);
   if (denied) return denied;
-  const body = (await req.json().catch(() => null)) as { ids?: unknown } | null;
+  const body = (await readJson(req).catch(() => null)) as { ids?: unknown } | null;
   const ids = customIdsSchema.safeParse(body?.ids);
   if (!ids.success) return jsonError("Invalid request", 400);
   try {

@@ -1,12 +1,9 @@
-import { readdir, readFile, mkdir } from "node:fs/promises";
-import path from "node:path";
+import { readdir, readFile } from "node:fs/promises";
 import pg from "pg";
 
 const databaseUrl = process.env.DATABASE_URL?.trim() ?? "";
-const isProd = process.env.NODE_ENV === "production";
 const isNextBuild = process.env.NEXT_PHASE === "phase-production-build";
 let pool: pg.Pool | undefined;
-let local: Promise<import("@electric-sql/pglite").PGlite> | undefined;
 let migrated: Promise<void> | undefined;
 
 function createPool() {
@@ -14,11 +11,10 @@ function createPool() {
     databaseUrl !== "" &&
     !/localhost|127\.0\.0\.1/i.test(databaseUrl) &&
     !/[?&]sslmode=disable/i.test(databaseUrl);
-  const allowInsecureSsl = process.env.PGSSL_REJECT_UNAUTHORIZED === "false";
   return new pg.Pool({
     connectionString: databaseUrl,
     max: 5,
-    ssl: needsSsl ? { rejectUnauthorized: !allowInsecureSsl } : undefined,
+    ssl: needsSsl ? { rejectUnauthorized: true } : undefined,
   });
 }
 
@@ -79,23 +75,13 @@ export async function sql<T = Record<string, unknown>>(
     return [];
   }
 
-  if (isProd) {
-    throw new Error(
-      "DATABASE_URL is not set in production, so the question database cannot be opened.",
-    );
-  }
-
-  local ??= startLocal().catch((error: unknown) => {
-    local = undefined;
-    throw error;
-  });
-  return (await (await local).query<T>(text, params)).rows;
+  throw new Error("DATABASE_URL is not set, so there is no database.");
 }
 
 /** True when the question database answered a trivial query. */
 export async function databaseReady(): Promise<boolean> {
   if (isNextBuild) return false;
-  if (isProd && databaseUrl === "") return false;
+  if (databaseUrl === "") return false;
   try {
     const rows = await sql<{ ok: number }>("select 1 as ok");
     return Array.isArray(rows) && rows.length > 0;
@@ -110,31 +96,4 @@ export async function sqlOne<T = Record<string, unknown>>(
 ): Promise<T | null> {
   const rows = await sql<T>(text, params);
   return rows[0] ?? null;
-}
-
-async function startLocal() {
-  const { PGlite } = await import("@electric-sql/pglite");
-  const dataDir = path.join(process.cwd(), ".data", "pglite");
-  await mkdir(dataDir, { recursive: true });
-  const db = new PGlite(dataDir);
-  await db.waitReady;
-  const files = (await readdir("migrations").catch(() => []))
-    .filter((f) => f.endsWith(".sql"))
-    .sort();
-  await db.exec(`
-    create table if not exists schema_migrations (
-      name text primary key,
-      applied_at timestamptz not null default now()
-    );
-  `);
-  const done = new Set(
-    (await db.query<{ name: string }>("select name from schema_migrations")).rows.map(
-      (r) => r.name,
-    ),
-  );
-  for (const file of files.filter((f) => !done.has(f))) {
-    await db.exec(await readFile(`migrations/${file}`, "utf8"));
-    await db.query("insert into schema_migrations (name) values ($1)", [file]);
-  }
-  return db;
 }

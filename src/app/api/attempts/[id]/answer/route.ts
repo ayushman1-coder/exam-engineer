@@ -11,7 +11,7 @@ import {
 } from "@/lib/catalog-attempts";
 import { databaseReady } from "@/lib/db";
 import { getOptionalGuestId } from "@/lib/guest";
-import { json, jsonError, requireSameOrigin } from "@/lib/http";
+import { STATE_BYTES, json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 
 const schema = z.object({
   questionId: z.string().min(1),
@@ -33,7 +33,7 @@ export async function POST(
   if (!guestId) return jsonError("No guest session", 401);
   let body: unknown;
   try {
-    body = await req.json();
+    body = await readJson(req, STATE_BYTES);
   } catch {
     return jsonError("Invalid JSON body", 400);
   }

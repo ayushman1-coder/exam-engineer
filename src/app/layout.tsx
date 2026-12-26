@@ -1,8 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import { AppShell } from "@/components/AppShell";
-import { GuestProvider } from "@/components/GuestProvider";
-import { ThemeProvider } from "@/components/ThemeProvider";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -27,13 +25,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             __html: `(function(){try{var t=localStorage.getItem('pyq_theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark');}catch(e){}})();`,
           }}
         />
-        <ThemeProvider>
-          <GuestProvider>
-            <Suspense fallback={<main className="mx-auto max-w-6xl px-4 py-8">{children}</main>}>
-              <AppShell>{children}</AppShell>
-            </Suspense>
-          </GuestProvider>
-        </ThemeProvider>
+        <Suspense fallback={<main className="mx-auto max-w-6xl px-4 py-8">{children}</main>}>
+          <AppShell>{children}</AppShell>
+        </Suspense>
       </body>
     </html>
   );

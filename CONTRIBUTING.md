@@ -7,6 +7,7 @@
    ```bash
    npm run lint
    npm run typecheck
+   npm run preview   # then, in a second terminal: npm test
    ```
 
 4. Open a pull request that says what changed and how you tested it.

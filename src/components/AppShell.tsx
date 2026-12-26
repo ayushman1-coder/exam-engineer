@@ -6,7 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { leaveFullscreen } from "@/lib/fullscreen";
-import { useTheme } from "./ThemeProvider";
+import { useTheme } from "@/lib/use-theme";
 
 const NAV = [
   { href: "/years", label: "JEE Main", icon: BookOpenText, also: ["/chapters", "/papers"] },
@@ -81,9 +81,18 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </header>
 
-      <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 max-md:pb-28">
+      <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
         {children}
       </main>
+
+      <footer className="mx-auto w-full max-w-6xl px-4 pt-6 pb-8 text-sm text-muted max-md:pb-28">
+        <div className="flex flex-wrap justify-between gap-x-8 gap-y-2 border-t border-border pt-5">
+          <p className="max-w-[60ch]">An independent practice site. It is not run by NTA, the IITs or any exam authority.</p>
+          <Link href="/your-data" className="link">
+            Your data
+          </Link>
+        </div>
+      </footer>
 
       {/* Phones: the same five places, within reach of the thumb. */}
       <nav

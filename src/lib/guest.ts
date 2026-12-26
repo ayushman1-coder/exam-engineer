@@ -1,6 +1,6 @@
 import { cookies } from "next/headers";
 import { nanoid } from "nanoid";
-import { sql, sqlOne } from "./db";
+import { databaseReady, sql, sqlOne } from "./db";
 
 export const GUEST_COOKIE = "pyq_guest_id";
 
@@ -17,7 +17,8 @@ function testingModeOpen(): boolean {
 }
 
 const guestCreateBuckets = new Map<string, { count: number; resetAt: number }>();
-const GUEST_CREATE_LIMIT = 5;
+// High enough for a classroom behind one address.
+const GUEST_CREATE_LIMIT = 100;
 const GUEST_CREATE_WINDOW_MS = 60_000;
 
 function guestCreateAllowed(key: string): boolean {
@@ -91,6 +92,14 @@ export async function requireGuestId(opts?: { clientKey?: string }): Promise<str
   return getOrCreateGuestId(opts);
 }
 
+/** Delete the session. The database removes attempts, bookmarks and reports with it. */
+export async function forgetGuest(): Promise<void> {
+  const jar = await cookies();
+  const id = jar.get(GUEST_COOKIE)?.value;
+  if (isGuestId(id) && (await databaseReady())) await sql(`delete from guest_users where id=$1`, [id]);
+  jar.delete(GUEST_COOKIE);
+}
+
 /** Per-guest + per-client caps so anonymous write routes cannot fill the DB. */
 export type GuestWriteKind = "report" | "attempt" | "saved_test";
 
@@ -122,13 +131,12 @@ function writeMinuteAllowed(key: string, limit: number): boolean {
 export async function assertGuestWriteAllowed(
   guestId: string,
   kind: GuestWriteKind,
-  clientKey?: string,
 ): Promise<void> {
   // Testing mode: no daily / total / per-minute caps on practice, tests, reports, or saves.
   if (testingModeOpen()) return;
 
   const caps = WRITE_CAPS[kind];
-  const minuteKey = `${kind}:${clientKey?.slice(0, 128) || guestId}`;
+  const minuteKey = `${kind}:${guestId}`;
   if (!writeMinuteAllowed(minuteKey, caps.perMinute)) {
     throw new GuestQuotaError("Too many requests. Slow down and try again.");
   }

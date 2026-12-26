@@ -45,9 +45,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# local pglite
-.data/
-
 data/
 public/assets/
 public/assets
@@ -71,3 +68,7 @@ seed/backups/
 seed/reports/*.full.local.json
 scripts/__pycache__/
 seed/reports/remaining_after_hard_recovery.json
+
+# written by the development server
+/AGENTS.md
+/CLAUDE.md

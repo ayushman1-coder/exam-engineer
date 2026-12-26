@@ -1,6 +1,6 @@
 import { nanoid } from "nanoid";
 import { z } from "zod";
-import { sql, sqlOne } from "@/lib/db";
+import { databaseReady, sql, sqlOne } from "@/lib/db";
 import {
   GuestQuotaError,
   assertGuestWriteAllowed,
@@ -8,10 +8,10 @@ import {
   getOptionalGuestId,
   requireGuestId,
 } from "@/lib/guest";
-import { json, jsonError, requireSameOrigin } from "@/lib/http";
+import { json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 
 const schema = z.object({
-  questionId: z.string().min(1),
+  questionId: z.string().min(1).max(160),
   category: z.string().min(1).max(80),
   details: z.string().max(4000).optional().nullable(),
 });
@@ -19,7 +19,7 @@ const schema = z.object({
 /** List reports filed by the current guest only — never other guests' data. */
 export async function GET(req: Request) {
   const guestId = await getOptionalGuestId();
-  if (!guestId) return json({ reports: [] });
+  if (!guestId || !(await databaseReady())) return json({ reports: [] });
 
   const sp = new URL(req.url).searchParams;
   const status = sp.get("status")?.trim() || "open";
@@ -79,18 +79,19 @@ export async function POST(req: Request) {
   const forbidden = requireSameOrigin(req);
   if (forbidden) return forbidden;
 
+  if (!(await databaseReady())) return jsonError("Reports are not available right now", 503);
   const clientKey = clientKeyFromRequest(req);
   let guestId: string;
   try {
     guestId = await requireGuestId({ clientKey });
-    await assertGuestWriteAllowed(guestId, "report", clientKey);
+    await assertGuestWriteAllowed(guestId, "report");
   } catch (err) {
     if (err instanceof GuestQuotaError) return jsonError(err.message, err.status);
     throw err;
   }
   let body: unknown;
   try {
-    body = await req.json();
+    body = await readJson(req);
   } catch {
     return jsonError("Invalid JSON body", 400);
   }

@@ -14,7 +14,7 @@ A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-yea
 - **Custom tests** – from JEE Main, JEE Advanced, NEET or a mix, by subject, chapter, year and question type
 - **Full screen** – for any paper or test
 - **Progress** – bookmarks, revision, history and analytics, kept in the browser
-- **No sign-up** – visitors practise in a guest session
+- **No sign-up** – visitors practise in a guest session and can download or delete their progress
 
 ## Tech stack
 
@@ -23,7 +23,7 @@ A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-yea
 | Framework | Next.js (App Router), React, TypeScript |
 | Styling | Tailwind CSS |
 | Math | KaTeX |
-| Database | PostgreSQL in production, PGlite in local development |
+| Database | None needed. PostgreSQL is optional |
 | Hosting | Cloudflare Workers through OpenNext |
 
 ## Getting started
@@ -34,8 +34,7 @@ You need Node.js 22 or newer.
 git clone https://github.com/ayushman1-coder/exam-engineer.git
 cd exam-engineer
 npm ci
-npm run import   # load the question bank into the local database
-npm run dev      # http://localhost:3850
+npm run dev   # http://localhost:3850
 ```
 
 ### Scripts
@@ -45,9 +44,9 @@ npm run dev      # http://localhost:3850
 | `npm run dev` | Start the development server |
 | `npm run lint` | Run ESLint |
 | `npm run typecheck` | Run the TypeScript compiler without output |
+| `npm test` | Run the security tests against a running preview |
 | `npm run build` | Build the app, then migrate and seed if `DATABASE_URL` is set |
 | `npm run preview` | Build and run the Cloudflare Worker locally |
-| `npm run db:reset` | Recreate the local database |
 
 ## Project structure
 
@@ -56,8 +55,10 @@ src/app/          Pages and API routes
 src/components/   Interface components
 src/lib/          Data access, marking, guest sessions, shared types
 migrations/       SQL schema migrations
-scripts/          Import, seed and build scripts
+scripts/          Seed and build scripts
 seed/             Question bank, paper packs and figures
+tests/            Security tests
+docs/             Security, privacy, database and deployment documents
 ```
 
 ## Design system
@@ -107,7 +108,16 @@ Set the variables above in the Cloudflare dashboard. Store `DATABASE_URL` as an 
 
 ## Security
 
-See [SECURITY.md](SECURITY.md) to report a vulnerability.
+See [SECURITY.md](SECURITY.md) to report a vulnerability, and [the audit](docs/SECURITY_AUDIT.md) for what was checked.
+
+- [Threat model](docs/THREAT_MODEL.md)
+- [Security test report](docs/SECURITY_TEST_REPORT.md)
+- [Database design](docs/DATABASE_DESIGN.md)
+- [Privacy and data map](docs/PRIVACY_DATA_MAP.md)
+- [Environment setup](docs/ENVIRONMENT_SETUP.md)
+- [Cloudflare deployment](docs/CLOUDFLARE_DEPLOYMENT_GUIDE.md)
+- [Launch checklist](docs/LAUNCH_CHECKLIST.md)
+- [Policy drafts](docs/policies)
 
 ## License
 
