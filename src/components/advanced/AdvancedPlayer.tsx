@@ -83,6 +83,10 @@ async function loadSet(id: string, chapter: boolean, exam: Exam): Promise<Questi
     const body = await apiSend<Pick<QuestionSet, "passages" | "questions">>("/api/custom/questions", "POST", { ids: set.ids });
     return { ...body, title: set.title, durationSeconds: set.seconds };
   }
+  if (exam === "neet" && chapter) {
+    const { chapter: c } = await apiGet<{ chapter: AdvancedPublicChapter }>(`/api/neet/chapters/${id}`);
+    return { ...c, title: c.name, durationSeconds: 0 };
+  }
   if (exam === "neet") {
     const { paper: p } = await apiGet<{ paper: AdvancedPublicPaper & { title: string } }>(`/api/neet/papers/${id}`);
     return p;
@@ -438,7 +442,7 @@ export function AdvancedPlayer({
         title={paper.title}
         tone={q.subject}
         kind={
-          chapter ? "JEE Advanced chapter practice" : isTest ? (submitted ? "Test result" : "Timed test") : "Practice"
+          chapter ? `${EXAM_NAME[exam]} chapter practice` : isTest ? (submitted ? "Test result" : "Timed test") : "Practice"
         }
         position={`${index + 1} of ${paper.questions.length}`}
         timer={isTest && !submitted ? <Timer endsAt={test!.endsAt} onExpire={submit} /> : null}
@@ -603,7 +607,7 @@ export function AdvancedPlayer({
             onChange={setResponse}
             result={result}
             number={renumber ? index + 1 : undefined}
-            source={chapter ? `JEE Advanced ${paperName(q.paperId!)}, question ${q.number}` : q.source}
+            source={chapter && exam === "advanced" ? `JEE Advanced ${paperName(q.paperId!)}, question ${q.number}` : q.source}
           />
         ) : (
           <div className="panel rounded-xl p-5">
