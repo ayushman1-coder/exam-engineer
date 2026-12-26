@@ -20,7 +20,7 @@ Date: 26 December 2026. All tests ran on the built Worker in the local Cloudflar
 12. Deleting the session removes the cookie
 13. A flood of requests gets 429
 
-**In a browser** (Chrome, desktop light and phone dark): 21 pages without script errors, blocked files or sideways scrolling. JEE Main practice and timed test, PDF report, JEE Advanced practice, NEET timed test, download and delete of progress. An attempt saved in the format of the earlier version still opens.
+**In a browser** (Chrome, desktop light and phone dark): 24 pages without script errors, blocked files or sideways scrolling. JEE Main practice and timed test, PDF report, JEE Advanced practice, NEET timed test, download and delete of progress. An attempt saved in the format of the earlier version still opens.
 
 **Database mode** (empty local PostgreSQL 16, all four migrations and the full question bank): a timed test held no answers, another session could not open or submit the attempt or see the report, and deleting the session removed its attempts, answers, bookmarks and reports. The 34,120 question rows did not change.
 

@@ -107,6 +107,7 @@ test("JEE Advanced, NEET and custom papers hold no answers", async () => {
     await call("/api/advanced/papers/2026-paper-1"),
     await call("/api/advanced/chapters/physics-capacitance"),
     await call("/api/neet/papers/neet-2025"),
+    await call("/api/neet/chapters/neet-physics-units-and-dimensions"),
     await call("/api/custom/questions", { method: "POST", body: { ids: custom.data.ids } }),
   ]) {
     assert.equal(res.status, 200, res.text.slice(0, 200));
@@ -178,7 +179,7 @@ test("bad input is refused without an internal error", async () => {
     assert.ok(res.status >= 400 && res.status < 500, `${path} ${JSON.stringify(options).slice(0, 90)} gave ${res.status}`);
     assert.ok(!/node_modules|at .*\.js:\d|stack/i.test(res.text), "no stack trace");
   }
-  for (const path of ["/api/advanced/papers/..%2F..%2Fbank", "/api/neet/papers/nope", "/api/media/..%2F..%2Fpackage.json", "/api/media/%E0%A4%A"]) {
+  for (const path of ["/api/neet/chapters/..%2F..%2Fcustom-index", "/api/advanced/papers/..%2F..%2Fbank", "/api/neet/papers/nope", "/api/media/..%2F..%2Fpackage.json", "/api/media/%E0%A4%A"]) {
     const res = await call(path);
     assert.ok(res.status >= 400 && res.status < 500, `${path} gave ${res.status}`);
   }
