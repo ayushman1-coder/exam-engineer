@@ -4,7 +4,7 @@ import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { SectionTabs } from "@/components/ui/SectionTabs";
 import { advancedChapters, advancedPapers } from "@/lib/advanced";
-import { neetPapers } from "@/lib/neet";
+import { neetChapters, neetPapers } from "@/lib/neet";
 
 export const metadata: Metadata = { title: "My progress — Exam Engineer" };
 
@@ -21,6 +21,12 @@ export default function DashboardPage() {
       id: c.id,
       name: `${c.name}, JEE Advanced`,
       href: `/advanced/chapters/${c.id}/practice`,
+      total: c.questions,
+    })),
+    ...neetChapters().map((c) => ({
+      id: c.id,
+      name: `${c.name}, NEET`,
+      href: `/neet/chapters/${c.id}/practice`,
       total: c.questions,
     })),
   ];

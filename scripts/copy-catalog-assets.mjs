@@ -18,6 +18,8 @@ const ADVANCED_SRC = path.join(ROOT, "seed", "advanced", "papers");
 // NEET packs: copied as they are, read by src/lib/neet.ts.
 const NEET_SRC = path.join(ROOT, "seed", "neet", "papers");
 const ADVANCED_CHAPTERS = path.join(ROOT, "src", "lib", "advanced-chapters.json");
+const NEET_CHAPTERS = path.join(ROOT, "src", "lib", "neet-chapters.json");
+const NEET_INDEX = path.join(ROOT, "src", "lib", "neet-index.json");
 
 function decodeTree(dir) {
   for (const name of readdirSync(dir)) {
@@ -97,6 +99,50 @@ function buildAdvancedChapters() {
 }
 
 /**
+ * One pack per NEET chapter, collected from every NEET and AIPMT paper. Answers
+ * are left out; each question keeps its paper so it is checked there.
+ */
+function buildNeetChapters() {
+  const titles = new Map(JSON.parse(readFileSync(NEET_INDEX, "utf8")).papers.map((p) => [p.id, p.title]));
+  const passages = new Map();
+  const questions = new Map();
+  for (const name of readdirSync(NEET_SRC)) {
+    if (!name.endsWith(".json.gz")) continue;
+    const pack = JSON.parse(gunzipSync(readFileSync(path.join(NEET_SRC, name))).toString("utf8"));
+    for (const [id, passage] of Object.entries(pack.passages || {})) passages.set(id, passage);
+    for (const { answer, solution, note, cancelled, ...question } of pack.questions) {
+      questions.set(question.id, {
+        ...question,
+        // The rules of a paper's sections do not apply outside that paper.
+        section: null,
+        paperId: pack.id,
+        source: `${titles.get(pack.id) || pack.id}, question ${question.number}`,
+      });
+    }
+  }
+  const dest = path.join(DEST, "neet", "chapters");
+  mkdirSync(dest, { recursive: true });
+  for (const chapter of JSON.parse(readFileSync(NEET_CHAPTERS, "utf8")).chapters) {
+    const list = chapter.questions.map((id) => {
+      const question = questions.get(id);
+      if (!question) throw new Error(`neet-chapters.json: ${id} is unknown or listed twice`);
+      questions.delete(id);
+      return question;
+    });
+    const used = [...new Set(list.map((q) => q.passageId).filter(Boolean))];
+    const pack = {
+      id: chapter.id,
+      subject: chapter.subject,
+      name: chapter.name,
+      passages: Object.fromEntries(used.map((id) => [id, passages.get(id)])),
+      questions: list,
+    };
+    writeFileSync(path.join(dest, `${chapter.id}.json.gz`), gzipSync(Buffer.from(JSON.stringify(pack))));
+  }
+  if (questions.size) console.warn(`${questions.size} NEET questions have no chapter`);
+}
+
+/**
  * One small row for every question of every exam, so a custom test can be picked
  * without opening each paper: [exam, id, pack, subject, chapter, year, type].
  * Written, cancelled and keyless questions are left out: they cannot be marked.
@@ -134,6 +180,12 @@ function buildCustomIndex() {
   for (const c of JSON.parse(readFileSync(ADVANCED_CHAPTERS, "utf8")).chapters) {
     for (const id of c.questions) chapterOf.set(id, c.id);
   }
+  // NEET chapters share the JEE ids where the chapter is the same, after "neet-".
+  if (existsSync(NEET_CHAPTERS)) {
+    for (const c of JSON.parse(readFileSync(NEET_CHAPTERS, "utf8")).chapters) {
+      for (const id of c.questions) chapterOf.set(id, c.id.replace(/^neet-/, ""));
+    }
+  }
   for (const [exam, dir] of [["advanced", ADVANCED_SRC], ["neet", NEET_SRC]]) {
     for (const name of readdirSync(dir)) {
       const pack = JSON.parse(gunzipSync(readFileSync(path.join(dir, name))).toString("utf8"));
@@ -162,7 +214,10 @@ export function copyCatalogAssets() {
     cpSync(ADVANCED_SRC, path.join(DEST, "advanced"), { recursive: true });
     buildAdvancedChapters();
   }
-  if (existsSync(NEET_SRC)) cpSync(NEET_SRC, path.join(DEST, "neet"), { recursive: true });
+  if (existsSync(NEET_SRC)) {
+    cpSync(NEET_SRC, path.join(DEST, "neet"), { recursive: true });
+    buildNeetChapters();
+  }
   if (existsSync(ADVANCED_SRC) && existsSync(NEET_SRC)) buildCustomIndex();
 }
 

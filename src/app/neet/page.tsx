@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
+import { SectionTabs } from "@/components/ui/SectionTabs";
 import { neetPapers } from "@/lib/neet";
 
 export const metadata: Metadata = {
@@ -21,6 +22,7 @@ export default function NeetPage() {
         each with a solution. The exam was called AIPMT until 2015, except in 2013. Until 2012 it had two stages,
         Prelims and Mains.
       </PageHeader>
+      <SectionTabs set="neet" active="/neet" />
       <ul className="grid gap-3 lg:grid-cols-2">
         {years.map((year) => (
           <li key={year} data-tone="neet" id={`y${year}`} className="panel flex scroll-mt-24 items-stretch gap-1 overflow-hidden rounded-xl sm:gap-3">
