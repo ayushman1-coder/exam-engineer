@@ -177,13 +177,18 @@ function buildCustomIndex() {
     }
   }
   const chapterOf = new Map();
+  // Older NEET papers call every biology question "biology": the chapter says Botany or Zoology.
+  const subjectOf = new Map();
   for (const c of JSON.parse(readFileSync(ADVANCED_CHAPTERS, "utf8")).chapters) {
     for (const id of c.questions) chapterOf.set(id, c.id);
   }
   // NEET chapters share the JEE ids where the chapter is the same, after "neet-".
   if (existsSync(NEET_CHAPTERS)) {
     for (const c of JSON.parse(readFileSync(NEET_CHAPTERS, "utf8")).chapters) {
-      for (const id of c.questions) chapterOf.set(id, c.id.replace(/^neet-/, ""));
+      for (const id of c.questions) {
+        chapterOf.set(id, c.id.replace(/^neet-/, ""));
+        subjectOf.set(id, c.subject);
+      }
     }
   }
   for (const [exam, dir] of [["advanced", ADVANCED_SRC], ["neet", NEET_SRC]]) {
@@ -192,7 +197,7 @@ function buildCustomIndex() {
       for (const q of pack.questions) {
         const type = CUSTOM_TYPE[q.type];
         if (!type || q.cancelled) continue;
-        const subject = q.subject === "botany" || q.subject === "zoology" ? "biology" : q.subject;
+        const subject = subjectOf.get(q.id) ?? q.subject;
         rows.push([exam, q.id, pack.id, subject, chapterOf.get(q.id) ?? null, pack.year, type]);
       }
     }
