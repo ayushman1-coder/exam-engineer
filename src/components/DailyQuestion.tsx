@@ -4,41 +4,46 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { AdvancedPublicQuestion, AdvancedResult } from "@/lib/advanced-types";
 import { apiSend } from "@/lib/client-api";
-import { dayKey, logAnswers } from "@/lib/day-log";
+import { logAnswers } from "@/lib/day-log";
+import { questionSlot, useQuestionSlot } from "@/lib/day-part";
 import { subjectLabel } from "@/lib/labels";
 import { MathText } from "./MathText";
 
+/** Remembers only that this question was counted for the practice days, never the answer. */
 const KEY = "exam-engineer-daily";
-type Saved = { day: string; option: string; result: AdvancedResult };
+const NAMES = ["This morning’s question", "This afternoon’s question", "This evening’s question"];
+const NEXT = ["this afternoon", "this evening", "tomorrow morning"];
+type Answered = { option: string; result: AdvancedResult };
 
-function dayNumber() {
-  const d = new Date();
-  return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86_400_000);
+/** A real question for the morning, the afternoon and the evening. A reload clears the answer. */
+export function DailyQuestion({ ids }: { ids: string[] }) {
+  const slot = useQuestionSlot();
+  return <SlotQuestion key={slot} ids={ids} />;
 }
 
-/** One real question a day, answered on the home page. */
-export function DailyQuestion({ ids }: { ids: string[] }) {
+function SlotQuestion({ ids }: { ids: string[] }) {
+  const [now] = useState(() => questionSlot());
   const [question, setQuestion] = useState<AdvancedPublicQuestion | null>(null);
-  const [saved, setSaved] = useState<Saved | null>(null);
+  const [saved, setSaved] = useState<Answered | null>(null);
   const [picked, setPicked] = useState<string | null>(null);
   const [state, setState] = useState<"loading" | "ready" | "failed">("loading");
   const [showSolution, setShowSolution] = useState(false);
 
   useEffect(() => {
-    const id = ids[dayNumber() % ids.length]!;
-    try {
-      const last = JSON.parse(localStorage.getItem(KEY) || "null") as Saved | null;
-      if (last?.day === dayKey()) setSaved(last);
-    } catch {
-      /* storage is blocked: the question can still be answered */
-    }
+    // Three questions for each day. Their order turns, so that a time of day does not always get the same subject.
+    const id = ids[(now.day * 3 + ((now.slot + now.day) % 3)) % ids.length]!;
+    let current = true;
     apiSend<{ questions: AdvancedPublicQuestion[] }>("/api/custom/questions", "POST", { ids: [id] })
       .then((d) => {
+        if (!current) return;
         setQuestion(d.questions[0] || null);
         setState(d.questions[0] ? "ready" : "failed");
       })
-      .catch(() => setState("failed"));
-  }, [ids]);
+      .catch(() => current && setState("failed"));
+    return () => {
+      current = false;
+    };
+  }, [ids, now]);
 
   async function answer(option: string) {
     if (!question || saved || picked) return;
@@ -48,12 +53,17 @@ export function DailyQuestion({ ids }: { ids: string[] }) {
         questionId: question.id,
         response: { options: [option] },
       });
-      const next = { day: dayKey(), option, result };
-      setSaved(next);
-      logAnswers(1);
-      localStorage.setItem(KEY, JSON.stringify(next));
+      setSaved({ option, result });
     } catch {
       setPicked(null);
+      return;
+    }
+    try {
+      if (localStorage.getItem(KEY) === now.key) return;
+      localStorage.setItem(KEY, now.key);
+      logAnswers(1);
+    } catch {
+      /* storage is blocked: practice days are not counted */
     }
   }
 
@@ -61,7 +71,7 @@ export function DailyQuestion({ ids }: { ids: string[] }) {
   if (!question) {
     return (
       <div role="status" className="space-y-3">
-        <span className="sr-only">Loading today’s question</span>
+        <span className="sr-only">Loading the question</span>
         <div className="skeleton h-6 w-40" />
         <div className="skeleton h-20" />
         <div className="grid grid-cols-2 gap-2">
@@ -76,8 +86,8 @@ export function DailyQuestion({ ids }: { ids: string[] }) {
   const right = saved?.result.answer.options?.flat() || [];
   const chosen = saved?.option || picked;
   return (
-    <section data-tone={question.subject} aria-label="Today’s question">
-      <h2 className="font-hand text-2xl font-normal text-tone">Today’s question: {subjectLabel(question.subject)}</h2>
+    <section data-tone={question.subject} aria-label={NAMES[now.slot]}>
+      <h2 className="font-hand text-2xl font-normal text-tone">{NAMES[now.slot]}: {subjectLabel(question.subject)}</h2>
       <div className="mt-2 overflow-x-auto text-xl leading-9">
         <MathText latex={question.stem} />
       </div>
@@ -109,7 +119,8 @@ export function DailyQuestion({ ids }: { ids: string[] }) {
       {saved ? (
         <div className="mt-3" aria-live="polite">
           <p className={`text-lg font-bold ${saved.result.outcome === "correct" ? "text-ok" : "text-danger"}`}>
-            {saved.result.outcome === "correct" ? "Correct. A new one comes tomorrow." : `Not this time. The answer is ${right.join(" or ")}.`}
+            {saved.result.outcome === "correct" ? "Correct." : `Not this time. The answer is ${right.join(" or ")}.`} A new
+            question comes {NEXT[now.slot]}.
           </p>
           <div className="mt-2 flex flex-wrap gap-x-5">
             <button type="button" className="link min-h-11" aria-expanded={showSolution} onClick={() => setShowSolution((v) => !v)}>

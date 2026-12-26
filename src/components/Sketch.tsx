@@ -1,51 +1,12 @@
-import rough from "roughjs";
-import type { Drawable, Options } from "roughjs/bin/core";
+import type { Drawable } from "roughjs/bin/core";
+import { C, arrow, curve, gen, o, shade } from "./drawings/chalk";
 
 /**
- * Chalk drawings of the things students draw all year. rough.js gives the
- * hand-drawn line; every drawing has a fixed seed, so it never changes.
+ * Chalk drawings of the things students draw all year.
  * Server components only: the browser receives plain SVG paths.
  */
-const gen = rough.generator();
-const C = {
-  chalk: "var(--fg)",
-  faint: "var(--muted)",
-  yellow: "var(--main)",
-  blue: "var(--physics)",
-  pink: "var(--chemistry)",
-  orange: "var(--mathematics)",
-  green: "var(--biology)",
-  teal: "var(--neet)",
-};
-
 type Label = [x: number, y: number, text: string, size?: number];
 type Drawing = { shapes: Drawable[]; labels?: Label[] };
-
-const o = (stroke: string, seed: number, more: Options = {}): Options => ({
-  stroke,
-  seed,
-  strokeWidth: 2.2,
-  roughness: 1.1,
-  bowing: 1,
-  ...more,
-});
-const shade = (fill: string, gap = 9): Options => ({ fill, fillStyle: "hachure", hachureGap: gap, fillWeight: 1.4 });
-
-function arrow(x1: number, y1: number, x2: number, y2: number, stroke: string, seed: number): Drawable[] {
-  const a = Math.atan2(y2 - y1, x2 - x1);
-  const head = (d: number) => [x2 - 11 * Math.cos(a + d), y2 - 11 * Math.sin(a + d)] as const;
-  const [h1, h2] = [head(0.45), head(-0.45)];
-  return [
-    gen.line(x1, y1, x2, y2, o(stroke, seed)),
-    gen.linearPath([[...h1], [x2, y2], [...h2]], o(stroke, seed + 1, { roughness: 0.6 })),
-  ];
-}
-
-const curve = (f: (x: number) => number, from: number, to: number, step = 8) => {
-  const points: [number, number][] = [];
-  for (let x = from; x <= to; x += step) points.push([x, f(x)]);
-  return points;
-};
 
 const DRAWINGS: Record<string, () => Drawing> = {
   /** Convex lens: object beyond 2F, real inverted image. */

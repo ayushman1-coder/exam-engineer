@@ -2,6 +2,7 @@ import Link from "next/link";
 import { OmrSheet, type SheetBubble, type SheetRow } from "@/components/OmrSheet";
 import { DailyQuestion } from "@/components/DailyQuestion";
 import { ResumeLink } from "@/components/ResumeLink";
+import { MotionButton, SubjectDrawing } from "@/components/drawings/SubjectDrawing";
 import { Sketch, SUBJECT_SKETCH } from "@/components/Sketch";
 import { StreakLine } from "@/components/StudyDays";
 import { advancedPapers } from "@/lib/advanced";
@@ -117,12 +118,17 @@ export default function HomePage() {
       </section>
 
       <section>
-        <h2 className="text-2xl">Start with a subject</h2>
+        <div className="flex flex-wrap items-center justify-between gap-x-6">
+          <h2 className="text-2xl">Start with a subject</h2>
+          <MotionButton />
+        </div>
         <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {SUBJECTS.map((s) => (
             <li key={s.key} data-tone={s.key} className="flex flex-col rounded-xl bg-tone-tint p-5">
-              <Sketch name={SUBJECT_SKETCH[s.key]!} className="h-36 self-center" />
-              <h3 className="mt-4 text-xl text-tone">{subjectLabel(s.key)}</h3>
+              <SubjectDrawing subject={s.key} className="h-36 self-center">
+                <Sketch name={SUBJECT_SKETCH[s.key]!} className="h-36 self-center" />
+              </SubjectDrawing>
+              <h3 className="mt-3 text-xl text-tone">{subjectLabel(s.key)}</h3>
               <ul className="mt-1">
                 {s.links.map((l) => (
                   <li key={l.href}>
