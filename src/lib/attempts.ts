@@ -627,39 +627,3 @@ export function publicAttempt<T extends AttemptRow>(attempt: T): Omit<T, "guest_
 export function publicAttempts(rows: AttemptRow[]): Omit<AttemptRow, "guest_id">[] {
   return rows.map(publicAttempt);
 }
-
-/**
- * Practice: only after this question was answered.
- * Test: only after submit/expire.
- */
-export async function mayRevealQuestionAnswer(
-  attempt: AttemptRow,
-  questionId: string,
-): Promise<boolean> {
-  if (!attempt.question_ids.includes(questionId)) return false;
-  if (attempt.mode === "test") {
-    return attempt.status === "submitted" || attempt.status === "expired";
-  }
-  if (attempt.mode !== "practice") return false;
-  const aq = await sqlOne<{ id: string }>(
-    `select id from attempt_questions
-     where attempt_id=$1 and question_id=$2
-       and (
-         is_correct is not null
-         or (selected_option is not null and selected_option <> '')
-         or numerical_value is not null
-       )
-     limit 1`,
-    [attempt.id, questionId],
-  );
-  return Boolean(aq);
-}
-
-export function stripAnswerFields<T extends Record<string, unknown>>(q: T): T {
-  return {
-    ...q,
-    correct_option: null,
-    correct_value: null,
-    solution_latex: null,
-  };
-}

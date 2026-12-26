@@ -20,6 +20,8 @@
   "images": {
     "binding": "IMAGES"
   },
+  // One address may send this many API requests a minute. A whole classroom can share one address.
+  "ratelimits": [{ "name": "API_LIMITER", "namespace_id": "2601", "simple": { "limit": 1200, "period": 60 } }],
   "observability": {
     "enabled": true
   }

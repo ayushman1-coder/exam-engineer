@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { customCountsSchema, customFilterSchema, pickCustom } from "@/lib/custom";
-import { json, jsonError, requireSameOrigin } from "@/lib/http";
+import { json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 
 const schema = z.object({ filters: customFilterSchema, counts: customCountsSchema });
 
@@ -8,7 +8,7 @@ const schema = z.object({ filters: customFilterSchema, counts: customCountsSchem
 export async function POST(req: Request) {
   const denied = requireSameOrigin(req);
   if (denied) return denied;
-  const parsed = schema.safeParse(await req.json().catch(() => null));
+  const parsed = schema.safeParse(await readJson(req).catch(() => null));
   if (!parsed.success) return jsonError("Invalid request", 400);
   try {
     const ids = await pickCustom(parsed.data.filters, parsed.data.counts);

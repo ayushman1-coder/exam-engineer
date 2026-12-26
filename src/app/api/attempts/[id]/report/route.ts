@@ -9,7 +9,7 @@ import {
   type CatalogAttemptState,
 } from "@/lib/catalog-attempts";
 import { getOptionalGuestId } from "@/lib/guest";
-import { json, jsonError, requireSameOrigin } from "@/lib/http";
+import { STATE_BYTES, json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 import { databaseReady, sql } from "@/lib/db";
 
 export async function GET(
@@ -144,7 +144,7 @@ export async function POST(
   if (!guestId) return jsonError("No guest session", 401);
   let incoming: CatalogAttemptState | null = null;
   try {
-    const body = (await req.json()) as { state?: CatalogAttemptState };
+    const body = (await readJson(req, STATE_BYTES)) as { state?: CatalogAttemptState };
     incoming = body?.state ?? null;
   } catch {
     incoming = null;

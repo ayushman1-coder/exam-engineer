@@ -1,12 +1,12 @@
 import { cleanAdvancedResponse, gradeAdvanced } from "@/lib/advanced-marking";
 import { customIdsSchema, customQuestions } from "@/lib/custom";
-import { json, jsonError, requireSameOrigin } from "@/lib/http";
+import { json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 
 /** Practice mode: check one answer and return its solution. */
 export async function POST(req: Request) {
   const denied = requireSameOrigin(req);
   if (denied) return denied;
-  const body = (await req.json().catch(() => null)) as { questionId?: unknown; response?: unknown } | null;
+  const body = (await readJson(req).catch(() => null)) as { questionId?: unknown; response?: unknown } | null;
   const ids = customIdsSchema.safeParse([body?.questionId]);
   if (!ids.success) return jsonError("Invalid request", 400);
   try {

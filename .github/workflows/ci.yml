@@ -28,3 +28,22 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm audit --audit-level=high
+
+  security-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx opennextjs-cloudflare build
+      - name: Test the built Worker
+        run: |
+          npx wrangler dev --port 8787 > worker.log 2>&1 &
+          timeout 120 sh -c 'until curl -sf localhost:8787/api/health; do sleep 2; done'
+          npm test || { tail -50 worker.log; exit 1; }

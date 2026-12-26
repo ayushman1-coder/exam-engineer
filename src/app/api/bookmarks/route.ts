@@ -6,7 +6,7 @@ import {
   getOptionalGuestId,
   getOrCreateGuestId,
 } from "@/lib/guest";
-import { json, jsonError, requireSameOrigin } from "@/lib/http";
+import { json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 import { getQuestionsByIds } from "@/lib/questions";
 
 export async function GET() {
@@ -37,7 +37,7 @@ export async function POST(req: Request) {
   }
   let body: unknown;
   try {
-    body = await req.json();
+    body = await readJson(req);
   } catch {
     return jsonError("Invalid JSON body", 400);
   }
@@ -63,7 +63,7 @@ export async function DELETE(req: Request) {
   if (!guestId) return jsonError("No guest session", 401);
   let body: unknown;
   try {
-    body = await req.json();
+    body = await readJson(req);
   } catch {
     return jsonError("Invalid JSON body", 400);
   }

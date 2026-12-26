@@ -6,7 +6,7 @@ import {
   publicAttempt,
   publicAttempts,
 } from "@/lib/attempts";
-import { catalogAttemptPayload, createCatalogAttempt } from "@/lib/catalog-attempts";
+import { MAX_CHAPTERS, browserState, catalogAttemptPayload, createCatalogAttempt } from "@/lib/catalog-attempts";
 import { databaseReady } from "@/lib/db";
 import { filterFromJson } from "@/lib/filters";
 import {
@@ -16,7 +16,7 @@ import {
   getOptionalGuestId,
   requireGuestId,
 } from "@/lib/guest";
-import { json, jsonError, requireSameOrigin } from "@/lib/http";
+import { json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 
 const createSchema = z.object({
   mode: z.enum(["practice", "test"]),
@@ -62,14 +62,14 @@ export async function POST(req: Request) {
   let guestId: string;
   try {
     guestId = await requireGuestId({ clientKey });
-    await assertGuestWriteAllowed(guestId, "attempt", clientKey);
+    await assertGuestWriteAllowed(guestId, "attempt");
   } catch (err) {
     if (err instanceof GuestQuotaError) return jsonError(err.message, err.status);
     throw err;
   }
   let body: unknown;
   try {
-    body = await req.json();
+    body = await readJson(req);
   } catch {
     return jsonError("Invalid JSON body", 400);
   }
@@ -81,6 +81,7 @@ export async function POST(req: Request) {
 
   const data = parsed.data;
   const filter = filterFromJson(data.filter, guestId);
+  if ((filter.chapterIds?.length ?? 0) > MAX_CHAPTERS) return jsonError("Choose fewer chapters", 400);
   try {
     if (!(await databaseReady())) throw new Error("database unavailable");
     const attempt = await createAttempt({
@@ -124,7 +125,7 @@ export async function POST(req: Request) {
       });
       const payload = await catalogAttemptPayload(state);
       return json(
-        { ...payload, attempt: publicAttempt(state.attempt), state },
+        { ...payload, attempt: publicAttempt(state.attempt), state: browserState(state) },
         { status: 201 },
       );
     } catch (catalogErr) {

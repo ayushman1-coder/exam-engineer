@@ -619,15 +619,18 @@ export default function AttemptClient() {
               >
                 <Bookmark aria-hidden size={20} fill={bookmarked ? "currentColor" : "none"} />
               </button>
-              <button
-                type="button"
-                className="btn btn-ghost btn-icon"
-                aria-label="Report a mistake in this question"
-                title="Report a mistake"
-                onClick={() => setReportOpen(true)}
-              >
-                <Flag aria-hidden size={20} />
-              </button>
+              {/* Reports need a database. Without one the server returns the attempt itself. */}
+              {data.state ? null : (
+                <button
+                  type="button"
+                  className="btn btn-ghost btn-icon"
+                  aria-label="Report a mistake in this question"
+                  title="Report a mistake"
+                  onClick={() => setReportOpen(true)}
+                >
+                  <Flag aria-hidden size={20} />
+                </button>
+              )}
             </>
           }
         />

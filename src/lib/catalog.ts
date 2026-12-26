@@ -176,43 +176,6 @@ export function catalogChapter(id: string) {
   return index.chapters.find((c) => c.id === id) || null;
 }
 
-export function catalogQuestionCount(filters: {
-  chapterIds?: string[];
-  years?: number[];
-  subjectIds?: string[];
-  paperId?: string;
-  sessions?: string[];
-  examDates?: string[];
-  shifts?: number[];
-  types?: string[];
-}) {
-  if (filters.paperId) {
-    return catalogPaper(filters.paperId)?.question_count ?? 0;
-  }
-  if (filters.chapterIds?.length) {
-    const wanted = new Set(filters.chapterIds);
-    let total = 0;
-    for (const chapter of index.chapters) {
-      if (!wanted.has(chapter.id)) continue;
-      if (filters.subjectIds?.length && !filters.subjectIds.includes(chapter.subject_id)) continue;
-      if (!filters.years?.length) {
-        total += chapter.question_count;
-        continue;
-      }
-      for (const year of filters.years) {
-        total += chapter.yearCounts?.[String(year)] ?? 0;
-      }
-    }
-    return total;
-  }
-  return index.papers
-    .filter((p) => !filters.years?.length || filters.years.includes(p.year))
-    .filter((p) => !filters.sessions?.length || (p.session_label && filters.sessions.includes(p.session_label)))
-    .filter((p) => !filters.examDates?.length || (p.exam_date && filters.examDates.includes(p.exam_date)))
-    .filter((p) => !filters.shifts?.length || (p.shift != null && filters.shifts.includes(p.shift)))
-    .reduce((sum, p) => sum + p.question_count, 0);
-}
-
 function packFileNames(id: string) {
   const encoded = `${encodeURIComponent(id)}.json.gz`;
   const decoded = `${id}.json.gz`;
@@ -276,7 +239,14 @@ async function readPackBytes(kind: "papers" | "chapters", id: string): Promise<B
   throw new Error(`Catalog pack not found: ${kind}/${id}`);
 }
 
+const knownPacks = {
+  papers: new Set(index.papers.map((p) => p.id)),
+  chapters: new Set(index.chapters.map((c) => c.id)),
+};
+
 async function readPack(kind: "papers" | "chapters", id: string): Promise<QuestionDetail[]> {
+  // The id can come from a request and becomes part of a file name.
+  if (!knownPacks[kind].has(id)) return [];
   const key = `${kind}:${id}`;
   const cached = packCache.get(key);
   if (cached) return cached;
@@ -507,19 +477,6 @@ export async function catalogFilterQuestions(filters: CatalogQuestionFilters = {
 function catalogOwnerId(id: string) {
   const match = id.match(/^(.*):q\d+$/i);
   return match?.[1] || null;
-}
-
-export async function catalogQuestionById(id: string): Promise<QuestionDetail | null> {
-  const owner = catalogOwnerId(id);
-  if (owner && catalogPaper(owner)) {
-    const found = (await catalogPaperQuestions(owner)).find((question) => question.id === id);
-    if (found) return found;
-  }
-  if (owner && catalogChapter(owner)) {
-    const found = (await catalogChapterQuestions(owner)).find((question) => question.id === id);
-    if (found) return found;
-  }
-  return null;
 }
 
 export async function catalogQuestionsByIds(ids: string[]): Promise<QuestionDetail[]> {

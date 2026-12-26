@@ -1,9 +1,11 @@
 import { countCustom, customFilterSchema } from "@/lib/custom";
-import { json, jsonError } from "@/lib/http";
+import { json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 
 /** How many questions of each exam match. */
 export async function POST(req: Request) {
-  const parsed = customFilterSchema.safeParse(await req.json().catch(() => null));
+  const denied = requireSameOrigin(req);
+  if (denied) return denied;
+  const parsed = customFilterSchema.safeParse(await readJson(req).catch(() => null));
   if (!parsed.success) return jsonError("Invalid request", 400);
   try {
     return json({ available: await countCustom(parsed.data) });

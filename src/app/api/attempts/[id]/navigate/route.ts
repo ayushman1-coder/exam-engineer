@@ -5,13 +5,14 @@ import {
   recordNavigation,
 } from "@/lib/attempts";
 import {
+  browserState,
   navigateCatalogAttempt,
   readCatalogAttempt,
   type CatalogAttemptState,
 } from "@/lib/catalog-attempts";
 import { databaseReady } from "@/lib/db";
 import { getOptionalGuestId } from "@/lib/guest";
-import { json, jsonError, requireSameOrigin } from "@/lib/http";
+import { STATE_BYTES, json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 
 const schema = z.object({
   previousQuestionId: z.string().min(1).nullable().optional(),
@@ -31,7 +32,7 @@ export async function POST(
   if (!guestId) return jsonError("No guest session", 401);
   let body: unknown;
   try {
-    body = await req.json();
+    body = await readJson(req, STATE_BYTES);
   } catch {
     return jsonError("Invalid JSON body", 400);
   }
@@ -47,7 +48,7 @@ export async function POST(
     const state = readCatalogAttempt(id, guestId, incoming);
     if (!state) return jsonError("Attempt not found", 404);
     navigateCatalogAttempt(state, parsed.data);
-    return json({ ok: true, state });
+    return json({ ok: true, state: browserState(state) });
   }
 
   try {
