@@ -52,6 +52,7 @@ const SUBJECTS = [
     links: [
       { href: "/chapters?subject=physics", label: "JEE Main chapters" },
       { href: "/advanced/chapters?subject=physics", label: "JEE Advanced chapters" },
+      { href: "/neet/chapters?subject=physics", label: "NEET chapters" },
     ],
   },
   {
@@ -59,6 +60,7 @@ const SUBJECTS = [
     links: [
       { href: "/chapters?subject=chemistry", label: "JEE Main chapters" },
       { href: "/advanced/chapters?subject=chemistry", label: "JEE Advanced chapters" },
+      { href: "/neet/chapters?subject=chemistry", label: "NEET chapters" },
     ],
   },
   {
@@ -68,7 +70,14 @@ const SUBJECTS = [
       { href: "/advanced/chapters?subject=mathematics", label: "JEE Advanced chapters" },
     ],
   },
-  { key: "biology", links: [{ href: "/neet", label: "NEET papers" }] },
+  {
+    key: "biology",
+    links: [
+      { href: "/neet", label: "NEET papers" },
+      { href: "/neet/chapters?subject=botany", label: "Botany chapters" },
+      { href: "/neet/chapters?subject=zoology", label: "Zoology chapters" },
+    ],
+  },
 ];
 
 export default function HomePage() {

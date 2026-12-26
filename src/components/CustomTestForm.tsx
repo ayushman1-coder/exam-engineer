@@ -34,7 +34,7 @@ export type CustomChapter = {
 const SUBJECTS: Record<ExamKey, string[]> = {
   main: ["physics", "chemistry", "mathematics"],
   advanced: ["physics", "chemistry", "mathematics"],
-  neet: ["physics", "chemistry", "biology"],
+  neet: ["physics", "chemistry", "botany", "zoology"],
 };
 const TYPES: Record<ExamKey, CustomType[]> = {
   main: ["one", "number"],
@@ -80,9 +80,8 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
-  const allSubjects = ["physics", "chemistry", "mathematics", "biology"].filter((s) => exams.some((e) => SUBJECTS[e].includes(s)));
+  const allSubjects = ["physics", "chemistry", "mathematics", "botany", "zoology"].filter((s) => exams.some((e) => SUBJECTS[e].includes(s)));
   const allTypes = (Object.keys(CUSTOM_TYPE_LABEL) as CustomType[]).filter((t) => exams.some((e) => TYPES[e].includes(t)));
-  const withNeet = exams.includes("neet");
   const inExams = (c: CustomChapter) => exams.some((e) => c.exams.includes(e));
 
   useEffect(() => {
@@ -115,9 +114,7 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
     // Drop choices that the new exams do not have.
     setSubjects((all) => all.filter((s) => list.some((e) => SUBJECTS[e].includes(s))));
     setTypes((all) => all.filter((t) => list.some((e) => TYPES[e].includes(t as CustomType))));
-    setPicked((ids) =>
-      list.includes("neet") ? [] : ids.filter((id) => chapters.some((c) => c.id === id && list.some((e) => c.exams.includes(e)))),
-    );
+    setPicked((ids) => ids.filter((id) => chapters.some((c) => c.id === id && list.some((e) => c.exams.includes(e)))));
   }
 
   function chooseSubjects(next: string[]) {
@@ -198,16 +195,14 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
           selected={subjects}
           onChange={chooseSubjects}
         />
-        {withNeet ? (
-          <p className="text-muted">
-            NEET questions are not sorted by chapter yet. To choose chapters, take out NEET.
-          </p>
-        ) : subjects.length ? (
+        {subjects.length ? (
           subjects.map((s) => (
             <details key={s}>
               <summary className="min-h-11 content-center font-semibold">
                 {subjectLabel(s)} chapters{" "}
-                <span className="font-normal text-muted">({picked.filter((id) => id.startsWith(`${s}-`)).length || "all"})</span>
+                <span className="font-normal text-muted">
+                  ({picked.filter((id) => chapters.find((c) => c.id === id)?.subject === s).length || "all"})
+                </span>
               </summary>
               <FilterPanel
                 className="mt-2"
@@ -215,7 +210,9 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
                   .filter((c) => c.subject === s && inExams(c))
                   .map((c) => ({
                     value: c.id,
-                    label: exams.every((e) => c.exams.includes(e)) ? c.name : `${c.name} (${EXAM_LABEL[c.exams[0]!]} only)`,
+                    label: exams.every((e) => c.exams.includes(e))
+                      ? c.name
+                      : `${c.name} (${c.exams.filter((e) => exams.includes(e)).map((e) => EXAM_LABEL[e]).join(", ")} only)`,
                   }))}
                 selected={picked}
                 onChange={setPicked}

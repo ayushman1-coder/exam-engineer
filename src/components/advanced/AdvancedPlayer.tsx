@@ -50,7 +50,8 @@ const NO_FILTER: Filter = { year: "", type: "", status: "" };
 
 /** "2025-paper-1" → "2025 Paper 1" */
 const paperName = (paperId: string) => paperId.replace("-paper-", " Paper ");
-const yearOf = (q: AdvancedPublicQuestion) => (q.paperId || "").slice(0, 4);
+// Paper ids carry the year: "2026-paper-2", "neet-2016-phase-1".
+const yearOf = (q: AdvancedPublicQuestion) => (q.paperId || "").match(/\d{4}/)?.[0] || "";
 
 const OUTCOME_COLORS: Record<AdvancedOutcome, string> = {
   correct: "var(--palette-answered)",
@@ -82,6 +83,10 @@ async function loadSet(id: string, chapter: boolean, exam: Exam): Promise<Questi
     }
     const body = await apiSend<Pick<QuestionSet, "passages" | "questions">>("/api/custom/questions", "POST", { ids: set.ids });
     return { ...body, title: set.title, durationSeconds: set.seconds };
+  }
+  if (exam === "neet" && chapter) {
+    const { chapter: c } = await apiGet<{ chapter: AdvancedPublicChapter }>(`/api/neet/chapters/${id}`);
+    return { ...c, title: c.name, durationSeconds: 0 };
   }
   if (exam === "neet") {
     const { paper: p } = await apiGet<{ paper: AdvancedPublicPaper & { title: string } }>(`/api/neet/papers/${id}`);
@@ -391,7 +396,11 @@ export function AdvancedPlayer({
       <PaletteLegend rows={legend} />
       <QuestionPalette
         onPick={(key) => go(Number(key))}
-        groups={subjects.map(([subject, list]) => ({
+        groups={(chapter
+          ? // One list: a NEET chapter mixes "biology" (older papers) with "botany" or "zoology".
+            ([["", paper.questions.map((_, i) => i)]] as Array<[string, number[]]>)
+          : subjects
+        ).map(([subject, list]) => ({
           label: chapter ? undefined : label(subject),
           items: (filtered || list).map((i) => {
             const x = paper.questions[i]!;
@@ -438,7 +447,7 @@ export function AdvancedPlayer({
         title={paper.title}
         tone={q.subject}
         kind={
-          chapter ? "JEE Advanced chapter practice" : isTest ? (submitted ? "Test result" : "Timed test") : "Practice"
+          chapter ? `${EXAM_NAME[exam]} chapter practice` : isTest ? (submitted ? "Test result" : "Timed test") : "Practice"
         }
         position={`${index + 1} of ${paper.questions.length}`}
         timer={isTest && !submitted ? <Timer endsAt={test!.endsAt} onExpire={submit} /> : null}
@@ -603,7 +612,7 @@ export function AdvancedPlayer({
             onChange={setResponse}
             result={result}
             number={renumber ? index + 1 : undefined}
-            source={chapter ? `JEE Advanced ${paperName(q.paperId!)}, question ${q.number}` : q.source}
+            source={chapter && exam === "advanced" ? `JEE Advanced ${paperName(q.paperId!)}, question ${q.number}` : q.source}
           />
         ) : (
           <div className="panel rounded-xl p-5">

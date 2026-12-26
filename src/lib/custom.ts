@@ -13,7 +13,7 @@ import type {
 import { catalogPaper, catalogQuestionsByIds, readAssetFile, readLocalFile } from "./catalog";
 import { CUSTOM_SUBJECTS, CUSTOM_TYPES, EXAMS, MAX_CUSTOM, type CustomFilters, type ExamCounts, type ExamKey } from "./custom-types";
 import { dateLabel, sittingLabel } from "./labels";
-import { neetPack, neetPaperInfo } from "./neet";
+import { neetPack, neetPaperInfo, neetSubjectOf } from "./neet";
 import { hasUsableLatex } from "./option-text";
 import type { QuestionDetail } from "./types";
 
@@ -39,7 +39,7 @@ async function indexRows(): Promise<Row[]> {
 }
 
 export const customFilterSchema = z.object({
-  subjects: z.array(z.enum(CUSTOM_SUBJECTS)).max(4).default([]),
+  subjects: z.array(z.enum(CUSTOM_SUBJECTS)).max(5).default([]),
   chapters: z.array(z.string().max(100)).max(300).default([]),
   years: z.array(z.number().int()).max(60).default([]),
   types: z.array(z.enum(CUSTOM_TYPES)).max(4).default([]),
@@ -200,7 +200,7 @@ export async function customQuestions(ids: string[]) {
         ...q,
         // The rules of a paper's sections do not apply outside that paper.
         section: null,
-        subject: q.subject === "botany" || q.subject === "zoology" ? "biology" : q.subject,
+        subject: exam === "neet" ? neetSubjectOf(q.id, q.subject) : q.subject,
         source: info ? `${info.title}, question ${q.number}` : `JEE Advanced ${pack.year} Paper ${pack.paper}, question ${q.number}`,
       });
     }

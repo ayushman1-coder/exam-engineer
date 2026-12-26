@@ -2,10 +2,13 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { gunzipSync } from "node:zlib";
 import indexJson from "./neet-index.json";
+import chaptersJson from "./neet-chapters.json";
 import { publicAdvancedPaper } from "./advanced";
 import { cleanAdvancedResponse, gradeAdvanced } from "./advanced-marking";
 import type {
+  AdvancedChapterInfo,
   AdvancedPack,
+  AdvancedPublicChapter,
   AdvancedPublicPaper,
   AdvancedResult,
   AdvancedSubjectScore,
@@ -52,6 +55,27 @@ export function neetPaperInfo(id: string): NeetPaperInfo | null {
   return papers.find((p) => p.id === id) || null;
 }
 
+const chapters: AdvancedChapterInfo[] = chaptersJson.chapters.map(({ questions, ...chapter }) => ({
+  ...chapter,
+  questions: questions.length,
+}));
+
+/** NEET chapters. Biology is split into Botany and Zoology, as in the papers since 2021. */
+export function neetChapters(): AdvancedChapterInfo[] {
+  return chapters;
+}
+
+let subjectOf: Map<string, string> | undefined;
+/** Physics, Chemistry, Botany or Zoology. Older papers call every biology question "biology". */
+export function neetSubjectOf(questionId: string, subject: string): string {
+  subjectOf ??= new Map(chaptersJson.chapters.flatMap((c) => c.questions.map((q): [string, string] => [q, c.subject])));
+  return subjectOf.get(questionId) ?? subject;
+}
+
+export function neetChapterInfo(id: string): AdvancedChapterInfo | null {
+  return chapters.find((c) => c.id === id) || null;
+}
+
 async function readBytes(name: string): Promise<Buffer> {
   for (const file of [
     path.join(process.cwd(), "seed", "neet", "papers", name),
@@ -89,6 +113,13 @@ export async function neetPack(id: string): Promise<NeetPack | null> {
     cache.delete(id);
     throw err;
   }
+}
+
+/** Questions of one chapter from every paper, without answers. */
+export async function neetChapter(id: string): Promise<AdvancedPublicChapter | null> {
+  if (!neetChapterInfo(id)) return null;
+  const bytes = await readBytes(`chapters/${id}.json.gz`);
+  return JSON.parse(gunzipSync(bytes).toString("utf8")) as AdvancedPublicChapter;
 }
 
 export function publicNeetPaper(pack: NeetPack): AdvancedPublicPaper & { title: string } {
