@@ -46,7 +46,7 @@ export default function NeetChaptersPage() {
           name: c.name,
           questions: c.questions,
           recent: perYear(c.id),
-          href: `/neet/chapters/${c.id}/practice`,
+          href: `/neet/chapters/${c.id}`,
         }))}
       />
     </div>

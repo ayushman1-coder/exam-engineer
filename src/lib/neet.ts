@@ -65,6 +65,13 @@ export function neetChapters(): AdvancedChapterInfo[] {
   return chapters;
 }
 
+let subjectOf: Map<string, string> | undefined;
+/** Physics, Chemistry, Botany or Zoology. Older papers call every biology question "biology". */
+export function neetSubjectOf(questionId: string, subject: string): string {
+  subjectOf ??= new Map(chaptersJson.chapters.flatMap((c) => c.questions.map((q): [string, string] => [q, c.subject])));
+  return subjectOf.get(questionId) ?? subject;
+}
+
 export function neetChapterInfo(id: string): AdvancedChapterInfo | null {
   return chapters.find((c) => c.id === id) || null;
 }
