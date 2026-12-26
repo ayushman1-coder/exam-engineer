@@ -50,7 +50,8 @@ const NO_FILTER: Filter = { year: "", type: "", status: "" };
 
 /** "2025-paper-1" → "2025 Paper 1" */
 const paperName = (paperId: string) => paperId.replace("-paper-", " Paper ");
-const yearOf = (q: AdvancedPublicQuestion) => (q.paperId || "").slice(0, 4);
+// Paper ids carry the year: "2026-paper-2", "neet-2016-phase-1".
+const yearOf = (q: AdvancedPublicQuestion) => (q.paperId || "").match(/\d{4}/)?.[0] || "";
 
 const OUTCOME_COLORS: Record<AdvancedOutcome, string> = {
   correct: "var(--palette-answered)",
@@ -395,7 +396,11 @@ export function AdvancedPlayer({
       <PaletteLegend rows={legend} />
       <QuestionPalette
         onPick={(key) => go(Number(key))}
-        groups={subjects.map(([subject, list]) => ({
+        groups={(chapter
+          ? // One list: a NEET chapter mixes "biology" (older papers) with "botany" or "zoology".
+            ([["", paper.questions.map((_, i) => i)]] as Array<[string, number[]]>)
+          : subjects
+        ).map(([subject, list]) => ({
           label: chapter ? undefined : label(subject),
           items: (filtered || list).map((i) => {
             const x = paper.questions[i]!;
