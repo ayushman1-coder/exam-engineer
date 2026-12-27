@@ -43,9 +43,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <a href="#main" className="btn btn-primary absolute top-2 left-2 z-50 -translate-y-20 focus:translate-y-0">
         Skip to content
       </a>
-      <header className="board sticky top-0 z-40 border-b border-border">
+      <header className="board sticky top-0 z-40 border-b border-rule">
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-4">
-          <Link href="/" className="font-display text-xl font-extrabold tracking-tight whitespace-nowrap [font-stretch:110%]">
+          <Link href="/" className="flex items-center gap-2.5 font-display text-[1.1875rem] font-extrabold tracking-[-0.025em] whitespace-nowrap">
+            <Mark />
             Exam Engineer
           </Link>
           <nav aria-label="Main" className="hidden h-full lg:block">
@@ -56,8 +57,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     href={item.href}
                     aria-current={isActive(item) ? "page" : undefined}
                     className={clsx(
-                      "flex h-full items-center border-y-3 border-t-transparent px-2.5 font-semibold whitespace-nowrap lg:px-3.5",
-                      isActive(item) ? "border-b-brand-fill" : "border-b-transparent text-muted hover:text-fg",
+                      "flex h-full items-center px-2.5 font-semibold whitespace-nowrap lg:px-3.5",
+                      isActive(item) ? "chalk-line bg-[position:center_bottom_0.9rem] text-fg" : "text-muted hover:text-fg",
                     )}
                   >
                     {item.label}
@@ -86,9 +87,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         {children}
       </main>
 
-      <footer className="mx-auto w-full max-w-6xl px-4 pt-6 pb-8 text-sm text-muted max-lg:pb-28">
-        <div className="flex flex-wrap justify-between gap-x-8 gap-y-2 border-t border-border pt-5">
-          <p className="max-w-[60ch]">An independent practice site. It is not run by NTA, the IITs, BITS Pilani or any exam authority.</p>
+      <footer className="mx-auto w-full max-w-6xl px-4 pt-10 pb-10 text-sm text-muted max-lg:pb-28">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 border-t border-border pt-6">
+          <p className="flex items-center gap-2.5 font-display font-bold text-fg">
+            <Mark small />
+            Exam Engineer
+          </p>
+          <p className="max-w-[56ch] md:mr-auto">An independent practice site. It is not run by NTA, the IITs, BITS Pilani or any exam authority.</p>
           <Link href="/your-data" className="link">
             Your data
           </Link>
@@ -124,5 +129,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </ul>
       </nav>
     </div>
+  );
+}
+
+/** A filled answer bubble: the mark of the site. */
+function Mark({ small = false }: { small?: boolean }) {
+  const size = small ? 18 : 24;
+  return (
+    <svg aria-hidden width={size} height={size} viewBox="0 0 24 24" className="shrink-0">
+      <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" strokeWidth="1.6" opacity="0.55" />
+      <path
+        d="M6.6 12.4c.2-3.4 2.4-5.6 5.6-5.7 3.3-.1 5.5 2.2 5.4 5.5-.1 3.2-2.4 5.3-5.6 5.2-3.1-.1-5.6-2-5.4-5z"
+        fill="var(--brand-fill)"
+      />
+    </svg>
   );
 }

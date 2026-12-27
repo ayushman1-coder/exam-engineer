@@ -22,16 +22,16 @@ export default function AdvancedPage() {
         questions, each with a solution. The exam was called IIT-JEE until 2012.
       </PageHeader>
       <SectionTabs set="advanced" active="/advanced" />
-      <ul className="grid gap-3 lg:grid-cols-2">
+      <ul className="ruled lg:grid-cols-2">
         {years.map((year) => (
-          <li key={year} data-tone="advanced" className="panel flex items-stretch gap-1 overflow-hidden rounded-xl sm:gap-3">
-            <h2 className="year w-18 shrink-0 content-center px-3 sm:w-26 sm:px-4 sm:text-3xl">{year}</h2>
-            <div className="grid flex-1 grid-cols-2 py-2 pr-2">
+          <li key={year} data-tone="advanced" className="flex items-center gap-3 sm:gap-5">
+            <h2 className="year w-18 shrink-0 text-[1.625rem] leading-none sm:w-24 sm:text-[2rem]">{year}</h2>
+            <div className="grid flex-1 grid-cols-2 gap-2 py-1.5">
               {papers
                 .filter((p) => p.year === year)
                 .sort((a, b) => a.paper - b.paper)
                 .map((p) => (
-                  <Link key={p.id} href={`/advanced/${p.id}`} className="row block">
+                  <Link key={p.id} href={`/advanced/${p.id}`} className="row block px-3">
                     <span className="block font-semibold">Paper {p.paper}</span>
                     <span className="block text-sm text-muted">
                       {p.questions} questions, {p.marks} marks

@@ -26,10 +26,10 @@ export default function BitsatPage() {
         <p className="mt-1 mb-4 max-w-[65ch]">
           The questions are original, written for this site. They did not come in a real BITSAT.
         </p>
-        <ul className="grid gap-3 lg:grid-cols-2">
+        <ul className="ruled">
           {papers.map((p) => (
-            <li key={p.id} data-tone="bitsat" className="panel rounded-xl p-2">
-              <Link href={`/bitsat/${p.id}`} className="row block">
+            <li key={p.id} data-tone="bitsat" className="py-1.5">
+              <Link href={`/bitsat/${p.id}`} className="row block -mx-3 px-3">
                 <span className="block font-semibold">{p.title}</span>
                 <span className="block text-sm text-muted">
                   {p.questions} questions, {p.marks} marks, {durationText(p.durationSeconds)}
@@ -45,12 +45,12 @@ export default function BitsatPage() {
         <section key={p.id}>
           <h2 className="text-2xl">Practise one subject</h2>
           <p className="mt-1 mb-4">From {p.title}, with no time limit.</p>
-          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="ruled sm:grid-cols-2">
             {Object.entries(p.subjects).map(([subject, s]) => (
-              <li key={subject} data-tone={subject}>
-                <Link href={`/bitsat/${p.id}/practice?subject=${subject}`} className="block rounded-xl bg-tone-tint p-4 hover:underline">
-                  <span className="block font-semibold text-tone">{subjectLabel(subject)}</span>
-                  <span className="block text-sm">{s.questions} questions</span>
+              <li key={subject} data-tone={subject} className="py-1">
+                <Link href={`/bitsat/${p.id}/practice?subject=${subject}`} className="row -mx-3 px-3">
+                  <span className="font-semibold text-tone">{subjectLabel(subject)}</span>
+                  <span className="text-sm text-muted">{s.questions} questions</span>
                 </Link>
               </li>
             ))}
