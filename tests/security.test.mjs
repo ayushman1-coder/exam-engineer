@@ -76,6 +76,7 @@ test("question files cannot be opened directly", async () => {
     "/__catalog/bitsat/bitsat-2024.json.gz",
     "/__catalog/nda/nda-practice-1-mathematics.json.gz",
     "/__catalog/nda/nda-2021-1-mathematics.json.gz",
+    "/__catalog/nda/nda-2021-2-general-ability.json.gz",
     "/__catalog/%61dvanced/2026-paper-1.json.gz",
     "/%5f_catalog/custom-index.json.gz",
     "//__catalog/custom-index.json.gz",
@@ -117,6 +118,7 @@ test("JEE Advanced, NEET, BITSAT, NDA and custom papers hold no answers", async 
     await call("/api/nda/papers/nda-practice-2-general-ability"),
     await call("/api/nda/papers/nda-2021-1-mathematics"),
     await call("/api/nda/papers/nda-2021-1-general-ability"),
+    await call("/api/nda/papers/nda-2021-2-mathematics"),
     await call("/api/neet/chapters/neet-physics-units-and-dimensions"),
     await call("/api/custom/questions", { method: "POST", body: { ids: custom.data.ids } }),
   ]) {
