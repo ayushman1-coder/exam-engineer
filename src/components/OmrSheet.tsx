@@ -46,12 +46,12 @@ export function OmrSheet({ rows }: { rows: SheetRow[] }) {
       <div className="omr-frame grid min-w-0 gap-x-8 px-1 py-3 sm:grid-cols-2 sm:px-3">
         {[rows.slice(0, half), rows.slice(half)].map((part, i) => (
           <table key={i} className="w-full table-fixed self-start">
-            <thead className={clsx("align-bottom text-sm leading-tight", i > 0 && "max-sm:sr-only")}>
+            <thead className={clsx("align-bottom text-sm leading-tight max-sm:text-[0.6875rem] max-sm:tracking-tight", i > 0 && "max-sm:sr-only")}>
               <tr>
                 <th scope="col" rowSpan={2} className="w-5 p-0">
                   <span className="sr-only">Timing mark</span>
                 </th>
-                <th scope="col" rowSpan={2} className="w-14 pb-2 pl-2 text-left font-bold">
+                <th scope="col" rowSpan={2} className="w-14 pb-2 pl-2 text-left font-bold max-sm:w-12 max-sm:pl-1.5">
                   Year
                 </th>
                 <th scope="col" rowSpan={2} className="pb-2 font-bold">
@@ -62,6 +62,9 @@ export function OmrSheet({ rows }: { rows: SheetRow[] }) {
                 </th>
                 <th scope="col" rowSpan={2} className="pb-2 font-bold">
                   NEET
+                </th>
+                <th scope="col" rowSpan={2} className="pb-2 font-bold">
+                  BITSAT
                 </th>
               </tr>
               <tr>

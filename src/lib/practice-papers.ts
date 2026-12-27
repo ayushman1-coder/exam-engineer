@@ -10,6 +10,8 @@ export type PracticePaperInfo = {
   id: string;
   title: string;
   session: string;
+  /** The year whose pattern the paper follows, if it follows one. */
+  patternYear?: number | null;
   questions: number;
   marks: number;
   durationSeconds: number;

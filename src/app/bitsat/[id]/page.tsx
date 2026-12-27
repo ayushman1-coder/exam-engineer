@@ -47,8 +47,8 @@ export default async function BitsatPaperPage({ params }: Props) {
       }}
       notes={[
         ...RULES,
-        "The questions are original and written for this site. This is not a previous-year paper.",
-        "In the real exam, a candidate who answers all 130 questions can choose to answer 12 more. This paper does not have those extra questions.",
+        `The questions are original and written for this site.${info.patternYear ? ` They were not asked in BITSAT ${info.patternYear}: BITS Pilani does not release its papers.` : " This is not a previous-year paper."}`,
+        `In the real exam, a candidate who answers all ${info.questions} questions can choose to answer 12 more. This paper does not have those extra questions.`,
       ]}
     />
   );
