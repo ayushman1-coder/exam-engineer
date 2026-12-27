@@ -130,6 +130,70 @@
    }
   },
   {
+   "id": "nda-2019-1-mathematics",
+   "exam": "NDA",
+   "year": 2019,
+   "title": "NDA & NA (I) 2019: Mathematics",
+   "session": "UPSC NDA & NA Examination (I), 21 April 2019",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2019-1-general-ability",
+   "exam": "NDA",
+   "year": 2019,
+   "title": "NDA & NA (I) 2019: General Ability Test",
+   "session": "UPSC NDA & NA Examination (I), 21 April 2019",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 24,
+     "marks": 96
+    },
+    "chemistry": {
+     "questions": 13,
+     "marks": 52
+    },
+    "general_science": {
+     "questions": 11,
+     "marks": 44
+    },
+    "history_and_polity": {
+     "questions": 20,
+     "marks": 80
+    },
+    "geography": {
+     "questions": 20,
+     "marks": 80
+    },
+    "current_affairs": {
+     "questions": 12,
+     "marks": 48
+    }
+   }
+  },
+  {
    "id": "nda-practice-1-mathematics",
    "exam": "NDA",
    "set": 1,
