@@ -72,6 +72,7 @@ test("question files cannot be opened directly", async () => {
     "/seed/bank.json.gz",
     "/__catalog/custom-index.json.gz",
     "/__catalog/advanced/2026-paper-1.json.gz",
+    "/__catalog/bitsat/bitsat-practice-1.json.gz",
     "/__catalog/%61dvanced/2026-paper-1.json.gz",
     "/%5f_catalog/custom-index.json.gz",
     "//__catalog/custom-index.json.gz",
@@ -97,16 +98,17 @@ test("a timed JEE Main test holds no answers and no session id before it is subm
   assert.equal(twice.status, 409);
 });
 
-test("JEE Advanced, NEET and custom papers hold no answers", async () => {
+test("JEE Advanced, NEET, BITSAT and custom papers hold no answers", async () => {
   const custom = await call("/api/custom", {
     method: "POST",
-    body: { filters: { subjects: [], chapters: [], years: [], types: [] }, counts: { main: 5, advanced: 5, neet: 5 } },
+    body: { filters: { subjects: [], chapters: [], years: [], types: [] }, counts: { main: 5, advanced: 5, neet: 5, bitsat: 5 } },
   });
   assert.equal(custom.status, 201);
   for (const res of [
     await call("/api/advanced/papers/2026-paper-1"),
     await call("/api/advanced/chapters/physics-capacitance"),
     await call("/api/neet/papers/neet-2025"),
+    await call("/api/bitsat/papers/bitsat-practice-1"),
     await call("/api/neet/chapters/neet-physics-units-and-dimensions"),
     await call("/api/custom/questions", { method: "POST", body: { ids: custom.data.ids } }),
   ]) {
@@ -179,7 +181,7 @@ test("bad input is refused without an internal error", async () => {
     assert.ok(res.status >= 400 && res.status < 500, `${path} ${JSON.stringify(options).slice(0, 90)} gave ${res.status}`);
     assert.ok(!/node_modules|at .*\.js:\d|stack/i.test(res.text), "no stack trace");
   }
-  for (const path of ["/api/neet/chapters/..%2F..%2Fcustom-index", "/api/advanced/papers/..%2F..%2Fbank", "/api/neet/papers/nope", "/api/media/..%2F..%2Fpackage.json", "/api/media/%E0%A4%A"]) {
+  for (const path of ["/api/neet/chapters/..%2F..%2Fcustom-index", "/api/advanced/papers/..%2F..%2Fbank", "/api/neet/papers/nope", "/api/bitsat/papers/nope", "/api/media/..%2F..%2Fpackage.json", "/api/media/%E0%A4%A"]) {
     const res = await call(path);
     assert.ok(res.status >= 400 && res.status < 500, `${path} gave ${res.status}`);
   }

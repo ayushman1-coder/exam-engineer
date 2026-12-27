@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { apiSend } from "@/lib/client-api";
 import { customSetHref, saveCustomSet, type CustomSet } from "@/lib/custom-sets";
 import {
+  CUSTOM_SUBJECTS,
   CUSTOM_TYPE_LABEL,
   EXAM_LABEL,
   EXAMS,
@@ -35,11 +36,13 @@ const SUBJECTS: Record<ExamKey, string[]> = {
   main: ["physics", "chemistry", "mathematics"],
   advanced: ["physics", "chemistry", "mathematics"],
   neet: ["physics", "chemistry", "botany", "zoology"],
+  bitsat: ["physics", "chemistry", "english", "logical_reasoning", "mathematics"],
 };
 const TYPES: Record<ExamKey, CustomType[]> = {
   main: ["one", "number"],
   advanced: ["one", "many", "number", "matrix"],
   neet: ["one"],
+  bitsat: ["one"],
 };
 /** Names of the question types in the JEE Main catalog. */
 const MAIN_TYPES: Partial<Record<CustomType, string[]>> = {
@@ -49,7 +52,7 @@ const MAIN_TYPES: Partial<Record<CustomType, string[]>> = {
 
 /** Share the questions evenly between the exams, as far as each one has enough. */
 function split(total: number, exams: ExamKey[], available: ExamCounts | null): ExamCounts {
-  const out: ExamCounts = { main: 0, advanced: 0, neet: 0 };
+  const out: ExamCounts = { main: 0, advanced: 0, neet: 0, bitsat: 0 };
   let left = total;
   let open = exams.filter((e) => !available || available[e] > 0);
   while (left > 0 && open.length) {
@@ -80,7 +83,7 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
-  const allSubjects = ["physics", "chemistry", "mathematics", "botany", "zoology"].filter((s) => exams.some((e) => SUBJECTS[e].includes(s)));
+  const allSubjects = CUSTOM_SUBJECTS.filter((s) => exams.some((e) => SUBJECTS[e].includes(s)));
   const allTypes = (Object.keys(CUSTOM_TYPE_LABEL) as CustomType[]).filter((t) => exams.some((e) => TYPES[e].includes(t)));
   const inExams = (c: CustomChapter) => exams.some((e) => c.exams.includes(e));
 
@@ -98,7 +101,7 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
     return () => stop.abort();
   }, [subjects, picked, years, types]);
 
-  const counts = own ? { main: 0, advanced: 0, neet: 0, ...own } : split(size, exams, available);
+  const counts = own ? { main: 0, advanced: 0, neet: 0, bitsat: 0, ...own } : split(size, exams, available);
   const total = exams.reduce((n, e) => n + counts[e], 0);
   const speed = Math.max(5, Math.round(exams.reduce((n, e) => n + counts[e] * MINUTES_EACH[e], 0) / 5) * 5);
   const minutes = ownMinutes ?? Math.min(360, speed);
@@ -157,7 +160,7 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
         );
         return;
       }
-      const share = { main: 0, advanced: 0, neet: 0 };
+      const share: ExamCounts = { main: 0, advanced: 0, neet: 0, bitsat: 0 };
       for (const e of used) share[e] = counts[e];
       const { ids } = await apiSend<{ ids: string[] }>("/api/custom", "POST", {
         filters: { subjects, chapters: picked, years: years.map(Number), types },
@@ -187,7 +190,12 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
       <div className="panel space-y-7 rounded-xl p-5 sm:p-6">
         <div>
           <FilterPanel title="Exams" options={EXAMS.map((e) => ({ value: e, label: EXAM_LABEL[e] }))} selected={exams} onChange={chooseExams} />
-          <p className="mt-2 text-sm text-muted">Choose one, or mix two or all three.</p>
+          <p className="mt-2 text-sm text-muted">Choose one, or mix several.</p>
+          {exams.includes("bitsat") ? (
+            <p className="mt-1 text-sm text-muted">
+              BITSAT questions are original practice questions. They have no year, so choosing a year leaves them out.
+            </p>
+          ) : null}
         </div>
         <FilterPanel
           title="Subjects"

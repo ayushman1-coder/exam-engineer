@@ -1,0 +1,863 @@
+{
+ "version": 1,
+ "chapters": [
+  {
+   "id": "physics-units-and-dimensions",
+   "subject": "physics",
+   "name": "Units and Dimensions",
+   "questions": [
+    "bitsat-practice-1_PHY_Q1"
+   ]
+  },
+  {
+   "id": "physics-motion-in-one-dimension",
+   "subject": "physics",
+   "name": "Motion in One Dimension",
+   "questions": [
+    "bitsat-practice-1_PHY_Q2"
+   ]
+  },
+  {
+   "id": "physics-motion-in-two-dimensions",
+   "subject": "physics",
+   "name": "Motion in Two Dimensions",
+   "questions": [
+    "bitsat-practice-1_PHY_Q3"
+   ]
+  },
+  {
+   "id": "physics-laws-of-motion",
+   "subject": "physics",
+   "name": "Laws of Motion",
+   "questions": [
+    "bitsat-practice-1_PHY_Q4"
+   ]
+  },
+  {
+   "id": "physics-circular-motion",
+   "subject": "physics",
+   "name": "Circular Motion",
+   "questions": [
+    "bitsat-practice-1_PHY_Q5"
+   ]
+  },
+  {
+   "id": "physics-work-power-energy",
+   "subject": "physics",
+   "name": "Work, Power and Energy",
+   "questions": [
+    "bitsat-practice-1_PHY_Q6"
+   ]
+  },
+  {
+   "id": "physics-center-of-mass-momentum-and-collision",
+   "subject": "physics",
+   "name": "Centre of Mass, Momentum and Collision",
+   "questions": [
+    "bitsat-practice-1_PHY_Q7"
+   ]
+  },
+  {
+   "id": "physics-rotational-motion",
+   "subject": "physics",
+   "name": "Rotational Motion",
+   "questions": [
+    "bitsat-practice-1_PHY_Q8"
+   ]
+  },
+  {
+   "id": "physics-gravitation",
+   "subject": "physics",
+   "name": "Gravitation",
+   "questions": [
+    "bitsat-practice-1_PHY_Q9"
+   ]
+  },
+  {
+   "id": "physics-mechanical-properties-of-solids",
+   "subject": "physics",
+   "name": "Mechanical Properties of Solids",
+   "questions": [
+    "bitsat-practice-1_PHY_Q10"
+   ]
+  },
+  {
+   "id": "physics-mechanical-properties-of-fluids",
+   "subject": "physics",
+   "name": "Mechanical Properties of Fluids",
+   "questions": [
+    "bitsat-practice-1_PHY_Q11"
+   ]
+  },
+  {
+   "id": "physics-thermal-properties-of-matter",
+   "subject": "physics",
+   "name": "Thermal Properties of Matter",
+   "questions": [
+    "bitsat-practice-1_PHY_Q12"
+   ]
+  },
+  {
+   "id": "physics-kinetic-theory-of-gases",
+   "subject": "physics",
+   "name": "Kinetic Theory of Gases",
+   "questions": [
+    "bitsat-practice-1_PHY_Q13"
+   ]
+  },
+  {
+   "id": "physics-thermodynamics",
+   "subject": "physics",
+   "name": "Thermodynamics",
+   "questions": [
+    "bitsat-practice-1_PHY_Q14"
+   ]
+  },
+  {
+   "id": "physics-oscillations",
+   "subject": "physics",
+   "name": "Oscillations",
+   "questions": [
+    "bitsat-practice-1_PHY_Q15"
+   ]
+  },
+  {
+   "id": "physics-waves-and-sound",
+   "subject": "physics",
+   "name": "Waves and Sound",
+   "questions": [
+    "bitsat-practice-1_PHY_Q16"
+   ]
+  },
+  {
+   "id": "physics-electrostatics",
+   "subject": "physics",
+   "name": "Electrostatics",
+   "questions": [
+    "bitsat-practice-1_PHY_Q17"
+   ]
+  },
+  {
+   "id": "physics-capacitance",
+   "subject": "physics",
+   "name": "Capacitance",
+   "questions": [
+    "bitsat-practice-1_PHY_Q18"
+   ]
+  },
+  {
+   "id": "physics-current-electricity",
+   "subject": "physics",
+   "name": "Current Electricity",
+   "questions": [
+    "bitsat-practice-1_PHY_Q19"
+   ]
+  },
+  {
+   "id": "physics-magnetic-effects-of-current",
+   "subject": "physics",
+   "name": "Magnetic Effects of Current",
+   "questions": [
+    "bitsat-practice-1_PHY_Q20"
+   ]
+  },
+  {
+   "id": "physics-electromagnetic-induction",
+   "subject": "physics",
+   "name": "Electromagnetic Induction",
+   "questions": [
+    "bitsat-practice-1_PHY_Q21"
+   ]
+  },
+  {
+   "id": "physics-alternating-current",
+   "subject": "physics",
+   "name": "Alternating Current",
+   "questions": [
+    "bitsat-practice-1_PHY_Q22"
+   ]
+  },
+  {
+   "id": "physics-electromagnetic-waves",
+   "subject": "physics",
+   "name": "Electromagnetic Waves",
+   "questions": [
+    "bitsat-practice-1_PHY_Q23"
+   ]
+  },
+  {
+   "id": "physics-ray-optics",
+   "subject": "physics",
+   "name": "Ray Optics",
+   "questions": [
+    "bitsat-practice-1_PHY_Q24",
+    "bitsat-practice-1_PHY_Q25"
+   ]
+  },
+  {
+   "id": "physics-wave-optics",
+   "subject": "physics",
+   "name": "Wave Optics",
+   "questions": [
+    "bitsat-practice-1_PHY_Q26"
+   ]
+  },
+  {
+   "id": "physics-dual-nature-of-matter",
+   "subject": "physics",
+   "name": "Dual Nature of Matter",
+   "questions": [
+    "bitsat-practice-1_PHY_Q27"
+   ]
+  },
+  {
+   "id": "physics-atomic-physics",
+   "subject": "physics",
+   "name": "Atomic Physics",
+   "questions": [
+    "bitsat-practice-1_PHY_Q28"
+   ]
+  },
+  {
+   "id": "physics-nuclear-physics",
+   "subject": "physics",
+   "name": "Nuclear Physics",
+   "questions": [
+    "bitsat-practice-1_PHY_Q29"
+   ]
+  },
+  {
+   "id": "physics-semiconductor-electronics",
+   "subject": "physics",
+   "name": "Semiconductor Electronics",
+   "questions": [
+    "bitsat-practice-1_PHY_Q30"
+   ]
+  },
+  {
+   "id": "chemistry-some-basic-concepts-of-chemistry",
+   "subject": "chemistry",
+   "name": "Some Basic Concepts of Chemistry",
+   "questions": [
+    "bitsat-practice-1_CHE_Q31"
+   ]
+  },
+  {
+   "id": "chemistry-structure-of-atom",
+   "subject": "chemistry",
+   "name": "Structure of Atom",
+   "questions": [
+    "bitsat-practice-1_CHE_Q32"
+   ]
+  },
+  {
+   "id": "chemistry-classification-of-elements-and-periodicity-in-properties",
+   "subject": "chemistry",
+   "name": "Periodic Table and Periodicity",
+   "questions": [
+    "bitsat-practice-1_CHE_Q33"
+   ]
+  },
+  {
+   "id": "chemistry-chemical-bonding-and-molecular-structure",
+   "subject": "chemistry",
+   "name": "Chemical Bonding and Molecular Structure",
+   "questions": [
+    "bitsat-practice-1_CHE_Q34",
+    "bitsat-practice-1_CHE_Q35"
+   ]
+  },
+  {
+   "id": "chemistry-states-of-matter",
+   "subject": "chemistry",
+   "name": "States of Matter",
+   "questions": [
+    "bitsat-practice-1_CHE_Q36"
+   ]
+  },
+  {
+   "id": "chemistry-thermodynamics",
+   "subject": "chemistry",
+   "name": "Thermodynamics",
+   "questions": [
+    "bitsat-practice-1_CHE_Q37",
+    "bitsat-practice-1_CHE_Q38"
+   ]
+  },
+  {
+   "id": "chemistry-chemical-equilibrium",
+   "subject": "chemistry",
+   "name": "Chemical Equilibrium",
+   "questions": [
+    "bitsat-practice-1_CHE_Q39"
+   ]
+  },
+  {
+   "id": "chemistry-ionic-equilibrium",
+   "subject": "chemistry",
+   "name": "Ionic Equilibrium",
+   "questions": [
+    "bitsat-practice-1_CHE_Q40",
+    "bitsat-practice-1_CHE_Q41"
+   ]
+  },
+  {
+   "id": "chemistry-redox-reactions",
+   "subject": "chemistry",
+   "name": "Redox Reactions",
+   "questions": [
+    "bitsat-practice-1_CHE_Q42"
+   ]
+  },
+  {
+   "id": "chemistry-solid-state",
+   "subject": "chemistry",
+   "name": "Solid State",
+   "questions": [
+    "bitsat-practice-1_CHE_Q43"
+   ]
+  },
+  {
+   "id": "chemistry-solutions",
+   "subject": "chemistry",
+   "name": "Solutions",
+   "questions": [
+    "bitsat-practice-1_CHE_Q44"
+   ]
+  },
+  {
+   "id": "chemistry-electrochemistry",
+   "subject": "chemistry",
+   "name": "Electrochemistry",
+   "questions": [
+    "bitsat-practice-1_CHE_Q45",
+    "bitsat-practice-1_CHE_Q46"
+   ]
+  },
+  {
+   "id": "chemistry-chemical-kinetics",
+   "subject": "chemistry",
+   "name": "Chemical Kinetics",
+   "questions": [
+    "bitsat-practice-1_CHE_Q47",
+    "bitsat-practice-1_CHE_Q48"
+   ]
+  },
+  {
+   "id": "chemistry-surface-chemistry",
+   "subject": "chemistry",
+   "name": "Surface Chemistry",
+   "questions": [
+    "bitsat-practice-1_CHE_Q49"
+   ]
+  },
+  {
+   "id": "chemistry-general-principles-and-processes-of-isolation-of-metals",
+   "subject": "chemistry",
+   "name": "Metallurgy (Isolation of Metals)",
+   "questions": [
+    "bitsat-practice-1_CHE_Q50"
+   ]
+  },
+  {
+   "id": "chemistry-p-block-elements-group-13-14",
+   "subject": "chemistry",
+   "name": "p-Block Elements (Groups 13 and 14)",
+   "questions": [
+    "bitsat-practice-1_CHE_Q51"
+   ]
+  },
+  {
+   "id": "chemistry-p-block-elements-group-15-16-17-18",
+   "subject": "chemistry",
+   "name": "p-Block Elements (Groups 15 to 18)",
+   "questions": [
+    "bitsat-practice-1_CHE_Q52"
+   ]
+  },
+  {
+   "id": "chemistry-d-and-f-block-elements",
+   "subject": "chemistry",
+   "name": "d- and f-Block Elements",
+   "questions": [
+    "bitsat-practice-1_CHE_Q53"
+   ]
+  },
+  {
+   "id": "chemistry-coordination-compounds",
+   "subject": "chemistry",
+   "name": "Coordination Compounds",
+   "questions": [
+    "bitsat-practice-1_CHE_Q54",
+    "bitsat-practice-1_CHE_Q55"
+   ]
+  },
+  {
+   "id": "chemistry-general-organic-chemistry",
+   "subject": "chemistry",
+   "name": "General Organic Chemistry and Isomerism",
+   "questions": [
+    "bitsat-practice-1_CHE_Q56"
+   ]
+  },
+  {
+   "id": "chemistry-hydrocarbons",
+   "subject": "chemistry",
+   "name": "Hydrocarbons",
+   "questions": [
+    "bitsat-practice-1_CHE_Q57"
+   ]
+  },
+  {
+   "id": "chemistry-haloalkanes-and-haloarenes",
+   "subject": "chemistry",
+   "name": "Haloalkanes and Haloarenes",
+   "questions": [
+    "bitsat-practice-1_CHE_Q58"
+   ]
+  },
+  {
+   "id": "chemistry-aldehydes-and-ketones",
+   "subject": "chemistry",
+   "name": "Aldehydes and Ketones",
+   "questions": [
+    "bitsat-practice-1_CHE_Q59"
+   ]
+  },
+  {
+   "id": "chemistry-amines",
+   "subject": "chemistry",
+   "name": "Amines",
+   "questions": [
+    "bitsat-practice-1_CHE_Q60"
+   ]
+  },
+  {
+   "id": "english-reading-comprehension",
+   "subject": "english",
+   "name": "Reading comprehension",
+   "questions": [
+    "bitsat-practice-1_ENG_Q61",
+    "bitsat-practice-1_ENG_Q62",
+    "bitsat-practice-1_ENG_Q63"
+   ]
+  },
+  {
+   "id": "english-grammar",
+   "subject": "english",
+   "name": "Grammar",
+   "questions": [
+    "bitsat-practice-1_ENG_Q64",
+    "bitsat-practice-1_ENG_Q65",
+    "bitsat-practice-1_ENG_Q66"
+   ]
+  },
+  {
+   "id": "english-vocabulary",
+   "subject": "english",
+   "name": "Vocabulary",
+   "questions": [
+    "bitsat-practice-1_ENG_Q67",
+    "bitsat-practice-1_ENG_Q68",
+    "bitsat-practice-1_ENG_Q69"
+   ]
+  },
+  {
+   "id": "english-sentence-order",
+   "subject": "english",
+   "name": "Sentence order",
+   "questions": [
+    "bitsat-practice-1_ENG_Q70"
+   ]
+  },
+  {
+   "id": "logical-reasoning-series",
+   "subject": "logical_reasoning",
+   "name": "Series",
+   "questions": [
+    "bitsat-practice-1_LR_Q71",
+    "bitsat-practice-1_LR_Q72"
+   ]
+  },
+  {
+   "id": "logical-reasoning-coding",
+   "subject": "logical_reasoning",
+   "name": "Coding",
+   "questions": [
+    "bitsat-practice-1_LR_Q73"
+   ]
+  },
+  {
+   "id": "logical-reasoning-blood-relations",
+   "subject": "logical_reasoning",
+   "name": "Blood relations",
+   "questions": [
+    "bitsat-practice-1_LR_Q74"
+   ]
+  },
+  {
+   "id": "logical-reasoning-directions",
+   "subject": "logical_reasoning",
+   "name": "Directions",
+   "questions": [
+    "bitsat-practice-1_LR_Q75"
+   ]
+  },
+  {
+   "id": "logical-reasoning-syllogism",
+   "subject": "logical_reasoning",
+   "name": "Syllogism",
+   "questions": [
+    "bitsat-practice-1_LR_Q76"
+   ]
+  },
+  {
+   "id": "logical-reasoning-seating",
+   "subject": "logical_reasoning",
+   "name": "Seating",
+   "questions": [
+    "bitsat-practice-1_LR_Q77"
+   ]
+  },
+  {
+   "id": "logical-reasoning-ranking",
+   "subject": "logical_reasoning",
+   "name": "Ranking",
+   "questions": [
+    "bitsat-practice-1_LR_Q78"
+   ]
+  },
+  {
+   "id": "logical-reasoning-clocks-and-calendars",
+   "subject": "logical_reasoning",
+   "name": "Clocks and calendars",
+   "questions": [
+    "bitsat-practice-1_LR_Q79",
+    "bitsat-practice-1_LR_Q80"
+   ]
+  },
+  {
+   "id": "logical-reasoning-analogies",
+   "subject": "logical_reasoning",
+   "name": "Analogies",
+   "questions": [
+    "bitsat-practice-1_LR_Q81"
+   ]
+  },
+  {
+   "id": "logical-reasoning-odd-one-out",
+   "subject": "logical_reasoning",
+   "name": "Odd one out",
+   "questions": [
+    "bitsat-practice-1_LR_Q82",
+    "bitsat-practice-1_LR_Q87"
+   ]
+  },
+  {
+   "id": "logical-reasoning-cubes-and-dice",
+   "subject": "logical_reasoning",
+   "name": "Cubes and dice",
+   "questions": [
+    "bitsat-practice-1_LR_Q83"
+   ]
+  },
+  {
+   "id": "logical-reasoning-critical-reasoning",
+   "subject": "logical_reasoning",
+   "name": "Critical reasoning",
+   "questions": [
+    "bitsat-practice-1_LR_Q84"
+   ]
+  },
+  {
+   "id": "logical-reasoning-figure-series",
+   "subject": "logical_reasoning",
+   "name": "Figure series",
+   "questions": [
+    "bitsat-practice-1_LR_Q85"
+   ]
+  },
+  {
+   "id": "logical-reasoning-mirror-images",
+   "subject": "logical_reasoning",
+   "name": "Mirror images",
+   "questions": [
+    "bitsat-practice-1_LR_Q86"
+   ]
+  },
+  {
+   "id": "logical-reasoning-paper-folding",
+   "subject": "logical_reasoning",
+   "name": "Paper folding",
+   "questions": [
+    "bitsat-practice-1_LR_Q88"
+   ]
+  },
+  {
+   "id": "logical-reasoning-counting-figures",
+   "subject": "logical_reasoning",
+   "name": "Counting figures",
+   "questions": [
+    "bitsat-practice-1_LR_Q89"
+   ]
+  },
+  {
+   "id": "logical-reasoning-figure-matrix",
+   "subject": "logical_reasoning",
+   "name": "Figure matrix",
+   "questions": [
+    "bitsat-practice-1_LR_Q90"
+   ]
+  },
+  {
+   "id": "mathematics-sets-and-relations",
+   "subject": "mathematics",
+   "name": "Sets and Relations",
+   "questions": [
+    "bitsat-practice-1_MAT_Q91"
+   ]
+  },
+  {
+   "id": "mathematics-functions",
+   "subject": "mathematics",
+   "name": "Functions",
+   "questions": [
+    "bitsat-practice-1_MAT_Q92",
+    "bitsat-practice-1_MAT_Q93"
+   ]
+  },
+  {
+   "id": "mathematics-quadratic-equation",
+   "subject": "mathematics",
+   "name": "Quadratic Equations",
+   "questions": [
+    "bitsat-practice-1_MAT_Q94",
+    "bitsat-practice-1_MAT_Q95"
+   ]
+  },
+  {
+   "id": "mathematics-complex-number",
+   "subject": "mathematics",
+   "name": "Complex Numbers",
+   "questions": [
+    "bitsat-practice-1_MAT_Q96",
+    "bitsat-practice-1_MAT_Q97"
+   ]
+  },
+  {
+   "id": "mathematics-sequences-and-series",
+   "subject": "mathematics",
+   "name": "Sequences and Series",
+   "questions": [
+    "bitsat-practice-1_MAT_Q98",
+    "bitsat-practice-1_MAT_Q99"
+   ]
+  },
+  {
+   "id": "mathematics-permutation-combination",
+   "subject": "mathematics",
+   "name": "Permutations and Combinations",
+   "questions": [
+    "bitsat-practice-1_MAT_Q100",
+    "bitsat-practice-1_MAT_Q101"
+   ]
+  },
+  {
+   "id": "mathematics-binomial-theorem",
+   "subject": "mathematics",
+   "name": "Binomial Theorem",
+   "questions": [
+    "bitsat-practice-1_MAT_Q102"
+   ]
+  },
+  {
+   "id": "mathematics-matrices",
+   "subject": "mathematics",
+   "name": "Matrices",
+   "questions": [
+    "bitsat-practice-1_MAT_Q103"
+   ]
+  },
+  {
+   "id": "mathematics-determinants",
+   "subject": "mathematics",
+   "name": "Determinants",
+   "questions": [
+    "bitsat-practice-1_MAT_Q104",
+    "bitsat-practice-1_MAT_Q105"
+   ]
+  },
+  {
+   "id": "mathematics-trigonometric-ratios-identities",
+   "subject": "mathematics",
+   "name": "Trigonometric Ratios and Identities",
+   "questions": [
+    "bitsat-practice-1_MAT_Q106"
+   ]
+  },
+  {
+   "id": "mathematics-trigonometric-equations",
+   "subject": "mathematics",
+   "name": "Trigonometric Equations",
+   "questions": [
+    "bitsat-practice-1_MAT_Q107"
+   ]
+  },
+  {
+   "id": "mathematics-inverse-trigonometric-functions",
+   "subject": "mathematics",
+   "name": "Inverse Trigonometric Functions",
+   "questions": [
+    "bitsat-practice-1_MAT_Q108"
+   ]
+  },
+  {
+   "id": "mathematics-properties-of-triangles",
+   "subject": "mathematics",
+   "name": "Properties of Triangles",
+   "questions": [
+    "bitsat-practice-1_MAT_Q109"
+   ]
+  },
+  {
+   "id": "mathematics-straight-lines",
+   "subject": "mathematics",
+   "name": "Straight Lines",
+   "questions": [
+    "bitsat-practice-1_MAT_Q110"
+   ]
+  },
+  {
+   "id": "mathematics-circle",
+   "subject": "mathematics",
+   "name": "Circle",
+   "questions": [
+    "bitsat-practice-1_MAT_Q111"
+   ]
+  },
+  {
+   "id": "mathematics-parabola",
+   "subject": "mathematics",
+   "name": "Parabola",
+   "questions": [
+    "bitsat-practice-1_MAT_Q112"
+   ]
+  },
+  {
+   "id": "mathematics-ellipse",
+   "subject": "mathematics",
+   "name": "Ellipse",
+   "questions": [
+    "bitsat-practice-1_MAT_Q113"
+   ]
+  },
+  {
+   "id": "mathematics-hyperbola",
+   "subject": "mathematics",
+   "name": "Hyperbola",
+   "questions": [
+    "bitsat-practice-1_MAT_Q114"
+   ]
+  },
+  {
+   "id": "mathematics-limits",
+   "subject": "mathematics",
+   "name": "Limits",
+   "questions": [
+    "bitsat-practice-1_MAT_Q115"
+   ]
+  },
+  {
+   "id": "mathematics-continuity-and-differentiability",
+   "subject": "mathematics",
+   "name": "Continuity and Differentiability",
+   "questions": [
+    "bitsat-practice-1_MAT_Q116",
+    "bitsat-practice-1_MAT_Q117"
+   ]
+  },
+  {
+   "id": "mathematics-differentiation",
+   "subject": "mathematics",
+   "name": "Differentiation",
+   "questions": [
+    "bitsat-practice-1_MAT_Q118"
+   ]
+  },
+  {
+   "id": "mathematics-application-of-derivatives",
+   "subject": "mathematics",
+   "name": "Application of Derivatives",
+   "questions": [
+    "bitsat-practice-1_MAT_Q119",
+    "bitsat-practice-1_MAT_Q120"
+   ]
+  },
+  {
+   "id": "mathematics-indefinite-integration",
+   "subject": "mathematics",
+   "name": "Indefinite Integration",
+   "questions": [
+    "bitsat-practice-1_MAT_Q121"
+   ]
+  },
+  {
+   "id": "mathematics-definite-integration",
+   "subject": "mathematics",
+   "name": "Definite Integration",
+   "questions": [
+    "bitsat-practice-1_MAT_Q122",
+    "bitsat-practice-1_MAT_Q123"
+   ]
+  },
+  {
+   "id": "mathematics-area-under-curves",
+   "subject": "mathematics",
+   "name": "Area Under Curves",
+   "questions": [
+    "bitsat-practice-1_MAT_Q124"
+   ]
+  },
+  {
+   "id": "mathematics-differential-equations",
+   "subject": "mathematics",
+   "name": "Differential Equations",
+   "questions": [
+    "bitsat-practice-1_MAT_Q125"
+   ]
+  },
+  {
+   "id": "mathematics-vector-algebra",
+   "subject": "mathematics",
+   "name": "Vector Algebra",
+   "questions": [
+    "bitsat-practice-1_MAT_Q126"
+   ]
+  },
+  {
+   "id": "mathematics-three-dimensional-geometry",
+   "subject": "mathematics",
+   "name": "Three Dimensional Geometry",
+   "questions": [
+    "bitsat-practice-1_MAT_Q127",
+    "bitsat-practice-1_MAT_Q128"
+   ]
+  },
+  {
+   "id": "mathematics-probability",
+   "subject": "mathematics",
+   "name": "Probability",
+   "questions": [
+    "bitsat-practice-1_MAT_Q129"
+   ]
+  },
+  {
+   "id": "mathematics-linear-programming",
+   "subject": "mathematics",
+   "name": "Linear Programming",
+   "questions": [
+    "bitsat-practice-1_MAT_Q130"
+   ]
+  }
+ ]
+}

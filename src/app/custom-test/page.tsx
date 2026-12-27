@@ -3,16 +3,17 @@ import { CustomTestForm, type CustomChapter } from "@/components/CustomTestForm"
 import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { advancedChapters, advancedPapers } from "@/lib/advanced";
+import { bitsatChapters } from "@/lib/bitsat";
 import { catalogFilters } from "@/lib/catalog";
 import { chapterLabel } from "@/lib/labels";
 import { neetChapters, neetPapers } from "@/lib/neet";
 
 export const metadata: Metadata = {
   title: "Custom test — Exam Engineer",
-  description: "Build your own test from JEE Main, JEE Advanced and NEET previous-year questions, or mix them.",
+  description: "Build your own test from JEE Main, JEE Advanced and NEET previous-year questions and BITSAT practice questions, or mix them.",
 };
 
-/** One list for all three exams: most chapters are in more than one, under the same id. */
+/** One list for all exams: most chapters are in more than one, under the same id. */
 function sharedChapters(): CustomChapter[] {
   const all = new Map<string, CustomChapter>();
   for (const c of catalogFilters().chapters) {
@@ -30,6 +31,11 @@ function sharedChapters(): CustomChapter[] {
     if (known) known.exams.push("neet");
     else all.set(id, { id, name: c.name, subject: c.subject, exams: ["neet"] });
   }
+  for (const c of bitsatChapters()) {
+    const known = all.get(c.id);
+    if (known) known.exams.push("bitsat");
+    else all.set(c.id, { id: c.id, name: chapterLabel(c.name), subject: c.subject, exams: ["bitsat"] });
+  }
   return [...all.values()].sort((a, b) => a.name.localeCompare(b.name));
 }
 
@@ -38,7 +44,7 @@ export default function CustomTestPage() {
   return (
     <div className="space-y-6">
       <PageHeader title="Custom test" sketch={<Sketch name="mix" />}>
-        Build a test from JEE Main, JEE Advanced and NEET questions. Leave a choice empty to include everything in it.
+        Build a test from JEE Main, JEE Advanced, NEET and BITSAT questions. Leave a choice empty to include everything in it.
       </PageHeader>
       <CustomTestForm chapters={sharedChapters()} years={[...years].sort((a, b) => b - a).map(String)} />
     </div>

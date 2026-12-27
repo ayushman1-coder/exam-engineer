@@ -95,7 +95,11 @@ export default function HomePage() {
           </h1>
           <p className="max-w-[46ch] text-lg">
             JEE Main, JEE Advanced and NEET papers with worked solutions. Practise one chapter, or sit a full paper
-            against the clock. Free, with no sign-up.
+            against the clock. Free, with no sign-up. Preparing for BITSAT?{" "}
+            <Link href="/bitsat" className="link">
+              Try a practice paper
+            </Link>
+            .
           </p>
           <div className="flex flex-wrap gap-3">
             <Link href="#papers" className="btn btn-primary">

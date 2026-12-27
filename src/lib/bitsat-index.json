@@ -1,0 +1,36 @@
+{
+ "version": 1,
+ "papers": [
+  {
+   "id": "bitsat-practice-1",
+   "exam": "BITSAT",
+   "title": "BITSAT practice paper 1",
+   "session": "Original questions on the BITSAT pattern",
+   "questions": 130,
+   "marks": 390,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 30,
+     "marks": 90
+    },
+    "chemistry": {
+     "questions": 30,
+     "marks": 90
+    },
+    "english": {
+     "questions": 10,
+     "marks": 30
+    },
+    "logical_reasoning": {
+     "questions": 20,
+     "marks": 60
+    },
+    "mathematics": {
+     "questions": 40,
+     "marks": 120
+    }
+   }
+  }
+ ]
+}

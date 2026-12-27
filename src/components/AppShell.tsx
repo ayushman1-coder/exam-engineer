@@ -1,7 +1,7 @@
 "use client";
 
 import clsx from "clsx";
-import { Atom, BookOpenText, ChartColumn, Leaf, Moon, Search, SlidersHorizontal, Sun } from "lucide-react";
+import { Atom, BookOpenText, ChartColumn, Leaf, Moon, Search, SlidersHorizontal, Sun, Timer } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
@@ -12,6 +12,7 @@ const NAV = [
   { href: "/years", label: "JEE Main", icon: BookOpenText, also: ["/chapters", "/papers"] },
   { href: "/advanced", label: "JEE Advanced", short: "Advanced", icon: Atom, also: [] },
   { href: "/neet", label: "NEET", icon: Leaf, also: [] },
+  { href: "/bitsat", label: "BITSAT", icon: Timer, also: [] },
   { href: "/custom-test", label: "Custom test", short: "Custom", icon: SlidersHorizontal, also: [] },
   {
     href: "/dashboard",
@@ -26,7 +27,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || "/";
   const { theme, toggle } = useTheme();
   const inQuestionScreen =
-    pathname.startsWith("/attempt/") || /^\/(advanced|neet|custom-test)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname);
+    pathname.startsWith("/attempt/") || /^\/(advanced|neet|bitsat|custom-test)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname);
   // Full screen belongs to the question screen only.
   useEffect(() => {
     if (!inQuestionScreen) return;
@@ -47,7 +48,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <Link href="/" className="font-display text-xl font-extrabold tracking-tight whitespace-nowrap [font-stretch:110%]">
             Exam Engineer
           </Link>
-          <nav aria-label="Main" className="hidden h-full md:block">
+          <nav aria-label="Main" className="hidden h-full lg:block">
             <ul className="flex h-full">
               {NAV.map((item) => (
                 <li key={item.href}>
@@ -85,21 +86,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         {children}
       </main>
 
-      <footer className="mx-auto w-full max-w-6xl px-4 pt-6 pb-8 text-sm text-muted max-md:pb-28">
+      <footer className="mx-auto w-full max-w-6xl px-4 pt-6 pb-8 text-sm text-muted max-lg:pb-28">
         <div className="flex flex-wrap justify-between gap-x-8 gap-y-2 border-t border-border pt-5">
-          <p className="max-w-[60ch]">An independent practice site. It is not run by NTA, the IITs or any exam authority.</p>
+          <p className="max-w-[60ch]">An independent practice site. It is not run by NTA, the IITs, BITS Pilani or any exam authority.</p>
           <Link href="/your-data" className="link">
             Your data
           </Link>
         </div>
       </footer>
 
-      {/* Phones: the same five places, within reach of the thumb. */}
+      {/* Phones and tablets: the same places, within reach of the thumb. */}
       <nav
         aria-label="Main"
-        className="panel fixed inset-x-0 bottom-0 z-40 border-t border-border pb-[env(safe-area-inset-bottom)] md:hidden"
+        className="panel fixed inset-x-0 bottom-0 z-40 border-t border-border pb-[env(safe-area-inset-bottom)] lg:hidden"
       >
-        <ul className="grid grid-cols-5">
+        <ul className="grid grid-cols-6">
           {NAV.map((item) => {
             const active = isActive(item);
             return (

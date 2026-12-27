@@ -44,6 +44,12 @@
   --advanced-tint: #fde5de;
   --neet: #0b6b7d;
   --neet-tint: #d9f0f3;
+  --bitsat: #6a43b5;
+  --bitsat-tint: #ece5fa;
+  --english: #80552f;
+  --english-tint: #f5e9dc;
+  --reasoning: #4a6178;
+  --reasoning-tint: #e3eaf1;
   --palette-not-visited: #dbe5df;
   --palette-not-answered: #c43a30;
   --palette-answered: #22804a;
@@ -83,6 +89,12 @@
   --advanced-tint: #462f28;
   --neet: #86dfe4;
   --neet-tint: #1c4144;
+  --bitsat: #cbb5ff;
+  --bitsat-tint: #3a3150;
+  --english: #e0c09a;
+  --english-tint: #41362a;
+  --reasoning: #b3c8dc;
+  --reasoning-tint: #2d3a45;
   --palette-not-visited: #464a44;
   --palette-not-answered: #bf3f36;
   --palette-answered: #2a7f4c;
@@ -118,6 +130,9 @@
 [data-tone="main"] { --tone: var(--main); --tone-tint: var(--main-tint); }
 [data-tone="advanced"] { --tone: var(--advanced); --tone-tint: var(--advanced-tint); }
 [data-tone="neet"] { --tone: var(--neet); --tone-tint: var(--neet-tint); }
+[data-tone="bitsat"] { --tone: var(--bitsat); --tone-tint: var(--bitsat-tint); }
+[data-tone="english"] { --tone: var(--english); --tone-tint: var(--english-tint); }
+[data-tone="logical_reasoning"] { --tone: var(--reasoning); --tone-tint: var(--reasoning-tint); }
 
 @theme inline {
   --color-background: var(--bg);
