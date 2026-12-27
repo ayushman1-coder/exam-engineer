@@ -50,7 +50,7 @@ export default async function NdaPaperPage({ params }: Props) {
       notes={[
         ...rules,
         info.year
-          ? "The questions are those of the UPSC paper, and the answers were checked against its official key. The solutions are written for this site."
+          ? `The questions are those of the UPSC paper, and the answers were checked against ${info.id.startsWith("nda-2026-2-") ? "UPSC's provisional key, as the final key is not out yet" : "its official key"}. The solutions are written for this site.`
           : "The questions are original and written for this site. This is not a previous-year paper.",
         "The written exam has two papers, Mathematics and the General Ability Test, for 900 marks in all.",
       ]}

@@ -70,7 +70,7 @@ export default async function NdaPage({ searchParams }: Props) {
         <h2 className="text-2xl">Previous year papers</h2>
         <p className="mt-1 mb-4 max-w-[65ch]">
           Questions from the UPSC papers, with answers checked against the official key. The exam is held twice a year, as (I)
-          and (II).
+          and (II). For NDA (II) 2026 only the provisional key is out so far.
         </p>
         <ul className="ruled">
           {years.map((year) => (
