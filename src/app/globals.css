@@ -1,74 +1,83 @@
 @import "tailwindcss";
 @import "katex/dist/katex.min.css";
-@import "@fontsource-variable/archivo/wdth.css";
+@import "@fontsource-variable/schibsted-grotesk/wght.css";
 @import "@fontsource/kalam/latin-400.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 /*
  * Design system: the classroom.
- * - .board is the green chalkboard. It holds the menu and the top of every page,
- *   in both themes, and everything on it uses the chalk colours of the dark theme.
- * - The light theme is the notebook under the board. The dark theme keeps
- *   the green board and puts warm charcoal under it, never navy or black.
+ * - .board is the slate chalkboard, with chalk dust and a wooden ledge. It holds the
+ *   menu and the top of every page in both themes, and everything on it uses chalk colours.
+ * - Under the board, the light theme is a clean exam sheet; the dark theme is a warm
+ *   charcoal desk, never navy or black.
+ * - Lists are ruled like a register: hairlines between rows, not a card for each item.
  * - Marigold is for the main action. Each subject has one colour, everywhere.
  *   Green and red keep their exam meaning: correct and wrong.
- * - Surfaces are flat. Only dialogs and drawers have a shadow.
+ * - The answer sheet is printed in OMR rose. That ink is used for nothing else.
  */
 :root {
-  --bg: #f3f7f4;
+  --bg: #f4f6f2;
   --bg-elevated: #ffffff;
-  --fg: #15241e;
-  --muted: #50625a;
-  --border: #d2ddd6;
-  --control: #7b8d84;
-  --brand: #11614a;
-  --brand-fill: #ffc53d;
-  --brand-on: #211800;
-  --brand-tint: #e5efe9;
-  --picked: #fff3d1;
+  --fg: #141c18;
+  --muted: #53605a;
+  --border: #d8dfd9;
+  --rule: #e4e9e4;
+  --control: #85918a;
+  --brand: #0f5c45;
+  --brand-fill: #f6bd33;
+  --brand-on: #221800;
+  --brand-tint: #e8f0ea;
+  --picked: #fff4d6;
   --danger: #bd3027;
   --ok: #177744;
   --warn: #8a5a00;
+  --omr: #c23a57;
+  --omr-tint: #fcecef;
+  --margin-line: #e8a3ad;
   --physics: #2360c4;
-  --physics-tint: #e2ecfc;
+  --physics-tint: #e4ecfb;
   --chemistry: #b42f77;
-  --chemistry-tint: #fbe4ef;
+  --chemistry-tint: #fae6f0;
   --mathematics: #a84a04;
-  --mathematics-tint: #fde9d8;
+  --mathematics-tint: #fcebdc;
   --biology: #47761b;
-  --biology-tint: #e7f3da;
+  --biology-tint: #e9f3de;
   --main: #8a5a00;
   --main-tint: #fff0c9;
   --advanced: #bb4025;
   --advanced-tint: #fde5de;
   --neet: #0b6b7d;
   --neet-tint: #d9f0f3;
-  --palette-not-visited: #dbe5df;
+  --palette-not-visited: #dfe6e1;
   --palette-not-answered: #c43a30;
   --palette-answered: #22804a;
   --palette-marked: #7a3b96;
   --palette-answered-marked: #1d62b5;
-  --shadow: 0 16px 48px rgb(12 32 24 / 0.24);
+  --shadow: 0 18px 50px rgb(12 32 24 / 0.22), 0 2px 6px rgb(12 32 24 / 0.08);
 }
 
 .dark,
 .board {
   color-scheme: dark;
-  --bg: #1b1c1a;
-  --bg-elevated: #272926;
-  --fg: #f3f0e4;
-  --muted: #b7bab0;
-  --border: #3d403b;
+  --bg: #1a1b19;
+  --bg-elevated: #242623;
+  --fg: #f2efe5;
+  --muted: #b5b8ae;
+  --border: #383b35;
+  --rule: #2e312c;
   --control: #8a8e85;
   --brand: #ffd571;
-  --brand-fill: #ffcb52;
-  --brand-on: #211800;
-  --brand-tint: #33372f;
-  --picked: #3d3a22;
+  --brand-fill: #ffc84a;
+  --brand-on: #221800;
+  --brand-tint: #30342d;
+  --picked: #3a3722;
   --danger: #ff9d8f;
   --ok: #7fdda6;
   --warn: #ffcf70;
+  --omr: #f08ea3;
+  --omr-tint: #3a2429;
+  --margin-line: #7a3d47;
   --physics: #94c2ff;
   --physics-tint: #20384b;
   --chemistry: #ffa5cd;
@@ -83,32 +92,37 @@
   --advanced-tint: #462f28;
   --neet: #86dfe4;
   --neet-tint: #1c4144;
-  --palette-not-visited: #464a44;
+  --palette-not-visited: #444840;
   --palette-not-answered: #bf3f36;
   --palette-answered: #2a7f4c;
   --palette-marked: #8c4fa8;
   --palette-answered-marked: #2f6fbb;
-  --shadow: 0 16px 48px rgb(0 0 0 / 0.5);
+  --shadow: 0 18px 50px rgb(0 0 0 / 0.55);
 }
 
+/* Slate, not paint: a little chalk dust and the marks of the last duster. */
 .board {
-  --ledge: #b07d4b;
-  --palette-not-visited: #356051;
-  --bg: #17382e;
-  --bg-elevated: #20483c;
-  --border: #356051;
-  --control: #7fa294;
-  --muted: #b9cfc4;
-  --brand-tint: #265244;
-  background: var(--bg);
+  --palette-not-visited: #3a6656;
+  --bg: #1b3a2f;
+  --bg-elevated: #224537;
+  --border: #36614f;
+  --rule: #2c5243;
+  --control: #82a596;
+  --muted: #bccfc5;
+  --brand-tint: #285444;
+  --dust: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .075 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-color: var(--bg);
+  background-image:
+    var(--dust),
+    radial-gradient(60% 90% at 12% 10%, rgb(255 255 255 / 0.055), transparent 70%),
+    radial-gradient(45% 70% at 88% 95%, rgb(255 255 255 / 0.04), transparent 70%);
   color: var(--fg);
 }
 .dark .board {
-  --ledge: #7a5534;
-  --bg: #143a2e;
-  --bg-elevated: #1d4a3c;
-  --border: #2f6150;
-  --brand-tint: #245345;
+  --bg: #163428;
+  --bg-elevated: #1e4335;
+  --border: #2f5d4b;
+  --brand-tint: #245041;
 }
 
 [data-tone="physics"] { --tone: var(--physics); --tone-tint: var(--physics-tint); }
@@ -126,6 +140,7 @@
   --color-elevated: var(--bg-elevated);
   --color-muted: var(--muted);
   --color-border: var(--border);
+  --color-rule: var(--rule);
   --color-control: var(--control);
   --color-brand: var(--brand);
   --color-brand-fill: var(--brand-fill);
@@ -136,27 +151,38 @@
   --color-danger: var(--danger);
   --color-ok: var(--ok);
   --color-warn: var(--warn);
-  --font-sans: "Archivo Variable", system-ui, sans-serif;
+  --color-omr: var(--omr);
+  --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
   --font-hand: "Kalam", cursive;
-  --font-display: "Archivo Variable", system-ui, sans-serif;
+  --font-display: "Schibsted Grotesk Variable", system-ui, sans-serif;
 }
 
+/*
+ * Type scale: a major third on 16px (14, 16, 20, 25, 31, 39, 49, 61).
+ * Headings are tight and heavy; reading text is loose.
+ */
 @layer base {
+  html { overflow-x: clip; }
   body {
     min-height: 100dvh;
+    overflow-x: clip;
     background: var(--bg);
     color: var(--fg);
     font-family: var(--font-sans);
+    font-feature-settings: "ss01";
     line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
   }
-  h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; }
-  h1 { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.375rem); font-weight: 720; font-stretch: 108%; letter-spacing: -0.015em; }
-  h2 { font-size: 1.25rem; font-weight: 680; font-stretch: 104%; }
-  h3 { font-size: 1.0625rem; font-weight: 660; }
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; text-wrap: balance; }
+  h1 { font-size: clamp(2rem, 1.55rem + 1.6vw, 2.75rem); font-weight: 780; letter-spacing: -0.028em; }
+  h2 { font-size: 1.375rem; font-weight: 720; letter-spacing: -0.015em; }
+  h3 { font-size: 1.0625rem; font-weight: 680; letter-spacing: -0.005em; }
   p { text-wrap: pretty; }
   button:not(:disabled), select, summary { cursor: pointer; }
-  :focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+  :focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; border-radius: 4px; }
+  .board :focus-visible { outline-color: var(--brand-fill); }
   dialog { color: inherit; }
+  ::selection { background: color-mix(in oklab, var(--brand-fill) 55%, transparent); }
 }
 
 @layer components {
@@ -169,17 +195,25 @@
     padding: 0.5rem 1.125rem;
     border: 1px solid transparent;
     border-radius: 0.5rem;
-    font-weight: 620;
+    font-weight: 650;
     line-height: 1.2;
     text-align: center;
-    transition: background-color 120ms, border-color 120ms, scale 120ms;
+    transition: background-color 120ms, border-color 120ms, box-shadow 120ms, translate 120ms;
   }
-  .btn:active:not(:disabled) { scale: 0.96; }
+  .btn:active:not(:disabled) { translate: 0 1px; }
   .btn:disabled { opacity: 0.45; cursor: not-allowed; }
-  .btn-primary { background: var(--brand-fill); color: var(--brand-on); }
-  .btn-primary:hover:not(:disabled) { background: color-mix(in oklab, var(--brand-fill) 88%, #b86a00); }
+  /* A stick of marigold chalk: a lighter top edge and a pressed-in base. */
+  .btn-primary {
+    background: var(--brand-fill);
+    color: var(--brand-on);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.45), inset 0 -2px 0 rgb(120 70 0 / 0.22);
+  }
+  .btn-primary:hover:not(:disabled) { background: color-mix(in oklab, var(--brand-fill) 90%, #b86a00); }
+  .btn-primary:active:not(:disabled) { box-shadow: inset 0 1px 2px rgb(120 70 0 / 0.3); }
   .btn-secondary { background: var(--bg-elevated); border-color: var(--control); }
-  .btn-secondary:hover:not(:disabled) { border-color: var(--brand); color: var(--brand); }
+  .btn-secondary:hover:not(:disabled) { border-color: var(--fg); }
+  .board .btn-secondary { background: transparent; border-color: color-mix(in oklab, var(--fg) 45%, transparent); }
+  .board .btn-secondary:hover:not(:disabled) { border-color: var(--fg); background: rgb(255 255 255 / 0.05); }
   .btn-ghost { background: transparent; }
   .btn-ghost:hover:not(:disabled) { background: color-mix(in oklab, var(--fg) 8%, transparent); }
   .btn-icon { padding: 0; width: 2.75rem; flex: none; }
@@ -193,13 +227,17 @@
     border-radius: 0.5rem;
     background: var(--bg-elevated);
     color: var(--fg);
+    transition: border-color 120ms, box-shadow 120ms;
   }
+  .field:hover { border-color: var(--fg); }
+  .field:focus-visible { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px color-mix(in oklab, var(--brand) 25%, transparent); }
   .field::placeholder { color: var(--muted); }
 
-  /* A flat sheet of paper on the desk. */
-  .panel { background: var(--bg-elevated); }
+  /* A sheet of paper on the desk: crisp edge, no shadow. */
+  .panel { background: var(--bg-elevated); box-shadow: 0 0 0 1px var(--border); }
+  .board .panel { box-shadow: none; }
 
-  .link { color: var(--brand); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  .link { color: var(--brand); font-weight: 620; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
   .link:hover { text-decoration-thickness: 2px; }
 
   /* A row that opens something: chapters, papers, attempts. */
@@ -215,18 +253,25 @@
   }
   a.row:hover, button.row:hover { background: var(--brand-tint); }
 
+  /* A register: rows on hairlines. Two columns when there is room. */
+  .ruled { display: grid; column-gap: 2.5rem; border-top: 1px solid var(--border); }
+  .ruled > li { border-bottom: 1px solid var(--rule); }
+  .ruled > li > .row { border-radius: 0; margin-inline: -0.75rem; padding-inline: 0.75rem; }
+  @media (min-width: 48rem) { .ruled.ruled-2 { grid-template-columns: 1fr 1fr; } }
+
   .chip {
     min-height: 2.5rem;
-    padding: 0.35rem 0.875rem;
+    padding: 0.35rem 0.95rem;
     border: 1px solid var(--control);
     border-radius: 99px;
     background: var(--bg-elevated);
     font-size: 0.9375rem;
+    font-weight: 560;
+    font-variant-numeric: tabular-nums;
     transition: background-color 120ms, border-color 120ms;
   }
-  .chip:hover { border-color: var(--brand); }
-  .chip[aria-pressed="true"] { background: var(--tone, var(--fg)); border-color: var(--tone, var(--fg)); color: var(--bg-elevated); font-weight: 620; }
-
+  .chip:hover { border-color: var(--fg); }
+  .chip[aria-pressed="true"] { background: var(--tone, var(--fg)); border-color: var(--tone, var(--fg)); color: var(--bg-elevated); font-weight: 680; }
   .chip[data-tone="main"][aria-pressed="true"] { background: var(--brand-fill); border-color: var(--brand-fill); color: var(--brand-on); }
 
   /* The answer bubble. Filled means chosen, everywhere on the site. */
@@ -241,8 +286,9 @@
     border-radius: 99px;
     font-family: var(--font-display);
     font-size: 0.9375rem;
-    font-weight: 640;
+    font-weight: 680;
     line-height: 1;
+    font-variant-numeric: tabular-nums;
     transition: background-color 120ms, border-color 120ms, color 120ms;
   }
   .bubble-square { border-radius: 0.5rem; }
@@ -251,24 +297,30 @@
   .bubble[data-state="bad"] { background: var(--palette-not-answered); border-color: var(--palette-not-answered); color: #fff; }
 
   /* The year at the start of a row, in the colour of its exam. */
-  .year { background: var(--tone-tint); color: var(--tone); font-family: var(--font-display); font-weight: 800; }
+  .year { color: var(--tone); font-family: var(--font-display); font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -0.03em; }
 
   .option {
     display: flex;
     width: 100%;
     align-items: flex-start;
     gap: 0.875rem;
-    padding: 0.75rem 0.875rem;
+    padding: 0.8rem 0.9rem;
     border-radius: 0.625rem;
     background: var(--bg-elevated);
     text-align: left;
     box-shadow: inset 0 0 0 1px var(--border);
     transition: background-color 120ms, box-shadow 120ms;
   }
-  .option:not(:disabled):hover { box-shadow: inset 0 0 0 1px var(--control); }
+  .option:not(:disabled):hover { box-shadow: inset 0 0 0 1px var(--fg); }
+  .option:not(:disabled):hover .bubble:not([data-state]) { border-color: var(--fg); }
   .option[data-state="on"] { background: var(--picked); box-shadow: inset 0 0 0 2px var(--fg); }
   .option[data-state="good"] { background: color-mix(in oklab, var(--ok) 10%, var(--bg-elevated)); box-shadow: inset 0 0 0 2px var(--ok); }
   .option[data-state="bad"] { background: color-mix(in oklab, var(--danger) 8%, var(--bg-elevated)); box-shadow: inset 0 0 0 2px var(--danger); }
+  /* On the board the options are drawn in chalk, not printed on cards. */
+  .board .option { background: rgb(255 255 255 / 0.03); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--fg) 28%, transparent); }
+  .board .option:not(:disabled):hover { box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--fg) 70%, transparent); background: rgb(255 255 255 / 0.06); }
+  .board .option[data-state="on"] { background: rgb(255 200 74 / 0.12); box-shadow: inset 0 0 0 2px var(--brand-fill); }
+  .board .bubble { border-color: color-mix(in oklab, var(--fg) 55%, transparent); }
 
   .dialog {
     width: min(34rem, calc(100vw - 2rem));
@@ -281,30 +333,98 @@
     background: var(--bg-elevated);
     box-shadow: var(--shadow);
   }
-  .dialog::backdrop { background: rgb(18 20 29 / 0.55); }
+  .dialog::backdrop { background: rgb(14 24 20 / 0.55); backdrop-filter: blur(2px); }
 
   .skeleton { border-radius: 0.5rem; background: color-mix(in oklab, var(--fg) 8%, transparent); }
 
-  /* The answer sheet that opens papers: one colour for each exam. */
-  .omr .bubble { width: 2.375rem; height: 2.375rem; border-color: var(--tone); color: var(--tone); }
-  .omr .bubble[data-state="on"],
-  .omr a:hover .bubble,
-  .omr a:focus-visible .bubble { background: var(--tone); border-color: var(--tone); color: var(--bg-elevated); }
-
-  /* Runs to both edges of the window without making the page wider. */
+  /* Runs to both edges of the window, with the wooden ledge along its foot. */
   .bleed {
-    background: none;
-    border-image: linear-gradient(var(--bg) calc(100% - 0.5rem), var(--ledge) 0) fill 0 / 0 / 0 100vmax;
+    position: relative;
+    margin-inline: calc(50% - 50vw);
+    padding-inline: calc(50vw - 50%);
+    padding-bottom: calc(var(--pb, 2.25rem) + 0.875rem);
+  }
+  .bleed::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 0.875rem;
+    background:
+      repeating-linear-gradient(90deg, rgb(0 0 0 / 0) 0 37px, rgb(60 30 0 / 0.07) 37px 39px, rgb(0 0 0 / 0) 39px 83px),
+      linear-gradient(#d1a26b, #b0814b 30%, #8b5f33 85%, #6e4a26);
+    box-shadow: 0 4px 10px -2px rgb(30 15 0 / 0.35);
+  }
+  .dark .bleed::after { filter: brightness(0.78) saturate(0.9); }
+
+  /* Chalk and a duster resting on the ledge. */
+  .ledge-items {
+    position: absolute;
+    z-index: 1;
+    bottom: 0.875rem;
+    right: max(1rem, calc((100% - 72rem) / 2 + 1rem));
+    display: flex;
+    align-items: flex-end;
+    gap: 0.6rem;
+    pointer-events: none;
+  }
+  .ledge-items .stick { width: 2.4rem; height: 0.45rem; border-radius: 2px 4px 4px 2px; background: var(--tone, var(--fg)); box-shadow: inset 0 -1px 0 rgb(0 0 0 / 0.18); }
+  .ledge-items .stick:nth-child(3) { width: 1.6rem; }
+  .ledge-items .duster {
+    width: 5rem;
+    height: 1.05rem;
+    margin-right: 0.75rem;
+    border-radius: 3px 3px 2px 2px;
+    background: linear-gradient(#c49763 0 45%, #3c3f45 45% 100%);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.3), 0 2px 3px rgb(0 0 0 / 0.3);
   }
 
-  /* Sticks of chalk on the ledge of the board. */
-  .chalks { display: flex; gap: 0.75rem; position: absolute; right: 0; bottom: 0.5rem; }
-  .chalks span { width: 2.25rem; height: 0.4rem; border-radius: 2px 3px 3px 2px; background: var(--tone, var(--fg)); }
+  /* The current place, underlined in chalk. */
+  .chalk-line {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath d='M3 6.5c18-2.6 40-3.4 60-2.6 19 .7 36 1.6 54-.4' fill='none' stroke='%23ffc84a' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: 100% 0.6rem;
+  }
+
+  /* Text written in chalk: a little soft at the edges. */
+  .chalk { font-family: var(--font-hand); font-weight: 400; text-shadow: 0 0 1px currentColor, 0 0 6px color-mix(in oklab, currentColor 18%, transparent); }
 
   .sketch { overflow: visible; }
   .sketch text { font-family: var(--font-hand); fill: var(--fg); }
 
   .tick path { stroke-dasharray: 1; animation: draw 420ms ease-out both; }
+
+  /* The answer sheet. Printed in one ink, with timing marks down the edge. */
+  .omr-sheet {
+    position: relative;
+    border-radius: 0.375rem;
+    background: var(--bg-elevated);
+    box-shadow: 0 0 0 1px var(--border), 0 1px 0 var(--border), 0 12px 30px -18px rgb(40 20 30 / 0.35);
+    color: var(--omr);
+  }
+  .omr-sheet .omr-frame { border: 1.5px solid var(--omr); border-radius: 0.25rem; }
+  .omr-sheet table { border-collapse: separate; border-spacing: 0; }
+  .omr-sheet thead th { color: var(--omr); }
+  .omr-sheet tbody tr:nth-child(10n + 6),
+  .omr-sheet tbody tr:nth-child(10n + 7),
+  .omr-sheet tbody tr:nth-child(10n + 8),
+  .omr-sheet tbody tr:nth-child(10n + 9),
+  .omr-sheet tbody tr:nth-child(10n + 10) { background: var(--omr-tint); }
+  .omr-sheet .mark { display: block; width: 0.9rem; height: 0.4rem; background: var(--fg); }
+  .omr-sheet .bubble { width: 2.125rem; height: 2.125rem; border: 1.25px solid var(--omr); color: var(--omr); font-size: 0.875rem; background: var(--bg-elevated); }
+  .omr-sheet a:hover .bubble,
+  .omr-sheet a:focus-visible .bubble { background: var(--omr-tint); }
+  .omr-sheet .bubble[data-state="on"] { background: var(--fg); border-color: var(--fg); color: var(--bg-elevated); }
+
+  /* A notebook margin: the question number sits left of the red line. */
+  .margin-sheet { position: relative; }
+  .margin-sheet::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 var(--margin, 3.75rem);
+    width: 1px;
+    background: var(--margin-line);
+    box-shadow: 3px 0 0 color-mix(in oklab, var(--margin-line) 45%, transparent);
+  }
 }
 
 @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }

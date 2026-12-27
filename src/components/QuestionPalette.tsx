@@ -42,9 +42,9 @@ export function QuestionPalette({ groups, onPick }: { groups: PaletteGroup[]; on
               >
                 <span
                   className={clsx(
-                    "flex size-9 items-center justify-center rounded-full text-sm font-semibold",
+                    "flex size-9 items-center justify-center rounded-full text-sm font-bold tabular-nums transition-transform",
                     item.colour === PALETTE_COLORS.not_visited ? "text-fg" : "text-white",
-                    item.current && "ring-2 ring-fg ring-offset-2 ring-offset-elevated",
+                    item.current && "scale-110 ring-2 ring-fg ring-offset-2 ring-offset-elevated",
                   )}
                   style={{ background: item.colour }}
                 >

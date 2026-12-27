@@ -87,7 +87,7 @@ function SlotQuestion({ ids }: { ids: string[] }) {
   const chosen = saved?.option || picked;
   return (
     <section data-tone={question.subject} aria-label={NAMES[now.slot]}>
-      <h2 className="font-hand text-2xl font-normal text-tone">{NAMES[now.slot]}: {subjectLabel(question.subject)}</h2>
+      <h2 className="chalk text-[1.625rem] leading-tight text-tone">{NAMES[now.slot]}: {subjectLabel(question.subject)}</h2>
       <div className="mt-2 scroll-x text-xl leading-9">
         <MathText latex={question.stem} />
       </div>
@@ -115,7 +115,7 @@ function SlotQuestion({ ids }: { ids: string[] }) {
           );
         })}
       </div>
-      <p className="mt-3 text-muted">{question.source}</p>
+      <p className="mt-3 text-sm text-muted">{question.source}</p>
       {saved ? (
         <div className="mt-3" aria-live="polite">
           <p className={`text-lg font-bold ${saved.result.outcome === "correct" ? "text-ok" : "text-danger"}`}>

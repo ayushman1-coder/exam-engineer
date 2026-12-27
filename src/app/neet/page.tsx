@@ -23,15 +23,15 @@ export default function NeetPage() {
         Prelims and Mains.
       </PageHeader>
       <SectionTabs set="neet" active="/neet" />
-      <ul className="grid gap-3 lg:grid-cols-2">
+      <ul className="ruled lg:grid-cols-2">
         {years.map((year) => (
-          <li key={year} data-tone="neet" id={`y${year}`} className="panel flex scroll-mt-24 items-stretch gap-1 overflow-hidden rounded-xl sm:gap-3">
-            <h2 className="year w-18 shrink-0 px-3 pt-4 sm:w-26 sm:px-4 sm:pt-3 sm:text-3xl">{year}</h2>
-            <div className="flex-1 py-2 pr-2">
+          <li key={year} data-tone="neet" id={`y${year}`} className="flex scroll-mt-24 items-start gap-3 sm:gap-5">
+            <h2 className="year w-18 shrink-0 pt-4 text-[1.625rem] leading-none sm:w-24 sm:text-[2rem]">{year}</h2>
+            <div className="flex-1 py-1.5">
               {papers
                 .filter((p) => p.year === year)
                 .map((p) => (
-                  <Link key={p.id} href={`/neet/${p.id}`} className="row block">
+                  <Link key={p.id} href={`/neet/${p.id}`} className="row block -mx-3 px-3">
                     <span className="block font-semibold">{p.title}</span>
                     <span className="block text-sm text-muted">
                       {p.written ? `${p.questions} written questions` : `${p.questions} questions, ${p.marks} marks`}
