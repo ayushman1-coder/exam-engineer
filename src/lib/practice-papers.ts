@@ -10,6 +10,8 @@ export type PracticePaperInfo = {
   id: string;
   title: string;
   session: string;
+  /** Papers sat together, such as Mathematics and General Ability, share a number. */
+  set?: number;
   questions: number;
   marks: number;
   durationSeconds: number;

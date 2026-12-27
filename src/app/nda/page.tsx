@@ -14,6 +14,7 @@ export const metadata: Metadata = {
 
 export default function NdaPage() {
   const papers = ndaPapers();
+  const subjects = [...new Set(papers.flatMap((p) => Object.keys(p.subjects)))];
   return (
     <div className="space-y-10">
       <PageHeader title="NDA" sketch={<Sketch name="compass" />}>
@@ -45,16 +46,25 @@ export default function NdaPage() {
         <h2 className="text-2xl">Practise one subject</h2>
         <p className="mt-1 mb-4">From the papers above, with no time limit.</p>
         <ul className="ruled sm:grid-cols-2">
-          {papers.flatMap((p) =>
-            Object.entries(p.subjects).map(([subject, s]) => (
-              <li key={`${p.id}-${subject}`} data-tone={subject} className="py-1">
-                <Link href={`/nda/${p.id}/practice?subject=${subject}`} className="row -mx-3 px-3">
-                  <span className="font-semibold text-tone">{subjectLabel(subject)}</span>
-                  <span className="text-sm text-muted">{s.questions} questions</span>
-                </Link>
-              </li>
-            )),
-          )}
+          {subjects.map((subject) => (
+            <li key={subject} data-tone={subject} className="flex flex-wrap items-center justify-between gap-x-4 py-1">
+              <span className="font-semibold text-tone">{subjectLabel(subject)}</span>
+              <span className="flex gap-5">
+                {papers
+                  .filter((p) => p.subjects[subject])
+                  .map((p) => (
+                    <Link
+                      key={p.id}
+                      href={`/nda/${p.id}/practice?subject=${subject}`}
+                      aria-label={`${subjectLabel(subject)}, paper ${p.set}, ${p.subjects[subject]!.questions} questions`}
+                      className="link inline-flex min-h-11 items-center"
+                    >
+                      Paper {p.set}
+                    </Link>
+                  ))}
+              </span>
+            </li>
+          ))}
         </ul>
       </section>
     </div>
