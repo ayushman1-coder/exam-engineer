@@ -35,30 +35,6 @@ const chapters: AdvancedChapterInfo[] = chaptersJson.chapters.map(({ questions, 
 /** Used by custom tests. The ids are those of JEE Main and JEE Advanced where the chapter is the same. */
 export const bitsatChapters = () => chapters;
 
-const YEAR_WISE = "https://www.selfstudys.com/books/bitsat-previous-year-paper/english/year-wise";
-
-/** Previous-year papers on SelfStudys. They are linked, not copied: that site holds the rights to its papers and solutions. */
-export const BITSAT_YEAR_LINKS = [
-  [2026, 58978],
-  [2025, 57529],
-  [2024, 53876],
-  [2023, 47699],
-  [2022, 47698],
-  [2021, 47671],
-  [2020, 47224],
-  [2019, 47223],
-  [2018, 47222],
-  [2017, 47221],
-  [2016, 47220],
-  [2015, 47219],
-  [2014, 47218],
-  [2013, 47217],
-  [2012, 47216],
-  [2011, 47215],
-  [2010, 47214],
-  [2009, 47213],
-].map(([year, page]) => ({ year: year!, href: `${YEAR_WISE}/${year}/${page}` }));
-
 async function readBytes(name: string): Promise<Buffer> {
   for (const file of [
     path.join(process.cwd(), "seed", "bitsat", "papers", name),
