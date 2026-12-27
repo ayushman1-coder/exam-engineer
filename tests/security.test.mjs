@@ -126,6 +126,7 @@ test("JEE Advanced, NEET, BITSAT, NDA and custom papers hold no answers", async 
     await call("/api/nda/papers/nda-2017-2-general-ability"),
     await call("/api/nda/papers/nda-2017-1-general-ability"),
     await call("/api/nda/papers/nda-2020-1-general-ability"),
+    await call("/api/nda/papers/nda-2022-1-general-ability"),
     await call("/api/neet/chapters/neet-physics-units-and-dimensions"),
     await call("/api/custom/questions", { method: "POST", body: { ids: custom.data.ids } }),
   ]) {
