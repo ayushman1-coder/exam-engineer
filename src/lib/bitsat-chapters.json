@@ -32,7 +32,7 @@
     "bitsat-2023_PHY_Q10",
     "bitsat-2024_PHY_Q3",
     "bitsat-2025_PHY_Q22",
-    "bitsat-2026_PHY_Q15"
+    "bitsat-2026_PHY_R1"
    ]
   },
   {
@@ -71,7 +71,7 @@
     "bitsat-2024_PHY_Q23",
     "bitsat-2024_PHY_Q24",
     "bitsat-2025_PHY_Q13",
-    "bitsat-2026_PHY_Q23"
+    "bitsat-2026_PHY_R2"
    ]
   },
   {
@@ -104,7 +104,7 @@
     "bitsat-2023_PHY_Q21",
     "bitsat-2024_PHY_Q10",
     "bitsat-2025_PHY_Q24",
-    "bitsat-2026_PHY_Q3"
+    "bitsat-2026_PHY_R3"
    ]
   },
   {
@@ -149,7 +149,7 @@
     "bitsat-2024_PHY_Q29",
     "bitsat-2025_PHY_Q14",
     "bitsat-2025_PHY_Q29",
-    "bitsat-2026_PHY_Q29"
+    "bitsat-2026_PHY_R4"
    ]
   },
   {
@@ -213,7 +213,7 @@
     "bitsat-2024_PHY_Q30",
     "bitsat-2025_PHY_Q17",
     "bitsat-2025_PHY_Q21",
-    "bitsat-2026_PHY_Q25"
+    "bitsat-2026_PHY_R5"
    ]
   },
   {
@@ -252,7 +252,7 @@
     "bitsat-2023_PHY_Q15",
     "bitsat-2024_PHY_Q15",
     "bitsat-2025_PHY_Q3",
-    "bitsat-2026_PHY_Q20"
+    "bitsat-2026_PHY_R6"
    ]
   },
   {
@@ -300,8 +300,8 @@
     "bitsat-2024_PHY_Q2",
     "bitsat-2024_PHY_Q25",
     "bitsat-2025_PHY_Q27",
-    "bitsat-2026_PHY_Q2",
-    "bitsat-2026_PHY_Q5"
+    "bitsat-2026_PHY_R7",
+    "bitsat-2026_PHY_R8"
    ]
   },
   {
@@ -309,6 +309,7 @@
    "subject": "physics",
    "name": "Gravitation",
    "questions": [
+    "bitsat-2026_PHY_R9",
     "bitsat-practice-1_PHY_Q9",
     "bitsat-2005_PHY_Q16",
     "bitsat-2006_PHY_Q34",
@@ -360,7 +361,7 @@
     "bitsat-2022_PHY_Q23",
     "bitsat-2023_PHY_Q19",
     "bitsat-2025_PHY_Q8",
-    "bitsat-2026_PHY_Q26"
+    "bitsat-2026_PHY_R10"
    ]
   },
   {
@@ -405,7 +406,7 @@
     "bitsat-2025_PHY_Q2",
     "bitsat-2025_PHY_Q5",
     "bitsat-2025_PHY_Q25",
-    "bitsat-2026_PHY_Q30"
+    "bitsat-2026_PHY_R11"
    ]
   },
   {
@@ -444,7 +445,8 @@
     "bitsat-2024_PHY_Q22",
     "bitsat-2025_PHY_Q16",
     "bitsat-2025_PHY_Q30",
-    "bitsat-2026_PHY_Q14"
+    "bitsat-2026_PHY_R12",
+    "bitsat-2026_PHY_R13"
    ]
   },
   {
@@ -468,7 +470,7 @@
     "bitsat-2019_PHY_Q4",
     "bitsat-2021_PHY_Q3",
     "bitsat-2022_PHY_Q21",
-    "bitsat-2026_PHY_Q13"
+    "bitsat-2026_PHY_R14"
    ]
   },
   {
@@ -511,8 +513,7 @@
     "bitsat-2024_PHY_Q8",
     "bitsat-2024_PHY_Q17",
     "bitsat-2025_PHY_Q1",
-    "bitsat-2026_PHY_Q12",
-    "bitsat-2026_PHY_Q22"
+    "bitsat-2026_PHY_R15"
    ]
   },
   {
@@ -547,7 +548,7 @@
     "bitsat-2022_PHY_Q24",
     "bitsat-2023_PHY_Q14",
     "bitsat-2025_PHY_Q15",
-    "bitsat-2026_PHY_Q9"
+    "bitsat-2026_PHY_R16"
    ]
   },
   {
@@ -592,7 +593,7 @@
     "bitsat-2024_PHY_Q20",
     "bitsat-2024_PHY_Q28",
     "bitsat-2025_PHY_Q9",
-    "bitsat-2026_PHY_Q21"
+    "bitsat-2026_PHY_R17"
    ]
   },
   {
@@ -632,7 +633,7 @@
     "bitsat-2024_PHY_Q5",
     "bitsat-2024_PHY_Q13",
     "bitsat-2025_PHY_Q4",
-    "bitsat-2026_PHY_Q19"
+    "bitsat-2026_PHY_R18"
    ]
   },
   {
@@ -665,7 +666,7 @@
     "bitsat-2023_PHY_Q22",
     "bitsat-2024_PHY_Q9",
     "bitsat-2025_PHY_Q23",
-    "bitsat-2026_PHY_Q1"
+    "bitsat-2026_PHY_R19"
    ]
   },
   {
@@ -710,8 +711,7 @@
     "bitsat-2024_PHY_Q4",
     "bitsat-2024_PHY_Q16",
     "bitsat-2025_PHY_Q11",
-    "bitsat-2026_PHY_Q8",
-    "bitsat-2026_PHY_Q28"
+    "bitsat-2026_PHY_R20"
    ]
   },
   {
@@ -750,7 +750,8 @@
     "bitsat-2024_PHY_Q14",
     "bitsat-2025_PHY_Q7",
     "bitsat-2025_PHY_Q28",
-    "bitsat-2026_PHY_Q24"
+    "bitsat-2026_PHY_R21",
+    "bitsat-2026_PHY_R22"
    ]
   },
   {
@@ -789,7 +790,7 @@
     "bitsat-2024_PHY_Q19",
     "bitsat-2024_PHY_Q26",
     "bitsat-2025_PHY_Q12",
-    "bitsat-2026_PHY_Q11"
+    "bitsat-2026_PHY_R23"
    ]
   },
   {
@@ -829,7 +830,7 @@
     "bitsat-2024_PHY_Q1",
     "bitsat-2024_PHY_Q12",
     "bitsat-2025_PHY_Q10",
-    "bitsat-2026_PHY_Q6"
+    "bitsat-2026_PHY_R24"
    ]
   },
   {
@@ -855,8 +856,7 @@
     "bitsat-2020_PHY_Q16",
     "bitsat-2021_PHY_Q30",
     "bitsat-2022_PHY_Q25",
-    "bitsat-2023_PHY_Q29",
-    "bitsat-2026_PHY_Q7"
+    "bitsat-2023_PHY_Q29"
    ]
   },
   {
@@ -902,8 +902,7 @@
     "bitsat-2024_PHY_Q21",
     "bitsat-2024_PHY_Q27",
     "bitsat-2025_PHY_Q26",
-    "bitsat-2026_PHY_Q10",
-    "bitsat-2026_PHY_Q17"
+    "bitsat-2026_PHY_R25"
    ]
   },
   {
@@ -934,7 +933,7 @@
     "bitsat-2021_PHY_Q33",
     "bitsat-2022_PHY_Q5",
     "bitsat-2023_PHY_Q18",
-    "bitsat-2026_PHY_Q16"
+    "bitsat-2026_PHY_R26"
    ]
   },
   {
@@ -942,6 +941,7 @@
    "subject": "physics",
    "name": "Dual Nature of Matter",
    "questions": [
+    "bitsat-2026_PHY_R27",
     "bitsat-practice-1_PHY_Q27",
     "bitsat-2005_PHY_Q2",
     "bitsat-2005_PHY_Q22",
@@ -994,7 +994,7 @@
     "bitsat-2021_PHY_Q12",
     "bitsat-2022_PHY_Q20",
     "bitsat-2023_PHY_Q6",
-    "bitsat-2026_PHY_Q18"
+    "bitsat-2026_PHY_R28"
    ]
   },
   {
@@ -1027,7 +1027,7 @@
     "bitsat-2022_PHY_Q15",
     "bitsat-2023_PHY_Q25",
     "bitsat-2024_PHY_Q18",
-    "bitsat-2026_PHY_Q4"
+    "bitsat-2026_PHY_R29"
    ]
   },
   {
@@ -1061,7 +1061,7 @@
     "bitsat-2023_PHY_Q27",
     "bitsat-2024_PHY_Q11",
     "bitsat-2025_PHY_Q6",
-    "bitsat-2026_PHY_Q27"
+    "bitsat-2026_PHY_R30"
    ]
   },
   {
@@ -1123,9 +1123,7 @@
     "bitsat-2025_CHE_Q36",
     "bitsat-2025_CHE_Q43",
     "bitsat-2025_CHE_Q57",
-    "bitsat-2026_CHE_Q50",
-    "bitsat-2026_CHE_Q56",
-    "bitsat-2026_CHE_Q57"
+    "bitsat-2026_CHE_R31"
    ]
   },
   {
@@ -1164,8 +1162,7 @@
     "bitsat-2023_CHE_Q53",
     "bitsat-2024_CHE_Q33",
     "bitsat-2025_CHE_Q59",
-    "bitsat-2026_CHE_Q36",
-    "bitsat-2026_CHE_Q47"
+    "bitsat-2026_CHE_R33"
    ]
   },
   {
@@ -1201,8 +1198,7 @@
     "bitsat-2023_CHE_Q56",
     "bitsat-2024_CHE_Q43",
     "bitsat-2025_CHE_Q42",
-    "bitsat-2026_CHE_Q42",
-    "bitsat-2026_CHE_Q45"
+    "bitsat-2026_CHE_R34"
    ]
   },
   {
@@ -1255,8 +1251,8 @@
     "bitsat-2025_CHE_Q33",
     "bitsat-2025_CHE_Q34",
     "bitsat-2025_CHE_Q44",
-    "bitsat-2026_CHE_Q44",
-    "bitsat-2026_CHE_Q52"
+    "bitsat-2026_CHE_R35",
+    "bitsat-2026_CHE_R36"
    ]
   },
   {
@@ -1298,8 +1294,7 @@
     "bitsat-2025_CHE_Q39",
     "bitsat-2025_CHE_Q47",
     "bitsat-2025_CHE_Q55",
-    "bitsat-2026_CHE_Q31",
-    "bitsat-2026_CHE_Q41"
+    "bitsat-2026_CHE_R37"
    ]
   },
   {
@@ -1358,9 +1353,7 @@
     "bitsat-2025_CHE_Q37",
     "bitsat-2025_CHE_Q38",
     "bitsat-2025_CHE_Q53",
-    "bitsat-2026_CHE_Q35",
-    "bitsat-2026_CHE_Q38",
-    "bitsat-2026_CHE_Q39"
+    "bitsat-2026_CHE_R38"
    ]
   },
   {
@@ -1368,6 +1361,7 @@
    "subject": "chemistry",
    "name": "Chemical Equilibrium",
    "questions": [
+    "bitsat-2026_CHE_R40",
     "bitsat-practice-1_CHE_Q39",
     "bitsat-2005_CHE_Q54",
     "bitsat-2006_CHE_Q56",
@@ -1466,8 +1460,7 @@
     "bitsat-2024_CHE_Q57",
     "bitsat-2025_CHE_Q31",
     "bitsat-2025_CHE_Q46",
-    "bitsat-2026_CHE_Q33",
-    "bitsat-2026_CHE_Q48"
+    "bitsat-2026_CHE_R41"
    ]
   },
   {
@@ -1495,7 +1488,7 @@
     "bitsat-2021_CHE_Q48",
     "bitsat-2023_CHE_Q36",
     "bitsat-2024_CHE_Q42",
-    "bitsat-2026_CHE_Q49"
+    "bitsat-2026_CHE_R43"
    ]
   },
   {
@@ -1533,7 +1526,7 @@
     "bitsat-2021_CHE_Q65",
     "bitsat-2023_CHE_Q58",
     "bitsat-2025_CHE_Q40",
-    "bitsat-2026_CHE_Q34"
+    "bitsat-2026_CHE_R44"
    ]
   },
   {
@@ -1579,8 +1572,7 @@
     "bitsat-2025_CHE_Q48",
     "bitsat-2025_CHE_Q50",
     "bitsat-2025_CHE_Q52",
-    "bitsat-2026_CHE_Q32",
-    "bitsat-2026_CHE_Q60"
+    "bitsat-2026_CHE_R45"
    ]
   },
   {
@@ -1639,9 +1631,8 @@
     "bitsat-2025_CHE_Q45",
     "bitsat-2025_CHE_Q51",
     "bitsat-2025_CHE_Q54",
-    "bitsat-2026_CHE_Q37",
-    "bitsat-2026_CHE_Q46",
-    "bitsat-2026_CHE_Q59"
+    "bitsat-2026_CHE_R32",
+    "bitsat-2026_CHE_R46"
    ]
   },
   {
@@ -1700,8 +1691,8 @@
     "bitsat-2025_CHE_Q49",
     "bitsat-2025_CHE_Q56",
     "bitsat-2025_CHE_Q60",
-    "bitsat-2026_CHE_Q53",
-    "bitsat-2026_CHE_Q55"
+    "bitsat-2026_CHE_R47",
+    "bitsat-2026_CHE_R48"
    ]
   },
   {
@@ -1709,6 +1700,7 @@
    "subject": "chemistry",
    "name": "Surface Chemistry",
    "questions": [
+    "bitsat-2026_CHE_R49",
     "bitsat-practice-1_CHE_Q49",
     "bitsat-2005_CHE_Q51",
     "bitsat-2005_CHE_Q75",
@@ -1761,8 +1753,7 @@
     "bitsat-2020_CHE_Q54",
     "bitsat-2021_CHE_Q71",
     "bitsat-2023_CHE_Q46",
-    "bitsat-2025_CHE_Q35",
-    "bitsat-2026_CHE_Q51"
+    "bitsat-2025_CHE_Q35"
    ]
   },
   {
@@ -1809,6 +1800,7 @@
    "subject": "chemistry",
    "name": "p-Block Elements (Groups 15 to 18)",
    "questions": [
+    "bitsat-2026_CHE_R51",
     "bitsat-practice-1_CHE_Q52",
     "bitsat-2005_CHE_Q52",
     "bitsat-2006_CHE_Q46",
@@ -1861,7 +1853,8 @@
     "bitsat-2022_CHE_Q54",
     "bitsat-2023_CHE_Q50",
     "bitsat-2024_CHE_Q46",
-    "bitsat-2026_CHE_Q40"
+    "bitsat-2026_CHE_R50",
+    "bitsat-2026_CHE_R52"
    ]
   },
   {
@@ -1910,7 +1903,8 @@
     "bitsat-2022_CHE_Q39",
     "bitsat-2023_CHE_Q48",
     "bitsat-2024_CHE_Q54",
-    "bitsat-2026_CHE_Q43"
+    "bitsat-2026_CHE_R53",
+    "bitsat-2026_CHE_R54"
    ]
   },
   {
@@ -1967,8 +1961,7 @@
     "bitsat-2024_CHE_Q48",
     "bitsat-2025_CHE_Q41",
     "bitsat-2025_CHE_Q58",
-    "bitsat-2026_CHE_Q54",
-    "bitsat-2026_CHE_Q58"
+    "bitsat-2026_CHE_R55"
    ]
   },
   {
@@ -1976,6 +1969,7 @@
    "subject": "chemistry",
    "name": "Hydrocarbons",
    "questions": [
+    "bitsat-2026_CHE_R56",
     "bitsat-practice-1_CHE_Q57",
     "bitsat-2005_CHE_Q58",
     "bitsat-2006_CHE_Q68",
@@ -2001,6 +1995,7 @@
    "subject": "chemistry",
    "name": "Haloalkanes and Haloarenes",
    "questions": [
+    "bitsat-2026_CHE_R57",
     "bitsat-practice-1_CHE_Q58",
     "bitsat-2005_CHE_Q47",
     "bitsat-2007_CHE_Q63",
@@ -2015,6 +2010,7 @@
    "subject": "chemistry",
    "name": "Alcohols, Phenols and Ethers",
    "questions": [
+    "bitsat-2026_CHE_R58",
     "bitsat-2005_CHE_Q55",
     "bitsat-2007_CHE_Q61",
     "bitsat-2010_CHE_Q66",
@@ -2027,6 +2023,7 @@
    "subject": "chemistry",
    "name": "Aldehydes and Ketones",
    "questions": [
+    "bitsat-2026_CHE_R59",
     "bitsat-practice-1_CHE_Q59",
     "bitsat-2005_CHE_Q78",
     "bitsat-2006_CHE_Q64",
@@ -2050,6 +2047,7 @@
    "subject": "chemistry",
    "name": "Carboxylic Acids and Derivatives",
    "questions": [
+    "bitsat-2026_CHE_R39",
     "bitsat-2005_CHE_Q59",
     "bitsat-2007_CHE_Q71",
     "bitsat-2010_CHE_Q79",
@@ -2063,6 +2061,7 @@
    "subject": "chemistry",
    "name": "Amines",
    "questions": [
+    "bitsat-2026_CHE_R60",
     "bitsat-practice-1_CHE_Q60",
     "bitsat-2005_CHE_Q67",
     "bitsat-2006_CHE_Q55",
@@ -2082,6 +2081,7 @@
    "subject": "chemistry",
    "name": "Biomolecules",
    "questions": [
+    "bitsat-2026_CHE_R42",
     "bitsat-2005_CHE_Q72",
     "bitsat-2006_CHE_Q58",
     "bitsat-2007_CHE_Q65",
@@ -2239,9 +2239,7 @@
     "bitsat-2024_ENG_Q66",
     "bitsat-2024_ENG_Q67",
     "bitsat-2024_ENG_Q69",
-    "bitsat-2026_ENG_Q64",
-    "bitsat-2026_ENG_Q67",
-    "bitsat-2026_ENG_Q69"
+    "bitsat-2026_ENG_R70"
    ]
   },
   {
@@ -2450,12 +2448,13 @@
     "bitsat-2025_ENG_Q68",
     "bitsat-2025_ENG_Q69",
     "bitsat-2025_ENG_Q70",
-    "bitsat-2026_ENG_Q61",
-    "bitsat-2026_ENG_Q62",
-    "bitsat-2026_ENG_Q63",
-    "bitsat-2026_ENG_Q65",
-    "bitsat-2026_ENG_Q66",
-    "bitsat-2026_ENG_Q68"
+    "bitsat-2026_ENG_R61",
+    "bitsat-2026_ENG_R62",
+    "bitsat-2026_ENG_R63",
+    "bitsat-2026_ENG_R64",
+    "bitsat-2026_ENG_R65",
+    "bitsat-2026_ENG_R66",
+    "bitsat-2026_ENG_R67"
    ]
   },
   {
@@ -2474,7 +2473,8 @@
     "bitsat-2018_ENG_Q89",
     "bitsat-2020_ENG_Q91",
     "bitsat-2024_ENG_Q70",
-    "bitsat-2026_ENG_Q70"
+    "bitsat-2026_ENG_R68",
+    "bitsat-2026_ENG_R69"
    ]
   },
   {
@@ -2528,10 +2528,8 @@
     "bitsat-2025_LR_Q79",
     "bitsat-2025_LR_Q82",
     "bitsat-2025_LR_Q83",
-    "bitsat-2026_LR_Q75",
-    "bitsat-2026_LR_Q78",
-    "bitsat-2026_LR_Q81",
-    "bitsat-2026_LR_Q90"
+    "bitsat-2026_LR_R85",
+    "bitsat-2026_LR_R86"
    ]
   },
   {
@@ -2574,7 +2572,7 @@
     "bitsat-2025_LR_Q77",
     "bitsat-2025_LR_Q87",
     "bitsat-2025_LR_Q88",
-    "bitsat-2026_LR_Q84"
+    "bitsat-2026_LR_R87"
    ]
   },
   {
@@ -2590,7 +2588,7 @@
     "bitsat-2020_LR_Q98",
     "bitsat-2022_LR_Q71",
     "bitsat-2024_LR_Q89",
-    "bitsat-2026_LR_Q76"
+    "bitsat-2026_LR_R88"
    ]
   },
   {
@@ -2619,9 +2617,7 @@
     "bitsat-2023_LR_Q90",
     "bitsat-2024_LR_Q87",
     "bitsat-2025_LR_Q71",
-    "bitsat-2025_LR_Q85",
-    "bitsat-2026_LR_Q86",
-    "bitsat-2026_LR_Q87"
+    "bitsat-2025_LR_Q85"
    ]
   },
   {
@@ -2641,7 +2637,8 @@
     "bitsat-2022_LR_Q88",
     "bitsat-2024_LR_Q78",
     "bitsat-2025_LR_Q90",
-    "bitsat-2026_LR_Q73"
+    "bitsat-2026_LR_R82",
+    "bitsat-2026_LR_R83"
    ]
   },
   {
@@ -2649,6 +2646,7 @@
    "subject": "logical_reasoning",
    "name": "Seating",
    "questions": [
+    "bitsat-2026_LR_R89",
     "bitsat-practice-1_LR_Q77",
     "bitsat-2005_LR_Q100",
     "bitsat-2009_LR_Q105",
@@ -2699,10 +2697,7 @@
     "bitsat-2024_LR_Q75",
     "bitsat-2024_LR_Q80",
     "bitsat-2025_LR_Q80",
-    "bitsat-2025_LR_Q86",
-    "bitsat-2026_LR_Q71",
-    "bitsat-2026_LR_Q74",
-    "bitsat-2026_LR_Q77"
+    "bitsat-2025_LR_Q86"
    ]
   },
   {
@@ -2745,9 +2740,7 @@
     "bitsat-2025_LR_Q72",
     "bitsat-2025_LR_Q76",
     "bitsat-2025_LR_Q78",
-    "bitsat-2026_LR_Q80",
-    "bitsat-2026_LR_Q82",
-    "bitsat-2026_LR_Q89"
+    "bitsat-2026_LR_R90"
    ]
   },
   {
@@ -2774,8 +2767,9 @@
     "bitsat-2024_LR_Q72",
     "bitsat-2024_LR_Q84",
     "bitsat-2025_LR_Q81",
-    "bitsat-2026_LR_Q79",
-    "bitsat-2026_LR_Q88"
+    "bitsat-2026_LR_R79",
+    "bitsat-2026_LR_R80",
+    "bitsat-2026_LR_R81"
    ]
   },
   {
@@ -2801,8 +2795,7 @@
     "bitsat-2023_LR_Q79",
     "bitsat-2024_LR_Q77",
     "bitsat-2025_LR_Q75",
-    "bitsat-2026_LR_Q72",
-    "bitsat-2026_LR_Q85"
+    "bitsat-2026_LR_R75"
    ]
   },
   {
@@ -2827,8 +2820,7 @@
     "bitsat-2023_LR_Q86",
     "bitsat-2024_LR_Q82",
     "bitsat-2024_LR_Q86",
-    "bitsat-2025_LR_Q74",
-    "bitsat-2026_LR_Q83"
+    "bitsat-2025_LR_Q74"
    ]
   },
   {
@@ -2836,6 +2828,7 @@
    "subject": "logical_reasoning",
    "name": "Critical reasoning",
    "questions": [
+    "bitsat-2026_LR_R84",
     "bitsat-practice-1_LR_Q84",
     "bitsat-2005_LR_Q97",
     "bitsat-2010_LR_Q98",
@@ -2851,6 +2844,7 @@
    "subject": "logical_reasoning",
    "name": "Figure series",
    "questions": [
+    "bitsat-2026_LR_R71",
     "bitsat-practice-1_LR_Q85"
    ]
   },
@@ -2859,6 +2853,7 @@
    "subject": "logical_reasoning",
    "name": "Mirror images",
    "questions": [
+    "bitsat-2026_LR_R74",
     "bitsat-practice-1_LR_Q86"
    ]
   },
@@ -2867,6 +2862,7 @@
    "subject": "logical_reasoning",
    "name": "Paper folding",
    "questions": [
+    "bitsat-2026_LR_R76",
     "bitsat-practice-1_LR_Q88"
    ]
   },
@@ -2875,6 +2871,7 @@
    "subject": "logical_reasoning",
    "name": "Counting figures",
    "questions": [
+    "bitsat-2026_LR_R78",
     "bitsat-practice-1_LR_Q89"
    ]
   },
@@ -2883,6 +2880,9 @@
    "subject": "logical_reasoning",
    "name": "Figure matrix",
    "questions": [
+    "bitsat-2026_LR_R72",
+    "bitsat-2026_LR_R73",
+    "bitsat-2026_LR_R77",
     "bitsat-practice-1_LR_Q90"
    ]
   },
@@ -2916,9 +2916,7 @@
     "bitsat-2022_MAT_Q116",
     "bitsat-2023_MAT_Q116",
     "bitsat-2024_MAT_Q106",
-    "bitsat-2025_MAT_Q94",
-    "bitsat-2026_MAT_Q127",
-    "bitsat-2026_MAT_Q129"
+    "bitsat-2025_MAT_Q94"
    ]
   },
   {
@@ -2971,8 +2969,7 @@
     "bitsat-2025_MAT_Q97",
     "bitsat-2025_MAT_Q101",
     "bitsat-2025_MAT_Q116",
-    "bitsat-2026_MAT_Q95",
-    "bitsat-2026_MAT_Q124"
+    "bitsat-2026_MAT_R107"
    ]
   },
   {
@@ -3028,7 +3025,8 @@
     "bitsat-2025_MAT_Q110",
     "bitsat-2025_MAT_Q120",
     "bitsat-2025_MAT_Q129",
-    "bitsat-2026_MAT_Q102"
+    "bitsat-2026_MAT_R104",
+    "bitsat-2026_MAT_R105"
    ]
   },
   {
@@ -3084,7 +3082,8 @@
     "bitsat-2025_MAT_Q108",
     "bitsat-2025_MAT_Q114",
     "bitsat-2025_MAT_Q128",
-    "bitsat-2026_MAT_Q123"
+    "bitsat-2026_MAT_R102",
+    "bitsat-2026_MAT_R103"
    ]
   },
   {
@@ -3148,7 +3147,8 @@
     "bitsat-2025_MAT_Q92",
     "bitsat-2025_MAT_Q98",
     "bitsat-2025_MAT_Q103",
-    "bitsat-2026_MAT_Q122"
+    "bitsat-2026_MAT_R120",
+    "bitsat-2026_MAT_R121"
    ]
   },
   {
@@ -3197,7 +3197,7 @@
     "bitsat-2023_MAT_Q114",
     "bitsat-2024_MAT_Q107",
     "bitsat-2025_MAT_Q126",
-    "bitsat-2026_MAT_Q100"
+    "bitsat-2026_MAT_R122"
    ]
   },
   {
@@ -3239,7 +3239,7 @@
     "bitsat-2022_MAT_Q129",
     "bitsat-2024_MAT_Q99",
     "bitsat-2025_MAT_Q102",
-    "bitsat-2026_MAT_Q126"
+    "bitsat-2026_MAT_R106"
    ]
   },
   {
@@ -3270,8 +3270,8 @@
     "bitsat-2023_MAT_Q128",
     "bitsat-2024_MAT_Q100",
     "bitsat-2025_MAT_Q113",
-    "bitsat-2026_MAT_Q94",
-    "bitsat-2026_MAT_Q115"
+    "bitsat-2026_MAT_R115",
+    "bitsat-2026_MAT_R117"
    ]
   },
   {
@@ -3317,8 +3317,7 @@
     "bitsat-2024_MAT_Q115",
     "bitsat-2025_MAT_Q119",
     "bitsat-2025_MAT_Q123",
-    "bitsat-2026_MAT_Q111",
-    "bitsat-2026_MAT_Q114"
+    "bitsat-2026_MAT_R116"
    ]
   },
   {
@@ -3355,7 +3354,7 @@
     "bitsat-2023_MAT_Q91",
     "bitsat-2024_MAT_Q92",
     "bitsat-2024_MAT_Q118",
-    "bitsat-2026_MAT_Q119"
+    "bitsat-2026_MAT_R108"
    ]
   },
   {
@@ -3363,6 +3362,7 @@
    "subject": "mathematics",
    "name": "Trigonometric Equations",
    "questions": [
+    "bitsat-2026_MAT_R109",
     "bitsat-practice-1_MAT_Q107",
     "bitsat-2005_MAT_Q140",
     "bitsat-2005_MAT_Q143",
@@ -3397,8 +3397,7 @@
     "bitsat-2019_MAT_Q131",
     "bitsat-2020_MAT_Q146",
     "bitsat-2022_MAT_Q95",
-    "bitsat-2024_MAT_Q124",
-    "bitsat-2026_MAT_Q104"
+    "bitsat-2024_MAT_Q124"
    ]
   },
   {
@@ -3422,7 +3421,7 @@
     "bitsat-2020_MAT_Q110",
     "bitsat-2022_MAT_Q114",
     "bitsat-2024_MAT_Q113",
-    "bitsat-2026_MAT_Q105"
+    "bitsat-2026_MAT_R110"
    ]
   },
   {
@@ -3471,8 +3470,8 @@
     "bitsat-2025_MAT_Q99",
     "bitsat-2025_MAT_Q105",
     "bitsat-2025_MAT_Q121",
-    "bitsat-2026_MAT_Q91",
-    "bitsat-2026_MAT_Q98"
+    "bitsat-2026_MAT_R94",
+    "bitsat-2026_MAT_R95"
    ]
   },
   {
@@ -3511,7 +3510,9 @@
     "bitsat-2024_MAT_Q116",
     "bitsat-2024_MAT_Q129",
     "bitsat-2025_MAT_Q95",
-    "bitsat-2026_MAT_Q109"
+    "bitsat-2026_MAT_R91",
+    "bitsat-2026_MAT_R92",
+    "bitsat-2026_MAT_R93"
    ]
   },
   {
@@ -3546,8 +3547,7 @@
     "bitsat-2023_MAT_Q119",
     "bitsat-2024_MAT_Q96",
     "bitsat-2025_MAT_Q109",
-    "bitsat-2026_MAT_Q110",
-    "bitsat-2026_MAT_Q117"
+    "bitsat-2026_MAT_R124"
    ]
   },
   {
@@ -3575,9 +3575,7 @@
     "bitsat-2022_MAT_Q100",
     "bitsat-2023_MAT_Q127",
     "bitsat-2024_MAT_Q103",
-    "bitsat-2025_MAT_Q118",
-    "bitsat-2026_MAT_Q96",
-    "bitsat-2026_MAT_Q99"
+    "bitsat-2025_MAT_Q118"
    ]
   },
   {
@@ -3585,6 +3583,7 @@
    "subject": "mathematics",
    "name": "Hyperbola",
    "questions": [
+    "bitsat-2026_MAT_R123",
     "bitsat-practice-1_MAT_Q114",
     "bitsat-2005_MAT_Q114",
     "bitsat-2005_MAT_Q150",
@@ -3652,8 +3651,7 @@
     "bitsat-2025_MAT_Q91",
     "bitsat-2025_MAT_Q112",
     "bitsat-2025_MAT_Q130",
-    "bitsat-2026_MAT_Q121",
-    "bitsat-2026_MAT_Q130"
+    "bitsat-2026_MAT_R130"
    ]
   },
   {
@@ -3693,7 +3691,8 @@
     "bitsat-2024_MAT_Q91",
     "bitsat-2025_MAT_Q107",
     "bitsat-2025_MAT_Q125",
-    "bitsat-2026_MAT_Q92"
+    "bitsat-2026_MAT_R98",
+    "bitsat-2026_MAT_R99"
    ]
   },
   {
@@ -3734,8 +3733,7 @@
     "bitsat-2023_MAT_Q110",
     "bitsat-2023_MAT_Q129",
     "bitsat-2024_MAT_Q125",
-    "bitsat-2025_MAT_Q106",
-    "bitsat-2026_MAT_Q108"
+    "bitsat-2025_MAT_Q106"
    ]
   },
   {
@@ -3777,7 +3775,8 @@
     "bitsat-2023_MAT_Q103",
     "bitsat-2024_MAT_Q110",
     "bitsat-2025_MAT_Q111",
-    "bitsat-2026_MAT_Q106"
+    "bitsat-2026_MAT_R113",
+    "bitsat-2026_MAT_R114"
    ]
   },
   {
@@ -3785,6 +3784,7 @@
    "subject": "mathematics",
    "name": "Indefinite Integration",
    "questions": [
+    "bitsat-2026_MAT_R126",
     "bitsat-practice-1_MAT_Q121",
     "bitsat-2005_MAT_Q106",
     "bitsat-2006_MAT_Q135",
@@ -3842,8 +3842,7 @@
     "bitsat-2023_MAT_Q113",
     "bitsat-2024_MAT_Q122",
     "bitsat-2025_MAT_Q124",
-    "bitsat-2026_MAT_Q97",
-    "bitsat-2026_MAT_Q112"
+    "bitsat-2026_MAT_R125"
    ]
   },
   {
@@ -3874,7 +3873,7 @@
     "bitsat-2020_MAT_Q108",
     "bitsat-2022_MAT_Q113",
     "bitsat-2024_MAT_Q112",
-    "bitsat-2026_MAT_Q93"
+    "bitsat-2026_MAT_R127"
    ]
   },
   {
@@ -3905,7 +3904,8 @@
     "bitsat-2020_MAT_Q134",
     "bitsat-2022_MAT_Q101",
     "bitsat-2024_MAT_Q105",
-    "bitsat-2026_MAT_Q120"
+    "bitsat-2026_MAT_R100",
+    "bitsat-2026_MAT_R101"
    ]
   },
   {
@@ -3944,8 +3944,8 @@
     "bitsat-2024_MAT_Q114",
     "bitsat-2025_MAT_Q96",
     "bitsat-2025_MAT_Q117",
-    "bitsat-2026_MAT_Q103",
-    "bitsat-2026_MAT_Q118"
+    "bitsat-2026_MAT_R96",
+    "bitsat-2026_MAT_R97"
    ]
   },
   {
@@ -3984,7 +3984,8 @@
     "bitsat-2024_MAT_Q128",
     "bitsat-2025_MAT_Q93",
     "bitsat-2025_MAT_Q127",
-    "bitsat-2026_MAT_Q113"
+    "bitsat-2026_MAT_R128",
+    "bitsat-2026_MAT_R129"
    ]
   },
   {
@@ -4035,8 +4036,8 @@
     "bitsat-2023_MAT_Q112",
     "bitsat-2024_MAT_Q95",
     "bitsat-2024_MAT_Q108",
-    "bitsat-2026_MAT_Q125",
-    "bitsat-2026_MAT_Q128"
+    "bitsat-2026_MAT_R111",
+    "bitsat-2026_MAT_R112"
    ]
   },
   {
@@ -4074,8 +4075,7 @@
     "bitsat-2024_MAT_Q127",
     "bitsat-2025_MAT_Q100",
     "bitsat-2025_MAT_Q122",
-    "bitsat-2026_MAT_Q107",
-    "bitsat-2026_MAT_Q116"
+    "bitsat-2026_MAT_R119"
    ]
   },
   {
@@ -4105,7 +4105,7 @@
     "bitsat-2024_MAT_Q102",
     "bitsat-2024_MAT_Q121",
     "bitsat-2025_MAT_Q115",
-    "bitsat-2026_MAT_Q101"
+    "bitsat-2026_MAT_R118"
    ]
   }
  ]
