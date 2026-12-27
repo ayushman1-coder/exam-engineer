@@ -10,6 +10,7 @@ import type {
   AdvancedSubjectScore,
   AdvancedSubmitResult,
 } from "./advanced-types";
+import { bitsatPack, bitsatPaperInfo } from "./bitsat";
 import { catalogPaper, catalogQuestionsByIds, readAssetFile, readLocalFile } from "./catalog";
 import { CUSTOM_SUBJECTS, CUSTOM_TYPES, EXAMS, MAX_CUSTOM, type CustomFilters, type ExamCounts, type ExamKey } from "./custom-types";
 import { dateLabel, sittingLabel } from "./labels";
@@ -39,15 +40,18 @@ async function indexRows(): Promise<Row[]> {
 }
 
 export const customFilterSchema = z.object({
-  subjects: z.array(z.enum(CUSTOM_SUBJECTS)).max(5).default([]),
+  subjects: z.array(z.enum(CUSTOM_SUBJECTS)).max(CUSTOM_SUBJECTS.length).default([]),
   chapters: z.array(z.string().max(100)).max(300).default([]),
   years: z.array(z.number().int()).max(60).default([]),
   types: z.array(z.enum(CUSTOM_TYPES)).max(4).default([]),
 });
 const size = z.number().int().min(0).max(MAX_CUSTOM).default(0);
 export const customCountsSchema = z
-  .object({ main: size, advanced: size, neet: size })
-  .refine((c) => c.main + c.advanced + c.neet >= 1 && c.main + c.advanced + c.neet <= MAX_CUSTOM);
+  .object({ main: size, advanced: size, neet: size, bitsat: size })
+  .refine((c) => {
+    const total = EXAMS.reduce((n, e) => n + c[e], 0);
+    return total >= 1 && total <= MAX_CUSTOM;
+  });
 export const customIdsSchema = z.array(z.string().min(3).max(120)).min(1).max(MAX_CUSTOM);
 
 function matcher(f: CustomFilters) {
@@ -62,7 +66,7 @@ function matcher(f: CustomFilters) {
 }
 
 export async function countCustom(filters: CustomFilters): Promise<ExamCounts> {
-  const out: ExamCounts = { main: 0, advanced: 0, neet: 0 };
+  const out: ExamCounts = { main: 0, advanced: 0, neet: 0, bitsat: 0 };
   const matches = matcher(filters);
   for (const row of await indexRows()) if (matches(row)) out[row[0]] += 1;
   return out;
@@ -167,15 +171,19 @@ function fromMain(q: QuestionDetail): AdvancedQuestion {
   };
 }
 
+type PackExam = Exclude<ExamKey, "main">;
+
 /** "2026_P2_PHY_Q14" → "2026-paper-2", "neet-2025_BOT_Q101" → "neet-2025" */
-function packOf(id: string): { exam: "advanced" | "neet"; pack: string } | null {
+function packOf(id: string): { exam: PackExam; pack: string } | null {
   const advanced = /^(\d{4})_P(\d)_/.exec(id);
   if (advanced) {
     const pack = `${advanced[1]}-paper-${advanced[2]}`;
     return advancedPaperInfo(pack) ? { exam: "advanced", pack } : null;
   }
   const pack = id.split("_")[0]!;
-  return id.includes("_") && neetPaperInfo(pack) ? { exam: "neet", pack } : null;
+  if (!id.includes("_")) return null;
+  if (bitsatPaperInfo(pack)) return { exam: "bitsat", pack };
+  return neetPaperInfo(pack) ? { exam: "neet", pack } : null;
 }
 
 /** The questions with their answers, in the order asked for. Unknown ids are left out. Server only. */
@@ -185,15 +193,15 @@ export async function customQuestions(ids: string[]) {
   for (const q of await catalogQuestionsByIds(ids.filter((id) => id.includes(":")))) found.set(q.id, fromMain(q));
 
   const wanted = new Set(ids);
-  const packs = new Map<string, "advanced" | "neet">();
+  const packs = new Map<string, PackExam>();
   for (const id of ids) {
     const at = id.includes(":") ? null : packOf(id);
     if (at) packs.set(at.pack, at.exam);
   }
   for (const [id, exam] of packs) {
-    const pack = exam === "advanced" ? await advancedPack(id) : await neetPack(id);
+    const pack = await { advanced: advancedPack, neet: neetPack, bitsat: bitsatPack }[exam](id);
     if (!pack) continue;
-    const info = exam === "neet" ? neetPaperInfo(id) : null;
+    const info = exam === "neet" ? neetPaperInfo(id) : exam === "bitsat" ? bitsatPaperInfo(id) : null;
     for (const q of pack.questions) {
       if (!wanted.has(q.id)) continue;
       if (q.passageId && pack.passages[q.passageId]) passages[q.passageId] = pack.passages[q.passageId]!;

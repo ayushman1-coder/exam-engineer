@@ -18,7 +18,7 @@ export function TestLauncher({
   rules,
 }: {
   info: PaperFacts;
-  /** Where the paper's pages are: /advanced or /neet. */
+  /** Where the paper's pages are: /advanced, /neet or /bitsat. */
   base?: string;
   /** Marking rules for the instructions. JEE Advanced's are used when left out. */
   rules?: string[];

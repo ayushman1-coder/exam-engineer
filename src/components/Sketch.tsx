@@ -100,6 +100,22 @@ const DRAWINGS: Record<string, () => Drawing> = {
     ],
     labels: [[12, 30, "JEE Main", 20], [254, 30, "Advanced", 20], [246, 206, "NEET", 20]],
   }),
+  /** Stopwatch: 130 questions in three hours. */
+  stopwatch: () => ({
+    shapes: [
+      gen.circle(170, 122, 164, o(C.chalk, 101, { strokeWidth: 2.8 })),
+      gen.path("M170 122 L170 56 A66 66 0 0 1 227 155 Z", o(C.violet, 102, shade("var(--bitsat)", 8))),
+      ...Array.from({ length: 12 }, (_, i) => {
+        const [s, c] = [Math.sin((i * Math.PI) / 6), Math.cos((i * Math.PI) / 6)];
+        return gen.line(170 + 68 * s, 122 - 68 * c, 170 + 75 * s, 122 - 75 * c, o(C.faint, 103 + i));
+      }),
+      gen.rectangle(158, 14, 24, 14, o(C.yellow, 116)),
+      gen.line(170, 28, 170, 40, o(C.chalk, 117)),
+      gen.line(228, 64, 241, 51, o(C.chalk, 118)),
+      ...arrow(170, 122, 170, 62, C.yellow, 119),
+      gen.circle(170, 122, 10, o(C.yellow, 121, { fill: "var(--main)", fillStyle: "solid" })),
+    ],
+  }),
   /** Speed against time, going up. */
   graph: () => ({
     shapes: [
@@ -113,7 +129,7 @@ const DRAWINGS: Record<string, () => Drawing> = {
   }),
 };
 
-export type SketchName = "lens" | "flask" | "curve" | "helix" | "incline" | "mix" | "graph";
+export type SketchName = "lens" | "flask" | "curve" | "helix" | "incline" | "mix" | "graph" | "stopwatch";
 export const SUBJECT_SKETCH: Record<string, SketchName> = {
   physics: "lens",
   chemistry: "flask",

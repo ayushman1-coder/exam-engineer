@@ -75,7 +75,7 @@ export function DashboardView({ sets }: { sets: Set[] }) {
       <div className="grid items-start gap-10 lg:grid-cols-2">
         {used.length ? (
           <section>
-            <h2 className="mb-3">JEE Advanced, NEET and mixed tests</h2>
+            <h2 className="mb-3">JEE Advanced, NEET, BITSAT and mixed tests</h2>
             <ul className="panel rounded-xl p-2">
               {used.slice(0, 8).map((s) => (
                 <li key={s.id}>

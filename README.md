@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ayushman1-coder/exam-engineer/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushman1-coder/exam-engineer/actions/workflows/ci.yml)
 
-A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-year questions, with timed tests, worked solutions and performance analytics.
+A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-year questions and **BITSAT** practice papers, with timed tests, worked solutions and performance analytics.
 
 **Live site:** https://exam-engineer.ayushmany845.workers.dev
 
@@ -11,7 +11,8 @@ A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-yea
 - **JEE Main** – practice by year or by chapter in Physics, Chemistry and Mathematics
 - **JEE Advanced** – Paper 1 and Paper 2 from 2007 to 2026, chapter-wise practice, and timed tests that use each year's marking scheme
 - **NEET and AIPMT** – year-wise papers in practice and test mode
-- **Custom tests** – from JEE Main, JEE Advanced, NEET or a mix, by subject, chapter, year and question type
+- **BITSAT** – original full-length practice papers on the exam pattern
+- **Custom tests** – from JEE Main, JEE Advanced, NEET, BITSAT or a mix, by subject, chapter, year and question type
 - **Full screen** – for any paper or test
 - **Progress** – bookmarks, revision, history and analytics, kept in the browser
 - **No sign-up** – visitors practise in a guest session and can download or delete their progress
@@ -103,7 +104,7 @@ Set the variables above in the Cloudflare dashboard. Store `DATABASE_URL` as an 
 - `seed/bank.json.gz` – JEE Main question bank
 - `seed/overlays/` – corrections and solutions applied over the bank
 - `seed/catalog/` – catalog generated from the two above by `scripts/build-catalog.mjs`
-- `seed/advanced/papers/`, `seed/neet/papers/` – one pack per paper
+- `seed/advanced/papers/`, `seed/neet/papers/`, `seed/bitsat/papers/` – one pack per paper
 - `seed/assets-critical/` – figures, copied to `public/assets` during the build
 
 ## Security

@@ -35,9 +35,9 @@ import { loadCustomSet } from "@/lib/custom-sets";
 import { marks, subjectLabel as label } from "@/lib/labels";
 
 type Mode = "practice" | "test";
-/** Which section the paper belongs to. NEET papers and custom tests use the same player. */
-export type Exam = "advanced" | "neet" | "custom";
-const EXAM_NAME: Record<Exam, string> = { advanced: "JEE Advanced", neet: "NEET", custom: "Custom test" };
+/** Which section the paper belongs to. NEET and BITSAT papers and custom tests use the same player. */
+export type Exam = "advanced" | "neet" | "bitsat" | "custom";
+const EXAM_NAME: Record<Exam, string> = { advanced: "JEE Advanced", neet: "NEET", bitsat: "BITSAT", custom: "Custom test" };
 
 /** What the player shows: one paper, or one chapter with questions from many papers. */
 type QuestionSet = Pick<AdvancedPublicPaper, "passages" | "questions"> & {
@@ -88,8 +88,8 @@ async function loadSet(id: string, chapter: boolean, exam: Exam): Promise<Questi
     const { chapter: c } = await apiGet<{ chapter: AdvancedPublicChapter }>(`/api/neet/chapters/${id}`);
     return { ...c, title: c.name, durationSeconds: 0 };
   }
-  if (exam === "neet") {
-    const { paper: p } = await apiGet<{ paper: AdvancedPublicPaper & { title: string } }>(`/api/neet/papers/${id}`);
+  if (exam === "neet" || exam === "bitsat") {
+    const { paper: p } = await apiGet<{ paper: AdvancedPublicPaper & { title: string } }>(`/api/${exam}/papers/${id}`);
     return p;
   }
   if (chapter) {
