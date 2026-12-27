@@ -12,6 +12,8 @@ export type PracticePaperInfo = {
   session: string;
   /** The year whose pattern the paper follows, if it follows one. */
   patternYear?: number | null;
+  /** Papers sat together, such as Mathematics and General Ability, share a number. */
+  set?: number;
   questions: number;
   marks: number;
   durationSeconds: number;
