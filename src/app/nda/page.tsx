@@ -71,7 +71,8 @@ export default async function NdaPage({ searchParams }: Props) {
         <p className="mt-1 mb-4 max-w-[65ch]">
           Questions from the UPSC papers, with answers checked against the official key. The exam is held twice a year, as (I)
           and (II). For NDA (II) 2026 only the provisional key is out so far.
-          UPSC&apos;s key could not be found for NDA (II) 2013 and for Mathematics of NDA (I) 2012, so those answers were
+          UPSC&apos;s key could not be found for NDA (II) 2013 and for Mathematics of NDA (I) 2012
+          and NDA (II) 2011, so those answers were
           worked out for this site.
         </p>
         <ul className="ruled">
