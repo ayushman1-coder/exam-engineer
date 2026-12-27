@@ -9,3 +9,6 @@ export const ndaPapers = nda.papers;
 export const ndaPaperInfo = nda.info;
 export const ndaChapters = nda.chapters;
 export const ndaPack = nda.pack;
+
+/** Exams whose official UPSC key could not be found: the answers were worked out for this site. */
+export const ndaWithoutKey = (id: string) => id.startsWith("nda-2013-2-");
