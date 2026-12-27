@@ -88,7 +88,7 @@ function SlotQuestion({ ids }: { ids: string[] }) {
   return (
     <section data-tone={question.subject} aria-label={NAMES[now.slot]}>
       <h2 className="font-hand text-2xl font-normal text-tone">{NAMES[now.slot]}: {subjectLabel(question.subject)}</h2>
-      <div className="mt-2 overflow-x-auto text-xl leading-9">
+      <div className="mt-2 scroll-x text-xl leading-9">
         <MathText latex={question.stem} />
       </div>
       <div role="radiogroup" aria-label="Choose one option" className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -108,7 +108,7 @@ function SlotQuestion({ ids }: { ids: string[] }) {
               <span className="bubble" data-state={look}>
                 {o.key}
               </span>
-              <span className="min-w-0 overflow-x-auto">
+              <span className="min-w-0 scroll-x">
                 <MathText latex={o.text || ""} />
               </span>
             </button>
@@ -131,7 +131,7 @@ function SlotQuestion({ ids }: { ids: string[] }) {
             </Link>
           </div>
           {showSolution ? (
-            <div className="mt-2 overflow-x-auto leading-7">
+            <div className="mt-2 scroll-x leading-7">
               <MathText latex={saved.result.solution} />
             </div>
           ) : null}

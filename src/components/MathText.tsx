@@ -355,7 +355,7 @@ function joinParts(parts: Part[]): string {
       const mathHtml = renderLatex(part.value, part.display);
       rebuilt.push(
         part.display
-          ? `<span class="math-display my-2 block overflow-x-auto">${mathHtml}</span>`
+          ? `<span class="math-display my-2 block scroll-x">${mathHtml}</span>`
           : mathHtml,
       );
     }

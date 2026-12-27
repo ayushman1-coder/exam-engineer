@@ -44,7 +44,7 @@ export function OptionList({
             <span className="bubble" data-state={state}>
               {opt.label}
             </span>
-            <div className="min-w-0 flex-1 self-center text-[1.0625rem] leading-snug [&_.katex-display]:my-0 [&_.math-display]:my-1 [&_.math-display]:overflow-x-auto [&_.katex]:text-[0.95em]">
+            <div className="min-w-0 flex-1 self-center text-[1.0625rem] leading-snug [&_.katex-display]:my-0 [&_.math-display]:my-1 [&_.katex]:text-[0.95em]">
               {showLatex ? <MathText latex={opt.latex!} /> : null}
               {showImage ? (
                 // eslint-disable-next-line @next/next/no-img-element

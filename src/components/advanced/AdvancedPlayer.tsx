@@ -569,7 +569,7 @@ export function AdvancedPlayer({
                 Take it again
               </button>
             </div>
-            <div className="mt-4 overflow-x-auto">
+            <div className="mt-4 scroll-x">
               <table className="w-full min-w-[34rem] text-left">
                 <thead className="text-sm text-muted">
                   <tr>
