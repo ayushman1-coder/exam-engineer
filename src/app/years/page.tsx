@@ -20,14 +20,14 @@ export default function YearsPage() {
         Choose a year, then the date and shift. The exam was called AIEEE until 2012.
       </PageHeader>
       <SectionTabs set="main" active="/years" />
-      <p className="text-muted">Each square is one paper. It fills in once you open it.</p>
-      <ul className="grid gap-2 lg:grid-cols-2">
+      <p className="text-sm text-muted">Each square is one paper. It fills in once you open it.</p>
+      <ul className="ruled lg:grid-cols-2">
         {years.map((y) => (
           <li key={y.year} data-tone="main">
-            <Link href={`/years/${y.year}`} className="row panel h-full items-stretch justify-start gap-5 overflow-hidden p-0 sm:gap-6">
-              <span className="year w-26 shrink-0 px-4 py-4">
-                <span className="block font-display text-3xl leading-tight font-extrabold">{y.year}</span>
-                <span className="block font-sans text-sm font-normal">{count(y.paperCount, "paper")}</span>
+            <Link href={`/years/${y.year}`} className="row h-full items-center justify-start gap-5 sm:gap-7">
+              <span className="w-24 shrink-0 py-3">
+                <span className="year block text-[2rem] leading-none">{y.year}</span>
+                <span className="mt-1 block text-sm text-muted tabular-nums">{count(y.paperCount, "paper")}</span>
               </span>
               <YearSquares
                 months={[...y.sessions]

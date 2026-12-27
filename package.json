@@ -18,7 +18,7 @@
     "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload"
   },
   "dependencies": {
-    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
     "@fontsource/kalam": "^5.3.1",
     "@opennextjs/cloudflare": "^1.21.2",
     "clsx": "^2.1.1",

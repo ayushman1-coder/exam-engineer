@@ -27,15 +27,15 @@ const SETS = {
 export function SectionTabs({ set, active }: { set: keyof typeof SETS; active: string }) {
   return (
     <nav aria-label="Section" className="-mx-4 overflow-x-auto px-4 [scrollbar-width:none]">
-      <ul className="flex min-w-max gap-4 sm:gap-6 border-b border-border">
+      <ul className="flex min-w-max gap-5 border-b border-border sm:gap-7">
         {SETS[set].map((t) => (
           <li key={t.href}>
             <Link
               href={t.href}
               aria-current={t.href === active ? "page" : undefined}
               className={clsx(
-                "-mb-px flex min-h-11 items-center border-b-3 font-semibold",
-                t.href === active ? "border-brand-fill" : "border-transparent text-muted hover:text-fg",
+                "flex min-h-12 items-center font-semibold",
+                t.href === active ? "chalk-line bg-[position:center_bottom_-0.05rem] text-fg" : "text-muted hover:text-fg",
               )}
             >
               {t.label}

@@ -58,7 +58,7 @@ export function ExamFrame({
             <X aria-hidden size={22} />
           </button>
           <div className="min-w-0 flex-1">
-            <h1 className="truncate text-base font-bold tracking-normal sm:text-lg">{title}</h1>
+            <h1 className="truncate text-base font-extrabold tracking-[-0.015em] sm:text-lg">{title}</h1>
             <p className="truncate text-sm text-muted">{kind}</p>
           </div>
           {timer}
@@ -84,7 +84,7 @@ export function ExamFrame({
           </button>
           {headerAction}
         </div>
-        <div aria-hidden className="h-1 bg-tone transition-colors duration-300" />
+        <div aria-hidden className="h-[3px] bg-tone transition-colors duration-300" />
       </header>
 
       <div className="mx-auto grid w-full max-w-7xl flex-1 grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] lg:px-4">
@@ -93,7 +93,7 @@ export function ExamFrame({
             {sections}
             {children}
           </main>
-          <div className="panel sticky bottom-0 z-20 border-t border-border px-3 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:rounded-t-xl lg:border lg:border-b-0 lg:px-4">
+          <div className="sticky bottom-0 z-20 border-t border-border bg-elevated/95 px-3 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] backdrop-blur-sm lg:rounded-t-xl lg:border lg:border-b-0 lg:px-4">
             <div className="flex flex-wrap items-center gap-2">{actions}</div>
           </div>
         </div>

@@ -23,10 +23,10 @@ function YearBars({ recent, from, to }: { recent: number[]; from: number; to: nu
       role="img"
       aria-label={`Questions a year, ${from} to ${to}: ${recent.join(", ")}`}
       title={recent.map((n, i) => `${from + i}: ${n}`).join("\n")}
-      className="flex h-8 w-20 shrink-0 items-end gap-0.5"
+      className="flex h-7 w-24 shrink-0 items-end gap-[3px]"
     >
       {recent.map((n, i) => (
-        <span key={i} className="flex-1 rounded-t-[2px] bg-tone" style={{ height: n ? `${Math.max(12, (n / top) * 100)}%` : "2px", opacity: n ? 1 : 0.35 }} />
+        <span key={i} className="flex-1 rounded-[1.5px] bg-tone" style={{ height: n ? `${Math.max(14, (n / top) * 100)}%` : "2px", opacity: n ? 0.35 + 0.65 * (n / top) : 0.3 }} />
       ))}
     </span>
   );
@@ -102,13 +102,13 @@ export function ChapterBrowser({
           <p className="text-sm text-muted">
             The bars show how many questions came each year, {from} to {to}.
           </p>
-          <ul className="grid gap-2 md:grid-cols-2">
+          <ul className="ruled ruled-2">
             {list.map((c) => (
               <li key={c.id} data-tone={c.subject}>
-                <Link href={c.href} className="row panel h-full min-h-18">
+                <Link href={c.href} className="row group h-full min-h-16">
                   <span className="min-w-0">
-                    <span className="block leading-snug font-semibold">{c.name}</span>
-                    <span className="block text-sm text-muted">
+                    <span className="block leading-snug font-semibold group-hover:underline group-hover:decoration-tone group-hover:decoration-2 group-hover:underline-offset-4">{c.name}</span>
+                    <span className="block text-sm text-muted tabular-nums">
                       {words ? `${subjectLabel(c.subject)}, ` : ""}
                       {count(c.questions, "question")}
                     </span>

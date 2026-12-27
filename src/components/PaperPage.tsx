@@ -79,14 +79,14 @@ export function ModeChoice({ practice, test }: { practice: React.ReactNode; test
   return (
     <div className="space-y-3">
       <div className="grid gap-3 md:grid-cols-2">
-      <section className="panel flex flex-col items-start rounded-xl p-5 sm:p-6">
-        <h2>Practice</h2>
-        <p className="mt-1 mb-5 max-w-[44ch]">Check each answer and read its solution straight away. No time limit.</p>
+      <section className="panel margin-sheet flex flex-col items-start rounded-xl py-5 pr-5 pl-12 [--margin:2rem] sm:py-6 sm:pr-6 sm:pl-14 sm:[--margin:2.5rem]">
+        <h2 className="text-2xl tracking-[-0.025em]">Practice</h2>
+        <p className="mt-1 mb-5 max-w-[44ch] text-muted">Check each answer and read its solution straight away. No time limit.</p>
         <div className="mt-auto">{practice}</div>
       </section>
-      <section className="flex flex-col items-start rounded-xl bg-tone-tint p-5 sm:p-6">
-        <h2 className="text-tone">Timed test</h2>
-        <p className="mt-1 mb-5 max-w-[44ch]">
+      <section className="board flex flex-col items-start rounded-xl p-5 shadow-[inset_0_0_0_1px_rgb(0_0_0/0.15),0_6px_0_-2px_#a0703f] sm:p-6">
+        <h2 className="text-2xl tracking-[-0.025em]">Timed test</h2>
+        <p className="mt-1 mb-5 max-w-[44ch] text-muted">
           Sit the paper with the real time and marking. Answers appear after you submit.
         </p>
         <div className="mt-auto">{test}</div>

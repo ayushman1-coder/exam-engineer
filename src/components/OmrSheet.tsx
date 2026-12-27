@@ -14,7 +14,6 @@ export type SheetBubble = {
   ids: string[];
   kind: "main" | "device";
 } | null;
-const TONES = ["main", "advanced", "advanced", "neet"];
 export type SheetRow = { year: number; bubbles: SheetBubble[] };
 
 /**
@@ -39,42 +38,52 @@ export function OmrSheet({ rows }: { rows: SheetRow[] }) {
 
   const half = Math.ceil(rows.length / 2);
   return (
-    <div className="omr panel rounded-xl p-4 sm:p-6">
-      <div className="grid min-w-0 flex-1 gap-x-10 sm:grid-cols-2">
+    <div className="omr-sheet p-3 sm:p-5">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 px-1 pb-3">
+        <p className="font-display text-lg font-extrabold tracking-[-0.01em]">Answer sheet</p>
+        <p className="text-sm">Darken one bubble to open that paper</p>
+      </div>
+      <div className="omr-frame grid min-w-0 gap-x-8 px-1 py-3 sm:grid-cols-2 sm:px-3">
         {[rows.slice(0, half), rows.slice(half)].map((part, i) => (
-          <table key={i} className="w-full table-fixed border-collapse self-start">
+          <table key={i} className="w-full table-fixed self-start">
             <thead className={clsx("align-bottom text-sm leading-tight", i > 0 && "max-sm:sr-only")}>
               <tr>
-                <th scope="col" rowSpan={2} className="w-14 pb-2 pl-2 text-left font-semibold">
+                <th scope="col" rowSpan={2} className="w-5 p-0">
+                  <span className="sr-only">Timing mark</span>
+                </th>
+                <th scope="col" rowSpan={2} className="w-14 pb-2 pl-2 text-left font-bold">
                   Year
                 </th>
-                <th scope="col" rowSpan={2} data-tone="main" className="pb-2 font-semibold text-tone">
+                <th scope="col" rowSpan={2} className="pb-2 font-bold">
                   JEE Main
                 </th>
-                <th scope="colgroup" colSpan={2} data-tone="advanced" className="font-semibold text-tone">
+                <th scope="colgroup" colSpan={2} className="font-bold">
                   JEE Advanced
                 </th>
-                <th scope="col" rowSpan={2} data-tone="neet" className="pb-2 font-semibold text-tone">
+                <th scope="col" rowSpan={2} className="pb-2 font-bold">
                   NEET
                 </th>
               </tr>
               <tr>
-                <th scope="col" className="pt-0.5 pb-2 font-normal">
+                <th scope="col" className="pt-0.5 pb-2 font-medium">
                   Paper 1
                 </th>
-                <th scope="col" className="pt-0.5 pb-2 font-normal">
+                <th scope="col" className="pt-0.5 pb-2 font-medium">
                   Paper 2
                 </th>
               </tr>
             </thead>
             <tbody>
               {part.map((row) => (
-                <tr key={row.year} className="odd:bg-background">
-                  <th scope="row" className="pl-2 text-left font-display font-bold">
+                <tr key={row.year}>
+                  <td aria-hidden className="p-0">
+                    <span className="mark" />
+                  </td>
+                  <th scope="row" className="pl-2 text-left font-display font-extrabold text-fg tabular-nums">
                     {row.year}
                   </th>
                   {row.bubbles.map((b, n) => (
-                    <td key={n} className="text-center" data-tone={TONES[n]}>
+                    <td key={n} className="text-center">
                       {b ? (
                         <Link href={b.href} title={b.name} className="inline-flex size-11 items-center justify-center rounded-full">
                           <span className="bubble" data-state={b.ids.some((id) => started.has(id)) ? "on" : undefined}>
