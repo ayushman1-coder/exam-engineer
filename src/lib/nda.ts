@@ -10,5 +10,6 @@ export const ndaPaperInfo = nda.info;
 export const ndaChapters = nda.chapters;
 export const ndaPack = nda.pack;
 
-/** Exams whose official UPSC key could not be found: the answers were worked out for this site. */
-export const ndaWithoutKey = (id: string) => id.startsWith("nda-2013-2-");
+/** Papers whose official UPSC key could not be found: the answers were worked out for this site. */
+export const ndaWithoutKey = (id: string) =>
+  id.startsWith("nda-2013-2-") || id === "nda-2012-1-mathematics";
