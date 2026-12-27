@@ -194,6 +194,70 @@
    }
   },
   {
+   "id": "nda-2023-2-mathematics",
+   "exam": "NDA",
+   "year": 2023,
+   "title": "NDA & NA (II) 2023: Mathematics",
+   "session": "UPSC NDA & NA Examination (II), 3 September 2023",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2023-2-general-ability",
+   "exam": "NDA",
+   "year": 2023,
+   "title": "NDA & NA (II) 2023: General Ability Test",
+   "session": "UPSC NDA & NA Examination (II), 3 September 2023",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 21,
+     "marks": 84
+    },
+    "chemistry": {
+     "questions": 18,
+     "marks": 72
+    },
+    "general_science": {
+     "questions": 11,
+     "marks": 44
+    },
+    "history_and_polity": {
+     "questions": 17,
+     "marks": 68
+    },
+    "geography": {
+     "questions": 19,
+     "marks": 76
+    },
+    "current_affairs": {
+     "questions": 14,
+     "marks": 56
+    }
+   }
+  },
+  {
    "id": "nda-2022-1-mathematics",
    "exam": "NDA",
    "year": 2022,
