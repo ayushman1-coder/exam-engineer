@@ -11,7 +11,7 @@ import { neetChapters, neetPapers } from "@/lib/neet";
 
 export const metadata: Metadata = {
   title: "Custom test — Exam Engineer",
-  description: "Build your own test from JEE Main, JEE Advanced and NEET previous-year questions and BITSAT and NDA practice questions, or mix them.",
+  description: "Build your own test from JEE Main, JEE Advanced, NEET and NDA previous-year questions and BITSAT practice questions, or mix them.",
 };
 
 /** One list for all exams: most chapters are in more than one, under the same id. */

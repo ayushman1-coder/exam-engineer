@@ -476,8 +476,11 @@
 /* A long equation scrolls inside its own line, not the whole page. */
 .adv-text > p, .adv-text li { overflow-x: auto; overflow-y: hidden; padding-block: 0.5rem; margin-block: -0.35rem; }
 .adv-text > * + p { margin-top: 0.4rem; }
-.adv-text ul { list-style: disc; padding-left: 1.4rem; }
-.adv-text ol { list-style: decimal; padding-left: 1.4rem; }
+/* The items hide what overflows them, and a normal marker sits outside its item: draw it inside. */
+.adv-text ul, .adv-text ol { list-style: none; }
+.adv-text li { position: relative; padding-left: 1.6rem; }
+.adv-text li::before { position: absolute; left: 0; content: "•"; }
+.adv-text ol > li::before { content: counter(list-item) "."; }
 .adv-text .katex { font-size: 1.08em; }
 .adv-text .katex-display { margin: 0.6rem 0; padding: 0.2rem 0; }
 /* Tables (match lists, data tables, model answers) scroll sideways on narrow screens. */
