@@ -668,7 +668,13 @@ export default function AttemptClient() {
               )}
             >
               {feedback.isCorrect ? <Tick /> : null}
-              {feedback.isCorrect === true ? "Correct" : feedback.isCorrect === false ? "Incorrect" : "Not attempted"}
+              {feedback.isCorrect === true
+                ? "Correct"
+                : feedback.isCorrect === false
+                  ? "Incorrect"
+                  : feedback.correctOption || feedback.correctValue != null
+                    ? "Not attempted"
+                    : "No marks: this question was dropped"}
             </h2>
             {feedback.correctOption ? <p className="mt-1">Correct option: {feedback.correctOption}</p> : null}
             {feedback.correctValue != null ? <p className="mt-1">Correct answer: {feedback.correctValue}</p> : null}

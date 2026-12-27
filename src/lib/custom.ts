@@ -160,7 +160,8 @@ function fromMain(q: QuestionDetail): AdvancedQuestion {
       value,
       matches: null,
     },
-    cancelled: null,
+    // No key: the exam authority dropped the question and gave everyone full marks.
+    cancelled: q.correct_option || value !== null ? null : "bonus",
     note: null,
     solution: q.solution_latex || "A worked solution is not available for this question yet.",
   };
