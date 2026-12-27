@@ -1,0 +1,57 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { PaperProgress } from "@/components/advanced/PaperProgress";
+import { TestLauncher } from "@/components/advanced/TestLauncher";
+import { PaperPage } from "@/components/PaperPage";
+import { Sketch } from "@/components/Sketch";
+import { durationText } from "@/lib/duration";
+import { marks, subjectLabel } from "@/lib/labels";
+import { ndaPaperInfo } from "@/lib/nda";
+
+type Props = { params: Promise<{ id: string }> };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const info = ndaPaperInfo((await params).id);
+  return { title: info ? `${info.title} — Exam Engineer` : "Paper not found" };
+}
+
+export default async function NdaPaperPage({ params }: Props) {
+  const info = ndaPaperInfo((await params).id);
+  if (!info) notFound();
+  const rules = [
+    `Every question has one correct option: +${info.marking!.full} for a correct answer, ${marks(info.marking!.negative)} for a wrong one, 0 if left blank.`,
+  ];
+  const subjects = Object.entries(info.subjects);
+  return (
+    <PaperPage
+      tone="nda"
+      sketch={<Sketch name="compass" />}
+      title={info.title}
+      back={{ href: "/nda", label: "All NDA papers" }}
+      facts={
+        <>
+          <p>{info.session}</p>
+          <p>
+            {info.questions} questions, {info.marks} marks, {durationText(info.durationSeconds)}
+          </p>
+        </>
+      }
+      progress={<PaperProgress id={info.id} total={info.questions} />}
+      launcher={<TestLauncher info={info} base="/nda" rules={rules} />}
+      parts={{
+        title: subjects.length > 1 ? "Practise one subject" : "In this paper",
+        rows: subjects.map(([subject, s]) => ({
+          key: subject,
+          name: subjectLabel(subject),
+          detail: `${s.questions} questions, ${s.marks} marks`,
+          href: `/nda/${info.id}/practice?subject=${subject}`,
+        })),
+      }}
+      notes={[
+        ...rules,
+        "The questions are original and written for this site. This is not a previous-year paper.",
+        "The written exam has two papers, Mathematics and the General Ability Test, for 900 marks in all.",
+      ]}
+    />
+  );
+}

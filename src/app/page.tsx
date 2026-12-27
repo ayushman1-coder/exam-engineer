@@ -110,9 +110,13 @@ export default function HomePage() {
           </h1>
           <p className="max-w-[44ch] text-lg text-muted">
             {total.toLocaleString("en-IN")} questions from JEE Main, JEE Advanced and NEET papers, each with a worked solution.
-            Practise one chapter, or sit a full paper against the clock. Free, with no sign-up. Preparing for BITSAT?{" "}
+            Practise one chapter, or sit a full paper against the clock. Free, with no sign-up. There are also practice papers for{" "}
             <Link href="/bitsat" className="link">
-              Try a practice paper
+              BITSAT
+            </Link>{" "}
+            and{" "}
+            <Link href="/nda" className="link">
+              NDA
             </Link>
             .
           </p>

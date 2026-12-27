@@ -12,8 +12,9 @@ import type {
 } from "./advanced-types";
 import { bitsatPack, bitsatPaperInfo } from "./bitsat";
 import { catalogPaper, catalogQuestionsByIds, readAssetFile, readLocalFile } from "./catalog";
-import { CUSTOM_SUBJECTS, CUSTOM_TYPES, EXAMS, MAX_CUSTOM, type CustomFilters, type ExamCounts, type ExamKey } from "./custom-types";
+import { CUSTOM_SUBJECTS, CUSTOM_TYPES, EXAMS, MAX_CUSTOM, perExam, type CustomFilters, type ExamCounts, type ExamKey } from "./custom-types";
 import { dateLabel, sittingLabel } from "./labels";
+import { ndaPack, ndaPaperInfo } from "./nda";
 import { neetPack, neetPaperInfo, neetSubjectOf } from "./neet";
 import { hasUsableLatex } from "./option-text";
 import type { QuestionDetail } from "./types";
@@ -47,7 +48,7 @@ export const customFilterSchema = z.object({
 });
 const size = z.number().int().min(0).max(MAX_CUSTOM).default(0);
 export const customCountsSchema = z
-  .object({ main: size, advanced: size, neet: size, bitsat: size })
+  .object(perExam(() => size))
   .refine((c) => {
     const total = EXAMS.reduce((n, e) => n + c[e], 0);
     return total >= 1 && total <= MAX_CUSTOM;
@@ -66,7 +67,7 @@ function matcher(f: CustomFilters) {
 }
 
 export async function countCustom(filters: CustomFilters): Promise<ExamCounts> {
-  const out: ExamCounts = { main: 0, advanced: 0, neet: 0, bitsat: 0 };
+  const out: ExamCounts = perExam(() => 0);
   const matches = matcher(filters);
   for (const row of await indexRows()) if (matches(row)) out[row[0]] += 1;
   return out;
@@ -183,6 +184,7 @@ function packOf(id: string): { exam: PackExam; pack: string } | null {
   const pack = id.split("_")[0]!;
   if (!id.includes("_")) return null;
   if (bitsatPaperInfo(pack)) return { exam: "bitsat", pack };
+  if (ndaPaperInfo(pack)) return { exam: "nda", pack };
   return neetPaperInfo(pack) ? { exam: "neet", pack } : null;
 }
 
@@ -199,9 +201,9 @@ export async function customQuestions(ids: string[]) {
     if (at) packs.set(at.pack, at.exam);
   }
   for (const [id, exam] of packs) {
-    const pack = await { advanced: advancedPack, neet: neetPack, bitsat: bitsatPack }[exam](id);
+    const pack = await { advanced: advancedPack, neet: neetPack, bitsat: bitsatPack, nda: ndaPack }[exam](id);
     if (!pack) continue;
-    const info = exam === "neet" ? neetPaperInfo(id) : exam === "bitsat" ? bitsatPaperInfo(id) : null;
+    const info = neetPaperInfo(id) ?? bitsatPaperInfo(id) ?? ndaPaperInfo(id);
     for (const q of pack.questions) {
       if (!wanted.has(q.id)) continue;
       if (q.passageId && pack.passages[q.passageId]) passages[q.passageId] = pack.passages[q.passageId]!;
@@ -221,6 +223,9 @@ export function publicQuestion(q: AdvancedQuestion): AdvancedPublicQuestion {
   const { answer: _answer, solution: _solution, note: _note, cancelled: _cancelled, ...rest } = q;
   return rest;
 }
+
+/** Sums such as 100 × −0.83 pick up rounding errors: keep two decimals. */
+const tidy = (n: number) => Math.round(n * 100) / 100;
 
 /** Marks a whole custom test. Each question keeps the marking of its own exam. */
 export function markCustom(questions: AdvancedQuestion[], responses: Record<string, unknown> | undefined): AdvancedSubmitResult {
@@ -243,10 +248,10 @@ export function markCustom(questions: AdvancedQuestion[], responses: Record<stri
     if (result.outcome !== "cancelled") row[result.outcome] += 1;
     subjects.set(q.subject, row);
   }
-  const list = [...subjects.values()];
+  const list = [...subjects.values()].map((s) => ({ ...s, marks: tidy(s.marks), total: tidy(s.total) }));
   return {
-    marks: list.reduce((sum, s) => sum + s.marks, 0),
-    total: list.reduce((sum, s) => sum + s.total, 0),
+    marks: tidy(list.reduce((sum, s) => sum + s.marks, 0)),
+    total: tidy(list.reduce((sum, s) => sum + s.total, 0)),
     subjects: list,
     results,
   };

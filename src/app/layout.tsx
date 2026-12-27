@@ -4,9 +4,9 @@ import { AppShell } from "@/components/AppShell";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Exam Engineer — JEE Main, JEE Advanced, NEET and BITSAT Practice",
+  title: "Exam Engineer — JEE Main, JEE Advanced, NEET, BITSAT and NDA Practice",
   description:
-    "Practise JEE Main, JEE Advanced and NEET previous year questions by year and chapter, sit BITSAT practice papers, create custom tests, simulate exams, and analyse performance.",
+    "Practise JEE Main, JEE Advanced and NEET previous year questions by year and chapter, sit BITSAT and NDA practice papers, create custom tests, simulate exams, and analyse performance.",
 };
 
 export const viewport: Viewport = {

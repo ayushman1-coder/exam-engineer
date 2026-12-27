@@ -6,11 +6,12 @@ import { advancedChapters, advancedPapers } from "@/lib/advanced";
 import { bitsatChapters } from "@/lib/bitsat";
 import { catalogFilters } from "@/lib/catalog";
 import { chapterLabel } from "@/lib/labels";
+import { ndaChapters } from "@/lib/nda";
 import { neetChapters, neetPapers } from "@/lib/neet";
 
 export const metadata: Metadata = {
   title: "Custom test — Exam Engineer",
-  description: "Build your own test from JEE Main, JEE Advanced and NEET previous-year questions and BITSAT practice questions, or mix them.",
+  description: "Build your own test from JEE Main, JEE Advanced and NEET previous-year questions and BITSAT and NDA practice questions, or mix them.",
 };
 
 /** One list for all exams: most chapters are in more than one, under the same id. */
@@ -36,6 +37,11 @@ function sharedChapters(): CustomChapter[] {
     if (known) known.exams.push("bitsat");
     else all.set(c.id, { id: c.id, name: chapterLabel(c.name), subject: c.subject, exams: ["bitsat"] });
   }
+  for (const c of ndaChapters()) {
+    const known = all.get(c.id);
+    if (known) known.exams.push("nda");
+    else all.set(c.id, { id: c.id, name: c.name, subject: c.subject, exams: ["nda"] });
+  }
   return [...all.values()].sort((a, b) => a.name.localeCompare(b.name));
 }
 
@@ -44,7 +50,7 @@ export default function CustomTestPage() {
   return (
     <div className="space-y-6">
       <PageHeader title="Custom test" sketch={<Sketch name="mix" />}>
-        Build a test from JEE Main, JEE Advanced, NEET and BITSAT questions. Leave a choice empty to include everything in it.
+        Build a test from JEE Main, JEE Advanced, NEET, BITSAT and NDA questions. Leave a choice empty to include everything in it.
       </PageHeader>
       <CustomTestForm chapters={sharedChapters()} years={[...years].sort((a, b) => b - a).map(String)} />
     </div>
