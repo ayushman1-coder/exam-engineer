@@ -668,14 +668,20 @@ export default function AttemptClient() {
               )}
             >
               {feedback.isCorrect ? <Tick /> : null}
-              {feedback.isCorrect === true ? "Correct" : feedback.isCorrect === false ? "Incorrect" : "Not attempted"}
+              {feedback.isCorrect === true
+                ? "Correct"
+                : feedback.isCorrect === false
+                  ? "Incorrect"
+                  : feedback.correctOption || feedback.correctValue != null
+                    ? "Not attempted"
+                    : "No marks: this question was dropped"}
             </h2>
             {feedback.correctOption ? <p className="mt-1">Correct option: {feedback.correctOption}</p> : null}
             {feedback.correctValue != null ? <p className="mt-1">Correct answer: {feedback.correctValue}</p> : null}
             {feedback.solution ? (
               <div className="mt-5">
                 <h3>Solution</h3>
-                <div className="mt-2 max-w-[78ch] overflow-x-auto leading-7">
+                <div className="mt-2 max-w-[78ch] scroll-x leading-7">
                   <MathText latex={feedback.solution} />
                 </div>
               </div>

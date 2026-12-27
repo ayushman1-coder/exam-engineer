@@ -328,13 +328,24 @@
   *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
 
-.katex-display { overflow-x: auto; overflow-y: hidden; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding-block: 0.25rem; }
+
+/*
+ * Text that may hold a formula wider than the screen. It scrolls sideways only:
+ * with overflow-x alone, the browser also adds a vertical bar as soon as a
+ * fraction or subscript hangs below the line. The padding keeps it from being cut,
+ * and the negative margin gives that room back.
+ */
+@layer components {
+  .scroll-x { overflow-x: auto; overflow-y: hidden; padding-block: 0.5rem; margin-block: -0.25rem; }
+}
 
 /* JEE Advanced content */
 .adv-text { line-height: 1.75; overflow-wrap: anywhere; }
 .adv-text > * + * { margin-top: 0.75rem; }
 /* A long equation scrolls inside its own line, not the whole page. */
-.adv-text > p, .adv-text li { overflow-x: auto; overflow-y: hidden; padding-block: 0.15rem; }
+.adv-text > p, .adv-text li { overflow-x: auto; overflow-y: hidden; padding-block: 0.5rem; margin-block: -0.35rem; }
+.adv-text > * + p { margin-top: 0.4rem; }
 .adv-text ul { list-style: disc; padding-left: 1.4rem; }
 .adv-text ol { list-style: decimal; padding-left: 1.4rem; }
 .adv-text .katex { font-size: 1.08em; }

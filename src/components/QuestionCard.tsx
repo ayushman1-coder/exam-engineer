@@ -34,7 +34,7 @@ export function QuestionCard({
         {tools ? <div className="-mt-1.5 -mr-2 flex">{tools}</div> : null}
       </div>
       {/* Wide match-list maths scrolls inside its own line, not the page. */}
-      <div className="max-w-[78ch] min-w-0 overflow-x-auto text-lg leading-8 [&_.math-display]:max-w-full">
+      <div className="max-w-[78ch] min-w-0 scroll-x text-lg leading-8 [&_.math-display]:max-w-full">
         <MathText latex={stem} />
       </div>
       {images?.length ? (
