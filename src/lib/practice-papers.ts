@@ -5,11 +5,13 @@ import { publicAdvancedPaper } from "./advanced";
 import type { AdvancedChapterInfo, AdvancedPublicPaper } from "./advanced-types";
 import type { NeetPack } from "./neet";
 
-/** An original paper on the pattern of a real exam. These are not previous-year papers. */
+/** An original paper on the pattern of a real exam, or, when it has a `year`, the paper set that year. */
 export type PracticePaperInfo = {
   id: string;
   title: string;
   session: string;
+  /** The year the paper was set. Original practice papers have none. */
+  year?: number;
   /** The year whose pattern the paper follows, if it follows one. */
   patternYear?: number | null;
   /** Papers sat together, such as Mathematics and General Ability, share a number. */
@@ -22,7 +24,7 @@ export type PracticePaperInfo = {
   subjects: Record<string, { questions: number; marks: number }>;
 };
 
-/** The year in a pack is 0: the questions did not come in any year's exam. */
+/** The year in a practice pack is 0: its questions did not come in any year's exam. */
 export type PracticePack = NeetPack;
 
 type ChapterRow = { id: string; subject: string; name: string; questions: string[] };

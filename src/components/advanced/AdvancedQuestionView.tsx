@@ -77,6 +77,9 @@ function ListColumn({ title, items }: { title: string; items: AdvancedOption[] }
 }
 
 /** The accepted answer in words. */
+/** A dropped question can have no answer at all. */
+const hasAnswer = (a: AdvancedAnswer) => a.options != null || a.values != null || a.matches != null || a.value != null || !!a.ranges?.length;
+
 export function answerText(answer: AdvancedAnswer) {
   if (answer.matches) {
     return Object.entries(answer.matches)
@@ -302,7 +305,7 @@ export function AdvancedQuestionView({
 
       {result && written ? (
         <div className="panel rounded-xl p-4 sm:p-6">
-          {result.note ? <p className="mb-2 text-sm text-muted">{result.note}</p> : null}
+          {result.note ? <AdvancedText text={result.note} className="mb-2 text-sm text-muted" /> : null}
           <h3 className="mb-2">Model answer</h3>
           <AdvancedText text={result.solution} />
         </div>
@@ -314,9 +317,11 @@ export function AdvancedQuestionView({
             <h2 className={clsx("flex items-center gap-2 text-2xl", OUTCOME[result.outcome].tone)}>{result.outcome === "correct" ? <Tick /> : null}{OUTCOME[result.outcome].label}</h2>
             <span className="text-sm text-muted">Marks: {signed(result.marks)}</span>
           </div>
-          <div className="mt-2">
-            <span className="font-medium">Answer:</span> {answerText(result.answer)}
-          </div>
+          {result.cancelled && !hasAnswer(result.answer) ? null : (
+            <div className="mt-2">
+              <span className="font-medium">Answer:</span> {answerText(result.answer)}
+            </div>
+          )}
           {result.cancelled ? (
             <p className="mt-2 text-sm text-warn">
               {result.cancelled === "bonus"
@@ -324,7 +329,7 @@ export function AdvancedQuestionView({
                 : "This question was not evaluated in the real exam."}
             </p>
           ) : null}
-          {result.note ? <p className="mt-2 text-sm text-muted">{result.note}</p> : null}
+          {result.note ? <AdvancedText text={result.note} className="mt-2 text-sm text-muted" /> : null}
           <h3 className="mt-5 mb-2">Solution</h3>
           <RichText format={q.format} text={result.solution} />
         </div>

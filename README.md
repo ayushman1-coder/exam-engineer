@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ayushman1-coder/exam-engineer/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushman1-coder/exam-engineer/actions/workflows/ci.yml)
 
-A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-year questions and **BITSAT** and **NDA** practice papers, with timed tests, worked solutions and performance analytics.
+A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-year questions, **NDA** papers and **BITSAT** practice papers, with timed tests, worked solutions and performance analytics.
 
 **Live site:** https://exam-engineer.ayushmany845.workers.dev
 
@@ -12,7 +12,7 @@ A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-yea
 - **JEE Advanced** – Paper 1 and Paper 2 from 2007 to 2026, chapter-wise practice, and timed tests that use each year's marking scheme
 - **NEET and AIPMT** – year-wise papers in practice and test mode
 - **BITSAT** – an original full-length practice paper on the pattern of every year since 2005
-- **NDA** – original full-length practice papers for Mathematics and the General Ability Test
+- **NDA** – previous year papers with answers checked against the official UPSC key, and original practice papers, for Mathematics and the General Ability Test
 - **Custom tests** – from JEE Main, JEE Advanced, NEET, BITSAT, NDA or a mix, by subject, chapter, year and question type
 - **Full screen** – for any paper or test
 - **Progress** – bookmarks, revision, history and analytics, kept in the browser

@@ -196,7 +196,7 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
           <p className="mt-2 text-sm text-muted">Choose one, or mix several.</p>
           {exams.includes("bitsat") || exams.includes("nda") ? (
             <p className="mt-1 text-sm text-muted">
-              BITSAT and NDA questions are original practice questions. They have no year, so choosing a year leaves them out.
+              BITSAT questions and some NDA questions are original practice questions. They have no year, so choosing a year leaves them out.
             </p>
           ) : null}
         </div>
