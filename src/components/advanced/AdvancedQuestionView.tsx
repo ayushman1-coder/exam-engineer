@@ -322,7 +322,7 @@ export function AdvancedQuestionView({
               <span className="font-medium">Answer:</span> {answerText(result.answer)}
             </div>
           )}
-          {result.cancelled ? (
+          {result.cancelled === "bonus" || (result.cancelled && !result.note) ? (
             <p className="mt-2 text-sm text-warn">
               {result.cancelled === "bonus"
                 ? "Every candidate got full marks for this question in the real exam, so you get them too."
