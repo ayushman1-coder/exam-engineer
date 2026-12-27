@@ -50,7 +50,7 @@ export default async function NdaPaperPage({ params }: Props) {
       notes={[
         ...rules,
         info.year && ndaWithoutKey(info.id)
-          ? "The questions are those of the UPSC paper. UPSC's answer key for this exam could not be found, so the answers and solutions were worked out for this site."
+          ? "The questions are those of the UPSC paper. UPSC's answer key for this paper could not be found, so the answers and solutions were worked out for this site."
           : info.year
           ? `The questions are those of the UPSC paper, and the answers were checked against ${info.id.startsWith("nda-2026-2-") ? "UPSC's provisional key, as the final key is not out yet" : "its official key"}. The solutions are written for this site.`
           : "The questions are original and written for this site. This is not a previous-year paper.",
