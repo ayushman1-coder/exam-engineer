@@ -2,6 +2,70 @@
  "version": 1,
  "papers": [
   {
+   "id": "nda-2026-1-mathematics",
+   "exam": "NDA",
+   "year": 2026,
+   "title": "NDA & NA (I) 2026: Mathematics",
+   "session": "UPSC NDA & NA Examination (I), 12 April 2026",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2026-1-general-ability",
+   "exam": "NDA",
+   "year": 2026,
+   "title": "NDA & NA (I) 2026: General Ability Test",
+   "session": "UPSC NDA & NA Examination (I), 12 April 2026",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 25,
+     "marks": 100
+    },
+    "chemistry": {
+     "questions": 15,
+     "marks": 60
+    },
+    "general_science": {
+     "questions": 10,
+     "marks": 40
+    },
+    "history_and_polity": {
+     "questions": 18,
+     "marks": 72
+    },
+    "geography": {
+     "questions": 21,
+     "marks": 84
+    },
+    "current_affairs": {
+     "questions": 11,
+     "marks": 44
+    }
+   }
+  },
+  {
    "id": "nda-2022-1-mathematics",
    "exam": "NDA",
    "year": 2022,
