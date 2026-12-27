@@ -43,7 +43,7 @@ function RichText({
 }) {
   if (format !== "main") return <AdvancedText text={text} images={images} className={className} />;
   return (
-    <div className={clsx("overflow-x-auto leading-7 [&_.math-display]:max-w-full", className)}>
+    <div className={clsx("scroll-x leading-7 [&_.math-display]:max-w-full", className)}>
       {text ? <MathText latex={text} /> : null}
       {images?.map((img) => (
         // eslint-disable-next-line @next/next/no-img-element
@@ -66,7 +66,7 @@ function ListColumn({ title, items }: { title: string; items: AdvancedOption[] }
         {items.map((item) => (
           <li key={item.key} className="flex gap-2">
             <span className="w-8 shrink-0 font-semibold">({item.key})</span>
-            <div className="min-w-0 flex-1 overflow-x-auto">
+            <div className="min-w-0 flex-1 scroll-x">
               <ItemBody item={item} />
             </div>
           </li>
@@ -208,7 +208,7 @@ export function AdvancedQuestionView({
                 <span className={clsx("bubble", multi && "bubble-square")} data-state={state}>
                   {opt.key}
                 </span>
-                <div className="min-w-0 flex-1 self-center overflow-x-auto overflow-y-hidden text-[1.0625rem]">
+                <div className="min-w-0 flex-1 self-center scroll-x text-[1.0625rem]">
                   <ItemBody item={opt} format={q.format} />
                 </div>
               </button>
@@ -218,7 +218,7 @@ export function AdvancedQuestionView({
       ) : null}
 
       {q.type === "matrix_match" && q.match ? (
-        <div className="panel overflow-x-auto rounded-xl p-4">
+        <div className="panel scroll-x rounded-xl p-4">
           <p className="mb-3 text-sm text-muted">Tick every match for each row.</p>
           <table className="text-sm">
             <thead>

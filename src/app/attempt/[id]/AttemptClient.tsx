@@ -681,7 +681,7 @@ export default function AttemptClient() {
             {feedback.solution ? (
               <div className="mt-5">
                 <h3>Solution</h3>
-                <div className="mt-2 max-w-[78ch] overflow-x-auto leading-7">
+                <div className="mt-2 max-w-[78ch] scroll-x leading-7">
                   <MathText latex={feedback.solution} />
                 </div>
               </div>
