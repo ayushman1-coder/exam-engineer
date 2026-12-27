@@ -1154,6 +1154,70 @@
    }
   },
   {
+   "id": "nda-2010-2-mathematics",
+   "exam": "NDA",
+   "year": 2010,
+   "title": "NDA & NA (II) 2010: Mathematics",
+   "session": "UPSC NDA & NA Examination (II), 22 August 2010",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2010-2-general-ability",
+   "exam": "NDA",
+   "year": 2010,
+   "title": "NDA & NA (II) 2010: General Ability Test",
+   "session": "UPSC NDA & NA Examination (II), 22 August 2010",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 25,
+     "marks": 100
+    },
+    "chemistry": {
+     "questions": 15,
+     "marks": 60
+    },
+    "general_science": {
+     "questions": 10,
+     "marks": 40
+    },
+    "history_and_polity": {
+     "questions": 20,
+     "marks": 80
+    },
+    "geography": {
+     "questions": 19,
+     "marks": 76
+    },
+    "current_affairs": {
+     "questions": 11,
+     "marks": 44
+    }
+   }
+  },
+  {
    "id": "nda-practice-1-mathematics",
    "exam": "NDA",
    "set": 1,
