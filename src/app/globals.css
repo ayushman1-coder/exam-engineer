@@ -295,7 +295,8 @@
     transition: background-color 120ms, border-color 120ms;
   }
   .chip:hover { border-color: var(--fg); }
-  .chip[aria-pressed="true"] { background: var(--tone, var(--fg)); border-color: var(--tone, var(--fg)); color: var(--bg-elevated); font-weight: 680; }
+  a.chip { display: inline-flex; align-items: center; }
+  .chip[aria-pressed="true"], .chip[aria-current="true"] { background: var(--tone, var(--fg)); border-color: var(--tone, var(--fg)); color: var(--bg-elevated); font-weight: 680; }
   .chip[data-tone="main"][aria-pressed="true"] { background: var(--brand-fill); border-color: var(--brand-fill); color: var(--brand-on); }
 
   /* The answer bubble. Filled means chosen, everywhere on the site. */

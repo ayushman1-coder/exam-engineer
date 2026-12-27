@@ -7,6 +7,7 @@ import { Sketch, SUBJECT_SKETCH } from "@/components/Sketch";
 import { StreakLine } from "@/components/StudyDays";
 import { advancedChapters, advancedPapers } from "@/lib/advanced";
 import dailyIds from "@/lib/daily-questions.json";
+import { bitsatPapers } from "@/lib/bitsat";
 import { catalogChapters, catalogPaperList } from "@/lib/catalog";
 import { count, subjectLabel } from "@/lib/labels";
 import { neetChapters, neetPapers } from "@/lib/neet";
@@ -15,10 +16,12 @@ function sheetRows(): SheetRow[] {
   const main = catalogPaperList({});
   const advanced = advancedPapers();
   const neet = neetPapers();
+  const bitsat = bitsatPapers();
   const years = [...new Set([...main, ...advanced, ...neet].map((p) => p.year))].sort((a, b) => b - a);
   return years.map((year) => {
     const inMain = main.filter((p) => p.year === year);
     const inNeet = neet.filter((p) => p.year === year);
+    const inBitsat = bitsat.find((p) => p.patternYear === year);
     const paper = (n: number): SheetBubble => {
       const p = advanced.find((x) => x.year === year && x.paper === n);
       return p
@@ -42,6 +45,7 @@ function sheetRows(): SheetRow[] {
               kind: "device",
             }
           : null,
+        inBitsat ? { mark: "B", name: inBitsat.title, href: `/bitsat/${inBitsat.id}`, ids: [inBitsat.id], kind: "device" } : null,
       ],
     };
   });
@@ -59,6 +63,11 @@ function subjects() {
     label,
     note: count(chapterCount(exam, subject), "chapter"),
   });
+  const bitsat = (subject: string) => ({
+    href: `/bitsat?subject=${subject}`,
+    label: "BITSAT",
+    note: count(bitsatPapers().length, "practice paper"),
+  });
   return [
     {
       key: "physics",
@@ -66,6 +75,7 @@ function subjects() {
         set("main", "physics", "/chapters?subject=physics", "JEE Main"),
         set("advanced", "physics", "/advanced/chapters?subject=physics", "JEE Advanced"),
         set("neet", "physics", "/neet/chapters?subject=physics", "NEET"),
+        bitsat("physics"),
       ],
     },
     {
@@ -74,6 +84,7 @@ function subjects() {
         set("main", "chemistry", "/chapters?subject=chemistry", "JEE Main"),
         set("advanced", "chemistry", "/advanced/chapters?subject=chemistry", "JEE Advanced"),
         set("neet", "chemistry", "/neet/chapters?subject=chemistry", "NEET"),
+        bitsat("chemistry"),
       ],
     },
     {
@@ -81,6 +92,7 @@ function subjects() {
       links: [
         set("main", "mathematics", "/chapters?subject=mathematics", "JEE Main"),
         set("advanced", "mathematics", "/advanced/chapters?subject=mathematics", "JEE Advanced"),
+        bitsat("mathematics"),
       ],
     },
     {
@@ -177,7 +189,8 @@ export default function HomePage() {
 
       <section id="papers" className="scroll-mt-24">
         <h2 className="text-[1.9375rem] tracking-[-0.025em]">Every paper on one answer sheet</h2>
-        <p className="mt-1 mb-6 text-muted">Fill a bubble to open that paper. It stays filled once you have started it.</p>
+        <p className="mt-1 mb-6 text-muted">Fill a bubble to open that paper. It stays filled once you have started it. The BITSAT
+          papers are practice papers on each year’s pattern.</p>
         <OmrSheet rows={sheetRows()} />
       </section>
     </div>

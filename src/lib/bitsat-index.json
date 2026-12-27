@@ -2,6 +2,710 @@
  "version": 1,
  "papers": [
   {
+   "id": "bitsat-2026",
+   "exam": "BITSAT",
+   "title": "BITSAT 2026 practice paper",
+   "session": "Original questions on the 2026 pattern",
+   "patternYear": 2026,
+   "questions": 130,
+   "marks": 390,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 30,
+     "marks": 90
+    },
+    "chemistry": {
+     "questions": 30,
+     "marks": 90
+    },
+    "english": {
+     "questions": 10,
+     "marks": 30
+    },
+    "logical_reasoning": {
+     "questions": 20,
+     "marks": 60
+    },
+    "mathematics": {
+     "questions": 40,
+     "marks": 120
+    }
+   }
+  },
+  {
+   "id": "bitsat-2025",
+   "exam": "BITSAT",
+   "title": "BITSAT 2025 practice paper",
+   "session": "Original questions on the 2025 pattern",
+   "patternYear": 2025,
+   "questions": 130,
+   "marks": 390,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 30,
+     "marks": 90
+    },
+    "chemistry": {
+     "questions": 30,
+     "marks": 90
+    },
+    "english": {
+     "questions": 10,
+     "marks": 30
+    },
+    "logical_reasoning": {
+     "questions": 20,
+     "marks": 60
+    },
+    "mathematics": {
+     "questions": 40,
+     "marks": 120
+    }
+   }
+  },
+  {
+   "id": "bitsat-2024",
+   "exam": "BITSAT",
+   "title": "BITSAT 2024 practice paper",
+   "session": "Original questions on the 2024 pattern",
+   "patternYear": 2024,
+   "questions": 130,
+   "marks": 390,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 30,
+     "marks": 90
+    },
+    "chemistry": {
+     "questions": 30,
+     "marks": 90
+    },
+    "english": {
+     "questions": 10,
+     "marks": 30
+    },
+    "logical_reasoning": {
+     "questions": 20,
+     "marks": 60
+    },
+    "mathematics": {
+     "questions": 40,
+     "marks": 120
+    }
+   }
+  },
+  {
+   "id": "bitsat-2023",
+   "exam": "BITSAT",
+   "title": "BITSAT 2023 practice paper",
+   "session": "Original questions on the 2023 pattern",
+   "patternYear": 2023,
+   "questions": 130,
+   "marks": 390,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 30,
+     "marks": 90
+    },
+    "chemistry": {
+     "questions": 30,
+     "marks": 90
+    },
+    "english": {
+     "questions": 10,
+     "marks": 30
+    },
+    "logical_reasoning": {
+     "questions": 20,
+     "marks": 60
+    },
+    "mathematics": {
+     "questions": 40,
+     "marks": 120
+    }
+   }
+  },
+  {
+   "id": "bitsat-2022",
+   "exam": "BITSAT",
+   "title": "BITSAT 2022 practice paper",
+   "session": "Original questions on the 2022 pattern",
+   "patternYear": 2022,
+   "questions": 130,
+   "marks": 390,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 30,
+     "marks": 90
+    },
+    "chemistry": {
+     "questions": 30,
+     "marks": 90
+    },
+    "english": {
+     "questions": 10,
+     "marks": 30
+    },
+    "logical_reasoning": {
+     "questions": 20,
+     "marks": 60
+    },
+    "mathematics": {
+     "questions": 40,
+     "marks": 120
+    }
+   }
+  },
+  {
+   "id": "bitsat-2021",
+   "exam": "BITSAT",
+   "title": "BITSAT 2021 practice paper",
+   "session": "Original questions on the 2021 pattern",
+   "patternYear": 2021,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2020",
+   "exam": "BITSAT",
+   "title": "BITSAT 2020 practice paper",
+   "session": "Original questions on the 2020 pattern",
+   "patternYear": 2020,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2019",
+   "exam": "BITSAT",
+   "title": "BITSAT 2019 practice paper",
+   "session": "Original questions on the 2019 pattern",
+   "patternYear": 2019,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2018",
+   "exam": "BITSAT",
+   "title": "BITSAT 2018 practice paper",
+   "session": "Original questions on the 2018 pattern",
+   "patternYear": 2018,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2017",
+   "exam": "BITSAT",
+   "title": "BITSAT 2017 practice paper",
+   "session": "Original questions on the 2017 pattern",
+   "patternYear": 2017,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2016",
+   "exam": "BITSAT",
+   "title": "BITSAT 2016 practice paper",
+   "session": "Original questions on the 2016 pattern",
+   "patternYear": 2016,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2015",
+   "exam": "BITSAT",
+   "title": "BITSAT 2015 practice paper",
+   "session": "Original questions on the 2015 pattern",
+   "patternYear": 2015,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2014",
+   "exam": "BITSAT",
+   "title": "BITSAT 2014 practice paper",
+   "session": "Original questions on the 2014 pattern",
+   "patternYear": 2014,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2013",
+   "exam": "BITSAT",
+   "title": "BITSAT 2013 practice paper",
+   "session": "Original questions on the 2013 pattern",
+   "patternYear": 2013,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2012",
+   "exam": "BITSAT",
+   "title": "BITSAT 2012 practice paper",
+   "session": "Original questions on the 2012 pattern",
+   "patternYear": 2012,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2011",
+   "exam": "BITSAT",
+   "title": "BITSAT 2011 practice paper",
+   "session": "Original questions on the 2011 pattern",
+   "patternYear": 2011,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2010",
+   "exam": "BITSAT",
+   "title": "BITSAT 2010 practice paper",
+   "session": "Original questions on the 2010 pattern",
+   "patternYear": 2010,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2009",
+   "exam": "BITSAT",
+   "title": "BITSAT 2009 practice paper",
+   "session": "Original questions on the 2009 pattern",
+   "patternYear": 2009,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2008",
+   "exam": "BITSAT",
+   "title": "BITSAT 2008 practice paper",
+   "session": "Original questions on the 2008 pattern",
+   "patternYear": 2008,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2007",
+   "exam": "BITSAT",
+   "title": "BITSAT 2007 practice paper",
+   "session": "Original questions on the 2007 pattern",
+   "patternYear": 2007,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2006",
+   "exam": "BITSAT",
+   "title": "BITSAT 2006 practice paper",
+   "session": "Original questions on the 2006 pattern",
+   "patternYear": 2006,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
+   "id": "bitsat-2005",
+   "exam": "BITSAT",
+   "title": "BITSAT 2005 practice paper",
+   "session": "Original questions on the 2005 pattern",
+   "patternYear": 2005,
+   "questions": 150,
+   "marks": 450,
+   "durationSeconds": 10800,
+   "subjects": {
+    "physics": {
+     "questions": 40,
+     "marks": 120
+    },
+    "chemistry": {
+     "questions": 40,
+     "marks": 120
+    },
+    "english": {
+     "questions": 15,
+     "marks": 45
+    },
+    "logical_reasoning": {
+     "questions": 10,
+     "marks": 30
+    },
+    "mathematics": {
+     "questions": 45,
+     "marks": 135
+    }
+   }
+  },
+  {
    "id": "bitsat-practice-1",
    "exam": "BITSAT",
    "title": "BITSAT practice paper 1",
@@ -30,7 +734,8 @@
      "questions": 40,
      "marks": 120
     }
-   }
+   },
+   "patternYear": null
   }
  ]
 }

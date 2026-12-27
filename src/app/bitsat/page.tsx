@@ -8,55 +8,81 @@ import { durationText } from "@/lib/duration";
 import { subjectLabel } from "@/lib/labels";
 
 export const metadata: Metadata = {
-  title: "BITSAT practice — Exam Engineer",
-  description: "Full-length BITSAT practice papers with solutions and a timed test.",
+  title: "BITSAT practice papers by year — Exam Engineer",
+  description: "A full-length BITSAT practice paper on the pattern of every year since 2005, with solutions and a timed test.",
 };
 
-export default function BitsatPage() {
+type Props = { searchParams: Promise<{ subject?: string | string[] }> };
+
+export default async function BitsatPage({ searchParams }: Props) {
   const papers = bitsatPapers();
+  const years = papers.filter((p) => p.patternYear);
+  const extra = papers.filter((p) => !p.patternYear);
+  const subjects = Object.keys(years[0]!.subjects);
+  const asked = (await searchParams).subject;
+  const subject = subjects.find((s) => s === asked);
+  const tabs = [{ key: undefined, label: "Full papers" }, ...subjects.map((s) => ({ key: s, label: subjectLabel(s) }))];
+
+  const row = (p: (typeof papers)[number]) => (
+    <Link href={subject ? `/bitsat/${p.id}/practice?subject=${subject}` : `/bitsat/${p.id}`} className="row block -mx-3 px-3">
+      <span className="block font-semibold">{subject ? subjectLabel(subject) : p.title}</span>
+      <span className="block text-sm text-muted">
+        {subject
+          ? `${p.subjects[subject]!.questions} questions from ${p.title}`
+          : `${p.questions} questions, ${p.marks} marks, ${durationText(p.durationSeconds)}`}
+      </span>
+      {subject ? null : <PaperProgress id={p.id} total={p.questions} />}
+    </Link>
+  );
+
   return (
-    <div className="space-y-10">
-      <PageHeader title="BITSAT" sketch={<Sketch name="stopwatch" />}>
-        Practice papers on the BITSAT pattern: Physics, Chemistry, English, Logical Reasoning and Mathematics, with a
+    <div className="space-y-6">
+      <PageHeader title="BITSAT papers" sketch={<Sketch name="stopwatch" />}>
+        One practice paper on the pattern of every BITSAT from {years.at(-1)!.patternYear} to {years[0]!.patternYear}, with a
         solution to every question.
       </PageHeader>
 
-      <section>
-        <h2 className="text-2xl">Practice papers</h2>
-        <p className="mt-1 mb-4 max-w-[65ch]">
-          The questions are original, written for this site. They did not come in a real BITSAT.
-        </p>
-        <ul className="ruled">
-          {papers.map((p) => (
-            <li key={p.id} data-tone="bitsat" className="py-1.5">
-              <Link href={`/bitsat/${p.id}`} className="row block -mx-3 px-3">
-                <span className="block font-semibold">{p.title}</span>
-                <span className="block text-sm text-muted">
-                  {p.questions} questions, {p.marks} marks, {durationText(p.durationSeconds)}
-                </span>
-                <PaperProgress id={p.id} total={p.questions} />
+      <p className="max-w-[68ch]">
+        BITS Pilani does not release its question papers, so these are not the questions that were asked. They are original
+        questions written for this site, on the pattern of the time: 150 questions up to 2021 and 130 since 2022.
+      </p>
+
+      <nav aria-label="Subject" className="-mx-4 overflow-x-auto px-4 [scrollbar-width:none]">
+        <ul className="flex min-w-max gap-2 py-1">
+          {tabs.map((t) => (
+            <li key={t.label}>
+              <Link
+                href={t.key ? `/bitsat?subject=${t.key}` : "/bitsat"}
+                data-tone={t.key ?? "bitsat"}
+                aria-current={t.key === subject ? "true" : undefined}
+                className="chip"
+              >
+                {t.label}
               </Link>
             </li>
           ))}
         </ul>
-      </section>
+      </nav>
 
-      {papers.map((p) => (
-        <section key={p.id}>
-          <h2 className="text-2xl">Practise one subject</h2>
-          <p className="mt-1 mb-4">From {p.title}, with no time limit.</p>
-          <ul className="ruled sm:grid-cols-2">
-            {Object.entries(p.subjects).map(([subject, s]) => (
-              <li key={subject} data-tone={subject} className="py-1">
-                <Link href={`/bitsat/${p.id}/practice?subject=${subject}`} className="row -mx-3 px-3">
-                  <span className="font-semibold text-tone">{subjectLabel(subject)}</span>
-                  <span className="text-sm text-muted">{s.questions} questions</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))}
+      <ul className="ruled lg:grid-cols-2">
+        {years.map((p) => (
+          <li key={p.id} data-tone="bitsat" className="flex items-start gap-3 sm:gap-5">
+            <h2 className="year w-18 shrink-0 pt-4 text-[1.625rem] leading-none sm:w-24 sm:text-[2rem]">{p.patternYear}</h2>
+            <div className="min-w-0 flex-1 py-1.5">{row(p)}</div>
+          </li>
+        ))}
+      </ul>
+
+      <section>
+        <h2 className="mb-3 text-2xl">One more paper</h2>
+        <ul className="ruled">
+          {extra.map((p) => (
+            <li key={p.id} data-tone="bitsat" className="py-1.5">
+              {row(p)}
+            </li>
+          ))}
+        </ul>
+      </section>
     </div>
   );
 }
