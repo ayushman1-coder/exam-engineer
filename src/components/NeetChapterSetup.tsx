@@ -42,7 +42,7 @@ export function NeetChapterSetup({
     try {
       const { ids } = await apiSend<{ ids: string[] }>("/api/custom", "POST", {
         filters: { subjects: [], chapters: [id.replace(/^neet-/, "")], years: years.map(Number), types: [] },
-        counts: { main: 0, advanced: 0, neet: take, bitsat: 0 },
+        counts: { neet: take },
       });
       const set: CustomSet = {
         id: `custom-${nanoid(12)}`,

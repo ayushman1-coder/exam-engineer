@@ -17,7 +17,7 @@ export default function HistoryPage() {
   return (
     <div className="space-y-6">
       <PageHeader title="History">
-        Your JEE Main sets and custom tests, newest first. JEE Advanced, NEET and BITSAT paper scores are on each paper&apos;s
+        Your JEE Main sets and custom tests, newest first. JEE Advanced, NEET, BITSAT and NDA paper scores are on each paper&apos;s
         page.
       </PageHeader>
       <SectionTabs set="progress" active="/history" />
@@ -27,7 +27,7 @@ export default function HistoryPage() {
         <div className="space-y-8">
           {sets.length ? (
             <section>
-              <h2 className="mb-3">Custom tests with JEE Advanced, NEET or BITSAT</h2>
+              <h2 className="mb-3">Custom tests with JEE Advanced, NEET, BITSAT or NDA</h2>
               <CustomSetRows sets={sets} />
             </section>
           ) : null}

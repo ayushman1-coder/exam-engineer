@@ -12,6 +12,7 @@ import {
   EXAMS,
   MAX_CUSTOM,
   MINUTES_EACH,
+  perExam,
   type CustomType,
   type ExamCounts,
   type ExamKey,
@@ -37,12 +38,14 @@ const SUBJECTS: Record<ExamKey, string[]> = {
   advanced: ["physics", "chemistry", "mathematics"],
   neet: ["physics", "chemistry", "botany", "zoology"],
   bitsat: ["physics", "chemistry", "english", "logical_reasoning", "mathematics"],
+  nda: ["mathematics", "english", "physics", "chemistry", "general_science", "history_and_polity", "geography", "current_affairs"],
 };
 const TYPES: Record<ExamKey, CustomType[]> = {
   main: ["one", "number"],
   advanced: ["one", "many", "number", "matrix"],
   neet: ["one"],
   bitsat: ["one"],
+  nda: ["one"],
 };
 /** Names of the question types in the JEE Main catalog. */
 const MAIN_TYPES: Partial<Record<CustomType, string[]>> = {
@@ -52,7 +55,7 @@ const MAIN_TYPES: Partial<Record<CustomType, string[]>> = {
 
 /** Share the questions evenly between the exams, as far as each one has enough. */
 function split(total: number, exams: ExamKey[], available: ExamCounts | null): ExamCounts {
-  const out: ExamCounts = { main: 0, advanced: 0, neet: 0, bitsat: 0 };
+  const out = perExam(() => 0);
   let left = total;
   let open = exams.filter((e) => !available || available[e] > 0);
   while (left > 0 && open.length) {
@@ -101,7 +104,7 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
     return () => stop.abort();
   }, [subjects, picked, years, types]);
 
-  const counts = own ? { main: 0, advanced: 0, neet: 0, bitsat: 0, ...own } : split(size, exams, available);
+  const counts = own ? { ...perExam(() => 0), ...own } : split(size, exams, available);
   const total = exams.reduce((n, e) => n + counts[e], 0);
   const speed = Math.max(5, Math.round(exams.reduce((n, e) => n + counts[e] * MINUTES_EACH[e], 0) / 5) * 5);
   const minutes = ownMinutes ?? Math.min(360, speed);
@@ -160,7 +163,7 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
         );
         return;
       }
-      const share: ExamCounts = { main: 0, advanced: 0, neet: 0, bitsat: 0 };
+      const share = perExam(() => 0);
       for (const e of used) share[e] = counts[e];
       const { ids } = await apiSend<{ ids: string[] }>("/api/custom", "POST", {
         filters: { subjects, chapters: picked, years: years.map(Number), types },
@@ -191,9 +194,9 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
         <div>
           <FilterPanel title="Exams" options={EXAMS.map((e) => ({ value: e, label: EXAM_LABEL[e] }))} selected={exams} onChange={chooseExams} />
           <p className="mt-2 text-sm text-muted">Choose one, or mix several.</p>
-          {exams.includes("bitsat") ? (
+          {exams.includes("bitsat") || exams.includes("nda") ? (
             <p className="mt-1 text-sm text-muted">
-              BITSAT questions are original practice questions. They have no year, so choosing a year leaves them out.
+              BITSAT and NDA questions are original practice questions. They have no year, so choosing a year leaves them out.
             </p>
           ) : null}
         </div>

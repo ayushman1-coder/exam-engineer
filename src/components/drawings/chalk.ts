@@ -13,6 +13,7 @@ export const C = {
   green: "var(--biology)",
   teal: "var(--neet)",
   violet: "var(--bitsat)",
+  olive: "var(--nda)",
 };
 
 export const o = (stroke: string, seed: number, more: Options = {}): Options => ({

@@ -1,7 +1,7 @@
 "use client";
 
 import clsx from "clsx";
-import { Atom, BookOpenText, ChartColumn, Leaf, Moon, Search, SlidersHorizontal, Sun, Timer } from "lucide-react";
+import { Atom, BookOpenText, ChartColumn, Leaf, Moon, Search, Shield, SlidersHorizontal, Sun, Timer } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
@@ -9,10 +9,11 @@ import { leaveFullscreen } from "@/lib/fullscreen";
 import { useTheme } from "@/lib/use-theme";
 
 const NAV = [
-  { href: "/years", label: "JEE Main", icon: BookOpenText, also: ["/chapters", "/papers"] },
+  { href: "/years", label: "JEE Main", short: "Main", icon: BookOpenText, also: ["/chapters", "/papers"] },
   { href: "/advanced", label: "JEE Advanced", short: "Advanced", icon: Atom, also: [] },
   { href: "/neet", label: "NEET", icon: Leaf, also: [] },
   { href: "/bitsat", label: "BITSAT", icon: Timer, also: [] },
+  { href: "/nda", label: "NDA", icon: Shield, also: [] },
   { href: "/custom-test", label: "Custom test", short: "Custom", icon: SlidersHorizontal, also: [] },
   {
     href: "/dashboard",
@@ -27,7 +28,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || "/";
   const { theme, toggle } = useTheme();
   const inQuestionScreen =
-    pathname.startsWith("/attempt/") || /^\/(advanced|neet|bitsat|custom-test)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname);
+    pathname.startsWith("/attempt/") || /^\/(advanced|neet|bitsat|nda|custom-test)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname);
   // Full screen belongs to the question screen only.
   useEffect(() => {
     if (!inQuestionScreen) return;
@@ -57,7 +58,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     href={item.href}
                     aria-current={isActive(item) ? "page" : undefined}
                     className={clsx(
-                      "flex h-full items-center px-2.5 font-semibold whitespace-nowrap lg:px-3.5",
+                      "flex h-full items-center px-2.5 font-semibold whitespace-nowrap xl:px-3.5",
                       isActive(item) ? "chalk-line bg-[position:center_bottom_0.9rem] text-fg" : "text-muted hover:text-fg",
                     )}
                   >
@@ -93,7 +94,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Mark small />
             Exam Engineer
           </p>
-          <p className="max-w-[56ch] md:mr-auto">An independent practice site. It is not run by NTA, the IITs, BITS Pilani or any exam authority.</p>
+          <p className="max-w-[56ch] md:mr-auto">An independent practice site. It is not run by NTA, the IITs, BITS Pilani, UPSC or any exam authority.</p>
           <Link href="/your-data" className="link">
             Your data
           </Link>
@@ -105,7 +106,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         aria-label="Main"
         className="panel fixed inset-x-0 bottom-0 z-40 border-t border-border pb-[env(safe-area-inset-bottom)] lg:hidden"
       >
-        <ul className="grid grid-cols-6">
+        <ul className="grid grid-cols-7">
           {NAV.map((item) => {
             const active = isActive(item);
             return (
@@ -114,7 +115,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={clsx(
-                    "flex h-16 flex-col items-center justify-center gap-0.5 text-xs font-semibold",
+                    "flex h-16 flex-col items-center justify-center gap-0.5 text-[0.6875rem] font-semibold whitespace-nowrap sm:text-xs",
                     active ? "text-fg" : "text-muted",
                   )}
                 >

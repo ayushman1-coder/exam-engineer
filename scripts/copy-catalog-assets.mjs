@@ -17,9 +17,12 @@ const DEST = path.join(ROOT, "public", "__catalog");
 const ADVANCED_SRC = path.join(ROOT, "seed", "advanced", "papers");
 // NEET packs: copied as they are, read by src/lib/neet.ts.
 const NEET_SRC = path.join(ROOT, "seed", "neet", "papers");
-// Original BITSAT practice papers, read by src/lib/bitsat.ts.
-const BITSAT_SRC = path.join(ROOT, "seed", "bitsat", "papers");
-const BITSAT_CHAPTERS = path.join(ROOT, "src", "lib", "bitsat-chapters.json");
+// Original practice papers, read by src/lib/practice-papers.ts.
+const PRACTICE = ["bitsat", "nda"].map((exam) => ({
+  exam,
+  src: path.join(ROOT, "seed", exam, "papers"),
+  chapters: path.join(ROOT, "src", "lib", `${exam}-chapters.json`),
+}));
 const ADVANCED_CHAPTERS = path.join(ROOT, "src", "lib", "advanced-chapters.json");
 const NEET_CHAPTERS = path.join(ROOT, "src", "lib", "neet-chapters.json");
 const NEET_INDEX = path.join(ROOT, "src", "lib", "neet-index.json");
@@ -194,10 +197,12 @@ function buildCustomIndex() {
       }
     }
   }
-  for (const c of JSON.parse(readFileSync(BITSAT_CHAPTERS, "utf8")).chapters) {
-    for (const id of c.questions) chapterOf.set(id, c.id);
+  for (const { chapters } of PRACTICE) {
+    for (const c of JSON.parse(readFileSync(chapters, "utf8")).chapters) {
+      for (const id of c.questions) chapterOf.set(id, c.id);
+    }
   }
-  for (const [exam, dir] of [["advanced", ADVANCED_SRC], ["neet", NEET_SRC], ["bitsat", BITSAT_SRC]]) {
+  for (const [exam, dir] of [["advanced", ADVANCED_SRC], ["neet", NEET_SRC], ...PRACTICE.map((p) => [p.exam, p.src])]) {
     for (const name of readdirSync(dir)) {
       const pack = JSON.parse(gunzipSync(readFileSync(path.join(dir, name))).toString("utf8"));
       for (const q of pack.questions) {
@@ -229,8 +234,10 @@ export function copyCatalogAssets() {
     cpSync(NEET_SRC, path.join(DEST, "neet"), { recursive: true });
     buildNeetChapters();
   }
-  if (existsSync(BITSAT_SRC)) cpSync(BITSAT_SRC, path.join(DEST, "bitsat"), { recursive: true });
-  if ([ADVANCED_SRC, NEET_SRC, BITSAT_SRC].every((dir) => existsSync(dir))) buildCustomIndex();
+  for (const { exam, src } of PRACTICE) {
+    if (existsSync(src)) cpSync(src, path.join(DEST, exam), { recursive: true });
+  }
+  if ([ADVANCED_SRC, NEET_SRC, ...PRACTICE.map((p) => p.src)].every((dir) => existsSync(dir))) buildCustomIndex();
 }
 
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);

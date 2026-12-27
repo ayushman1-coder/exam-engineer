@@ -116,6 +116,22 @@ const DRAWINGS: Record<string, () => Drawing> = {
       gen.circle(170, 122, 10, o(C.yellow, 121, { fill: "var(--main)", fillStyle: "solid" })),
     ],
   }),
+  /** Compass for reading a map. */
+  compass: () => ({
+    shapes: [
+      gen.circle(170, 108, 190, o(C.chalk, 131, { strokeWidth: 2.8 })),
+      gen.circle(170, 108, 164, o(C.faint, 132, { strokeWidth: 1.5 })),
+      ...Array.from({ length: 16 }, (_, i) => {
+        const [s, c] = [Math.sin((i * Math.PI) / 8), Math.cos((i * Math.PI) / 8)];
+        const inner = i % 4 ? 74 : 68;
+        return gen.line(170 + inner * s, 108 - inner * c, 170 + 81 * s, 108 - 81 * c, o(C.faint, 133 + i));
+      }),
+      gen.polygon([[204, 58], [181, 115], [159, 101]], o(C.pink, 150, shade("var(--chemistry)", 6))),
+      gen.polygon([[136, 158], [181, 115], [159, 101]], o(C.olive, 151, shade("var(--nda)", 9))),
+      gen.circle(170, 108, 9, o(C.yellow, 152, { fill: "var(--main)", fillStyle: "solid" })),
+    ],
+    labels: [[163, 60, "N", 18]],
+  }),
   /** Speed against time, going up. */
   graph: () => ({
     shapes: [
@@ -129,7 +145,7 @@ const DRAWINGS: Record<string, () => Drawing> = {
   }),
 };
 
-export type SketchName = "lens" | "flask" | "curve" | "helix" | "incline" | "mix" | "graph" | "stopwatch";
+export type SketchName = "lens" | "flask" | "curve" | "helix" | "incline" | "mix" | "graph" | "stopwatch" | "compass";
 export const SUBJECT_SKETCH: Record<string, SketchName> = {
   physics: "lens",
   chemistry: "flask",

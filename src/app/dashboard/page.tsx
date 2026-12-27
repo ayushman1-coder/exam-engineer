@@ -5,6 +5,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { SectionTabs } from "@/components/ui/SectionTabs";
 import { advancedChapters, advancedPapers } from "@/lib/advanced";
 import { bitsatPapers } from "@/lib/bitsat";
+import { ndaPapers } from "@/lib/nda";
 import { neetChapters, neetPapers } from "@/lib/neet";
 
 export const metadata: Metadata = { title: "My progress — Exam Engineer" };
@@ -18,6 +19,7 @@ export default function DashboardPage() {
       total: p.questions,
     })),
     ...neetPapers().map((p) => ({ id: p.id, name: p.title, href: `/neet/${p.id}`, total: p.questions })),
+    ...ndaPapers().map((p) => ({ id: p.id, name: p.title, href: `/nda/${p.id}`, total: p.questions })),
     ...bitsatPapers().map((p) => ({ id: p.id, name: p.title, href: `/bitsat/${p.id}`, total: p.questions })),
     ...advancedChapters().map((c) => ({
       id: c.id,

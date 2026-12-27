@@ -49,6 +49,8 @@
   --advanced-tint: #fde5de;
   --neet: #0b6b7d;
   --neet-tint: #d9f0f3;
+  --nda: #66621a;
+  --nda-tint: #f0eed3;
   --bitsat: #6a43b5;
   --bitsat-tint: #ece5fa;
   --english: #80552f;
@@ -98,6 +100,8 @@
   --advanced-tint: #462f28;
   --neet: #86dfe4;
   --neet-tint: #1c4144;
+  --nda: #d9d68a;
+  --nda-tint: #3d3b20;
   --bitsat: #cbb5ff;
   --bitsat-tint: #3a3150;
   --english: #e0c09a;
@@ -145,8 +149,13 @@
 [data-tone="advanced"] { --tone: var(--advanced); --tone-tint: var(--advanced-tint); }
 [data-tone="neet"] { --tone: var(--neet); --tone-tint: var(--neet-tint); }
 [data-tone="bitsat"] { --tone: var(--bitsat); --tone-tint: var(--bitsat-tint); }
+[data-tone="nda"] { --tone: var(--nda); --tone-tint: var(--nda-tint); }
 [data-tone="english"] { --tone: var(--english); --tone-tint: var(--english-tint); }
 [data-tone="logical_reasoning"] { --tone: var(--reasoning); --tone-tint: var(--reasoning-tint); }
+[data-tone="general_science"] { --tone: var(--biology); --tone-tint: var(--biology-tint); }
+[data-tone="history_and_polity"] { --tone: var(--advanced); --tone-tint: var(--advanced-tint); }
+[data-tone="geography"] { --tone: var(--neet); --tone-tint: var(--neet-tint); }
+[data-tone="current_affairs"] { --tone: var(--bitsat); --tone-tint: var(--bitsat-tint); }
 
 @theme inline {
   --color-background: var(--bg);
