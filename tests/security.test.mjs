@@ -129,6 +129,7 @@ test("JEE Advanced, NEET, BITSAT, NDA and custom papers hold no answers", async 
     await call("/api/nda/papers/nda-2022-1-general-ability"),
     await call("/api/nda/papers/nda-2026-1-general-ability"),
     await call("/api/nda/papers/nda-2025-2-general-ability"),
+    await call("/api/nda/papers/nda-2025-1-general-ability"),
     await call("/api/nda/papers/nda-2023-2-general-ability"),
     await call("/api/nda/papers/nda-2024-2-general-ability"),
     await call("/api/nda/papers/nda-2024-1-general-ability"),
