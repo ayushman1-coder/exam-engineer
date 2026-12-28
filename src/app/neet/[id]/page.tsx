@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Sketch } from "@/components/Sketch";
 import { PaperPage } from "@/components/PaperPage";
+import { PracticeLink } from "@/components/PracticeStart";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { TestLauncher } from "@/components/advanced/TestLauncher";
 import { TYPE_LABEL, type AdvancedType } from "@/lib/advanced-types";
@@ -75,9 +75,15 @@ export default async function NeetPaperPage({ params }: Props) {
       progress={<PaperProgress id={info.id} total={info.questions} />}
       launcher={
         info.written ? (
-          <Link href={`/neet/${info.id}/practice`} className="btn btn-primary">
+          <PracticeLink
+            href={`/neet/${info.id}/practice`}
+            paperId={info.id}
+            facts={`${info.questions} written questions with model answers`}
+            written
+            className="btn btn-primary"
+          >
             Read questions and model answers
-          </Link>
+          </PracticeLink>
         ) : (
           <TestLauncher info={info} base="/neet" rules={rules(info)} />
         )
@@ -88,7 +94,7 @@ export default async function NeetPaperPage({ params }: Props) {
           key: subject,
           name: subjectLabel(subject),
           detail: info.written ? `${s.questions} questions` : `${s.questions} questions, ${s.marks} marks`,
-          href: `/neet/${info.id}/practice?subject=${subject}`,
+          practice: { href: `/neet/${info.id}/practice?subject=${subject}`, paperId: info.id, written: info.written },
         })),
       }}
       notes={notes}
