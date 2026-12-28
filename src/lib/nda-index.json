@@ -1346,6 +1346,70 @@
    }
   },
   {
+   "id": "nda-2015-2-mathematics",
+   "exam": "NDA",
+   "year": 2015,
+   "title": "NDA & NA (II) 2015: Mathematics",
+   "session": "UPSC NDA & NA Examination (II), 27 September 2015",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2015-2-general-ability",
+   "exam": "NDA",
+   "year": 2015,
+   "title": "NDA & NA (II) 2015: General Ability Test",
+   "session": "UPSC NDA & NA Examination (II), 27 September 2015",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 24,
+     "marks": 96
+    },
+    "chemistry": {
+     "questions": 16,
+     "marks": 64
+    },
+    "general_science": {
+     "questions": 11,
+     "marks": 44
+    },
+    "history_and_polity": {
+     "questions": 20,
+     "marks": 80
+    },
+    "geography": {
+     "questions": 23,
+     "marks": 92
+    },
+    "current_affairs": {
+     "questions": 6,
+     "marks": 24
+    }
+   }
+  },
+  {
    "id": "nda-2015-1-mathematics",
    "exam": "NDA",
    "year": 2015,
