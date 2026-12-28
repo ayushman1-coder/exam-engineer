@@ -1,7 +1,7 @@
 "use client";
 
 import clsx from "clsx";
-import { Atom, BookOpenText, ChartColumn, Landmark, Leaf, Moon, Search, Shield, SlidersHorizontal, Sun, Timer } from "lucide-react";
+import { Atom, BookOpenText, ChartColumn, Leaf, Moon, Search, Shield, SlidersHorizontal, Sun, Timer } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
@@ -14,7 +14,6 @@ const NAV = [
   { href: "/neet", label: "NEET", icon: Leaf, also: [] },
   { href: "/bitsat", label: "BITSAT", icon: Timer, also: [] },
   { href: "/nda", label: "NDA", icon: Shield, also: [] },
-  { href: "/ssc", label: "SSC", icon: Landmark, also: [] },
   { href: "/custom-test", label: "Custom test", short: "Custom", icon: SlidersHorizontal, also: [] },
   {
     href: "/dashboard",
@@ -29,7 +28,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || "/";
   const { theme, toggle } = useTheme();
   const inQuestionScreen =
-    pathname.startsWith("/attempt/") || /^\/(advanced|neet|bitsat|nda|ssc|custom-test)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname);
+    pathname.startsWith("/attempt/") || /^\/(advanced|neet|bitsat|nda|custom-test)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname);
   // Full screen belongs to the question screen only.
   useEffect(() => {
     if (!inQuestionScreen) return;
