@@ -194,6 +194,70 @@
    }
   },
   {
+   "id": "nda-2024-2-mathematics",
+   "exam": "NDA",
+   "year": 2024,
+   "title": "NDA & NA (II) 2024: Mathematics",
+   "session": "UPSC NDA & NA Examination (II), 1 September 2024",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2024-2-general-ability",
+   "exam": "NDA",
+   "year": 2024,
+   "title": "NDA & NA (II) 2024: General Ability Test",
+   "session": "UPSC NDA & NA Examination (II), 1 September 2024",
+   "questions": 150,
+   "marks": 596,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 26,
+     "marks": 100
+    },
+    "chemistry": {
+     "questions": 14,
+     "marks": 56
+    },
+    "general_science": {
+     "questions": 10,
+     "marks": 40
+    },
+    "history_and_polity": {
+     "questions": 17,
+     "marks": 68
+    },
+    "geography": {
+     "questions": 23,
+     "marks": 92
+    },
+    "current_affairs": {
+     "questions": 10,
+     "marks": 40
+    }
+   }
+  },
+  {
    "id": "nda-2024-1-mathematics",
    "exam": "NDA",
    "year": 2024,
