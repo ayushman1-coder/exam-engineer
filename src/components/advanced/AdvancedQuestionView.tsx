@@ -330,14 +330,8 @@ export function AdvancedQuestionView({
             </p>
           ) : null}
           {result.note ? <AdvancedText text={result.note} className="mt-2 text-sm text-muted" /> : null}
-          {result.solution ? (
-            <>
-              <h3 className="mt-5 mb-2">Solution</h3>
-              <RichText format={q.format} text={result.solution} />
-            </>
-          ) : (
-            <p className="mt-2 text-sm text-muted">A worked solution is not added for this question yet.</p>
-          )}
+          <h3 className="mt-5 mb-2">Solution</h3>
+          <RichText format={q.format} text={result.solution} />
         </div>
       ) : null}
     </div>
