@@ -36,13 +36,12 @@ import { marks, subjectLabel as label } from "@/lib/labels";
 
 type Mode = "practice" | "test";
 /** Which section the paper belongs to. NEET, BITSAT and NDA papers and custom tests use the same player. */
-export type Exam = "advanced" | "neet" | "bitsat" | "nda" | "ssc" | "custom";
+export type Exam = "advanced" | "neet" | "bitsat" | "nda" | "custom";
 const EXAM_NAME: Record<Exam, string> = {
   advanced: "JEE Advanced",
   neet: "NEET",
   bitsat: "BITSAT",
   nda: "NDA",
-  ssc: "SSC",
   custom: "Custom test",
 };
 
@@ -95,7 +94,7 @@ async function loadSet(id: string, chapter: boolean, exam: Exam): Promise<Questi
     const { chapter: c } = await apiGet<{ chapter: AdvancedPublicChapter }>(`/api/neet/chapters/${id}`);
     return { ...c, title: c.name, durationSeconds: 0 };
   }
-  if (exam === "neet" || exam === "bitsat" || exam === "nda" || exam === "ssc") {
+  if (exam === "neet" || exam === "bitsat" || exam === "nda") {
     const { paper: p } = await apiGet<{ paper: AdvancedPublicPaper & { title: string } }>(`/api/${exam}/papers/${id}`);
     return p;
   }
@@ -161,32 +160,7 @@ export function AdvancedPlayer({
     };
   }, [id, isTest, chapter, exam]);
 
-  const raw = paper?.questions[index];
-  const [lang, setLang] = useState<"en" | "hi">("en");
-  useEffect(() => {
-    try {
-      if (localStorage.getItem("question-lang") === "hi") setLang("hi");
-    } catch {
-      /* storage can be blocked */
-    }
-  }, []);
-  const chooseLang = (next: "en" | "hi") => {
-    setLang(next);
-    try {
-      localStorage.setItem("question-lang", next);
-    } catch {
-      /* storage can be blocked */
-    }
-  };
-  const hasHindi = useMemo(() => !!paper?.questions.some((x) => x.hi), [paper]);
-  const q =
-    raw && lang === "hi" && raw.hi
-      ? {
-          ...raw,
-          stem: raw.hi.stem || raw.stem,
-          options: raw.options.map((o, i) => ({ ...o, text: raw.hi!.options[i] ?? o.text })),
-        }
-      : raw;
+  const q = paper?.questions[index];
   const submitted = Boolean(test?.submitted);
   const responses = isTest ? test?.responses || {} : practice.responses;
   const response = (q && responses[q.id]) || {};
@@ -405,11 +379,7 @@ export function AdvancedPlayer({
 
   const answeredCount = paper.questions.filter((x) => isAnswered(responses[x.id])).length;
   const checkedCount = Object.keys(practice.checked).length;
-  const basePassage = q.passageId ? paper.passages[q.passageId] : null;
-  const passage =
-    basePassage && lang === "hi" && (raw?.hi?.passage || basePassage.textHi)
-      ? { ...basePassage, text: raw?.hi?.passage || basePassage.textHi! }
-      : basePassage;
+  const passage = q.passageId ? paper.passages[q.passageId] : null;
   const written = q.type === "descriptive";
   const legend =
     isTest && !submitted
@@ -639,28 +609,6 @@ export function AdvancedPlayer({
         ) : null}
         {submitted && !report ? <Loading label="Loading your result" rows={2} /> : null}
 
-        {shown.length && hasHindi ? (
-          <div role="group" aria-label="Language of the question" className="flex justify-end gap-1">
-            {(
-              [
-                ["en", "English"],
-                ["hi", "हिंदी"],
-              ] as const
-            ).map(([key, text]) => (
-              <button
-                key={key}
-                type="button"
-                lang={key}
-                className="chip"
-                data-tone="ssc"
-                aria-pressed={lang === key}
-                onClick={() => chooseLang(key)}
-              >
-                {text}
-              </button>
-            ))}
-          </div>
-        ) : null}
         {shown.length ? (
           <AdvancedQuestionView
             key={q.id}

@@ -51,8 +51,6 @@
   --neet-tint: #d9f0f3;
   --nda: #66621a;
   --nda-tint: #f0eed3;
-  --ssc: #1f5f8b;
-  --ssc-tint: #dcebf6;
   --bitsat: #6a43b5;
   --bitsat-tint: #ece5fa;
   --english: #80552f;
@@ -104,8 +102,6 @@
   --neet-tint: #1c4144;
   --nda: #d9d68a;
   --nda-tint: #3d3b20;
-  --ssc: #9fd0f2;
-  --ssc-tint: #1d3546;
   --bitsat: #cbb5ff;
   --bitsat-tint: #3a3150;
   --english: #e0c09a;
@@ -154,10 +150,6 @@
 [data-tone="neet"] { --tone: var(--neet); --tone-tint: var(--neet-tint); }
 [data-tone="bitsat"] { --tone: var(--bitsat); --tone-tint: var(--bitsat-tint); }
 [data-tone="nda"] { --tone: var(--nda); --tone-tint: var(--nda-tint); }
-[data-tone="ssc"] { --tone: var(--ssc); --tone-tint: var(--ssc-tint); }
-[data-tone="general_awareness"] { --tone: var(--advanced); --tone-tint: var(--advanced-tint); }
-[data-tone="quantitative_aptitude"] { --tone: var(--mathematics); --tone-tint: var(--mathematics-tint); }
-[data-tone="reasoning"] { --tone: var(--reasoning); --tone-tint: var(--reasoning-tint); }
 [data-tone="english"] { --tone: var(--english); --tone-tint: var(--english-tint); }
 [data-tone="logical_reasoning"] { --tone: var(--reasoning); --tone-tint: var(--reasoning-tint); }
 [data-tone="general_science"] { --tone: var(--biology); --tone-tint: var(--biology-tint); }

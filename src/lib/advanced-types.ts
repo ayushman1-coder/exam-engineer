@@ -22,7 +22,7 @@ export const TYPE_LABEL: Record<AdvancedType, string> = {
 
 export type AdvancedImage = { url: string; alt: string; w: number; h: number };
 export type AdvancedOption = { key: string; text: string | null; image: AdvancedImage | null };
-export type AdvancedPassage = { text: string; images: AdvancedImage[]; note?: string | null; textHi?: string };
+export type AdvancedPassage = { text: string; images: AdvancedImage[]; note?: string | null };
 
 export type AdvancedMarking = {
   full: number;
@@ -67,8 +67,6 @@ export type AdvancedPublicQuestion = {
   source?: string;
   /** JEE Main text needs the clean-up in MathText. The other exams are clean Markdown. */
   format?: "main";
-  /** The same question in Hindi (SSC papers). Options follow the order of `options`. */
-  hi?: { stem: string; options: (string | null)[]; passage?: string };
 };
 
 export type AdvancedQuestion = AdvancedPublicQuestion & {
