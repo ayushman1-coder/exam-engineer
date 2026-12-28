@@ -1,17 +1,17 @@
 "use client";
 
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Dialog } from "@/components/ui/Dialog";
 import { ModeChoice } from "@/components/PaperPage";
+import { PracticeLink } from "@/components/PracticeStart";
 import { loadSummary, loadTest, type TestState } from "@/lib/advanced-progress";
 import { enterFullscreenIfWanted } from "@/lib/fullscreen";
 import { durationText } from "@/lib/duration";
 
 type PaperFacts = { id: string; questions: number; marks: number; durationSeconds: number };
 
-/** Practice and test buttons. The instructions come before a new test starts. */
+/** Practice and test buttons. Both ask first when they start something new. */
 export function TestLauncher({
   info,
   base = "/advanced",
@@ -39,9 +39,14 @@ export function TestLauncher({
     <>
       <ModeChoice
         practice={
-          <Link href={`${base}/${info.id}/practice`} className="btn btn-primary" onClick={enterFullscreenIfWanted}>
+          <PracticeLink
+            href={`${base}/${info.id}/practice`}
+            paperId={info.id}
+            facts={`${info.questions} questions, ${info.marks} marks`}
+            className="btn btn-primary"
+          >
             {practised ? "Continue practice" : "Start practice"}
-          </Link>
+          </PracticeLink>
         }
         test={
           <button

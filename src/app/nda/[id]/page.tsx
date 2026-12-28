@@ -44,7 +44,7 @@ export default async function NdaPaperPage({ params }: Props) {
           key: subject,
           name: subjectLabel(subject),
           detail: `${s.questions} questions, ${s.marks} marks`,
-          href: `/nda/${info.id}/practice?subject=${subject}`,
+          practice: { href: `/nda/${info.id}/practice?subject=${subject}`, paperId: info.id },
         })),
       }}
       notes={[

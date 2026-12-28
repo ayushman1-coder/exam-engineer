@@ -6,12 +6,13 @@ import { deviceAttempts, type DeviceAttempt } from "@/lib/attempt-state";
 import { enterFullscreenIfWanted, leaveFullscreen } from "@/lib/fullscreen";
 import { startAttempt } from "@/lib/start-attempt";
 import { ModeChoice } from "./PaperPage";
+import { PracticeDialog } from "./PracticeStart";
 import { Dialog } from "./ui/Dialog";
 
 /** Practice and test buttons of a JEE Main paper. */
-export function MainLauncher({ paperId, title, seconds, rules }: { paperId: string; title: string; seconds: number; rules: string[] }) {
+export function MainLauncher({ paperId, title, questions, seconds, rules }: { paperId: string; title: string; questions: string; seconds: number; rules: string[] }) {
   const router = useRouter();
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState<"practice" | "test" | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [unfinished, setUnfinished] = useState<DeviceAttempt[]>([]);
@@ -40,7 +41,7 @@ export function MainLauncher({ paperId, title, seconds, rules }: { paperId: stri
       leaveFullscreen();
       setError(e instanceof Error ? e.message : "The paper did not open. Please try again.");
       setBusy(false);
-      setOpen(false);
+      setOpen(null);
     }
   }
 
@@ -66,15 +67,16 @@ export function MainLauncher({ paperId, title, seconds, rules }: { paperId: stri
   return (
     <div className="space-y-3">
       <ModeChoice
-        practice={button("practice", "Start practice", () => start("practice"))}
-        test={button("test", "Start test", () => setOpen(true))}
+        practice={button("practice", "Start practice", () => setOpen("practice"))}
+        test={button("test", "Start test", () => setOpen("test"))}
       />
       {error ? (
         <p role="alert" className="text-danger">
           {error}
         </p>
       ) : null}
-      <Dialog open={open} onClose={() => setOpen(false)} title="Before you start">
+      <PracticeDialog open={open === "practice"} onClose={() => setOpen(null)} onStart={() => start("practice")} facts={questions} busy={busy} />
+      <Dialog open={open === "test"} onClose={() => setOpen(null)} title="Before you start">
         <ul className="mt-4 list-disc space-y-2 pl-5">
           {rules.map((r) => (
             <li key={r}>{r}</li>
@@ -83,7 +85,7 @@ export function MainLauncher({ paperId, title, seconds, rules }: { paperId: stri
           <li>Press Save and next to keep an answer. Mark a question for review to come back to it.</li>
         </ul>
         <div className="mt-6 flex justify-end gap-2">
-          <button type="button" className="btn btn-ghost" onClick={() => setOpen(false)}>
+          <button type="button" className="btn btn-ghost" onClick={() => setOpen(null)}>
             Cancel
           </button>
           <button type="button" className="btn btn-primary" disabled={busy} onClick={() => start("test")}>

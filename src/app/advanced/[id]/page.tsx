@@ -35,7 +35,7 @@ export default async function AdvancedPaperPage({ params }: Props) {
           key: subject,
           name: subjectLabel(subject),
           detail: `${s.questions} questions, ${s.marks} marks`,
-          href: `/advanced/${info.id}/practice?subject=${subject}`,
+          practice: { href: `/advanced/${info.id}/practice?subject=${subject}`, paperId: info.id },
         })),
       }}
       notes={Object.entries(info.types).map(([type, n]) => `${TYPE_LABEL[type as AdvancedType]}: ${n}`)}

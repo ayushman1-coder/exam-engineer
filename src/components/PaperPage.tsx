@@ -1,6 +1,9 @@
-import Link from "next/link";
 import { FullscreenChoice } from "@/components/FullscreenChoice";
+import { PracticeLink } from "@/components/PracticeStart";
 import { PageHeader } from "@/components/ui/PageHeader";
+
+/** Where a part's practice opens, and the paper that its progress belongs to. */
+type PartPractice = { href: string; paperId: string; written?: boolean };
 
 /** One paper: what it is, how to take it, and what is in it. The same for every exam. */
 export function PaperPage({
@@ -22,7 +25,7 @@ export function PaperPage({
   /** The exam, for its colour. */
   tone: "main" | "advanced" | "neet" | "bitsat" | "nda";
   launcher: React.ReactNode;
-  parts: { title: string; rows: Array<{ key: string; name: string; detail: string; href?: string }> };
+  parts: { title: string; rows: Array<{ key: string; name: string; detail: string; practice?: PartPractice }> };
   notes?: string[];
 }) {
   return (
@@ -47,10 +50,10 @@ export function PaperPage({
               );
               return (
                 <li key={r.key} data-tone={r.key}>
-                  {r.href ? (
-                    <Link href={r.href} className="row">
+                  {r.practice ? (
+                    <PracticeLink {...r.practice} facts={`${r.name}: ${r.detail}`} className="row">
                       {body}
-                    </Link>
+                    </PracticeLink>
                   ) : (
                     <div className="row">{body}</div>
                   )}

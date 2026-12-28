@@ -35,6 +35,7 @@ export default async function Page({ params }: Props) {
         <MainLauncher
           paperId={paper.id}
           title={`${name}, ${sittingLabel(paper).toLowerCase()}`}
+          questions={count(paper.question_count, "question")}
           seconds={SECONDS}
           rules={[
             `${count(paper.question_count, "question")} in ${durationText(SECONDS)}.`,

@@ -42,7 +42,7 @@ export default async function BitsatPaperPage({ params }: Props) {
           key: subject,
           name: subjectLabel(subject),
           detail: `${s.questions} questions, ${s.marks} marks`,
-          href: `/bitsat/${info.id}/practice?subject=${subject}`,
+          practice: { href: `/bitsat/${info.id}/practice?subject=${subject}`, paperId: info.id },
         })),
       }}
       notes={[
