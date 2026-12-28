@@ -76,6 +76,7 @@ test("question files cannot be opened directly", async () => {
     "/__catalog/bitsat/bitsat-2024.json.gz",
     "/__catalog/nda/nda-practice-1-mathematics.json.gz",
     "/__catalog/nda/nda-2021-1-mathematics.json.gz",
+    "/__catalog/nda/chapters/nda-mathematics-probability.json.gz",
     "/__catalog/nda/nda-2021-2-general-ability.json.gz",
     "/__catalog/%61dvanced/2026-paper-1.json.gz",
     "/%5f_catalog/custom-index.json.gz",
@@ -140,6 +141,9 @@ test("JEE Advanced, NEET, BITSAT, NDA and custom papers hold no answers", async 
     await call("/api/nda/papers/nda-2009-1-general-ability"),
     await call("/api/nda/papers/nda-2026-2-general-ability"),
     await call("/api/neet/chapters/neet-physics-units-and-dimensions"),
+    await call("/api/bitsat/chapters/bitsat-physics-units-and-dimensions"),
+    await call("/api/nda/chapters/nda-mathematics-probability"),
+    await call("/api/nda/chapters/nda-english-reading-comprehension"),
     await call("/api/custom/questions", { method: "POST", body: { ids: custom.data.ids } }),
   ]) {
     assert.equal(res.status, 200, res.text.slice(0, 200));
@@ -211,7 +215,7 @@ test("bad input is refused without an internal error", async () => {
     assert.ok(res.status >= 400 && res.status < 500, `${path} ${JSON.stringify(options).slice(0, 90)} gave ${res.status}`);
     assert.ok(!/node_modules|at .*\.js:\d|stack/i.test(res.text), "no stack trace");
   }
-  for (const path of ["/api/neet/chapters/..%2F..%2Fcustom-index", "/api/advanced/papers/..%2F..%2Fbank", "/api/neet/papers/nope", "/api/bitsat/papers/nope", "/api/nda/papers/nope", "/api/media/..%2F..%2Fpackage.json", "/api/media/%E0%A4%A"]) {
+  for (const path of ["/api/neet/chapters/..%2F..%2Fcustom-index", "/api/advanced/papers/..%2F..%2Fbank", "/api/neet/papers/nope", "/api/bitsat/papers/nope", "/api/nda/papers/nope", "/api/bitsat/chapters/nope", "/api/nda/chapters/..%2F..%2Fcustom-index", "/api/media/..%2F..%2Fpackage.json", "/api/media/%E0%A4%A"]) {
     const res = await call(path);
     assert.ok(res.status >= 400 && res.status < 500, `${path} gave ${res.status}`);
   }

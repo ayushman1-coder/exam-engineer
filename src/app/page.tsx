@@ -7,9 +7,10 @@ import { Sketch, SUBJECT_SKETCH } from "@/components/Sketch";
 import { StreakLine } from "@/components/StudyDays";
 import { advancedChapters, advancedPapers } from "@/lib/advanced";
 import dailyIds from "@/lib/daily-questions.json";
-import { bitsatPapers } from "@/lib/bitsat";
+import { bitsatChapterPages, bitsatPapers } from "@/lib/bitsat";
 import { catalogChapters, catalogPaperList } from "@/lib/catalog";
 import { count, subjectLabel } from "@/lib/labels";
+import { ndaChapterPages } from "@/lib/nda";
 import { neetChapters, neetPapers } from "@/lib/neet";
 
 function sheetRows(): SheetRow[] {
@@ -51,22 +52,20 @@ function sheetRows(): SheetRow[] {
   });
 }
 
-function chapterCount(exam: "main" | "advanced" | "neet", subject: string) {
+type ChapterExam = "main" | "advanced" | "neet" | "bitsat" | "nda";
+
+function chapterCount(exam: ChapterExam, subject: string) {
   if (exam === "main") return catalogChapters(subject).length;
   if (exam === "advanced") return advancedChapters().filter((c) => c.subject === subject).length;
-  return neetChapters().filter((c) => c.subject === subject).length;
+  const chapters = { neet: neetChapters, bitsat: bitsatChapterPages, nda: ndaChapterPages }[exam]();
+  return chapters.filter((c) => c.subject === subject).length;
 }
 
 function subjects() {
-  const set = (exam: "main" | "advanced" | "neet", subject: string, href: string, label: string) => ({
+  const set = (exam: ChapterExam, subject: string, href: string, label: string) => ({
     href,
     label,
     note: count(chapterCount(exam, subject), "chapter"),
-  });
-  const bitsat = (subject: string) => ({
-    href: `/bitsat?subject=${subject}`,
-    label: "BITSAT",
-    note: count(bitsatPapers().length, "practice paper"),
   });
   return [
     {
@@ -75,7 +74,8 @@ function subjects() {
         set("main", "physics", "/chapters?subject=physics", "JEE Main"),
         set("advanced", "physics", "/advanced/chapters?subject=physics", "JEE Advanced"),
         set("neet", "physics", "/neet/chapters?subject=physics", "NEET"),
-        bitsat("physics"),
+        set("bitsat", "physics", "/bitsat/chapters?subject=physics", "BITSAT"),
+        set("nda", "physics", "/nda/chapters?subject=physics", "NDA"),
       ],
     },
     {
@@ -84,7 +84,8 @@ function subjects() {
         set("main", "chemistry", "/chapters?subject=chemistry", "JEE Main"),
         set("advanced", "chemistry", "/advanced/chapters?subject=chemistry", "JEE Advanced"),
         set("neet", "chemistry", "/neet/chapters?subject=chemistry", "NEET"),
-        bitsat("chemistry"),
+        set("bitsat", "chemistry", "/bitsat/chapters?subject=chemistry", "BITSAT"),
+        set("nda", "chemistry", "/nda/chapters?subject=chemistry", "NDA"),
       ],
     },
     {
@@ -92,7 +93,8 @@ function subjects() {
       links: [
         set("main", "mathematics", "/chapters?subject=mathematics", "JEE Main"),
         set("advanced", "mathematics", "/advanced/chapters?subject=mathematics", "JEE Advanced"),
-        bitsat("mathematics"),
+        set("bitsat", "mathematics", "/bitsat/chapters?subject=mathematics", "BITSAT"),
+        set("nda", "mathematics", "/nda/chapters?subject=mathematics", "NDA"),
       ],
     },
     {

@@ -27,7 +27,11 @@ export default async function NdaPaperPage({ params }: Props) {
       tone="nda"
       sketch={<Sketch name="compass" />}
       title={info.title}
-      back={{ href: "/nda", label: "All NDA papers" }}
+      back={
+        info.year
+          ? { href: `/nda/years/${info.year}`, label: `NDA ${info.year}` }
+          : { href: "/nda/practice-papers", label: "NDA practice papers" }
+      }
       facts={
         <>
           <p>{info.session}</p>

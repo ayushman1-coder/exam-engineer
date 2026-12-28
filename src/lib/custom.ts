@@ -45,6 +45,7 @@ export const customFilterSchema = z.object({
   chapters: z.array(z.string().max(100)).max(300).default([]),
   years: z.array(z.number().int()).max(60).default([]),
   types: z.array(z.enum(CUSTOM_TYPES)).max(4).default([]),
+  papers: z.array(z.string().max(60)).max(100).optional(),
 });
 const size = z.number().int().min(0).max(MAX_CUSTOM).default(0);
 export const customCountsSchema = z
@@ -56,12 +57,13 @@ export const customCountsSchema = z
 export const customIdsSchema = z.array(z.string().min(3).max(120)).min(1).max(MAX_CUSTOM);
 
 function matcher(f: CustomFilters) {
-  return ([exam, , , subject, chapter, year, type]: Row) => {
+  return ([exam, , pack, subject, chapter, year, type]: Row) => {
     // JEE Main keeps its papers and its chapters apart: never count a question twice.
     if (exam === "main" && (chapter != null) !== f.chapters.length > 0) return false;
     if (f.chapters.length && (!chapter || !f.chapters.includes(chapter))) return false;
     if (f.subjects.length && !f.subjects.includes(subject)) return false;
     if (f.years.length && !f.years.includes(year)) return false;
+    if (f.papers?.length && !f.papers.includes(pack)) return false;
     return !f.types.length || (f.types as string[]).includes(type);
   };
 }
@@ -70,6 +72,13 @@ export async function countCustom(filters: CustomFilters): Promise<ExamCounts> {
   const out: ExamCounts = perExam(() => 0);
   const matches = matcher(filters);
   for (const row of await indexRows()) if (matches(row)) out[row[0]] += 1;
+  return out;
+}
+
+/** How many questions of one chapter each paper of an exam has, without the ones that cannot be marked. */
+export async function chapterPaperCounts(exam: ExamKey, chapter: string): Promise<Map<string, number>> {
+  const out = new Map<string, number>();
+  for (const [e, , pack, , c] of await indexRows()) if (e === exam && c === chapter) out.set(pack, (out.get(pack) || 0) + 1);
   return out;
 }
 

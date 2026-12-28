@@ -237,7 +237,7 @@
   {
    "id": "mathematics-number-systems",
    "subject": "mathematics",
-   "name": "Number systems",
+   "name": "Number Systems",
    "questions": [
     "nda-practice-1-mathematics_MAT_Q8",
     "nda-practice-2-mathematics_MAT_Q9",
@@ -421,7 +421,6 @@
     "nda-2010-1-mathematics_MAT_Q8",
     "nda-2010-1-mathematics_MAT_Q14",
     "nda-2010-1-mathematics_MAT_Q26",
-    "nda-2010-1-mathematics_MAT_Q28",
     "nda-2010-1-mathematics_MAT_Q29",
     "nda-2010-1-mathematics_MAT_Q32",
     "nda-2010-1-mathematics_MAT_Q71",
@@ -679,7 +678,8 @@
     "nda-2009-2-mathematics_MAT_Q110",
     "nda-2009-1-mathematics_MAT_Q16",
     "nda-2009-1-mathematics_MAT_Q20",
-    "nda-2009-1-mathematics_MAT_Q31"
+    "nda-2009-1-mathematics_MAT_Q31",
+    "nda-2011-2-mathematics_MAT_Q120"
    ]
   },
   {
@@ -867,15 +867,11 @@
     "nda-2026-2-mathematics_MAT_Q19",
     "nda-2026-2-mathematics_MAT_Q21",
     "nda-2026-1-mathematics_MAT_Q18",
-    "nda-2025-2-mathematics_MAT_Q10",
-    "nda-2025-2-mathematics_MAT_Q12",
     "nda-2025-2-mathematics_MAT_Q15",
-    "nda-2025-2-mathematics_MAT_Q39",
     "nda-2025-2-mathematics_MAT_Q40",
     "nda-2025-2-mathematics_MAT_Q45",
     "nda-2023-2-mathematics_MAT_Q8",
     "nda-2023-2-mathematics_MAT_Q9",
-    "nda-2023-2-mathematics_MAT_Q17",
     "nda-2023-2-mathematics_MAT_Q18",
     "nda-2022-2-mathematics_MAT_Q6",
     "nda-2022-2-mathematics_MAT_Q7",
@@ -1082,7 +1078,13 @@
     "nda-2009-1-mathematics_MAT_Q27",
     "nda-2009-1-mathematics_MAT_Q32",
     "nda-2009-1-mathematics_MAT_Q42",
-    "nda-2009-1-mathematics_MAT_Q43"
+    "nda-2009-1-mathematics_MAT_Q43",
+    "nda-2010-1-mathematics_MAT_Q28",
+    "nda-2011-2-mathematics_MAT_Q6",
+    "nda-2025-2-mathematics_MAT_Q12",
+    "nda-2023-2-mathematics_MAT_Q17",
+    "nda-2025-2-mathematics_MAT_Q10",
+    "nda-2025-2-mathematics_MAT_Q39"
    ]
   },
   {
@@ -1637,7 +1639,6 @@
     "nda-2012-1-mathematics_MAT_Q19",
     "nda-2012-1-mathematics_MAT_Q31",
     "nda-2012-1-mathematics_MAT_Q104",
-    "nda-2011-2-mathematics_MAT_Q6",
     "nda-2011-2-mathematics_MAT_Q23",
     "nda-2011-2-mathematics_MAT_Q56",
     "nda-2011-2-mathematics_MAT_Q59",
@@ -2171,7 +2172,10 @@
     "nda-2010-1-mathematics_MAT_Q84",
     "nda-2009-2-mathematics_MAT_Q48",
     "nda-2009-1-mathematics_MAT_Q82",
-    "nda-2009-1-mathematics_MAT_Q117"
+    "nda-2009-1-mathematics_MAT_Q117",
+    "nda-2017-2-mathematics_MAT_Q70",
+    "nda-2017-2-mathematics_MAT_Q83",
+    "nda-2017-2-mathematics_MAT_Q85"
    ]
   },
   {
@@ -2245,12 +2249,9 @@
     "nda-2017-2-mathematics_MAT_Q63",
     "nda-2017-2-mathematics_MAT_Q66",
     "nda-2017-2-mathematics_MAT_Q68",
-    "nda-2017-2-mathematics_MAT_Q70",
     "nda-2017-2-mathematics_MAT_Q73",
     "nda-2017-2-mathematics_MAT_Q79",
     "nda-2017-2-mathematics_MAT_Q82",
-    "nda-2017-2-mathematics_MAT_Q83",
-    "nda-2017-2-mathematics_MAT_Q85",
     "nda-2017-1-mathematics_MAT_Q79",
     "nda-2017-1-mathematics_MAT_Q80",
     "nda-2017-1-mathematics_MAT_Q89",
@@ -2859,7 +2860,6 @@
     "nda-2011-2-mathematics_MAT_Q117",
     "nda-2011-2-mathematics_MAT_Q118",
     "nda-2011-2-mathematics_MAT_Q119",
-    "nda-2011-2-mathematics_MAT_Q120",
     "nda-2010-2-mathematics_MAT_Q102",
     "nda-2010-2-mathematics_MAT_Q103",
     "nda-2010-2-mathematics_MAT_Q104",
@@ -3115,7 +3115,7 @@
   {
    "id": "english-reading-comprehension",
    "subject": "english",
-   "name": "Reading comprehension",
+   "name": "Reading Comprehension",
    "questions": [
     "nda-practice-1-general-ability_ENG_Q1",
     "nda-practice-1-general-ability_ENG_Q2",
@@ -3684,7 +3684,7 @@
   {
    "id": "english-idioms-and-phrases",
    "subject": "english",
-   "name": "Idioms and phrases",
+   "name": "Idioms and Phrases",
    "questions": [
     "nda-practice-1-general-ability_ENG_Q25",
     "nda-practice-1-general-ability_ENG_Q26",
@@ -3776,7 +3776,7 @@
   {
    "id": "english-spotting-errors",
    "subject": "english",
-   "name": "Spotting errors",
+   "name": "Spotting Errors",
    "questions": [
     "nda-practice-1-general-ability_ENG_Q32",
     "nda-practice-1-general-ability_ENG_Q33",
@@ -3978,7 +3978,7 @@
   {
    "id": "english-fill-in-the-blanks",
    "subject": "english",
-   "name": "Fill in the blanks",
+   "name": "Fill in the Blanks",
    "questions": [
     "nda-practice-1-general-ability_ENG_Q40",
     "nda-practice-1-general-ability_ENG_Q41",
@@ -4140,7 +4140,7 @@
   {
    "id": "english-sentence-order",
    "subject": "english",
-   "name": "Sentence order",
+   "name": "Sentence Order",
    "questions": [
     "nda-practice-1-general-ability_ENG_Q47",
     "nda-practice-1-general-ability_ENG_Q48",
@@ -4371,7 +4371,6 @@
    "name": "Laws of Motion",
    "questions": [
     "nda-practice-1-general-ability_PHY_Q53",
-    "nda-practice-1-general-ability_PHY_Q54",
     "nda-practice-2-general-ability_PHY_Q56",
     "nda-practice-2-general-ability_PHY_Q57",
     "nda-2026-2-general-ability_PHY_Q51",
@@ -4989,7 +4988,9 @@
     "nda-2009-1-general-ability_CHE_Q65",
     "nda-2009-1-general-ability_CHE_Q66",
     "nda-2009-1-general-ability_CHE_Q68",
-    "nda-2009-1-general-ability_CHE_Q70"
+    "nda-2009-1-general-ability_CHE_Q70",
+    "nda-2021-2-general-ability_CHE_Q83",
+    "nda-2017-2-general-ability_CHE_Q118"
    ]
   },
   {
@@ -5038,7 +5039,6 @@
     "nda-2022-2-general-ability_CHE_Q69",
     "nda-2021-2-general-ability_CHE_Q84",
     "nda-2021-2-general-ability_CHE_Q124",
-    "nda-2021-1-general-ability_CHE_Q61",
     "nda-2021-1-general-ability_CHE_Q84",
     "nda-2021-1-general-ability_CHE_Q100",
     "nda-2020-1-general-ability_CHE_Q71",
@@ -5130,7 +5130,6 @@
     "nda-practice-1-general-ability_CHE_Q84",
     "nda-practice-2-general-ability_CHE_Q83",
     "nda-practice-2-general-ability_CHE_Q89",
-    "nda-2023-2-general-ability_CHE_Q56",
     "nda-2023-2-general-ability_CHE_Q57",
     "nda-2023-2-general-ability_CHE_Q64",
     "nda-2023-2-general-ability_CHE_Q91",
@@ -5142,7 +5141,6 @@
     "nda-2021-1-general-ability_CHE_Q60",
     "nda-2019-1-general-ability_CHE_Q101",
     "nda-2013-2-general-ability_CHE_Q66",
-    "nda-2013-2-general-ability_CHE_Q67",
     "nda-2013-2-general-ability_CHE_Q147"
    ]
   },
@@ -5161,7 +5159,9 @@
     "nda-2010-1-general-ability_CHE_Q138",
     "nda-2010-1-general-ability_CHE_Q146",
     "nda-2010-1-general-ability_CHE_Q148",
-    "nda-2009-2-general-ability_CHE_Q134"
+    "nda-2009-2-general-ability_CHE_Q134",
+    "nda-2013-2-general-ability_CHE_Q67",
+    "nda-2023-2-general-ability_CHE_Q56"
    ]
   },
   {
@@ -5196,7 +5196,6 @@
     "nda-2022-1-general-ability_CHE_Q88",
     "nda-2022-1-general-ability_CHE_Q89",
     "nda-2021-2-general-ability_CHE_Q82",
-    "nda-2021-2-general-ability_CHE_Q83",
     "nda-2021-1-general-ability_CHE_Q58",
     "nda-2021-1-general-ability_CHE_Q81",
     "nda-2020-1-general-ability_CHE_Q73",
@@ -5209,7 +5208,6 @@
     "nda-2019-1-general-ability_CHE_Q65",
     "nda-2018-1-general-ability_CHE_Q63",
     "nda-2018-1-general-ability_CHE_Q64",
-    "nda-2017-2-general-ability_CHE_Q118",
     "nda-2017-1-general-ability_CHE_Q58",
     "nda-2013-2-general-ability_CHE_Q140",
     "nda-2013-2-general-ability_CHE_Q141",
@@ -5247,7 +5245,7 @@
   {
    "id": "general-science-cells-and-tissues",
    "subject": "general_science",
-   "name": "Cells and tissues",
+   "name": "Cells and Tissues",
    "questions": [
     "nda-practice-1-general-ability_SCI_Q91",
     "nda-practice-2-general-ability_SCI_Q96",
@@ -5285,7 +5283,6 @@
     "nda-2018-2-general-ability_GSC_Q58",
     "nda-2018-2-general-ability_GSC_Q60",
     "nda-2018-1-general-ability_GSC_Q70",
-    "nda-2018-1-general-ability_GSC_Q73",
     "nda-2018-1-general-ability_GSC_Q74",
     "nda-2018-1-general-ability_GSC_Q90",
     "nda-2018-1-general-ability_GSC_Q92",
@@ -5304,7 +5301,7 @@
   {
    "id": "general-science-human-body",
    "subject": "general_science",
-   "name": "The human body",
+   "name": "The Human Body",
    "questions": [
     "nda-practice-1-general-ability_SCI_Q92",
     "nda-practice-1-general-ability_SCI_Q93",
@@ -5380,7 +5377,7 @@
   {
    "id": "general-science-nutrition-and-health",
    "subject": "general_science",
-   "name": "Nutrition and health",
+   "name": "Nutrition and Health",
    "questions": [
     "nda-practice-1-general-ability_SCI_Q94",
     "nda-practice-1-general-ability_SCI_Q95",
@@ -5687,16 +5684,13 @@
     "nda-2018-2-general-ability_HIS_Q53",
     "nda-2018-2-general-ability_HIS_Q129",
     "nda-2018-2-general-ability_HIS_Q131",
-    "nda-2018-2-general-ability_HIS_Q137",
     "nda-2018-2-general-ability_HIS_Q139",
     "nda-2018-2-general-ability_HIS_Q142",
     "nda-2018-2-general-ability_HIS_Q149",
-    "nda-2018-2-general-ability_HIS_Q150",
     "nda-2018-1-general-ability_HIS_Q127",
     "nda-2018-1-general-ability_HIS_Q128",
     "nda-2018-1-general-ability_HIS_Q129",
     "nda-2018-1-general-ability_HIS_Q130",
-    "nda-2017-2-general-ability_HIS_Q55",
     "nda-2017-2-general-ability_HIS_Q56",
     "nda-2017-2-general-ability_HIS_Q86",
     "nda-2017-2-general-ability_HIS_Q88",
@@ -5729,13 +5723,14 @@
     "nda-2010-2-general-ability_HIS_Q83",
     "nda-2010-2-general-ability_HIS_Q86",
     "nda-2010-1-general-ability_HIS_Q75",
-    "nda-2009-1-general-ability_HIS_Q129"
+    "nda-2009-1-general-ability_HIS_Q129",
+    "nda-2020-1-general-ability_HIS_Q113"
    ]
   },
   {
    "id": "history-and-polity-freedom-movement",
    "subject": "history_and_polity",
-   "name": "Freedom movement",
+   "name": "Freedom Movement",
    "questions": [
     "nda-practice-1-general-ability_HIS_Q110",
     "nda-practice-1-general-ability_HIS_Q111",
@@ -5827,13 +5822,16 @@
     "nda-2009-2-general-ability_HIS_Q149",
     "nda-2009-1-general-ability_HIS_Q131",
     "nda-2009-1-general-ability_HIS_Q133",
-    "nda-2009-1-general-ability_HIS_Q134"
+    "nda-2009-1-general-ability_HIS_Q134",
+    "nda-2017-2-general-ability_HIS_Q55",
+    "nda-2018-2-general-ability_HIS_Q137",
+    "nda-2018-2-general-ability_HIS_Q150"
    ]
   },
   {
    "id": "history-and-polity-world-history",
    "subject": "history_and_polity",
-   "name": "World history",
+   "name": "World History",
    "questions": [
     "nda-practice-1-general-ability_HIS_Q115",
     "nda-practice-2-general-ability_HIS_Q116",
@@ -5861,7 +5859,6 @@
     "nda-2020-1-general-ability_HIS_Q54",
     "nda-2020-1-general-ability_HIS_Q85",
     "nda-2020-1-general-ability_HIS_Q102",
-    "nda-2020-1-general-ability_HIS_Q113",
     "nda-2019-2-general-ability_HIS_Q110",
     "nda-2019-2-general-ability_HIS_Q111",
     "nda-2019-2-general-ability_HIS_Q119",
@@ -6013,7 +6010,7 @@
   {
    "id": "geography-earth-and-maps",
    "subject": "geography",
-   "name": "The Earth and maps",
+   "name": "The Earth and Maps",
    "questions": [
     "nda-practice-1-general-ability_GEO_Q121",
     "nda-practice-1-general-ability_GEO_Q122",
@@ -6039,8 +6036,6 @@
     "nda-2021-1-general-ability_GEO_Q113",
     "nda-2021-1-general-ability_GEO_Q120",
     "nda-2019-2-general-ability_GEO_Q106",
-    "nda-2019-2-general-ability_GEO_Q130",
-    "nda-2019-2-general-ability_GEO_Q131",
     "nda-2019-1-general-ability_GEO_Q91",
     "nda-2017-2-general-ability_GEO_Q98",
     "nda-2017-2-general-ability_GEO_Q141",
@@ -6074,7 +6069,6 @@
     "nda-practice-2-general-ability_GEO_Q125",
     "nda-practice-2-general-ability_GEO_Q126",
     "nda-practice-2-general-ability_GEO_Q128",
-    "nda-2026-2-general-ability_GEO_Q103",
     "nda-2026-2-general-ability_GEO_Q105",
     "nda-2026-2-general-ability_GEO_Q107",
     "nda-2026-2-general-ability_GEO_Q113",
@@ -6178,7 +6172,7 @@
   {
    "id": "geography-landforms-and-rocks",
    "subject": "geography",
-   "name": "Landforms and rocks",
+   "name": "Landforms and Rocks",
    "questions": [
     "nda-practice-1-general-ability_GEO_Q124",
     "nda-practice-1-general-ability_GEO_Q125",
@@ -6265,13 +6259,15 @@
     "nda-2009-2-general-ability_GEO_Q90",
     "nda-2009-2-general-ability_GEO_Q92",
     "nda-2009-2-general-ability_GEO_Q96",
-    "nda-2009-1-general-ability_GEO_Q112"
+    "nda-2009-1-general-ability_GEO_Q112",
+    "nda-2019-2-general-ability_GEO_Q130",
+    "nda-2019-2-general-ability_GEO_Q131"
    ]
   },
   {
    "id": "geography-physical-geography-of-india",
    "subject": "geography",
-   "name": "Physical geography of India",
+   "name": "Physical Geography of India",
    "questions": [
     "nda-practice-1-general-ability_GEO_Q126",
     "nda-practice-1-general-ability_GEO_Q127",
@@ -6351,7 +6347,8 @@
     "nda-2009-1-general-ability_GEO_Q103",
     "nda-2009-1-general-ability_GEO_Q108",
     "nda-2009-1-general-ability_GEO_Q110",
-    "nda-2009-1-general-ability_GEO_Q113"
+    "nda-2009-1-general-ability_GEO_Q113",
+    "nda-2017-2-general-ability_GEO_Q144"
    ]
   },
   {
@@ -6390,7 +6387,7 @@
   {
    "id": "geography-economic-geography",
    "subject": "geography",
-   "name": "Economic geography",
+   "name": "Economic Geography",
    "questions": [
     "nda-practice-1-general-ability_GEO_Q140",
     "nda-practice-2-general-ability_GEO_Q135",
@@ -6453,7 +6450,6 @@
     "nda-2017-2-general-ability_GEO_Q93",
     "nda-2017-2-general-ability_GEO_Q99",
     "nda-2017-2-general-ability_GEO_Q142",
-    "nda-2017-2-general-ability_GEO_Q144",
     "nda-2017-1-general-ability_GEO_Q68",
     "nda-2017-1-general-ability_GEO_Q70",
     "nda-2017-1-general-ability_GEO_Q71",
@@ -6494,7 +6490,7 @@
   {
    "id": "current-affairs-science-and-space",
    "subject": "current_affairs",
-   "name": "Science and space",
+   "name": "Science and Space",
    "questions": [
     "nda-practice-1-general-ability_CUR_Q141",
     "nda-practice-1-general-ability_CUR_Q142",
@@ -6609,7 +6605,7 @@
   {
    "id": "current-affairs-national-affairs",
    "subject": "current_affairs",
-   "name": "National affairs",
+   "name": "National Affairs",
    "questions": [
     "nda-practice-1-general-ability_CUR_Q148",
     "nda-practice-2-general-ability_CUR_Q142",
@@ -6722,7 +6718,7 @@
   {
    "id": "current-affairs-international-affairs",
    "subject": "current_affairs",
-   "name": "International affairs",
+   "name": "International Affairs",
    "questions": [
     "nda-practice-1-general-ability_CUR_Q149",
     "nda-practice-1-general-ability_CUR_Q150",
@@ -6967,7 +6963,7 @@
   {
    "id": "geography-world-geography",
    "subject": "geography",
-   "name": "World geography",
+   "name": "World Geography",
    "questions": [
     "nda-practice-2-general-ability_GEO_Q131",
     "nda-practice-2-general-ability_GEO_Q133",
@@ -7006,7 +7002,8 @@
     "nda-2009-2-general-ability_GEO_Q83",
     "nda-2009-2-general-ability_GEO_Q93",
     "nda-2009-2-general-ability_GEO_Q97",
-    "nda-2009-1-general-ability_GEO_Q98"
+    "nda-2009-1-general-ability_GEO_Q98",
+    "nda-2026-2-general-ability_GEO_Q103"
    ]
   },
   {
@@ -7071,7 +7068,8 @@
     "nda-2022-1-general-ability_PHY_Q81",
     "nda-2019-2-general-ability_PHY_Q52",
     "nda-2019-2-general-ability_PHY_Q55",
-    "nda-2013-2-general-ability_PHY_Q126"
+    "nda-2013-2-general-ability_PHY_Q126",
+    "nda-practice-1-general-ability_PHY_Q54"
    ]
   },
   {
@@ -7127,7 +7125,8 @@
     "nda-2017-1-general-ability_CHE_Q57",
     "nda-2012-1-general-ability_CHE_Q54",
     "nda-2012-1-general-ability_CHE_Q56",
-    "nda-2010-2-general-ability_CHE_Q119"
+    "nda-2010-2-general-ability_CHE_Q119",
+    "nda-2021-1-general-ability_CHE_Q61"
    ]
   },
   {
@@ -7199,7 +7198,8 @@
     "nda-2011-2-general-ability_GSC_Q73",
     "nda-2011-2-general-ability_GSC_Q111",
     "nda-2009-1-general-ability_GSC_Q51",
-    "nda-2009-1-general-ability_GSC_Q121"
+    "nda-2009-1-general-ability_GSC_Q121",
+    "nda-2018-1-general-ability_GSC_Q73"
    ]
   },
   {

@@ -56,8 +56,9 @@ const NO_FILTER: Filter = { year: "", type: "", status: "" };
 
 /** "2025-paper-1" → "2025 Paper 1" */
 const paperName = (paperId: string) => paperId.replace("-paper-", " Paper ");
-// Paper ids carry the year: "2026-paper-2", "neet-2016-phase-1".
-const yearOf = (q: AdvancedPublicQuestion) => (q.paperId || "").match(/\d{4}/)?.[0] || "";
+const NO_YEAR = "practice";
+// Paper ids carry the year: "2026-paper-2", "neet-2016-phase-1". Original practice papers have none.
+const yearOf = (q: AdvancedPublicQuestion) => (q.paperId || "").match(/\d{4}/)?.[0] || NO_YEAR;
 
 const OUTCOME_COLORS: Record<AdvancedOutcome, string> = {
   correct: "var(--palette-answered)",
@@ -90,17 +91,13 @@ async function loadSet(id: string, chapter: boolean, exam: Exam): Promise<Questi
     const body = await apiSend<Pick<QuestionSet, "passages" | "questions">>("/api/custom/questions", "POST", { ids: set.ids });
     return { ...body, title: set.title, durationSeconds: set.seconds };
   }
-  if (exam === "neet" && chapter) {
-    const { chapter: c } = await apiGet<{ chapter: AdvancedPublicChapter }>(`/api/neet/chapters/${id}`);
+  if (chapter) {
+    const { chapter: c } = await apiGet<{ chapter: AdvancedPublicChapter }>(`/api/${exam}/chapters/${id}`);
     return { ...c, title: c.name, durationSeconds: 0 };
   }
   if (exam === "neet" || exam === "bitsat" || exam === "nda") {
     const { paper: p } = await apiGet<{ paper: AdvancedPublicPaper & { title: string } }>(`/api/${exam}/papers/${id}`);
     return p;
-  }
-  if (chapter) {
-    const { chapter: c } = await apiGet<{ chapter: AdvancedPublicChapter }>(`/api/advanced/chapters/${id}`);
-    return { ...c, title: c.name, durationSeconds: 0 };
   }
   const { paper: p } = await apiGet<{ paper: AdvancedPublicPaper }>(`/api/advanced/papers/${id}`);
   return { ...p, title: `JEE Advanced ${p.year} Paper ${p.paper}` };
@@ -671,7 +668,7 @@ function ChapterFilter({
   const years = [...new Set(questions.map(yearOf))];
   const types = [...new Set(questions.map((q) => q.type))];
   const fields: Array<[keyof Filter, string, Array<[string, string]>]> = [
-    ["year", "Year", [["", "All years"], ...years.map((y): [string, string] => [y, y])]],
+    ["year", "Year", [["", "All years"], ...years.map((y): [string, string] => [y, y === NO_YEAR ? "Practice papers" : y])]],
     ["type", "Question type", [["", "All question types"], ...types.map((t): [string, string] => [t, TYPE_LABEL[t]])]],
     [
       "status",

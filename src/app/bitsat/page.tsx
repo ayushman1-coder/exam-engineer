@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
+import { SectionTabs } from "@/components/ui/SectionTabs";
 import { bitsatPapers } from "@/lib/bitsat";
 import { durationText } from "@/lib/duration";
 import { subjectLabel } from "@/lib/labels";
@@ -41,6 +42,7 @@ export default async function BitsatPage({ searchParams }: Props) {
         One practice paper on the pattern of every BITSAT from {years.at(-1)!.patternYear} to {years[0]!.patternYear}, with a
         solution to every question.
       </PageHeader>
+      <SectionTabs set="bitsat" active="/bitsat" />
 
       <p className="max-w-[68ch]">
         BITS Pilani does not release its question papers, so these are not the questions that were asked. They are original
