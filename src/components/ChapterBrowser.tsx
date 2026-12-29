@@ -16,13 +16,13 @@ export type ChapterItem = {
 };
 
 /** Small bars: how many questions came each year. */
-function YearBars({ recent, from, to }: { recent: number[]; from: number; to: number }) {
+function YearBars({ recent, years }: { recent: number[]; years: number[] }) {
   const top = Math.max(1, ...recent);
   return (
     <span
       role="img"
-      aria-label={`Questions a year, ${from} to ${to}: ${recent.join(", ")}`}
-      title={recent.map((n, i) => `${from + i}: ${n}`).join("\n")}
+      aria-label={`Questions a year: ${recent.map((n, i) => `${years[i]}: ${n}`).join(", ")}`}
+      title={recent.map((n, i) => `${years[i]}: ${n}`).join("\n")}
       className="flex h-7 w-24 shrink-0 items-end gap-[3px]"
     >
       {recent.map((n, i) => (
@@ -37,12 +37,20 @@ export function ChapterBrowser({
   chapters,
   from,
   to,
+  years = Array.from({ length: to - from + 1 }, (_, i) => from + i),
+  barsNote = `The bars show how many questions came each year, ${from} to ${to}.`,
+  mostLabel = "Most asked",
   showProgress = false,
 }: {
   chapters: ChapterItem[];
   /** First and last year of the bars. */
   from: number;
   to: number;
+  /** The year of each bar, when some years between the first and the last are left out. */
+  years?: number[];
+  barsNote?: string;
+  /** Name of the order that puts the chapters with the tallest bars first. */
+  mostLabel?: string;
   showProgress?: boolean;
 }) {
   const subjects = [...new Set(chapters.map((c) => c.subject))];
@@ -85,7 +93,7 @@ export function ChapterBrowser({
             className="field w-auto"
           >
             <option value="syllabus">A to Z</option>
-            <option value="asked">Most asked</option>
+            <option value="asked">{mostLabel}</option>
           </select>
           <input
             type="search"
@@ -99,9 +107,7 @@ export function ChapterBrowser({
       </div>
       {list.length ? (
         <>
-          <p className="text-sm text-muted">
-            The bars show how many questions came each year, {from} to {to}.
-          </p>
+          <p className="text-sm text-muted">{barsNote}</p>
           <ul className="ruled ruled-2">
             {list.map((c) => (
               <li key={c.id} data-tone={c.subject}>
@@ -114,7 +120,7 @@ export function ChapterBrowser({
                     </span>
                     {showProgress ? <PaperProgress id={c.id} total={c.questions} /> : null}
                   </span>
-                  <YearBars recent={c.recent} from={from} to={to} />
+                  <YearBars recent={c.recent} years={years} />
                 </Link>
               </li>
             ))}

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { NeetChapterSetup } from "@/components/NeetChapterSetup";
+import { PaperChapterSetup } from "@/components/PaperChapterSetup";
 import { Sketch, SUBJECT_SKETCH } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { count, subjectLabel } from "@/lib/labels";
@@ -34,7 +34,15 @@ export default async function Page({ params }: Props) {
       >
         NEET and AIPMT, {count(info.questions, "question")}. Each set is picked at random.
       </PageHeader>
-      <NeetChapterSetup id={info.id} title={info.name} yearCounts={yearCounts} />
+      <PaperChapterSetup
+        exam="neet"
+        id={info.id}
+        title={info.name}
+        questions={info.questions}
+        groups={Object.keys(yearCounts)
+          .sort((a, b) => Number(b) - Number(a))
+          .map((year) => ({ label: year, questions: yearCounts[year]! }))}
+      />
     </div>
   );
 }

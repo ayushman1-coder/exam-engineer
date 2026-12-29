@@ -14,6 +14,14 @@ const SETS = {
     { href: "/neet", label: "By year" },
     { href: "/neet/chapters", label: "By chapter" },
   ],
+  bitsat: [
+    { href: "/bitsat", label: "By year" },
+    { href: "/bitsat/chapters", label: "By chapter" },
+  ],
+  nda: [
+    { href: "/nda", label: "By year" },
+    { href: "/nda/chapters", label: "By chapter" },
+  ],
   progress: [
     { href: "/dashboard", label: "Overview" },
     { href: "/history", label: "History" },

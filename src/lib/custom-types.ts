@@ -42,6 +42,8 @@ export type CustomFilters = {
   chapters: string[];
   years: number[];
   types: CustomType[];
+  /** Only these papers, for the chapter pages of BITSAT and NDA, whose practice papers have no year. */
+  papers?: string[];
 };
 export type ExamCounts = Record<ExamKey, number>;
 

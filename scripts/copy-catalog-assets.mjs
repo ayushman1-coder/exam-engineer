@@ -21,6 +21,7 @@ const NEET_SRC = path.join(ROOT, "seed", "neet", "papers");
 const PRACTICE = ["bitsat", "nda"].map((exam) => ({
   exam,
   src: path.join(ROOT, "seed", exam, "papers"),
+  index: path.join(ROOT, "src", "lib", `${exam}-index.json`),
   chapters: path.join(ROOT, "src", "lib", `${exam}-chapters.json`),
 }));
 const ADVANCED_CHAPTERS = path.join(ROOT, "src", "lib", "advanced-chapters.json");
@@ -105,16 +106,18 @@ function buildAdvancedChapters() {
 }
 
 /**
- * One pack per NEET chapter, collected from every NEET and AIPMT paper. Answers
- * are left out; each question keeps its paper so it is checked there.
+ * One pack per chapter of NEET, BITSAT or NDA, collected from every paper of the exam.
+ * Answers are left out; each question keeps its paper so it is checked there.
+ * `prefix` goes before the chapter id where the chapters file has the ids of JEE.
  */
-function buildNeetChapters() {
-  const titles = new Map(JSON.parse(readFileSync(NEET_INDEX, "utf8")).papers.map((p) => [p.id, p.title]));
+function buildExamChapters({ exam, src, index, chapters, prefix = "", newestFirst = false }) {
+  const papers = JSON.parse(readFileSync(index, "utf8")).papers;
+  const titles = new Map(papers.map((p) => [p.id, p.title]));
   const passages = new Map();
   const questions = new Map();
-  for (const name of readdirSync(NEET_SRC)) {
+  for (const name of readdirSync(src)) {
     if (!name.endsWith(".json.gz")) continue;
-    const pack = JSON.parse(gunzipSync(readFileSync(path.join(NEET_SRC, name))).toString("utf8"));
+    const pack = JSON.parse(gunzipSync(readFileSync(path.join(src, name))).toString("utf8"));
     for (const [id, passage] of Object.entries(pack.passages || {})) passages.set(id, passage);
     for (const { answer, solution, note, cancelled, ...question } of pack.questions) {
       questions.set(question.id, {
@@ -126,26 +129,30 @@ function buildNeetChapters() {
       });
     }
   }
-  const dest = path.join(DEST, "neet", "chapters");
+  // The index lists the newest paper first and original practice papers last.
+  const place = new Map(papers.map((p, i) => [p.id, i]));
+  const dest = path.join(DEST, exam, "chapters");
   mkdirSync(dest, { recursive: true });
-  for (const chapter of JSON.parse(readFileSync(NEET_CHAPTERS, "utf8")).chapters) {
+  for (const chapter of JSON.parse(readFileSync(chapters, "utf8")).chapters) {
     const list = chapter.questions.map((id) => {
       const question = questions.get(id);
-      if (!question) throw new Error(`neet-chapters.json: ${id} is unknown or listed twice`);
+      if (!question) throw new Error(`${path.basename(chapters)}: ${id} is unknown or listed twice`);
       questions.delete(id);
       return question;
     });
+    if (newestFirst) list.sort((a, b) => place.get(a.paperId) - place.get(b.paperId) || a.position - b.position);
     const used = [...new Set(list.map((q) => q.passageId).filter(Boolean))];
+    const id = `${prefix}${chapter.id}`;
     const pack = {
-      id: chapter.id,
+      id,
       subject: chapter.subject,
       name: chapter.name,
-      passages: Object.fromEntries(used.map((id) => [id, passages.get(id)])),
+      passages: Object.fromEntries(used.map((p) => [p, passages.get(p)])),
       questions: list,
     };
-    writeFileSync(path.join(dest, `${chapter.id}.json.gz`), gzipSync(Buffer.from(JSON.stringify(pack))));
+    writeFileSync(path.join(dest, `${id}.json.gz`), gzipSync(Buffer.from(JSON.stringify(pack))));
   }
-  if (questions.size) console.warn(`${questions.size} NEET questions have no chapter`);
+  if (questions.size) console.warn(`${questions.size} ${exam} questions have no chapter`);
 }
 
 /**
@@ -232,10 +239,12 @@ export function copyCatalogAssets() {
   }
   if (existsSync(NEET_SRC)) {
     cpSync(NEET_SRC, path.join(DEST, "neet"), { recursive: true });
-    buildNeetChapters();
+    buildExamChapters({ exam: "neet", src: NEET_SRC, index: NEET_INDEX, chapters: NEET_CHAPTERS });
   }
-  for (const { exam, src } of PRACTICE) {
-    if (existsSync(src)) cpSync(src, path.join(DEST, exam), { recursive: true });
+  for (const { exam, src, index, chapters } of PRACTICE) {
+    if (!existsSync(src)) continue;
+    cpSync(src, path.join(DEST, exam), { recursive: true });
+    buildExamChapters({ exam, src, index, chapters, prefix: `${exam}-`, newestFirst: true });
   }
   if ([ADVANCED_SRC, NEET_SRC, ...PRACTICE.map((p) => p.src)].every((dir) => existsSync(dir))) buildCustomIndex();
 }
