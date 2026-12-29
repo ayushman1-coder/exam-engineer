@@ -89,7 +89,7 @@ export default async function SscPage({ searchParams }: Props) {
         <h2 className="text-2xl">SSC {exam.toUpperCase()}: {SSC_NAME[exam]} Examination</h2>
         <p className="mt-1 mb-4 max-w-[65ch]">
           The exam is held over many days, in several shifts a day, and each shift has its own paper. Pick a day and a shift.
-          The year is the year of the exam&apos;s notice, so a Tier 2 paper can be dated in the following year.
+          The year is the year of the exam&apos;s notice, so a paper is often dated in the following year.
         </p>
         {years.length === 0 ? <p>Papers for this exam are being added.</p> : null}
         <ul className="ruled">

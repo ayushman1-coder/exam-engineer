@@ -16,10 +16,11 @@ function imageHtml(img: AdvancedImage) {
 /**
  * JEE Advanced content is clean Markdown with KaTeX formulas, so it skips the
  * OCR repairs in MathText. `[[IMG1]]` marks the place of the first figure.
+ * A plain dollar sign is written `\$`.
  */
 export function renderAdvanced(text: string, images: AdvancedImage[] = []) {
   const math: string[] = [];
-  const src = text.replace(/\$\$([\s\S]+?)\$\$|\$([^$]+?)\$/g, (_, block?: string, inline?: string) => {
+  const src = text.replace(/\$\$([\s\S]+?)\$\$|(?<!\\)\$((?:[^$\\]|\\[^$])+?)\$/g, (_, block?: string, inline?: string) => {
     math.push(
       katex.renderToString(block ?? inline ?? "", {
         displayMode: block != null,
