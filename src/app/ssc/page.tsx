@@ -28,17 +28,19 @@ export default async function SscPage({ searchParams }: Props) {
   ];
 
   const tierBlock = (list: SscPaperInfo[], tier: number) => {
-    const first = list[0]!;
+    const pt = list[0]!.pattern;
+    const same = pt && list.every((p) => JSON.stringify(p.pattern) === JSON.stringify(pt));
     const days = [...new Set(list.map((p) => p.date ?? p.id))];
     return (
       <div key={tier} className="py-2">
         <h4 className="font-semibold">
           Tier {tier}
-          <span className="font-normal text-muted">
-            {" "}
-            · {first.questions} questions, {first.marks} marks, {durationText(first.durationSeconds)}, +{first.marking!.full} /{" "}
-            {marks(first.marking!.negative)}
-          </span>
+          {same && pt ? (
+            <span className="font-normal text-muted">
+              {" "}
+              · {pt.questions} questions, {pt.marks} marks, {durationText(pt.durationSeconds)}, +{pt.full} / {marks(pt.negative)}
+            </span>
+          ) : null}
         </h4>
         <ul className="mt-1">
           {days.map((day) => {
@@ -49,7 +51,7 @@ export default async function SscPage({ searchParams }: Props) {
                 <span className="flex flex-wrap gap-2">
                   {shifts.map((p) => (
                     <Link key={p.id} href={`/ssc/${p.id}`} className="chip" data-tone="ssc">
-                      {p.shift ? `Shift ${p.shift}` : "Open paper"}
+                      {p.label}
                     </Link>
                   ))}
                 </span>

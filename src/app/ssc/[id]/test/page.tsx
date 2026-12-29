@@ -1,5 +1,15 @@
+import { notFound, redirect } from "next/navigation";
 import { AdvancedPlayer } from "@/components/advanced/AdvancedPlayer";
+import { sscMovedTo, sscPaperInfo } from "@/lib/ssc";
 
-export default function Page() {
+type Props = { params: Promise<{ id: string }> };
+
+export default async function Page({ params }: Props) {
+  const { id } = await params;
+  if (!sscPaperInfo(id)) {
+    const moved = sscMovedTo(id);
+    if (moved) redirect(`/ssc/${moved}/test`);
+    notFound();
+  }
   return <AdvancedPlayer mode="test" exam="ssc" />;
 }
