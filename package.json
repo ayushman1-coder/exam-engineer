@@ -2,6 +2,7 @@
   "name": "exam-engineer",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "dev": "next dev --port 3850",
     "build": "node scripts/extract-assets.mjs && node scripts/build-catalog.mjs && next build && node scripts/migrate.mjs && SEED_TIME_BUDGET_MS=180000 node scripts/seed.mjs",
