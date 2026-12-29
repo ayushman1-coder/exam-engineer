@@ -123,4 +123,6 @@ See [SECURITY.md](SECURITY.md) to report a vulnerability, and [the audit](docs/S
 
 ## License
 
-No open-source license is granted for this repository. Exam names, question papers and other third-party material belong to their respective owners.
+The code is released under the [MIT License](LICENSE).
+
+The licence covers the code only. Exam names, question papers, answer keys, figures and other third-party material in `seed/` and `public/` belong to their respective owners and are not covered by it.
