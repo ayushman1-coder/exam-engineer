@@ -1730,6 +1730,70 @@
    }
   },
   {
+   "id": "nda-2012-2-mathematics",
+   "exam": "NDA",
+   "year": 2012,
+   "title": "NDA & NA (II) 2012: Mathematics",
+   "session": "UPSC NDA & NA Examination (II), 19 August 2012",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2012-2-general-ability",
+   "exam": "NDA",
+   "year": 2012,
+   "title": "NDA & NA (II) 2012: General Ability Test",
+   "session": "UPSC NDA & NA Examination (II), 19 August 2012",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 24,
+     "marks": 96
+    },
+    "chemistry": {
+     "questions": 16,
+     "marks": 64
+    },
+    "general_science": {
+     "questions": 10,
+     "marks": 40
+    },
+    "history_and_polity": {
+     "questions": 21,
+     "marks": 84
+    },
+    "geography": {
+     "questions": 19,
+     "marks": 76
+    },
+    "current_affairs": {
+     "questions": 10,
+     "marks": 40
+    }
+   }
+  },
+  {
    "id": "nda-2012-1-mathematics",
    "exam": "NDA",
    "year": 2012,
