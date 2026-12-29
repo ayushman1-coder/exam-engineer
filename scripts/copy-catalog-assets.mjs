@@ -18,7 +18,7 @@ const ADVANCED_SRC = path.join(ROOT, "seed", "advanced", "papers");
 // NEET packs: copied as they are, read by src/lib/neet.ts.
 const NEET_SRC = path.join(ROOT, "seed", "neet", "papers");
 // Original practice papers, read by src/lib/practice-papers.ts.
-const PRACTICE = ["bitsat", "nda"].map((exam) => ({
+const PRACTICE = ["bitsat", "nda", "ssc"].map((exam) => ({
   exam,
   src: path.join(ROOT, "seed", exam, "papers"),
   index: path.join(ROOT, "src", "lib", `${exam}-index.json`),

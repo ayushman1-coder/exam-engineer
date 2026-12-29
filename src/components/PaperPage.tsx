@@ -23,7 +23,7 @@ export function PaperPage({
   progress?: React.ReactNode;
   sketch?: React.ReactNode;
   /** The exam, for its colour. */
-  tone: "main" | "advanced" | "neet" | "bitsat" | "nda";
+  tone: "main" | "advanced" | "neet" | "bitsat" | "nda" | "ssc";
   launcher: React.ReactNode;
   parts: { title: string; rows: Array<{ key: string; name: string; detail: string; practice?: PartPractice }> };
   notes?: string[];

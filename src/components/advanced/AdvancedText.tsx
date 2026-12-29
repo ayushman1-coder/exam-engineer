@@ -29,7 +29,9 @@ export function renderAdvanced(text: string, images: AdvancedImage[] = []) {
     );
     return `@@M${math.length - 1}@@`;
   });
-  const html = marked.parse(escapeHtml(src), { async: false, breaks: true, gfm: true });
+  const html = marked
+    .parse(escapeHtml(src), { async: false, breaks: true, gfm: true })
+    .replace(/&lt;u&gt;([\s\S]*?)&lt;\/u&gt;/g, "<u>$1</u>");
   const used = new Set<number>();
   const body = html
     .replace(/\[\[IMG(\d)\]\]/g, (_, n: string) => {

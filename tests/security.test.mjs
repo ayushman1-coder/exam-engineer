@@ -78,6 +78,7 @@ test("question files cannot be opened directly", async () => {
     "/__catalog/nda/nda-2021-1-mathematics.json.gz",
     "/__catalog/nda/chapters/nda-mathematics-probability.json.gz",
     "/__catalog/nda/nda-2021-2-general-ability.json.gz",
+    "/__catalog/ssc/ssc-cgl-2025-t1-2025-09-17-s1.json.gz",
     "/__catalog/%61dvanced/2026-paper-1.json.gz",
     "/%5f_catalog/custom-index.json.gz",
     "//__catalog/custom-index.json.gz",
@@ -103,7 +104,7 @@ test("a timed JEE Main test holds no answers and no session id before it is subm
   assert.equal(twice.status, 409);
 });
 
-test("JEE Advanced, NEET, BITSAT, NDA and custom papers hold no answers", async () => {
+test("JEE Advanced, NEET, BITSAT, NDA, SSC and custom papers hold no answers", async () => {
   const custom = await call("/api/custom", {
     method: "POST",
     body: { filters: { subjects: [], chapters: [], years: [], types: [] }, counts: { main: 5, advanced: 5, neet: 5, bitsat: 5, nda: 5 } },
@@ -115,6 +116,9 @@ test("JEE Advanced, NEET, BITSAT, NDA and custom papers hold no answers", async 
     await call("/api/neet/papers/neet-2025"),
     await call("/api/bitsat/papers/bitsat-practice-1"),
     await call("/api/bitsat/papers/bitsat-2024"),
+    await call("/api/ssc/papers/ssc-cgl-2025-t1-2025-09-17-s1"),
+    await call("/api/ssc/papers/ssc-chsl-2024-t1-2024-07-01-s1"),
+    await call("/api/ssc/papers/ssc-cgl-2025-t2-2026-01-19-s1"),
     await call("/api/nda/papers/nda-practice-1-general-ability"),
     await call("/api/nda/papers/nda-practice-2-general-ability"),
     await call("/api/nda/papers/nda-2021-1-mathematics"),

@@ -128,9 +128,13 @@ export default function HomePage() {
             <Link href="/bitsat" className="link">
               BITSAT
             </Link>{" "}
-            and{" "}
+,{" "}
             <Link href="/nda" className="link">
               NDA
+            </Link>{" "}
+            and{" "}
+            <Link href="/ssc" className="link">
+              SSC CGL and CHSL
             </Link>
             .
           </p>
