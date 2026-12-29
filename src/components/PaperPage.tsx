@@ -78,13 +78,24 @@ export function PaperPage({
 }
 
 /** Practice and timed test, side by side, each saying what it does. */
-export function ModeChoice({ practice, test }: { practice: React.ReactNode; test: React.ReactNode }) {
+export function ModeChoice({
+  practice,
+  test,
+  solutions = true,
+}: {
+  practice: React.ReactNode;
+  test: React.ReactNode;
+  /** False while a paper has answers but no worked solutions. */
+  solutions?: boolean;
+}) {
   return (
     <div className="space-y-3">
       <div className="grid gap-3 md:grid-cols-2">
       <section className="panel margin-sheet flex flex-col items-start rounded-xl py-5 pr-5 pl-12 [--margin:2rem] sm:py-6 sm:pr-6 sm:pl-14 sm:[--margin:2.5rem]">
         <h2 className="text-2xl tracking-[-0.025em]">Practice</h2>
-        <p className="mt-1 mb-5 max-w-[44ch] text-muted">Check each answer and read its solution straight away. No time limit.</p>
+        <p className="mt-1 mb-5 max-w-[44ch] text-muted">
+          {solutions ? "Check each answer and read its solution straight away." : "Check each answer straight away."} No time limit.
+        </p>
         <div className="mt-auto">{practice}</div>
       </section>
       <section className="board flex flex-col items-start rounded-xl p-5 shadow-[inset_0_0_0_1px_rgb(0_0_0/0.15),0_6px_0_-2px_#a0703f] sm:p-6">

@@ -38,7 +38,7 @@ export default async function SscPaperPage({ params }: Props) {
         </>
       }
       progress={<PaperProgress id={info.id} total={info.questions} />}
-      launcher={<TestLauncher info={info} base="/ssc" rules={rules} />}
+      launcher={<TestLauncher info={info} base="/ssc" rules={rules} solutions={false} />}
       parts={{
         title: subjects.length > 1 ? "Practise one section" : "In this paper",
         rows: subjects.map(([subject, s]) => ({
@@ -51,6 +51,11 @@ export default async function SscPaperPage({ params }: Props) {
       notes={[
         ...rules,
         "The questions are those of the SSC paper for this shift, with the answers from its answer key. Worked solutions are not added yet.",
+        ...(info.leftOut
+          ? [
+              `${info.leftOut} of the 100 questions ${info.leftOut === 1 ? "is" : "are"} held back, because the passage was missing, a formula could not be read or the answer in the key was wrong.`,
+            ]
+          : []),
         info.hindi
           ? "Use the English / हिंदी switch above a question to read it in either language. English Language questions are in English only, as in the exam."
           : "This paper is in English only.",
