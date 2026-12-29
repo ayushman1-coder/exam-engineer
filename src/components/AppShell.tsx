@@ -107,7 +107,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         aria-label="Main"
         className="panel fixed inset-x-0 bottom-0 z-40 border-t border-border pb-[env(safe-area-inset-bottom)] lg:hidden"
       >
-        <ul className="grid grid-cols-7">
+        <ul className="grid grid-cols-8">
           {NAV.map((item) => {
             const active = isActive(item);
             return (
@@ -116,11 +116,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={clsx(
-                    "flex h-16 flex-col items-center justify-center gap-0.5 text-[0.6875rem] font-semibold whitespace-nowrap sm:text-xs",
+                    "flex h-16 flex-col items-center justify-center gap-0.5 text-[0.625rem] font-semibold tracking-tight min-[400px]:text-[0.6875rem] whitespace-nowrap sm:text-xs",
                     active ? "text-fg" : "text-muted",
                   )}
                 >
-                  <span className={clsx("flex h-7 w-12 items-center justify-center rounded-full", active && "bg-brand-fill text-brand-on")}>
+                  <span className={clsx("flex h-7 w-10 items-center justify-center rounded-full", active && "bg-brand-fill text-brand-on")}>
                     <item.icon aria-hidden size={21} />
                   </span>
                   {item.short || item.label}

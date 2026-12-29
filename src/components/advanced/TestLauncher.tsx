@@ -16,12 +16,15 @@ export function TestLauncher({
   info,
   base = "/advanced",
   rules,
+  solutions,
 }: {
   info: PaperFacts;
   /** Where the paper's pages are: /advanced, /neet, /bitsat or /nda. */
   base?: string;
   /** Marking rules for the instructions. JEE Advanced's are used when left out. */
   rules?: string[];
+  /** False while the paper has answers but no worked solutions. */
+  solutions?: boolean;
 }) {
   const router = useRouter();
   const [saved, setSaved] = useState<TestState | null>(null);
@@ -38,6 +41,7 @@ export function TestLauncher({
   return (
     <>
       <ModeChoice
+        solutions={solutions}
         practice={
           <PracticeLink
             href={`${base}/${info.id}/practice`}

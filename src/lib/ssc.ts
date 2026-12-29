@@ -13,6 +13,8 @@ export type SscPaperInfo = PracticePaperInfo & {
   shift: number | null;
   /** True when the questions can also be read in Hindi. */
   hindi: boolean;
+  /** Set once the paper was checked again: how many of its questions are held back as faulty. */
+  leftOut?: number;
 };
 
 const ssc = practiceExam("ssc", indexJson.papers as unknown as PracticePaperInfo[], chaptersJson.chapters);
