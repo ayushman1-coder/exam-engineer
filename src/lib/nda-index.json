@@ -194,6 +194,198 @@
    }
   },
   {
+   "id": "nda-2025-1-mathematics",
+   "exam": "NDA",
+   "year": 2025,
+   "title": "NDA & NA (I) 2025: Mathematics",
+   "session": "UPSC NDA & NA Examination (I), 13 April 2025",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2025-1-general-ability",
+   "exam": "NDA",
+   "year": 2025,
+   "title": "NDA & NA (I) 2025: General Ability Test",
+   "session": "UPSC NDA & NA Examination (I), 13 April 2025",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 24,
+     "marks": 96
+    },
+    "chemistry": {
+     "questions": 16,
+     "marks": 64
+    },
+    "general_science": {
+     "questions": 9,
+     "marks": 36
+    },
+    "history_and_polity": {
+     "questions": 18,
+     "marks": 72
+    },
+    "geography": {
+     "questions": 22,
+     "marks": 88
+    },
+    "current_affairs": {
+     "questions": 11,
+     "marks": 44
+    }
+   }
+  },
+  {
+   "id": "nda-2024-2-mathematics",
+   "exam": "NDA",
+   "year": 2024,
+   "title": "NDA & NA (II) 2024: Mathematics",
+   "session": "UPSC NDA & NA Examination (II), 1 September 2024",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2024-2-general-ability",
+   "exam": "NDA",
+   "year": 2024,
+   "title": "NDA & NA (II) 2024: General Ability Test",
+   "session": "UPSC NDA & NA Examination (II), 1 September 2024",
+   "questions": 150,
+   "marks": 596,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 26,
+     "marks": 100
+    },
+    "chemistry": {
+     "questions": 14,
+     "marks": 56
+    },
+    "general_science": {
+     "questions": 10,
+     "marks": 40
+    },
+    "history_and_polity": {
+     "questions": 17,
+     "marks": 68
+    },
+    "geography": {
+     "questions": 23,
+     "marks": 92
+    },
+    "current_affairs": {
+     "questions": 10,
+     "marks": 40
+    }
+   }
+  },
+  {
+   "id": "nda-2024-1-mathematics",
+   "exam": "NDA",
+   "year": 2024,
+   "title": "NDA & NA (I) 2024: Mathematics",
+   "session": "UPSC NDA & NA Examination (I), 21 April 2024",
+   "questions": 120,
+   "marks": 295,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 295
+    }
+   }
+  },
+  {
+   "id": "nda-2024-1-general-ability",
+   "exam": "NDA",
+   "year": 2024,
+   "title": "NDA & NA (I) 2024: General Ability Test",
+   "session": "UPSC NDA & NA Examination (I), 21 April 2024",
+   "questions": 150,
+   "marks": 596,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 25,
+     "marks": 100
+    },
+    "chemistry": {
+     "questions": 15,
+     "marks": 56
+    },
+    "general_science": {
+     "questions": 10,
+     "marks": 40
+    },
+    "history_and_polity": {
+     "questions": 20,
+     "marks": 80
+    },
+    "geography": {
+     "questions": 21,
+     "marks": 84
+    },
+    "current_affairs": {
+     "questions": 9,
+     "marks": 36
+    }
+   }
+  },
+  {
    "id": "nda-2023-2-mathematics",
    "exam": "NDA",
    "year": 2023,
@@ -1026,6 +1218,390 @@
    }
   },
   {
+   "id": "nda-2016-2-mathematics",
+   "exam": "NDA",
+   "year": 2016,
+   "title": "NDA & NA (II) 2016: Mathematics",
+   "session": "UPSC NDA & NA Examination (II), 18 September 2016",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2016-2-general-ability",
+   "exam": "NDA",
+   "year": 2016,
+   "title": "NDA & NA (II) 2016: General Ability Test",
+   "session": "UPSC NDA & NA Examination (II), 18 September 2016",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 25,
+     "marks": 100
+    },
+    "chemistry": {
+     "questions": 18,
+     "marks": 72
+    },
+    "general_science": {
+     "questions": 9,
+     "marks": 36
+    },
+    "history_and_polity": {
+     "questions": 20,
+     "marks": 80
+    },
+    "geography": {
+     "questions": 16,
+     "marks": 64
+    },
+    "current_affairs": {
+     "questions": 12,
+     "marks": 48
+    }
+   }
+  },
+  {
+   "id": "nda-2016-1-mathematics",
+   "exam": "NDA",
+   "year": 2016,
+   "title": "NDA & NA (I) 2016: Mathematics",
+   "session": "UPSC NDA & NA Examination (I), 17 April 2016",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2016-1-general-ability",
+   "exam": "NDA",
+   "year": 2016,
+   "title": "NDA & NA (I) 2016: General Ability Test",
+   "session": "UPSC NDA & NA Examination (I), 17 April 2016",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 21,
+     "marks": 84
+    },
+    "chemistry": {
+     "questions": 19,
+     "marks": 76
+    },
+    "general_science": {
+     "questions": 8,
+     "marks": 32
+    },
+    "history_and_polity": {
+     "questions": 18,
+     "marks": 72
+    },
+    "geography": {
+     "questions": 22,
+     "marks": 88
+    },
+    "current_affairs": {
+     "questions": 12,
+     "marks": 48
+    }
+   }
+  },
+  {
+   "id": "nda-2015-2-mathematics",
+   "exam": "NDA",
+   "year": 2015,
+   "title": "NDA & NA (II) 2015: Mathematics",
+   "session": "UPSC NDA & NA Examination (II), 27 September 2015",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2015-2-general-ability",
+   "exam": "NDA",
+   "year": 2015,
+   "title": "NDA & NA (II) 2015: General Ability Test",
+   "session": "UPSC NDA & NA Examination (II), 27 September 2015",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 24,
+     "marks": 96
+    },
+    "chemistry": {
+     "questions": 16,
+     "marks": 64
+    },
+    "general_science": {
+     "questions": 11,
+     "marks": 44
+    },
+    "history_and_polity": {
+     "questions": 20,
+     "marks": 80
+    },
+    "geography": {
+     "questions": 23,
+     "marks": 92
+    },
+    "current_affairs": {
+     "questions": 6,
+     "marks": 24
+    }
+   }
+  },
+  {
+   "id": "nda-2015-1-mathematics",
+   "exam": "NDA",
+   "year": 2015,
+   "title": "NDA & NA (I) 2015: Mathematics",
+   "session": "UPSC NDA & NA Examination (I), 19 April 2015",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2015-1-general-ability",
+   "exam": "NDA",
+   "year": 2015,
+   "title": "NDA & NA (I) 2015: General Ability Test",
+   "session": "UPSC NDA & NA Examination (I), 19 April 2015",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 26,
+     "marks": 104
+    },
+    "chemistry": {
+     "questions": 14,
+     "marks": 56
+    },
+    "general_science": {
+     "questions": 11,
+     "marks": 44
+    },
+    "history_and_polity": {
+     "questions": 20,
+     "marks": 80
+    },
+    "geography": {
+     "questions": 20,
+     "marks": 80
+    },
+    "current_affairs": {
+     "questions": 9,
+     "marks": 36
+    }
+   }
+  },
+  {
+   "id": "nda-2014-2-mathematics",
+   "exam": "NDA",
+   "year": 2014,
+   "title": "NDA & NA (II) 2014: Mathematics",
+   "session": "UPSC NDA & NA Examination (II), 28 September 2014",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2014-2-general-ability",
+   "exam": "NDA",
+   "year": 2014,
+   "title": "NDA & NA (II) 2014: General Ability Test",
+   "session": "UPSC NDA & NA Examination (II), 28 September 2014",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 25,
+     "marks": 100
+    },
+    "chemistry": {
+     "questions": 16,
+     "marks": 64
+    },
+    "general_science": {
+     "questions": 9,
+     "marks": 36
+    },
+    "history_and_polity": {
+     "questions": 20,
+     "marks": 80
+    },
+    "geography": {
+     "questions": 19,
+     "marks": 76
+    },
+    "current_affairs": {
+     "questions": 11,
+     "marks": 44
+    }
+   }
+  },
+  {
+   "id": "nda-2014-1-mathematics",
+   "exam": "NDA",
+   "year": 2014,
+   "title": "NDA & NA (I) 2014: Mathematics",
+   "session": "UPSC NDA & NA Examination (I), 20 April 2014",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2014-1-general-ability",
+   "exam": "NDA",
+   "year": 2014,
+   "title": "NDA & NA (I) 2014: General Ability Test",
+   "session": "UPSC NDA & NA Examination (I), 20 April 2014",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 24,
+     "marks": 96
+    },
+    "chemistry": {
+     "questions": 16,
+     "marks": 64
+    },
+    "general_science": {
+     "questions": 10,
+     "marks": 40
+    },
+    "history_and_polity": {
+     "questions": 22,
+     "marks": 88
+    },
+    "geography": {
+     "questions": 22,
+     "marks": 88
+    },
+    "current_affairs": {
+     "questions": 6,
+     "marks": 24
+    }
+   }
+  },
+  {
    "id": "nda-2013-2-mathematics",
    "exam": "NDA",
    "year": 2013,
@@ -1078,6 +1654,134 @@
     "history_and_polity": {
      "questions": 20,
      "marks": 80
+    },
+    "geography": {
+     "questions": 19,
+     "marks": 76
+    },
+    "current_affairs": {
+     "questions": 10,
+     "marks": 40
+    }
+   }
+  },
+  {
+   "id": "nda-2013-1-mathematics",
+   "exam": "NDA",
+   "year": 2013,
+   "title": "NDA & NA (I) 2013: Mathematics",
+   "session": "UPSC NDA & NA Examination (I), 14 April 2013",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2013-1-general-ability",
+   "exam": "NDA",
+   "year": 2013,
+   "title": "NDA & NA (I) 2013: General Ability Test",
+   "session": "UPSC NDA & NA Examination (I), 14 April 2013",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 27,
+     "marks": 108
+    },
+    "chemistry": {
+     "questions": 13,
+     "marks": 52
+    },
+    "general_science": {
+     "questions": 10,
+     "marks": 40
+    },
+    "history_and_polity": {
+     "questions": 19,
+     "marks": 76
+    },
+    "geography": {
+     "questions": 20,
+     "marks": 80
+    },
+    "current_affairs": {
+     "questions": 11,
+     "marks": 44
+    }
+   }
+  },
+  {
+   "id": "nda-2012-2-mathematics",
+   "exam": "NDA",
+   "year": 2012,
+   "title": "NDA & NA (II) 2012: Mathematics",
+   "session": "UPSC NDA & NA Examination (II), 19 August 2012",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2012-2-general-ability",
+   "exam": "NDA",
+   "year": 2012,
+   "title": "NDA & NA (II) 2012: General Ability Test",
+   "session": "UPSC NDA & NA Examination (II), 19 August 2012",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 24,
+     "marks": 96
+    },
+    "chemistry": {
+     "questions": 16,
+     "marks": 64
+    },
+    "general_science": {
+     "questions": 10,
+     "marks": 40
+    },
+    "history_and_polity": {
+     "questions": 21,
+     "marks": 84
     },
     "geography": {
      "questions": 19,
@@ -1214,6 +1918,70 @@
     "current_affairs": {
      "questions": 10,
      "marks": 40
+    }
+   }
+  },
+  {
+   "id": "nda-2011-1-mathematics",
+   "exam": "NDA",
+   "year": 2011,
+   "title": "NDA & NA (I) 2011: Mathematics",
+   "session": "UPSC NDA & NA Examination (I), 17 April 2011",
+   "questions": 120,
+   "marks": 300,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 2.5,
+    "negative": -0.83
+   },
+   "subjects": {
+    "mathematics": {
+     "questions": 120,
+     "marks": 300
+    }
+   }
+  },
+  {
+   "id": "nda-2011-1-general-ability",
+   "exam": "NDA",
+   "year": 2011,
+   "title": "NDA & NA (I) 2011: General Ability Test",
+   "session": "UPSC NDA & NA Examination (I), 17 April 2011",
+   "questions": 150,
+   "marks": 600,
+   "durationSeconds": 9000,
+   "marking": {
+    "full": 4,
+    "negative": -1.33
+   },
+   "subjects": {
+    "english": {
+     "questions": 50,
+     "marks": 200
+    },
+    "physics": {
+     "questions": 26,
+     "marks": 104
+    },
+    "chemistry": {
+     "questions": 16,
+     "marks": 64
+    },
+    "general_science": {
+     "questions": 8,
+     "marks": 32
+    },
+    "history_and_polity": {
+     "questions": 14,
+     "marks": 56
+    },
+    "geography": {
+     "questions": 22,
+     "marks": 88
+    },
+    "current_affairs": {
+     "questions": 14,
+     "marks": 56
     }
    }
   },
