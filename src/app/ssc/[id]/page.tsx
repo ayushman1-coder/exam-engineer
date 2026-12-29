@@ -53,7 +53,7 @@ export default async function SscPaperPage({ params }: Props) {
         "The questions are those of the SSC paper for this shift, with the answers from its answer key. Worked solutions are not added yet.",
         ...(info.leftOut
           ? [
-              `${info.leftOut} of the 100 questions ${info.leftOut === 1 ? "is" : "are"} held back, because the passage was missing, a formula could not be read or the answer in the key was wrong.`,
+              `${info.leftOut} of the ${info.questions + info.leftOut} questions ${info.leftOut === 1 ? "is" : "are"} held back, because a passage or a picture was missing, a formula could not be read or the answer in the key was wrong.`,
             ]
           : []),
         info.hindi
