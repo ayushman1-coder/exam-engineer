@@ -28,17 +28,24 @@ export default async function SscPage({ searchParams }: Props) {
   ];
 
   const tierBlock = (list: SscPaperInfo[], tier: number) => {
-    const first = list[0]!;
+    // The pattern as sat: questions held back here still count. Shown only when every paper of the tier shares it.
+    const asSat = (p: SscPaperInfo) => {
+      const n = p.questions + (p.leftOut ?? 0);
+      return { n, marks: n * p.marking!.full, d: p.durationSeconds, full: p.marking!.full, neg: p.marking!.negative };
+    };
+    const first = asSat(list[0]!);
+    const same = list.every((p) => JSON.stringify(asSat(p)) === JSON.stringify(first));
     const days = [...new Set(list.map((p) => p.date ?? p.id))];
     return (
       <div key={tier} className="py-2">
         <h4 className="font-semibold">
           Tier {tier}
-          <span className="font-normal text-muted">
-            {" "}
-            · {first.questions} questions, {first.marks} marks, {durationText(first.durationSeconds)}, +{first.marking!.full} /{" "}
-            {marks(first.marking!.negative)}
-          </span>
+          {same ? (
+            <span className="font-normal text-muted">
+              {" "}
+              · {first.n} questions, {first.marks} marks, {durationText(first.d)}, +{first.full} / {marks(first.neg)}
+            </span>
+          ) : null}
         </h4>
         <ul className="mt-1">
           {days.map((day) => {
@@ -49,7 +56,7 @@ export default async function SscPage({ searchParams }: Props) {
                 <span className="flex flex-wrap gap-2">
                   {shifts.map((p) => (
                     <Link key={p.id} href={`/ssc/${p.id}`} className="chip" data-tone="ssc">
-                      {p.shift ? `Shift ${p.shift}` : "Open paper"}
+                      {p.shift ? `Shift ${p.shift}` : p.date ? p.title.split(", ").pop() : "Open paper"}
                     </Link>
                   ))}
                 </span>

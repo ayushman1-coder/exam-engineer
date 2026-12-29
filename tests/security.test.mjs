@@ -117,6 +117,8 @@ test("JEE Advanced, NEET, BITSAT, NDA, SSC and custom papers hold no answers", a
     await call("/api/bitsat/papers/bitsat-practice-1"),
     await call("/api/bitsat/papers/bitsat-2024"),
     await call("/api/ssc/papers/ssc-cgl-2025-t1-2025-09-17-s1"),
+    await call("/api/ssc/papers/ssc-cgl-2018-t1-2019-06-06-s1"),
+    await call("/api/ssc/papers/ssc-cgl-2018-t2-2019-09-11-english"),
     await call("/api/ssc/papers/ssc-chsl-2024-t1-2024-07-01-s1"),
     await call("/api/ssc/papers/ssc-cgl-2025-t2-2026-01-19-s1"),
     await call("/api/nda/papers/nda-practice-1-general-ability"),
