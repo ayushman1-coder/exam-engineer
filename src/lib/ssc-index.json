@@ -14285,8 +14285,8 @@
    "shift": 1,
    "title": "SSC CHSL 2019 Tier 1, 12 Oct 2020, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2019, Tier 1, 12 October 2020, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14302,15 +14302,16 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-12-s2",
@@ -14369,16 +14370,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 24,
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 22,
-     "marks": 44
+     "questions": 21,
+     "marks": 42
     },
     "english": {
      "questions": 25,
@@ -14559,12 +14560,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -14704,16 +14705,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
