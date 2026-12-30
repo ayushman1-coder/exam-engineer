@@ -8331,8 +8331,8 @@
    "shift": null,
    "title": "SSC CGL 2016 Tier 2, Finance and Economics (AAO)",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2016, Tier 2",
-   "questions": 98,
-   "marks": 196,
+   "questions": 96,
+   "marks": 192,
    "durationSeconds": 7200,
    "marking": {
     "full": 2,
@@ -8340,12 +8340,12 @@
    },
    "subjects": {
     "finance": {
-     "questions": 98,
-     "marks": 196
+     "questions": 96,
+     "marks": 192
     }
    },
    "hindi": false,
-   "leftOut": 2
+   "leftOut": 4
   },
   {
    "id": "ssc-cgl-2016-t2-english",
@@ -8357,8 +8357,8 @@
    "shift": null,
    "title": "SSC CGL 2016 Tier 2, English",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2016, Tier 2",
-   "questions": 165,
-   "marks": 165,
+   "questions": 162,
+   "marks": 162,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8366,12 +8366,12 @@
    },
    "subjects": {
     "english": {
-     "questions": 165,
-     "marks": 165
+     "questions": 162,
+     "marks": 162
     }
    },
    "hindi": false,
-   "leftOut": 35
+   "leftOut": 38
   },
   {
    "id": "ssc-cgl-2016-t2-quantitative-aptitude",
