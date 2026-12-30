@@ -13724,8 +13724,8 @@
    "shift": 3,
    "title": "SSC CHSL 2021 Tier 1, 26 May 2022, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2021, Tier 1, 26 May 2022, shift 3",
-   "questions": 98,
-   "marks": 196,
+   "questions": 97,
+   "marks": 194,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -13745,12 +13745,12 @@
      "marks": 48
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
    "hindi": true,
-   "leftOut": 2
+   "leftOut": 3
   },
   {
    "id": "ssc-chsl-2022-t1-2022-05-27-s1",
@@ -15708,8 +15708,8 @@
    "shift": 1,
    "title": "SSC CHSL 2017 Tier 1, 10 Mar 2018, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2017, Tier 1, 10 March 2018, shift 1",
-   "questions": 88,
-   "marks": 176,
+   "questions": 86,
+   "marks": 172,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -15729,12 +15729,12 @@
      "marks": 50
     },
     "english": {
-     "questions": 13,
-     "marks": 26
+     "questions": 11,
+     "marks": 22
     }
    },
    "hindi": true,
-   "leftOut": 12
+   "leftOut": 14
   },
   {
    "id": "ssc-chsl-2018-t1-2018-03-10-s2",
@@ -15746,8 +15746,8 @@
    "shift": 2,
    "title": "SSC CHSL 2017 Tier 1, 10 Mar 2018, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2017, Tier 1, 10 March 2018, shift 2",
-   "questions": 85,
-   "marks": 170,
+   "questions": 78,
+   "marks": 156,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -15763,16 +15763,16 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 23,
-     "marks": 46
+     "questions": 21,
+     "marks": 42
     },
     "english": {
-     "questions": 12,
-     "marks": 24
+     "questions": 7,
+     "marks": 14
     }
    },
    "hindi": true,
-   "leftOut": 15
+   "leftOut": 22
   },
   {
    "id": "ssc-chsl-2018-t1-2018-03-10-s3",
@@ -15784,8 +15784,8 @@
    "shift": 3,
    "title": "SSC CHSL 2017 Tier 1, 10 Mar 2018, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2017, Tier 1, 10 March 2018, shift 3",
-   "questions": 85,
-   "marks": 170,
+   "questions": 83,
+   "marks": 166,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -15797,20 +15797,20 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
     },
     "english": {
-     "questions": 9,
-     "marks": 18
+     "questions": 8,
+     "marks": 16
     }
    },
    "hindi": true,
-   "leftOut": 15
+   "leftOut": 17
   },
   {
    "id": "ssc-chsl-2018-t1-2018-03-11-s1",
@@ -15860,6 +15860,44 @@
    "shift": 2,
    "title": "SSC CHSL 2017 Tier 1, 11 Mar 2018, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2017, Tier 1, 11 March 2018, shift 2",
+   "questions": 80,
+   "marks": 160,
+   "durationSeconds": 3600,
+   "marking": {
+    "full": 2,
+    "negative": -0.5
+   },
+   "subjects": {
+    "reasoning": {
+     "questions": 25,
+     "marks": 50
+    },
+    "general_awareness": {
+     "questions": 24,
+     "marks": 48
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
+    },
+    "english": {
+     "questions": 7,
+     "marks": 14
+    }
+   },
+   "hindi": true,
+   "leftOut": 20
+  },
+  {
+   "id": "ssc-chsl-2018-t1-2018-03-12-s1",
+   "exam": "SSC CHSL",
+   "sscExam": "chsl",
+   "tier": 1,
+   "year": 2017,
+   "date": "2018-03-12",
+   "shift": 1,
+   "title": "SSC CHSL 2017 Tier 1, 12 Mar 2018, Shift 1",
+   "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2017, Tier 1, 12 March 2018, shift 1",
    "questions": 83,
    "marks": 166,
    "durationSeconds": 3600,
@@ -15877,54 +15915,16 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "english": {
-     "questions": 9,
-     "marks": 18
+     "questions": 8,
+     "marks": 16
     }
    },
    "hindi": true,
    "leftOut": 17
-  },
-  {
-   "id": "ssc-chsl-2018-t1-2018-03-12-s1",
-   "exam": "SSC CHSL",
-   "sscExam": "chsl",
-   "tier": 1,
-   "year": 2017,
-   "date": "2018-03-12",
-   "shift": 1,
-   "title": "SSC CHSL 2017 Tier 1, 12 Mar 2018, Shift 1",
-   "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2017, Tier 1, 12 March 2018, shift 1",
-   "questions": 84,
-   "marks": 168,
-   "durationSeconds": 3600,
-   "marking": {
-    "full": 2,
-    "negative": -0.5
-   },
-   "subjects": {
-    "reasoning": {
-     "questions": 25,
-     "marks": 50
-    },
-    "general_awareness": {
-     "questions": 25,
-     "marks": 50
-    },
-    "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
-    },
-    "english": {
-     "questions": 9,
-     "marks": 18
-    }
-   },
-   "hindi": true,
-   "leftOut": 16
   },
   {
    "id": "ssc-chsl-2018-t1-2018-03-12-s2",
@@ -15986,12 +15986,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
-    },
-    "quantitative_aptitude": {
      "questions": 24,
      "marks": 48
+    },
+    "quantitative_aptitude": {
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16048,8 +16048,8 @@
    "shift": 3,
    "title": "SSC CHSL 2017 Tier 1, 13 Mar 2018, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2017, Tier 1, 13 March 2018, shift 3",
-   "questions": 100,
-   "marks": 200,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -16061,8 +16061,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 23,
+     "marks": 46
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -16073,7 +16073,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 2
   },
   {
    "id": "ssc-chsl-2018-t1-2018-03-14-s2",
@@ -16160,8 +16161,8 @@
    "shift": 1,
    "title": "SSC CHSL 2017 Tier 1, 15 Mar 2018, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2017, Tier 1, 15 March 2018, shift 1",
-   "questions": 95,
-   "marks": 190,
+   "questions": 93,
+   "marks": 186,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -16173,20 +16174,20 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 19,
+     "marks": 38
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 7
   },
   {
    "id": "ssc-chsl-2018-t1-2018-03-15-s3",
@@ -16198,8 +16199,8 @@
    "shift": 3,
    "title": "SSC CHSL 2017 Tier 1, 15 Mar 2018, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2017, Tier 1, 15 March 2018, shift 3",
-   "questions": 96,
-   "marks": 192,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -16219,12 +16220,12 @@
      "marks": 48
     },
     "english": {
-     "questions": 22,
-     "marks": 44
+     "questions": 20,
+     "marks": 40
     }
    },
    "hindi": true,
-   "leftOut": 4
+   "leftOut": 6
   },
   {
    "id": "ssc-chsl-2018-t1-2018-03-16-s1",
@@ -16496,8 +16497,8 @@
    "shift": 2,
    "title": "SSC CHSL 2017 Tier 1, 19 Mar 2018, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2017, Tier 1, 19 March 2018, shift 2",
-   "questions": 99,
-   "marks": 198,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -16517,12 +16518,12 @@
      "marks": 48
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 2
   },
   {
    "id": "ssc-chsl-2018-t1-2018-03-19-s3",
