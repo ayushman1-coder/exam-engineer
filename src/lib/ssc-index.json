@@ -96,16 +96,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 24,
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 23,
-     "marks": 46
+     "questions": 22,
+     "marks": 44
     },
     "english": {
      "questions": 23,
@@ -324,16 +324,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 22,
-     "marks": 44
+     "questions": 21,
+     "marks": 42
     },
     "english": {
      "questions": 20,
@@ -366,16 +366,16 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 23,
-     "marks": 46
-    },
-    "quantitative_aptitude": {
      "questions": 24,
      "marks": 48
     },
-    "english": {
+    "quantitative_aptitude": {
      "questions": 22,
      "marks": 44
+    },
+    "english": {
+     "questions": 23,
+     "marks": 46
     }
    },
    "hindi": true,
@@ -404,12 +404,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 22,
-     "marks": 44
+     "questions": 23,
+     "marks": 46
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -514,16 +514,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 23,
-     "marks": 46
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 22,
      "marks": 44
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 22,
@@ -666,8 +666,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
@@ -678,8 +678,8 @@
      "marks": 48
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
    "hindi": true,
@@ -708,12 +708,12 @@
      "marks": 46
     },
     "general_awareness": {
-     "questions": 23,
-     "marks": 46
-    },
-    "quantitative_aptitude": {
      "questions": 24,
      "marks": 48
+    },
+    "quantitative_aptitude": {
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 20,
@@ -742,16 +742,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 27,
-     "marks": 54
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 22,
-     "marks": 44
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -822,12 +822,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 23,
-     "marks": 46
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 23,
-     "marks": 46
+     "questions": 22,
+     "marks": 44
     },
     "english": {
      "questions": 20,
@@ -894,8 +894,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 24,
@@ -906,8 +906,8 @@
      "marks": 48
     },
     "english": {
-     "questions": 21,
-     "marks": 42
+     "questions": 20,
+     "marks": 40
     }
    },
    "hindi": true,
@@ -970,8 +970,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 28,
-     "marks": 56
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 23,
@@ -982,8 +982,8 @@
      "marks": 44
     },
     "english": {
-     "questions": 17,
-     "marks": 34
+     "questions": 20,
+     "marks": 40
     }
    },
    "hindi": true,
@@ -1008,8 +1008,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
@@ -1020,8 +1020,8 @@
      "marks": 48
     },
     "english": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     }
    },
    "hindi": true,
@@ -1046,16 +1046,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 23,
-     "marks": 46
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 24,
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 22,
+     "marks": 44
     },
     "english": {
      "questions": 25,
@@ -1198,16 +1198,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 27,
-     "marks": 54
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 22,
-     "marks": 44
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 20,
@@ -1236,8 +1236,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -1248,8 +1248,8 @@
      "marks": 46
     },
     "english": {
-     "questions": 21,
-     "marks": 42
+     "questions": 22,
+     "marks": 44
     }
    },
    "hindi": true,
@@ -1278,12 +1278,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -1423,16 +1423,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -1609,8 +1609,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
@@ -1621,8 +1621,8 @@
      "marks": 50
     },
     "english": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     }
    },
    "hindi": true
@@ -2433,16 +2433,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -2585,16 +2585,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 20,
@@ -2661,16 +2661,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 24,
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 20,
@@ -3005,12 +3005,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
-    },
-    "general_awareness": {
      "questions": 23,
      "marks": 46
+    },
+    "general_awareness": {
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 24,
@@ -3570,16 +3570,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -3721,12 +3721,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -3763,12 +3763,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -3951,12 +3951,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -4027,12 +4027,12 @@
      "marks": 48
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 20,
@@ -4099,16 +4099,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 23,
-     "marks": 46
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -4137,16 +4137,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
-    },
-    "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "general_awareness": {
+     "questions": 25,
+     "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 25,
@@ -4288,12 +4288,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 21,
-     "marks": 42
+     "questions": 20,
+     "marks": 40
     },
     "general_awareness": {
-     "questions": 22,
-     "marks": 44
+     "questions": 23,
+     "marks": 46
     },
     "quantitative_aptitude": {
      "questions": 22,
@@ -4364,12 +4364,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 29,
-     "marks": 87
+     "questions": 26,
+     "marks": 78
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 75
+     "questions": 28,
+     "marks": 84
     },
     "quantitative_aptitude": {
      "questions": 29,
@@ -4944,12 +4944,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -5552,12 +5552,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 23,
-     "marks": 46
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 23,
-     "marks": 46
+     "questions": 22,
+     "marks": 44
     },
     "english": {
      "questions": 20,
@@ -5624,16 +5624,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 20,
@@ -5704,12 +5704,12 @@
      "marks": 48
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -8033,12 +8033,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 23,
-     "marks": 46
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
      "questions": 23,
@@ -8223,12 +8223,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 23,
-     "marks": 46
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 17,
@@ -8964,12 +8964,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 25,
@@ -9002,12 +9002,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -9189,12 +9189,12 @@
      "marks": 48
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -10045,16 +10045,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 24,
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 23,
-     "marks": 46
+     "questions": 22,
+     "marks": 44
     },
     "english": {
      "questions": 25,
@@ -10128,12 +10128,12 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 21,
+     "marks": 42
     }
    },
    "hindi": true,
@@ -10233,16 +10233,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 23,
-     "marks": 46
+     "questions": 22,
+     "marks": 44
     },
     "english": {
      "questions": 23,
@@ -10347,16 +10347,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -10544,12 +10544,12 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
-     "questions": 21,
-     "marks": 42
+     "questions": 22,
+     "marks": 44
     }
    },
    "hindi": true,
@@ -10612,8 +10612,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 25,
@@ -10624,8 +10624,8 @@
      "marks": 50
     },
     "english": {
-     "questions": 21,
-     "marks": 42
+     "questions": 22,
+     "marks": 44
     }
    },
    "hindi": true,
@@ -10650,8 +10650,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 25,
@@ -10662,8 +10662,8 @@
      "marks": 50
     },
     "english": {
-     "questions": 21,
-     "marks": 42
+     "questions": 22,
+     "marks": 44
     }
    },
    "hindi": true,
@@ -10696,12 +10696,12 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
-     "questions": 21,
-     "marks": 42
+     "questions": 22,
+     "marks": 44
     }
    },
    "hindi": true,
@@ -10768,16 +10768,16 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
     },
+    "quantitative_aptitude": {
+     "questions": 23,
+     "marks": 46
+    },
     "english": {
-     "questions": 22,
-     "marks": 44
+     "questions": 23,
+     "marks": 46
     }
    },
    "hindi": true,
@@ -10840,16 +10840,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 22,
-     "marks": 44
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 24,
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 22,
@@ -11068,8 +11068,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 25,
@@ -11080,8 +11080,8 @@
      "marks": 50
     },
     "english": {
-     "questions": 21,
-     "marks": 42
+     "questions": 22,
+     "marks": 44
     }
    },
    "hindi": true,
@@ -11106,8 +11106,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -11118,8 +11118,8 @@
      "marks": 50
     },
     "english": {
-     "questions": 21,
-     "marks": 42
+     "questions": 22,
+     "marks": 44
     }
    },
    "hindi": true,
@@ -11144,8 +11144,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 25,
@@ -11156,8 +11156,8 @@
      "marks": 50
     },
     "english": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     }
    },
    "hindi": true,
@@ -11186,12 +11186,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 22,
@@ -11220,8 +11220,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -11232,8 +11232,8 @@
      "marks": 50
     },
     "english": {
-     "questions": 22,
-     "marks": 44
+     "questions": 23,
+     "marks": 46
     }
    },
    "hindi": true,
@@ -11334,8 +11334,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -11346,8 +11346,8 @@
      "marks": 50
     },
     "english": {
-     "questions": 19,
-     "marks": 38
+     "questions": 20,
+     "marks": 40
     }
    },
    "hindi": true,
@@ -11410,8 +11410,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
@@ -11422,8 +11422,8 @@
      "marks": 50
     },
     "english": {
-     "questions": 19,
-     "marks": 38
+     "questions": 20,
+     "marks": 40
     }
    },
    "hindi": true,
@@ -11448,12 +11448,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 29,
-     "marks": 58
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
-     "questions": 21,
-     "marks": 42
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -11486,16 +11486,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 23,
-     "marks": 46
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
-     "questions": 23,
-     "marks": 46
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 28,
-     "marks": 56
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 20,
@@ -11562,8 +11562,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -11574,8 +11574,8 @@
      "marks": 50
     },
     "english": {
-     "questions": 19,
-     "marks": 38
+     "questions": 20,
+     "marks": 40
     }
    },
    "hindi": true,
@@ -11722,12 +11722,12 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
-     "questions": 19,
-     "marks": 38
+     "questions": 20,
+     "marks": 40
     }
    },
    "hindi": true,
@@ -11752,16 +11752,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 23,
-     "marks": 46
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 20,
@@ -11866,16 +11866,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -11908,12 +11908,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -12018,12 +12018,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 29,
-     "marks": 87
+     "questions": 28,
+     "marks": 84
     },
     "general_awareness": {
-     "questions": 20,
-     "marks": 60
+     "questions": 21,
+     "marks": 63
     },
     "quantitative_aptitude": {
      "questions": 30,
@@ -12140,12 +12140,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -12364,16 +12364,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 27,
-     "marks": 54
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 23,
-     "marks": 46
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 20,
@@ -12402,16 +12402,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -12478,16 +12478,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 20,
@@ -12553,8 +12553,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 24,
@@ -12565,8 +12565,8 @@
      "marks": 48
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 21,
+     "marks": 42
     }
    },
    "hindi": true,
@@ -12819,12 +12819,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 30,
-     "marks": 90
+     "questions": 28,
+     "marks": 84
     },
     "general_awareness": {
-     "questions": 20,
-     "marks": 60
+     "questions": 22,
+     "marks": 66
     },
     "quantitative_aptitude": {
      "questions": 28,
@@ -12861,12 +12861,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 30,
-     "marks": 90
+     "questions": 28,
+     "marks": 84
     },
     "general_awareness": {
-     "questions": 20,
-     "marks": 60
+     "questions": 22,
+     "marks": 66
     },
     "quantitative_aptitude": {
      "questions": 30,
@@ -13089,20 +13089,20 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 27,
-     "marks": 54
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
-     "questions": 21,
-     "marks": 42
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 28,
-     "marks": 56
+     "questions": 25,
+     "marks": 50
     },
     "english": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     }
    },
    "hindi": true
@@ -13237,20 +13237,20 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 26,
-     "marks": 52
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
-     "questions": 18,
-     "marks": 36
+     "questions": 25,
+     "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 32,
-     "marks": 64
+     "questions": 25,
+     "marks": 50
     },
     "english": {
-     "questions": 23,
-     "marks": 46
+     "questions": 25,
+     "marks": 50
     }
    },
    "hindi": true,
@@ -13304,8 +13304,8 @@
    "shift": 4,
    "title": "SSC CHSL 2022 Tier 1, 13 Mar 2023, Shift 4",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2022, Tier 1, 13 March 2023, shift 4",
-   "questions": 97,
-   "marks": 194,
+   "questions": 96,
+   "marks": 192,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -13317,8 +13317,8 @@
      "marks": 46
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 24,
@@ -13330,7 +13330,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 3
+   "leftOut": 4
   },
   {
    "id": "ssc-chsl-2022-t1-2022-03-14-s1",
@@ -15259,16 +15259,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 25,
@@ -15297,16 +15297,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -15409,16 +15409,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -15484,16 +15484,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -15707,16 +15707,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 13,
@@ -15745,16 +15745,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 12,
@@ -15783,16 +15783,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 27,
-     "marks": 54
+     "questions": 26,
+     "marks": 52
     },
     "english": {
      "questions": 9,
@@ -15821,16 +15821,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -15859,16 +15859,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 9,
@@ -15897,16 +15897,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 9,
@@ -15935,16 +15935,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -15972,16 +15972,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -16010,16 +16010,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16047,16 +16047,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16084,16 +16084,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 24,
@@ -16197,16 +16197,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 22,
@@ -16235,16 +16235,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16272,16 +16272,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -16310,16 +16310,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16347,16 +16347,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16421,16 +16421,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16458,16 +16458,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16495,16 +16495,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -16533,16 +16533,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -16608,16 +16608,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16645,16 +16645,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16682,16 +16682,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16719,16 +16719,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16756,16 +16756,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16793,16 +16793,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16830,16 +16830,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16867,16 +16867,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -16941,16 +16941,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 26,
+     "marks": 52
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 24,
@@ -16978,16 +16978,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -17016,16 +17016,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -17054,16 +17054,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -17091,16 +17091,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -17128,16 +17128,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -17165,16 +17165,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -17203,16 +17203,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -17277,16 +17277,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -17314,16 +17314,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -17352,16 +17352,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -17389,16 +17389,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -17426,16 +17426,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
@@ -17463,16 +17463,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
+     "questions": 25,
+     "marks": 50
     },
     "english": {
      "questions": 25,
