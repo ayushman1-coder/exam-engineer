@@ -8409,8 +8409,8 @@
    "shift": 1,
    "title": "SSC CGL 2015 Tier 1, 9 Aug 2015, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2015, Tier 1, 9 August 2015, shift 1",
-   "questions": 168,
-   "marks": 168,
+   "questions": 167,
+   "marks": 167,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8430,12 +8430,12 @@
      "marks": 29
     },
     "english": {
-     "questions": 44,
-     "marks": 44
+     "questions": 43,
+     "marks": 43
     }
    },
    "hindi": false,
-   "leftOut": 32
+   "leftOut": 33
   },
   {
    "id": "ssc-cgl-2015-t1-2015-08-09-s2",
