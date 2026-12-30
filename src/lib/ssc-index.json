@@ -8791,8 +8791,8 @@
    "shift": null,
    "title": "SSC CGL 2010 Tier 2, English",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2010, Tier 2",
-   "questions": 190,
-   "marks": 190,
+   "questions": 183,
+   "marks": 183,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8800,12 +8800,12 @@
    },
    "subjects": {
     "english": {
-     "questions": 190,
-     "marks": 190
+     "questions": 183,
+     "marks": 183
     }
    },
    "hindi": false,
-   "leftOut": 10
+   "leftOut": 17
   },
   {
    "id": "ssc-cgl-2010-t2-quantitative-aptitude",
