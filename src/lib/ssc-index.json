@@ -8103,8 +8103,8 @@
    "shift": 2,
    "title": "SSC CGL 2016 Tier 1, 2 Sep 2016, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2016, Tier 1, 2 September 2016, shift 2",
-   "questions": 92,
-   "marks": 184,
+   "questions": 90,
+   "marks": 180,
    "durationSeconds": 4500,
    "marking": {
     "full": 2,
@@ -8124,12 +8124,12 @@
      "marks": 34
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 23,
+     "marks": 46
     }
    },
    "hindi": false,
-   "leftOut": 8
+   "leftOut": 10
   },
   {
    "id": "ssc-cgl-2016-t1-2016-09-03-s2",
@@ -8409,8 +8409,8 @@
    "shift": 1,
    "title": "SSC CGL 2015 Tier 1, 9 Aug 2015, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2015, Tier 1, 9 August 2015, shift 1",
-   "questions": 170,
-   "marks": 170,
+   "questions": 168,
+   "marks": 168,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8430,12 +8430,12 @@
      "marks": 29
     },
     "english": {
-     "questions": 46,
-     "marks": 46
+     "questions": 44,
+     "marks": 44
     }
    },
    "hindi": false,
-   "leftOut": 30
+   "leftOut": 32
   },
   {
    "id": "ssc-cgl-2015-t1-2015-08-09-s2",
@@ -8485,8 +8485,8 @@
    "shift": 1,
    "title": "SSC CGL 2015 Tier 1, 16 Aug 2015, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2015, Tier 1, 16 August 2015, shift 1",
-   "questions": 185,
-   "marks": 185,
+   "questions": 182,
+   "marks": 182,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8506,12 +8506,12 @@
      "marks": 40
     },
     "english": {
-     "questions": 49,
-     "marks": 49
+     "questions": 46,
+     "marks": 46
     }
    },
    "hindi": false,
-   "leftOut": 15
+   "leftOut": 18
   },
   {
    "id": "ssc-cgl-2015-t1-2015-08-16-s2",
@@ -8523,8 +8523,8 @@
    "shift": 2,
    "title": "SSC CGL 2015 Tier 1, 16 Aug 2015, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2015, Tier 1, 16 August 2015, shift 2",
-   "questions": 185,
-   "marks": 185,
+   "questions": 183,
+   "marks": 183,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8544,12 +8544,12 @@
      "marks": 37
     },
     "english": {
-     "questions": 50,
-     "marks": 50
+     "questions": 48,
+     "marks": 48
     }
    },
    "hindi": false,
-   "leftOut": 15
+   "leftOut": 17
   },
   {
    "id": "ssc-cgl-2013-t1-2013-04-21-s1",
@@ -8599,8 +8599,8 @@
    "shift": 2,
    "title": "SSC CGL 2013 Tier 1, 19 May 2013, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2013, Tier 1, 19 May 2013, shift 2",
-   "questions": 181,
-   "marks": 181,
+   "questions": 179,
+   "marks": 179,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8620,12 +8620,12 @@
      "marks": 41
     },
     "english": {
-     "questions": 44,
-     "marks": 44
+     "questions": 42,
+     "marks": 42
     }
    },
    "hindi": false,
-   "leftOut": 19
+   "leftOut": 21
   },
   {
    "id": "ssc-cgl-2013-t2-quantitative-aptitude",
@@ -8701,8 +8701,8 @@
    "shift": 2,
    "title": "SSC CGL 2012 Tier 1, 1 Jul 2012, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2012, Tier 1, 1 July 2012, shift 2",
-   "questions": 179,
-   "marks": 179,
+   "questions": 178,
+   "marks": 178,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8722,12 +8722,12 @@
      "marks": 34
     },
     "english": {
-     "questions": 50,
-     "marks": 50
+     "questions": 49,
+     "marks": 49
     }
    },
    "hindi": false,
-   "leftOut": 21
+   "leftOut": 22
   },
   {
    "id": "ssc-cgl-2011-t2-english",
