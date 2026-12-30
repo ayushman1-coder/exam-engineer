@@ -13725,8 +13725,8 @@
    "shift": 3,
    "title": "SSC CHSL 2021 Tier 1, 26 May 2022, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2021, Tier 1, 26 May 2022, shift 3",
-   "questions": 97,
-   "marks": 194,
+   "questions": 96,
+   "marks": 192,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -13746,12 +13746,12 @@
      "marks": 48
     },
     "english": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     }
    },
    "hindi": true,
-   "leftOut": 3
+   "leftOut": 4
   },
   {
    "id": "ssc-chsl-2022-t1-2022-05-27-s1",
@@ -14886,8 +14886,8 @@
    "shift": 3,
    "title": "SSC CHSL 2018 Tier 1, 2 Jul 2019, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2018, Tier 1, 2 July 2019, shift 3",
-   "questions": 99,
-   "marks": 198,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14907,12 +14907,12 @@
      "marks": 48
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 2
   },
   {
    "id": "ssc-chsl-2019-t1-2019-07-03-s1",
@@ -18004,8 +18004,8 @@
    "shift": 2,
    "title": "SSC CHSL 2013 Tier 1, 27 Oct 2013, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2013, Tier 1, 27 October 2013, shift 2",
-   "questions": 173,
-   "marks": 173,
+   "questions": 171,
+   "marks": 171,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18025,12 +18025,12 @@
      "marks": 32
     },
     "english": {
-     "questions": 45,
-     "marks": 45
+     "questions": 43,
+     "marks": 43
     }
    },
    "hindi": false,
-   "leftOut": 27
+   "leftOut": 29
   },
   {
    "id": "ssc-chsl-2012-t1-2012-10-21-s1",
@@ -18042,8 +18042,8 @@
    "shift": 1,
    "title": "SSC CHSL 2012 Tier 1, 21 Oct 2012, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2012, Tier 1, 21 October 2012, shift 1",
-   "questions": 175,
-   "marks": 175,
+   "questions": 174,
+   "marks": 174,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18063,12 +18063,12 @@
      "marks": 39
     },
     "english": {
-     "questions": 40,
-     "marks": 40
+     "questions": 39,
+     "marks": 39
     }
    },
    "hindi": false,
-   "leftOut": 25
+   "leftOut": 26
   },
   {
    "id": "ssc-chsl-2012-t1-2012-10-21-s2",
@@ -18080,8 +18080,8 @@
    "shift": 2,
    "title": "SSC CHSL 2012 Tier 1, 21 Oct 2012, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2012, Tier 1, 21 October 2012, shift 2",
-   "questions": 176,
-   "marks": 176,
+   "questions": 175,
+   "marks": 175,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18101,12 +18101,12 @@
      "marks": 36
     },
     "english": {
-     "questions": 50,
-     "marks": 50
+     "questions": 49,
+     "marks": 49
     }
    },
    "hindi": false,
-   "leftOut": 24
+   "leftOut": 25
   }
  ]
 }
