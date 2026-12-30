@@ -11190,7 +11190,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 4
+   "leftOut": 4,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-29-s1",
@@ -11228,7 +11229,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 3
+   "leftOut": 3,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-29-s3",
@@ -11266,7 +11268,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-30-s1",
