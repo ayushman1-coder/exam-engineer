@@ -5539,8 +5539,8 @@
    "shift": 3,
    "title": "SSC CGL 2023 Tier 1, 25 Jul 2023, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2023, Tier 1, 25 July 2023, shift 3",
-   "questions": 92,
-   "marks": 184,
+   "questions": 91,
+   "marks": 182,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -5552,8 +5552,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "quantitative_aptitude": {
      "questions": 23,
@@ -5565,7 +5565,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 8
+   "leftOut": 9
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-25-s4",
