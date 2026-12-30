@@ -8739,8 +8739,8 @@
    "shift": null,
    "title": "SSC CGL 2011 Tier 2, English",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2011, Tier 2",
-   "questions": 175,
-   "marks": 175,
+   "questions": 164,
+   "marks": 164,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8748,12 +8748,12 @@
    },
    "subjects": {
     "english": {
-     "questions": 175,
-     "marks": 175
+     "questions": 164,
+     "marks": 164
     }
    },
    "hindi": false,
-   "leftOut": 25
+   "leftOut": 36
   },
   {
    "id": "ssc-cgl-2011-t2-quantitative-aptitude",
