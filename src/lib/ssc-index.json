@@ -10708,8 +10708,8 @@
    "shift": 1,
    "title": "SSC CHSL 2025 Tier 1, 20 Nov 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 20 November 2025, shift 1",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -10729,12 +10729,13 @@
      "marks": 50
     },
     "english": {
-     "questions": 22,
-     "marks": 44
+     "questions": 21,
+     "marks": 42
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-20-s2",
@@ -10746,8 +10747,8 @@
    "shift": 2,
    "title": "SSC CHSL 2025 Tier 1, 20 Nov 2025, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 20 November 2025, shift 2",
-   "questions": 97,
-   "marks": 194,
+   "questions": 96,
+   "marks": 192,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -10767,12 +10768,13 @@
      "marks": 50
     },
     "english": {
-     "questions": 22,
-     "marks": 44
+     "questions": 21,
+     "marks": 42
     }
    },
    "hindi": true,
-   "leftOut": 3
+   "leftOut": 4,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-21-s1",
@@ -10784,8 +10786,8 @@
    "shift": 1,
    "title": "SSC CHSL 2025 Tier 1, 21 Nov 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 21 November 2025, shift 1",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -10801,8 +10803,8 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -10810,7 +10812,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-21-s3",
