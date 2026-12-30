@@ -222,7 +222,7 @@ for (const paper of bank.papers || []) {
     session_label: sessionLabel,
     question_count: questions.length,
     source_page_url: null,
-    source_pdf_url: paper.source_pdf || null,
+    source_pdf_url: null,
     bySubject,
     types,
   });
