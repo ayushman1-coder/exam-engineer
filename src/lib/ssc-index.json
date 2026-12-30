@@ -17547,8 +17547,8 @@
    "shift": 1,
    "title": "SSC CHSL 2016 Tier 1, 1 Feb 2017, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2016, Tier 1, 1 February 2017, shift 1",
-   "questions": 88,
-   "marks": 176,
+   "questions": 87,
+   "marks": 174,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -17560,8 +17560,8 @@
      "marks": 46
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 20,
@@ -17573,7 +17573,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 12
+   "leftOut": 13
   },
   {
    "id": "ssc-chsl-2017-t1-2017-02-01-s2",
@@ -17661,8 +17661,8 @@
    "shift": 1,
    "title": "SSC CHSL 2016 Tier 1, 2 Feb 2017, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2016, Tier 1, 2 February 2017, shift 1",
-   "questions": 90,
-   "marks": 180,
+   "questions": 88,
+   "marks": 176,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -17674,12 +17674,12 @@
      "marks": 48
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 21,
-     "marks": 42
+     "questions": 20,
+     "marks": 40
     },
     "english": {
      "questions": 20,
@@ -17687,7 +17687,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 10
+   "leftOut": 12
   },
   {
    "id": "ssc-chsl-2017-t1-2017-02-02-s2",
@@ -17699,8 +17699,8 @@
    "shift": 2,
    "title": "SSC CHSL 2016 Tier 1, 2 Feb 2017, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2016, Tier 1, 2 February 2017, shift 2",
-   "questions": 85,
-   "marks": 170,
+   "questions": 84,
+   "marks": 168,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -17712,8 +17712,8 @@
      "marks": 44
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "quantitative_aptitude": {
      "questions": 19,
@@ -17725,7 +17725,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 15
+   "leftOut": 16
   },
   {
    "id": "ssc-chsl-2017-t1-2017-02-02-s3",
