@@ -7874,8 +7874,8 @@
    "shift": 2,
    "title": "SSC CGL 2016 Tier 1, 31 Aug 2016, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2016, Tier 1, 31 August 2016, shift 2",
-   "questions": 88,
-   "marks": 176,
+   "questions": 87,
+   "marks": 174,
    "durationSeconds": 4500,
    "marking": {
     "full": 2,
@@ -7887,8 +7887,8 @@
      "marks": 46
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 19,
@@ -7900,7 +7900,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 12
+   "leftOut": 13
   },
   {
    "id": "ssc-cgl-2016-t1-2016-08-31-s3",
@@ -7912,8 +7912,8 @@
    "shift": 3,
    "title": "SSC CGL 2016 Tier 1, 31 Aug 2016, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2016, Tier 1, 31 August 2016, shift 3",
-   "questions": 93,
-   "marks": 186,
+   "questions": 92,
+   "marks": 184,
    "durationSeconds": 4500,
    "marking": {
     "full": 2,
@@ -7925,8 +7925,8 @@
      "marks": 48
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 19,
@@ -7938,7 +7938,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 7
+   "leftOut": 8
   },
   {
    "id": "ssc-cgl-2016-t1-2016-09-01-s1",
@@ -7988,8 +7988,8 @@
    "shift": 2,
    "title": "SSC CGL 2016 Tier 1, 1 Sep 2016, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2016, Tier 1, 1 September 2016, shift 2",
-   "questions": 89,
-   "marks": 178,
+   "questions": 88,
+   "marks": 176,
    "durationSeconds": 4500,
    "marking": {
     "full": 2,
@@ -8001,8 +8001,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 18,
@@ -8014,7 +8014,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 11
+   "leftOut": 12
   },
   {
    "id": "ssc-cgl-2016-t1-2016-09-01-s3",
@@ -8026,8 +8026,8 @@
    "shift": 3,
    "title": "SSC CGL 2016 Tier 1, 1 Sep 2016, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2016, Tier 1, 1 September 2016, shift 3",
-   "questions": 93,
-   "marks": 186,
+   "questions": 91,
+   "marks": 182,
    "durationSeconds": 4500,
    "marking": {
     "full": 2,
@@ -8039,12 +8039,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 23,
-     "marks": 46
+     "questions": 22,
+     "marks": 44
     },
     "english": {
      "questions": 20,
@@ -8052,7 +8052,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 7
+   "leftOut": 9
   },
   {
    "id": "ssc-cgl-2016-t1-2016-09-02-s1",
