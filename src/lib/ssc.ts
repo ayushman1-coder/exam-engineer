@@ -15,6 +15,8 @@ export type SscPaperInfo = PracticePaperInfo & {
   hindi: boolean;
   /** Set once the paper was checked again: how many of its questions are held back as faulty. */
   leftOut?: number;
+  /** Set when every question of the paper has a worked solution. */
+  solutions?: boolean;
 };
 
 const ssc = practiceExam("ssc", indexJson.papers as unknown as PracticePaperInfo[], chaptersJson.chapters);

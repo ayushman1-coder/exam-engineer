@@ -38,7 +38,7 @@ export default async function SscPaperPage({ params }: Props) {
         </>
       }
       progress={<PaperProgress id={info.id} total={info.questions} />}
-      launcher={<TestLauncher info={info} base="/ssc" rules={rules} solutions={false} />}
+      launcher={<TestLauncher info={info} base="/ssc" rules={rules} solutions={info.solutions === true} />}
       parts={{
         title: subjects.length > 1 ? "Practise one section" : "In this paper",
         rows: subjects.map(([subject, s]) => ({
@@ -50,7 +50,7 @@ export default async function SscPaperPage({ params }: Props) {
       }}
       notes={[
         ...rules,
-        "The questions are those of the SSC paper for this shift, with the answers from its answer key. Worked solutions are not added yet.",
+        `The questions are those of the SSC paper for this shift, with the answers from its answer key. ${info.solutions ? "The solutions are written for this site." : "Worked solutions are not added yet."}`,
         ...(info.leftOut
           ? [
               `${info.leftOut} of the ${info.questions + info.leftOut} questions ${info.leftOut === 1 ? "is" : "are"} held back, because a passage or a picture was missing, a formula could not be read or the answer in the key was wrong.`,
