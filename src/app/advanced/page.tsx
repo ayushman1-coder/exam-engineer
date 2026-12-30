@@ -19,7 +19,7 @@ export default function AdvancedPage() {
     <div className="space-y-6">
       <PageHeader title="JEE Advanced papers" sketch={<Sketch name="incline" />}>
         Paper 1 and Paper 2 of every year from {years.at(-1)} to {years[0]}: {questions.toLocaleString("en-IN")}{" "}
-        questions, each with a solution. The exam was called IIT-JEE until 2012.
+        questions, each with a solution.
       </PageHeader>
       <SectionTabs set="advanced" active="/advanced" />
       <ul className="ruled lg:grid-cols-2">

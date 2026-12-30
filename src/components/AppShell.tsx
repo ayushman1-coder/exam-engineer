@@ -95,7 +95,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <Mark small />
             Exam Engineer
           </p>
-          <p className="max-w-[56ch] md:mr-auto">An independent practice site. It is not run by NTA, the IITs, BITS Pilani, UPSC or any exam authority.</p>
+          <p className="max-w-[56ch] md:mr-auto">An independent practice site. It is not run by, or linked to, any exam authority or coaching institute.</p>
           <Link href="/your-data" className="link">
             Your data
           </Link>
