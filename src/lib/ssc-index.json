@@ -11,8 +11,8 @@
    "shift": 2,
    "title": "SSC CGL 2026 Tier 1, 30 Sep 2026, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2026, Tier 1, 30 September 2026, shift 2",
-   "questions": 96,
-   "marks": 192,
+   "questions": 95,
+   "marks": 190,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -32,12 +32,13 @@
      "marks": 48
     },
     "english": {
-     "questions": 22,
-     "marks": 44
+     "questions": 21,
+     "marks": 42
     }
    },
    "hindi": true,
-   "leftOut": 4
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2026-t1-2026-09-30-s3",
@@ -75,7 +76,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2026-t1-2026-10-01-s1",
@@ -3016,7 +3018,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 20
+   "leftOut": 20,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-09-s1",
