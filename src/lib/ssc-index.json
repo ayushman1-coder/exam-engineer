@@ -9189,12 +9189,12 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
-    },
-    "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -9202,7 +9202,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2026-t1-2026-12-14-s1",
@@ -9240,7 +9241,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 7
+   "leftOut": 7,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2026-t1-2026-12-14-s2",
@@ -9277,7 +9279,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2026-t1-2026-12-14-s3",
