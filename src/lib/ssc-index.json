@@ -9513,8 +9513,8 @@
    "shift": 3,
    "title": "SSC CHSL 2026 Tier 1, 16 Dec 2026, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2026, Tier 1, 16 December 2026, shift 3",
-   "questions": 99,
-   "marks": 198,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -9526,8 +9526,8 @@
      "marks": 48
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -9539,7 +9539,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 2,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2026-t1-2026-12-17-s1",
@@ -9576,7 +9577,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2026-t1-2026-12-17-s2",
@@ -9613,7 +9615,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2026-t1-2026-12-17-s3",
