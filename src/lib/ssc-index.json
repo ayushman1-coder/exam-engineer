@@ -11050,8 +11050,8 @@
    "shift": 1,
    "title": "SSC CHSL 2025 Tier 1, 27 Nov 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 27 November 2025, shift 1",
-   "questions": 98,
-   "marks": 196,
+   "questions": 97,
+   "marks": 194,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -11071,12 +11071,13 @@
      "marks": 50
     },
     "english": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     }
    },
    "hindi": true,
-   "leftOut": 2
+   "leftOut": 3,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-27-s2",
@@ -11114,7 +11115,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 3
+   "leftOut": 3,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-28-s1",
@@ -11152,7 +11154,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-28-s3",
