@@ -18003,8 +18003,8 @@
    "shift": 2,
    "title": "SSC CHSL 2013 Tier 1, 27 Oct 2013, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2013, Tier 1, 27 October 2013, shift 2",
-   "questions": 176,
-   "marks": 176,
+   "questions": 173,
+   "marks": 173,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18016,8 +18016,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 49,
-     "marks": 49
+     "questions": 46,
+     "marks": 46
     },
     "quantitative_aptitude": {
      "questions": 32,
@@ -18029,7 +18029,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 24
+   "leftOut": 27
   },
   {
    "id": "ssc-chsl-2012-t1-2012-10-21-s1",
@@ -18041,8 +18041,8 @@
    "shift": 1,
    "title": "SSC CHSL 2012 Tier 1, 21 Oct 2012, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2012, Tier 1, 21 October 2012, shift 1",
-   "questions": 177,
-   "marks": 177,
+   "questions": 175,
+   "marks": 175,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18054,8 +18054,8 @@
      "marks": 48
     },
     "general_awareness": {
-     "questions": 50,
-     "marks": 50
+     "questions": 48,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 39,
@@ -18067,7 +18067,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 23
+   "leftOut": 25
   },
   {
    "id": "ssc-chsl-2012-t1-2012-10-21-s2",
@@ -18079,8 +18079,8 @@
    "shift": 2,
    "title": "SSC CHSL 2012 Tier 1, 21 Oct 2012, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2012, Tier 1, 21 October 2012, shift 2",
-   "questions": 180,
-   "marks": 180,
+   "questions": 176,
+   "marks": 176,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18092,8 +18092,8 @@
      "marks": 47
     },
     "general_awareness": {
-     "questions": 47,
-     "marks": 47
+     "questions": 43,
+     "marks": 43
     },
     "quantitative_aptitude": {
      "questions": 36,
@@ -18105,7 +18105,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 20
+   "leftOut": 24
   }
  ]
 }
