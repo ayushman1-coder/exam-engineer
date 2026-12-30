@@ -1562,8 +1562,8 @@
    "shift": 2,
    "title": "SSC CGL 2025 Tier 1, 14 Sep 2025, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 14 September 2025, shift 2",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -1575,8 +1575,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -1587,7 +1587,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-14-s3",
@@ -1636,8 +1637,8 @@
    "shift": 1,
    "title": "SSC CGL 2025 Tier 1, 15 Sep 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 15 September 2025, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -1649,8 +1650,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -1661,7 +1662,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-15-s2",
@@ -1747,6 +1749,44 @@
    "shift": 1,
    "title": "SSC CGL 2025 Tier 1, 16 Sep 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 16 September 2025, shift 1",
+   "questions": 98,
+   "marks": 196,
+   "durationSeconds": 3600,
+   "marking": {
+    "full": 2,
+    "negative": -0.5
+   },
+   "subjects": {
+    "reasoning": {
+     "questions": 25,
+     "marks": 50
+    },
+    "general_awareness": {
+     "questions": 24,
+     "marks": 48
+    },
+    "quantitative_aptitude": {
+     "questions": 25,
+     "marks": 50
+    },
+    "english": {
+     "questions": 24,
+     "marks": 48
+    }
+   },
+   "hindi": true,
+   "leftOut": 2
+  },
+  {
+   "id": "ssc-cgl-2025-t1-2025-09-16-s2",
+   "exam": "SSC CGL",
+   "sscExam": "cgl",
+   "tier": 1,
+   "year": 2025,
+   "date": "2025-09-16",
+   "shift": 2,
+   "title": "SSC CGL 2025 Tier 1, 16 Sep 2025, Shift 2",
+   "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 16 September 2025, shift 2",
    "questions": 99,
    "marks": 198,
    "durationSeconds": 3600,
@@ -1760,57 +1800,20 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
      "marks": 50
     },
     "english": {
-     "questions": 24,
-     "marks": 48
+     "questions": 25,
+     "marks": 50
     }
    },
    "hindi": true,
    "leftOut": 1
-  },
-  {
-   "id": "ssc-cgl-2025-t1-2025-09-16-s2",
-   "exam": "SSC CGL",
-   "sscExam": "cgl",
-   "tier": 1,
-   "year": 2025,
-   "date": "2025-09-16",
-   "shift": 2,
-   "title": "SSC CGL 2025 Tier 1, 16 Sep 2025, Shift 2",
-   "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 16 September 2025, shift 2",
-   "questions": 100,
-   "marks": 200,
-   "durationSeconds": 3600,
-   "marking": {
-    "full": 2,
-    "negative": -0.5
-   },
-   "subjects": {
-    "reasoning": {
-     "questions": 25,
-     "marks": 50
-    },
-    "general_awareness": {
-     "questions": 25,
-     "marks": 50
-    },
-    "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
-    },
-    "english": {
-     "questions": 25,
-     "marks": 50
-    }
-   },
-   "hindi": true
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-17-s1",
@@ -1896,8 +1899,8 @@
    "shift": 3,
    "title": "SSC CGL 2025 Tier 1, 17 Sep 2025, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 17 September 2025, shift 3",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -1909,8 +1912,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -1921,7 +1924,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-18-s1",
@@ -1933,8 +1937,8 @@
    "shift": 1,
    "title": "SSC CGL 2025 Tier 1, 18 Sep 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 18 September 2025, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -1946,8 +1950,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -1958,7 +1962,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-18-s2",
@@ -2118,8 +2123,8 @@
    "shift": 3,
    "title": "SSC CGL 2025 Tier 1, 19 Sep 2025, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 19 September 2025, shift 3",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -2131,8 +2136,8 @@
      "marks": 48
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 26,
@@ -2143,7 +2148,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-20-s1",
@@ -2229,8 +2235,8 @@
    "shift": 3,
    "title": "SSC CGL 2025 Tier 1, 20 Sep 2025, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 20 September 2025, shift 3",
-   "questions": 99,
-   "marks": 198,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -2242,8 +2248,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 24,
@@ -2255,7 +2261,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 2
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-21-s1",
@@ -2380,8 +2386,8 @@
    "shift": 1,
    "title": "SSC CGL 2025 Tier 1, 22 Sep 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 22 September 2025, shift 1",
-   "questions": 99,
-   "marks": 198,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -2397,8 +2403,8 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 25,
@@ -2406,7 +2412,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 2
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-22-s2",
@@ -2494,8 +2500,8 @@
    "shift": 1,
    "title": "SSC CGL 2025 Tier 1, 23 Sep 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 23 September 2025, shift 1",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -2511,8 +2517,8 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -2520,7 +2526,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-23-s2",
@@ -2532,8 +2538,8 @@
    "shift": 2,
    "title": "SSC CGL 2025 Tier 1, 23 Sep 2025, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 23 September 2025, shift 2",
-   "questions": 100,
-   "marks": 200,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -2545,8 +2551,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 23,
+     "marks": 46
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -2557,7 +2563,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 2
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-23-s3",
@@ -2607,8 +2614,8 @@
    "shift": 1,
    "title": "SSC CGL 2025 Tier 1, 24 Sep 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 24 September 2025, shift 1",
-   "questions": 96,
-   "marks": 192,
+   "questions": 95,
+   "marks": 190,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -2620,8 +2627,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 24,
@@ -2633,7 +2640,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 4
+   "leftOut": 5
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-24-s2",
@@ -2645,8 +2652,8 @@
    "shift": 2,
    "title": "SSC CGL 2025 Tier 1, 24 Sep 2025, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 24 September 2025, shift 2",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -2658,8 +2665,8 @@
      "marks": 48
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 26,
@@ -2671,7 +2678,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-24-s3",
@@ -2720,8 +2727,8 @@
    "shift": 1,
    "title": "SSC CGL 2025 Tier 1, 25 Sep 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 25 September 2025, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 97,
+   "marks": 194,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -2733,8 +2740,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 22,
+     "marks": 44
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -2745,7 +2752,8 @@
      "marks": 50
     }
    },
-   "hindi": false
+   "hindi": false,
+   "leftOut": 3
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-25-s2",
@@ -2870,8 +2878,8 @@
    "shift": 2,
    "title": "SSC CGL 2025 Tier 1, 26 Sep 2025, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 26 September 2025, shift 2",
-   "questions": 97,
-   "marks": 194,
+   "questions": 96,
+   "marks": 192,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -2883,8 +2891,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -2896,7 +2904,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 3
+   "leftOut": 4
   },
   {
    "id": "ssc-cgl-2025-t1-2025-09-26-s3",
@@ -3026,8 +3034,8 @@
    "shift": 2,
    "title": "SSC CGL 2024 Tier 1, 9 Sep 2024, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2024, Tier 1, 9 September 2024, shift 2",
-   "questions": 98,
-   "marks": 196,
+   "questions": 97,
+   "marks": 194,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -3043,8 +3051,8 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 23,
@@ -3052,7 +3060,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 2
+   "leftOut": 3
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-09-s3",
@@ -5529,8 +5537,8 @@
    "shift": 3,
    "title": "SSC CGL 2023 Tier 1, 25 Jul 2023, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2023, Tier 1, 25 July 2023, shift 3",
-   "questions": 93,
-   "marks": 186,
+   "questions": 92,
+   "marks": 184,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -5546,8 +5554,8 @@
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 20,
@@ -5555,7 +5563,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 7
+   "leftOut": 8
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-25-s4",
@@ -8510,8 +8518,8 @@
    "shift": 2,
    "title": "SSC CGL 2015 Tier 1, 16 Aug 2015, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2015, Tier 1, 16 August 2015, shift 2",
-   "questions": 186,
-   "marks": 186,
+   "questions": 185,
+   "marks": 185,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8527,8 +8535,8 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 38,
-     "marks": 38
+     "questions": 37,
+     "marks": 37
     },
     "english": {
      "questions": 49,
@@ -8536,7 +8544,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 14
+   "leftOut": 15
   },
   {
    "id": "ssc-cgl-2013-t1-2013-04-21-s1",
@@ -10099,8 +10107,8 @@
    "shift": 2,
    "title": "SSC CHSL 2025 Tier 1, 14 Nov 2025, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 14 November 2025, shift 2",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -10116,8 +10124,8 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -10125,7 +10133,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-14-s3",
