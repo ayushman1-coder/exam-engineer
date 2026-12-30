@@ -17813,8 +17813,8 @@
    "shift": 1,
    "title": "SSC CHSL 2015 Tier 1, 15 Nov 2015, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2015, Tier 1, 15 November 2015, shift 1",
-   "questions": 162,
-   "marks": 162,
+   "questions": 158,
+   "marks": 158,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -17826,20 +17826,20 @@
      "marks": 49
     },
     "general_awareness": {
-     "questions": 50,
-     "marks": 50
+     "questions": 49,
+     "marks": 49
     },
     "quantitative_aptitude": {
-     "questions": 22,
-     "marks": 22
+     "questions": 20,
+     "marks": 20
     },
     "english": {
-     "questions": 41,
-     "marks": 41
+     "questions": 40,
+     "marks": 40
     }
    },
    "hindi": false,
-   "leftOut": 38
+   "leftOut": 42
   },
   {
    "id": "ssc-chsl-2015-t1-2015-11-15-s2",
@@ -17851,8 +17851,8 @@
    "shift": 2,
    "title": "SSC CHSL 2015 Tier 1, 15 Nov 2015, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2015, Tier 1, 15 November 2015, shift 2",
-   "questions": 163,
-   "marks": 163,
+   "questions": 161,
+   "marks": 161,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -17864,8 +17864,8 @@
      "marks": 47
     },
     "general_awareness": {
-     "questions": 50,
-     "marks": 50
+     "questions": 48,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -17877,7 +17877,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 37
+   "leftOut": 39
   },
   {
    "id": "ssc-chsl-2014-t1-2014-11-16-s1",
@@ -17889,8 +17889,8 @@
    "shift": 1,
    "title": "SSC CHSL 2014 Tier 1, 16 Nov 2014, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2014, Tier 1, 16 November 2014, shift 1",
-   "questions": 170,
-   "marks": 170,
+   "questions": 165,
+   "marks": 165,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -17898,12 +17898,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 48,
-     "marks": 48
+     "questions": 47,
+     "marks": 47
     },
     "general_awareness": {
-     "questions": 49,
-     "marks": 49
+     "questions": 45,
+     "marks": 45
     },
     "quantitative_aptitude": {
      "questions": 33,
@@ -17915,7 +17915,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 30
+   "leftOut": 35
   },
   {
    "id": "ssc-chsl-2014-t1-2014-11-16-s2",
@@ -17927,8 +17927,8 @@
    "shift": 2,
    "title": "SSC CHSL 2014 Tier 1, 16 Nov 2014, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2014, Tier 1, 16 November 2014, shift 2",
-   "questions": 178,
-   "marks": 178,
+   "questions": 170,
+   "marks": 170,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -17936,24 +17936,24 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 48,
-     "marks": 48
+     "questions": 47,
+     "marks": 47
     },
     "general_awareness": {
-     "questions": 49,
-     "marks": 49
+     "questions": 45,
+     "marks": 45
     },
     "quantitative_aptitude": {
-     "questions": 31,
-     "marks": 31
+     "questions": 30,
+     "marks": 30
     },
     "english": {
-     "questions": 50,
-     "marks": 50
+     "questions": 48,
+     "marks": 48
     }
    },
    "hindi": false,
-   "leftOut": 22
+   "leftOut": 30
   },
   {
    "id": "ssc-chsl-2013-t1-2013-10-27-s1",
