@@ -26,7 +26,7 @@ export function OptionList({
         const matchesKey = (correctOption || "").split(",").some((label) => label.trim() === opt.label);
         const isCorrect = revealCorrect && matchesKey;
         const isWrong = revealCorrect && isSelected && correctOption && !matchesKey;
-        const showLatex = hasUsableLatex(opt.latex);
+        const showLatex = hasUsableLatex(opt.latex, Boolean(opt.image_url));
         // Prefer text latex when usable; if latex is empty/broken, show the option figure.
         const showImage = Boolean(opt.image_url) && !showLatex;
         const state = isCorrect ? "good" : isWrong ? "bad" : isSelected ? "on" : undefined;

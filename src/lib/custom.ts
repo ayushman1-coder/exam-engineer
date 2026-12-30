@@ -159,7 +159,7 @@ function fromMain(q: QuestionDetail): AdvancedQuestion {
     options: isNumber
       ? []
       : q.options.map((o) => {
-          const text = hasUsableLatex(o.latex) ? o.latex : null;
+          const text = hasUsableLatex(o.latex, Boolean(o.image_url)) ? o.latex : null;
           return { key: o.label, text, image: !text && o.image_url ? image(o.image_url, `Option ${o.label}`) : null };
         }),
     match: null,
