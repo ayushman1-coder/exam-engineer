@@ -315,8 +315,8 @@
    "shift": 1,
    "title": "SSC CGL 2026 Tier 1, 6 Oct 2026, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2026, Tier 1, 6 October 2026, shift 1",
-   "questions": 91,
-   "marks": 182,
+   "questions": 90,
+   "marks": 180,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -336,12 +336,13 @@
      "marks": 42
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 19,
+     "marks": 38
     }
    },
    "hindi": true,
-   "leftOut": 9
+   "leftOut": 10,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2026-t1-2026-10-06-s2",
@@ -353,8 +354,8 @@
    "shift": 2,
    "title": "SSC CGL 2026 Tier 1, 6 Oct 2026, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2026, Tier 1, 6 October 2026, shift 2",
-   "questions": 94,
-   "marks": 188,
+   "questions": 89,
+   "marks": 178,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -374,12 +375,13 @@
      "marks": 44
     },
     "english": {
-     "questions": 23,
-     "marks": 46
+     "questions": 18,
+     "marks": 36
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 11,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2026-t1-2026-10-07-s2",
@@ -391,8 +393,8 @@
    "shift": 2,
    "title": "SSC CGL 2026 Tier 1, 7 Oct 2026, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2026, Tier 1, 7 October 2026, shift 2",
-   "questions": 92,
-   "marks": 184,
+   "questions": 91,
+   "marks": 182,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -412,12 +414,13 @@
      "marks": 48
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 19,
+     "marks": 38
     }
    },
    "hindi": true,
-   "leftOut": 8
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2026-t1-2026-10-07-s3",
