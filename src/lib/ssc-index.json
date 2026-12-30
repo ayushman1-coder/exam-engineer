@@ -7709,8 +7709,8 @@
    "shift": null,
    "title": "SSC CGL 2018 Tier 2, 13 Sep 2019, English",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2018, Tier 2, 13 September 2019",
-   "questions": 200,
-   "marks": 200,
+   "questions": 199,
+   "marks": 199,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -7718,12 +7718,12 @@
    },
    "subjects": {
     "english": {
-     "questions": 200,
-     "marks": 200
+     "questions": 199,
+     "marks": 199
     }
    },
    "hindi": false,
-   "leftOut": 0
+   "leftOut": 1
   },
   {
    "id": "ssc-cgl-2018-t2-2019-09-13-quantitative-aptitude",
