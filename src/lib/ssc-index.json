@@ -9315,7 +9315,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2026-t1-2026-12-15-s1",
@@ -9352,7 +9353,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2026-t1-2026-12-15-s2",
@@ -9389,7 +9391,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2026-t1-2026-12-15-s3",
