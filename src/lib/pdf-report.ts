@@ -70,7 +70,7 @@ export function downloadAttemptPdf(report: ReportPayload) {
       ["Correct", String(report.correct ?? 0)],
       ["Incorrect", String(report.incorrect ?? 0)],
       ["Unattempted", String(report.unattempted ?? 0)],
-      ["Accuracy", report.accuracy != null ? `${Number(report.accuracy).toFixed(1)}%` : "—"],
+      ["Accuracy", report.accuracy != null ? `${(Number(report.accuracy) * 100).toFixed(1)}%` : "—"],
     ],
     margin: { left: margin, right: margin },
     theme: "grid",

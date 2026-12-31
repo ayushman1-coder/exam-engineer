@@ -12,7 +12,7 @@ async function catalogSearch(q: string, limit: number, offset: number) {
     search: q,
     limit,
     offset,
-    order: "original",
+    order: "newest",
   });
   return json({
     q,
@@ -29,8 +29,9 @@ async function catalogSearch(q: string, limit: number, offset: number) {
 export async function GET(req: Request) {
   await getOptionalGuestId();
   const sp = new URL(req.url).searchParams;
-  const q = sp.get("q")?.trim() ?? "";
-  if (q.length < 2) return jsonError("q must be at least 2 characters", 400);
+  // Longer than any phrase in a question is of no use, and each search reads every paper.
+  const q = (sp.get("q") ?? "").trim().slice(0, 100);
+  if (q.length < 2) return jsonError("Type at least two letters", 400);
 
   const limit = Math.min(Math.max(Number(sp.get("limit") ?? 30) || 30, 1), 100);
   const offset = Math.max(Number(sp.get("offset") ?? 0) || 0, 0);

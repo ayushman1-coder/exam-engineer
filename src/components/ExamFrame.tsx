@@ -59,13 +59,16 @@ export function ExamFrame({
           </button>
           <div className="min-w-0 flex-1">
             <h1 className="truncate text-base font-extrabold tracking-[-0.015em] sm:text-lg">{title}</h1>
-            <p className="truncate text-sm text-muted">{kind}</p>
+            <p className="truncate text-sm text-muted">
+              <span className="lg:hidden">{position}, </span>
+              <span className="max-lg:lowercase">{kind}</span>
+            </p>
           </div>
           {timer}
           {canFullscreen ? (
             <button
               type="button"
-              className="btn btn-ghost btn-icon"
+              className="btn btn-ghost btn-icon max-sm:hidden"
               onClick={isFullscreen ? leaveFullscreen : enterFullscreen}
               aria-label={isFullscreen ? "Leave full screen" : "Full screen"}
               title={isFullscreen ? "Leave full screen" : "Full screen"}
@@ -80,7 +83,7 @@ export function ExamFrame({
             aria-label={`Question list, now on question ${position}`}
           >
             <LayoutGrid aria-hidden size={18} />
-            <span className="max-sm:hidden">{position}</span>
+            <span className="max-sm:hidden">Questions</span>
           </button>
           {headerAction}
         </div>
@@ -93,8 +96,8 @@ export function ExamFrame({
             {sections}
             {children}
           </main>
-          <div className="sticky bottom-0 z-20 border-t border-border bg-elevated/95 px-3 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] backdrop-blur-sm lg:rounded-t-xl lg:border lg:border-b-0 lg:px-4">
-            <div className="flex flex-wrap items-center gap-2">{actions}</div>
+          <div className="sticky bottom-0 z-20 border-t border-border bg-elevated/95 px-2.5 pt-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))] sm:px-3 sm:pt-3 sm:pb-[calc(0.75rem+env(safe-area-inset-bottom))] backdrop-blur-sm lg:rounded-t-xl lg:border lg:border-b-0 lg:px-4">
+            <div className="exam-actions flex items-center gap-1.5 sm:gap-2">{actions}</div>
           </div>
         </div>
         <aside aria-label="Question list" className="py-6 max-lg:hidden">
@@ -109,7 +112,7 @@ export function ExamFrame({
         aria-label="Question list"
         onClose={() => onPaletteOpen(false)}
         onClick={(e) => e.target === e.currentTarget && onPaletteOpen(false)}
-        className={clsx("dialog mr-0 h-dvh max-h-none w-[min(22rem,calc(100vw-2.5rem))] rounded-r-none p-0")}
+        className={clsx("dialog m-auto mr-0 h-dvh max-h-none w-[min(22rem,calc(100vw-2.5rem))] rounded-r-none p-0")}
       >
         {paletteOpen ? (
           <div className="space-y-5 p-4">
@@ -120,6 +123,20 @@ export function ExamFrame({
               </button>
             </div>
             {palette}
+            {canFullscreen ? (
+              <button
+                type="button"
+                className="btn btn-secondary w-full sm:hidden"
+                onClick={() => {
+                  if (isFullscreen) leaveFullscreen();
+                  else enterFullscreen();
+                  onPaletteOpen(false);
+                }}
+              >
+                {isFullscreen ? <Minimize aria-hidden size={18} /> : <Maximize aria-hidden size={18} />}
+                {isFullscreen ? "Leave full screen" : "Full screen"}
+              </button>
+            ) : null}
           </div>
         ) : null}
       </dialog>

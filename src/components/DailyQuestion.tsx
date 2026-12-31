@@ -28,6 +28,8 @@ function SlotQuestion({ ids }: { ids: string[] }) {
   const [picked, setPicked] = useState<string | null>(null);
   const [state, setState] = useState<"loading" | "ready" | "failed">("loading");
   const [showSolution, setShowSolution] = useState(false);
+  const [tries, setTries] = useState(0);
+  const [unsent, setUnsent] = useState(false);
 
   useEffect(() => {
     // Three questions for each day. Their order turns, so that a time of day does not always get the same subject.
@@ -43,11 +45,12 @@ function SlotQuestion({ ids }: { ids: string[] }) {
     return () => {
       current = false;
     };
-  }, [ids, now]);
+  }, [ids, now, tries]);
 
   async function answer(option: string) {
     if (!question || saved || picked) return;
     setPicked(option);
+    setUnsent(false);
     try {
       const { result } = await apiSend<{ result: AdvancedResult }>("/api/custom/check", "POST", {
         questionId: question.id,
@@ -56,6 +59,7 @@ function SlotQuestion({ ids }: { ids: string[] }) {
       setSaved({ option, result });
     } catch {
       setPicked(null);
+      setUnsent(true);
       return;
     }
     try {
@@ -67,7 +71,24 @@ function SlotQuestion({ ids }: { ids: string[] }) {
     }
   }
 
-  if (state === "failed") return null;
+  if (state === "failed") {
+    return (
+      <section aria-label={NAMES[now.slot]}>
+        <h2 className="chalk text-[1.625rem] leading-tight text-[var(--main)]">{NAMES[now.slot]}</h2>
+        <p className="mt-2 max-w-[44ch] text-lg">The question did not load. Check your internet connection, then try again.</p>
+        <button
+          type="button"
+          className="btn btn-secondary mt-5"
+          onClick={() => {
+            setState("loading");
+            setTries((n) => n + 1);
+          }}
+        >
+          Try again
+        </button>
+      </section>
+    );
+  }
   if (!question) {
     return (
       <div role="status" className="space-y-3">
@@ -116,6 +137,11 @@ function SlotQuestion({ ids }: { ids: string[] }) {
         })}
       </div>
       <p className="mt-3 text-sm text-muted">{question.source}</p>
+      {unsent ? (
+        <p role="alert" className="mt-2 font-semibold text-danger">
+          Your answer was not checked. Check your internet connection and choose it again.
+        </p>
+      ) : null}
       {saved ? (
         <div className="mt-3" aria-live="polite">
           <p className={`text-lg font-bold ${saved.result.outcome === "correct" ? "text-ok" : "text-danger"}`}>

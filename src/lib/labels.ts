@@ -72,3 +72,9 @@ export function sittingLabel(paper: { id: string; year: number; shift: number | 
   if (!paper.id.endsWith("-online")) return "Pen and paper";
   return /-shift-\d/.test(paper.id) ? `Online, ${shiftLabel(paper.shift).toLowerCase()}` : "Online";
 }
+
+/** The papers just before and after one in a list, for the foot of a paper page. */
+export function neighbours<T extends { id: string }>(list: T[], id: string, link: (p: T) => { href: string; label: string }, reach = 2) {
+  const at = list.findIndex((p) => p.id === id);
+  return list.filter((p, i) => i !== at && Math.abs(i - at) <= reach).map(link);
+}

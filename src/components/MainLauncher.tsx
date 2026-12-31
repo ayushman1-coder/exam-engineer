@@ -82,7 +82,7 @@ export function MainLauncher({ paperId, title, questions, seconds, rules }: { pa
             <li key={r}>{r}</li>
           ))}
           <li>The timer starts at once and keeps running if you close the page.</li>
-          <li>Press Save and next to keep an answer. Mark a question for review to come back to it.</li>
+          <li>Your answer is kept when you leave the question. Use Clear answer to leave it blank, or Mark for review to come back to it.</li>
         </ul>
         <div className="mt-6 flex justify-end gap-2">
           <button type="button" className="btn btn-ghost" onClick={() => setOpen(null)}>

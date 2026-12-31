@@ -4,9 +4,9 @@ import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { TestLauncher } from "@/components/advanced/TestLauncher";
 import { Sketch } from "@/components/Sketch";
 import { PaperPage } from "@/components/PaperPage";
-import { advancedPaperInfo } from "@/lib/advanced";
+import { advancedPaperInfo, advancedPapers } from "@/lib/advanced";
 import { durationText } from "@/lib/duration";
-import { subjectLabel } from "@/lib/labels";
+import { neighbours, subjectLabel } from "@/lib/labels";
 import { TYPE_LABEL, type AdvancedType } from "@/lib/advanced-types";
 
 type Props = { params: Promise<{ id: string }> };
@@ -37,6 +37,10 @@ export default async function AdvancedPaperPage({ params }: Props) {
           detail: `${s.questions} questions, ${s.marks} marks`,
           practice: { href: `/advanced/${info.id}/practice?subject=${subject}`, paperId: info.id },
         })),
+      }}
+      more={{
+        title: "More JEE Advanced papers",
+        links: neighbours(advancedPapers(), info.id, (p) => ({ href: `/advanced/${p.id}`, label: `${p.year} Paper ${p.paper}` })),
       }}
       notes={Object.entries(info.types).map(([type, n]) => `${TYPE_LABEL[type as AdvancedType]}: ${n}`)}
     />

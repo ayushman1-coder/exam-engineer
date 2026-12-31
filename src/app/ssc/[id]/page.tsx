@@ -5,8 +5,8 @@ import { TestLauncher } from "@/components/advanced/TestLauncher";
 import { PaperPage } from "@/components/PaperPage";
 import { Sketch } from "@/components/Sketch";
 import { durationText } from "@/lib/duration";
-import { marks, subjectLabel } from "@/lib/labels";
-import { sscPaperInfo } from "@/lib/ssc";
+import { marks, neighbours, subjectLabel } from "@/lib/labels";
+import { sscPaperInfo, sscPapers } from "@/lib/ssc";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -47,6 +47,14 @@ export default async function SscPaperPage({ params }: Props) {
           detail: `${s.questions} questions, ${s.marks} marks`,
           practice: { href: `/ssc/${info.id}/practice?subject=${subject}`, paperId: info.id },
         })),
+      }}
+      more={{
+        title: `More SSC ${info.sscExam.toUpperCase()} papers`,
+        links: neighbours(
+          sscPapers().filter((p) => p.sscExam === info.sscExam && p.year === info.year && p.tier === info.tier),
+          info.id,
+          (p) => ({ href: `/ssc/${p.id}`, label: p.title.replace(/^SSC \w+ /, "") }),
+        ),
       }}
       notes={[
         ...rules,

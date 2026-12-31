@@ -14,8 +14,8 @@ import { getOptionalGuestId } from "@/lib/guest";
 import { STATE_BYTES, json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 
 const schema = z.object({
-  questionId: z.string().min(1),
-  selectedOption: z.string().nullable().optional(),
+  questionId: z.string().min(1).max(160),
+  selectedOption: z.string().max(16).nullable().optional(),
   numericalValue: z.number().nullable().optional(),
   markedForReview: z.boolean().optional(),
   activeSecondsDelta: z.number().min(0).max(3600).optional(),
@@ -39,7 +39,7 @@ export async function POST(
   }
   const parsed = schema.safeParse(body);
   if (!parsed.success) {
-    return jsonError("Invalid request", 400, { details: parsed.error.flatten() });
+    return jsonError("Invalid request", 400);
   }
 
   const dbUp = await databaseReady();

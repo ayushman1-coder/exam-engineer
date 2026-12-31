@@ -3,6 +3,8 @@
  * in them, and bookmarks. The site works without a database, so this is the
  * record that history, revision and bookmarks fall back to.
  */
+import { playerOutcomes } from "./advanced-progress";
+
 const PREFIX = "exam-engineer-attempt:";
 const SUBJECTS = "exam-engineer-subjects";
 const BOOKMARKS = "exam-engineer-bookmarks";
@@ -32,6 +34,8 @@ export type DeviceBookmark = {
   chapter_name?: string | null;
   year?: number | null;
   stem_latex?: string | null;
+  /** The paper it comes from, for questions of the other exams. */
+  source?: string | null;
 };
 
 // Storage can be blocked or full (private windows). Practice must still work without it.
@@ -140,7 +144,10 @@ export function deviceStats(): DeviceStats {
   return out;
 }
 
-/** Questions whose most recent answer was wrong. */
+/**
+ * Questions of every exam that were answered wrongly and not correctly since.
+ * JEE Main sets have dates, so there the newest answer counts.
+ */
 export function deviceIncorrectIds(): string[] {
   const latest = new Map<string, boolean>();
   for (const { items } of deviceStates()) {
@@ -148,7 +155,9 @@ export function deviceIncorrectIds(): string[] {
       if (item.is_correct != null && !latest.has(item.question_id)) latest.set(item.question_id, item.is_correct);
     }
   }
-  return [...latest].filter(([, right]) => !right).map(([id]) => id);
+  const { wrong, right } = playerOutcomes();
+  const main = [...latest].filter(([id, ok]) => !ok && !right.has(id)).map(([id]) => id);
+  return [...new Set([...main, ...[...wrong].filter((id) => !right.has(id) && !latest.get(id))])];
 }
 
 export const deviceBookmarks = (): DeviceBookmark[] => read<DeviceBookmark[]>(BOOKMARKS) || [];
@@ -156,6 +165,6 @@ export const isDeviceBookmarked = (id: string) => deviceBookmarks().some((b) => 
 
 export function setDeviceBookmark(question: DeviceBookmark, on: boolean) {
   const rest = deviceBookmarks().filter((b) => b.id !== question.id);
-  const { id, subject_id, chapter_name, year, stem_latex } = question;
-  return write(BOOKMARKS, on ? [{ id, subject_id, chapter_name, year, stem_latex }, ...rest] : rest);
+  const { id, subject_id, chapter_name, year, stem_latex, source } = question;
+  return write(BOOKMARKS, on ? [{ id, subject_id, chapter_name, year, stem_latex, source }, ...rest] : rest);
 }

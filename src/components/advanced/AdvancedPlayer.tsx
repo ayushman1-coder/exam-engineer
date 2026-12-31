@@ -5,6 +5,8 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { BookmarkButton } from "@/components/BookmarkButton";
+import { ScoreBoard } from "@/components/ScoreBoard";
 import { ExamFrame, SubjectButtons, useArrowKeys } from "@/components/ExamFrame";
 import { AdvancedQuestionView } from "./AdvancedQuestionView";
 import { PALETTE_COLORS, PALETTE_LEGEND, PaletteLegend, QuestionPalette } from "@/components/QuestionPalette";
@@ -29,10 +31,11 @@ import type {
   AdvancedResult,
   AdvancedSubmitResult,
 } from "@/lib/advanced-types";
+import { isDeviceBookmarked, setDeviceBookmark } from "@/lib/attempt-state";
 import { apiGet, apiSend } from "@/lib/client-api";
 import { logAnswers } from "@/lib/day-log";
 import { loadCustomSet } from "@/lib/custom-sets";
-import { marks, subjectLabel as label } from "@/lib/labels";
+import { subjectLabel as label } from "@/lib/labels";
 
 type Mode = "practice" | "test";
 /** Which section the paper belongs to. NEET, BITSAT and NDA papers and custom tests use the same player. */
@@ -130,7 +133,9 @@ export function AdvancedPlayer({
   const [filtered, setFiltered] = useState<number[] | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [confirm, setConfirm] = useState<"submit" | "reset" | null>(null);
+  const [confirm, setConfirm] = useState<"submit" | "reset" | "finish" | null>(null);
+  // Bookmarks live in the browser's storage: this draws the button again after a change.
+  const [, setBookmarkChanges] = useState(0);
   const [showPalette, setShowPalette] = useState(false);
   const submitting = useRef(false);
 
@@ -321,7 +326,13 @@ export function AdvancedPlayer({
       logAnswers(Object.keys(test.responses).length);
       setTest({
         ...test,
-        submitted: { at: new Date().toISOString(), marks: marked.marks, total: marked.total },
+        submitted: {
+          at: new Date().toISOString(),
+          marks: marked.marks,
+          total: marked.total,
+          wrong: Object.entries(marked.results).flatMap(([x, r]) => (r.outcome === "incorrect" || r.outcome === "partial" ? [x] : [])),
+          right: Object.entries(marked.results).flatMap(([x, r]) => (r.outcome === "correct" ? [x] : [])),
+        },
       });
       window.scrollTo({ top: 0 });
     } catch (e) {
@@ -400,6 +411,18 @@ export function AdvancedPlayer({
     );
   }
 
+  const source = chapter && exam === "advanced" ? `JEE Advanced ${paperName(q.paperId!)}, question ${q.number}` : q.source;
+  const bookmarked = isDeviceBookmarked(q.id);
+  const toggleBookmark = () => {
+    const saved = setDeviceBookmark(
+      { id: q.id, subject_id: q.subject, stem_latex: raw!.stem, source: source || `${paper.title}, question ${q.number}` },
+      !bookmarked,
+    );
+    if (!saved && !bookmarked) setError("The bookmark was not saved. Your browser is blocking storage for this site");
+    setBookmarkChanges((n) => n + 1);
+  };
+  const outcomes = Object.values(practice.checked);
+  const rightCount = outcomes.filter((o) => o === "correct").length;
   const answeredCount = paper.questions.filter((x) => isAnswered(responses[x.id])).length;
   const checkedCount = Object.keys(practice.checked).length;
   const basePassage = q.passageId ? paper.passages[q.passageId] : null;
@@ -463,6 +486,24 @@ export function AdvancedPlayer({
     </>
   );
 
+  const leave = () => router.push(custom ? "/custom-test" : chapter ? `/${exam}/chapters` : `/${exam}/${id}`);
+
+  const languages = hasHindi ? (
+    <div role="group" aria-label="Language of the question" className="flex shrink-0 gap-1">
+      {(
+        [
+          ["en", "English", "EN"],
+          ["hi", "हिंदी", "हि"],
+        ] as const
+      ).map(([key, text, short]) => (
+        <button key={key} type="button" lang={key} className="chip" data-tone="ssc" aria-label={text} aria-pressed={lang === key} onClick={() => chooseLang(key)}>
+          <span className="max-sm:hidden">{text}</span>
+          <span className="sm:hidden">{short}</span>
+        </button>
+      ))}
+    </div>
+  ) : null;
+
   const nextButton = (primary: boolean) => (
     <button
       type="button"
@@ -470,7 +511,7 @@ export function AdvancedPlayer({
       disabled={next == null}
       onClick={() => go(next!)}
     >
-      Next <ArrowRight aria-hidden size={18} />
+      Next <ArrowRight aria-hidden size={18} className="max-sm:hidden" />
     </button>
   );
 
@@ -494,25 +535,34 @@ export function AdvancedPlayer({
             >
               Submit
             </button>
+          ) : !isTest ? (
+            <button type="button" className="btn btn-secondary px-3 sm:px-4" onClick={() => setConfirm("finish")}>
+              Finish
+            </button>
           ) : null
         }
-        onExit={() => router.push(custom ? "/custom-test" : chapter ? `/${exam}/chapters` : `/${exam}/${id}`)}
+        onExit={leave}
         sections={
-          chapter ? (
-            <div className="flex flex-wrap gap-2">
-              <ChapterFilter questions={paper.questions} filter={filter} onChange={applyFilter} />
+          <div className="flex items-center justify-between gap-3">
+            <div className={clsx("min-w-0 flex-1", hasHindi && "overflow-hidden [mask-image:linear-gradient(to_right,#000_calc(100%-1.5rem),transparent)]")}>
+              {chapter ? (
+                <div className="flex flex-wrap gap-2">
+                  <ChapterFilter questions={paper.questions} filter={filter} onChange={applyFilter} />
+                </div>
+              ) : (
+                <SubjectButtons
+                  onPick={(key) => go(subjects.find(([s]) => s === key)![1][0]!)}
+                  items={subjects.map(([subject, list]) => ({
+                    key: subject,
+                    label: label(subject),
+                    count: list.length,
+                    active: q.subject === subject,
+                  }))}
+                />
+              )}
             </div>
-          ) : (
-            <SubjectButtons
-              onPick={(key) => go(subjects.find(([s]) => s === key)![1][0]!)}
-              items={subjects.map(([subject, list]) => ({
-                key: subject,
-                label: label(subject),
-                count: list.length,
-                active: q.subject === subject,
-              }))}
-            />
-          )
+            {languages}
+          </div>
         }
         palette={palette}
         paletteOpen={showPalette}
@@ -530,16 +580,22 @@ export function AdvancedPlayer({
             </button>
             {isTest && !submitted ? (
               <>
-                <button type="button" className="btn btn-secondary px-3 sm:px-4" onClick={markAndNext}>
-                  {test!.marked[q.id] ? "Remove mark" : "Mark for review"}
+                <button
+                  type="button"
+                  className="btn btn-secondary"
+                  aria-label={test!.marked[q.id] ? "Remove the review mark" : "Mark for review"}
+                  onClick={markAndNext}
+                >
+                  {test!.marked[q.id] ? "Unmark" : <>Mark <span className="max-sm:hidden">for review</span></>}
                 </button>
                 <button
                   type="button"
-                  className="btn btn-ghost px-3 max-sm:order-last max-sm:w-full"
+                  className="btn btn-ghost"
+                  aria-label="Clear answer"
                   disabled={!isAnswered(response)}
                   onClick={() => setResponse({})}
                 >
-                  Clear answer
+                  Clear <span className="max-sm:hidden">answer</span>
                 </button>
                 {nextButton(true)}
               </>
@@ -575,11 +631,13 @@ export function AdvancedPlayer({
                     </button>
                     <button
                       type="button"
-                      className="btn btn-ghost px-3 max-sm:order-last max-sm:w-full"
+                      className="btn btn-ghost"
+                      aria-label="Show solution"
                       disabled={busy}
                       onClick={() => check(q.id, q.paperId || id, {})}
                     >
-                      Show solution
+                      <span className="max-sm:hidden">Show solution</span>
+                      <span className="sm:hidden">Solution</span>
                     </button>
                   </>
                 )}
@@ -590,74 +648,17 @@ export function AdvancedPlayer({
         }
       >
         {submitted && report ? (
-          <section className="panel rounded-xl p-4 sm:p-6">
-            <div className="flex flex-wrap items-start justify-between gap-3">
-              <div>
-                <h2>Your score</h2>
-                <p className="mt-1 font-display text-4xl font-extrabold">
-                  {marks(report.marks)} <span className="text-xl font-semibold text-muted">out of {report.total}</span>
-                </p>
-              </div>
+          <ScoreBoard
+            rows={report.subjects}
+            actions={
               <button type="button" className="btn btn-secondary" onClick={() => setConfirm("reset")}>
                 Take it again
               </button>
-            </div>
-            <div className="mt-4 scroll-x">
-              <table className="w-full min-w-[34rem] text-left">
-                <thead className="text-sm text-muted">
-                  <tr>
-                    {["Subject", "Marks", "Correct", "Partly correct", "Incorrect", "Not attempted"].map((h) => (
-                      <th key={h} scope="col" className="border-b border-border py-2 pr-3 font-semibold">
-                        {h}
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {report.subjects.map((s) => (
-                    <tr key={s.subject}>
-                      <th scope="row" className="py-2 pr-3 font-semibold">
-                        {label(s.subject)}
-                      </th>
-                      <td className="py-2 pr-3">
-                        {marks(s.marks)} of {s.total}
-                      </td>
-                      <td className="py-2 pr-3">{s.correct}</td>
-                      <td className="py-2 pr-3">{s.partial}</td>
-                      <td className="py-2 pr-3">{s.incorrect}</td>
-                      <td className="py-2 pr-3">{s.unattempted}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p className="mt-3">Open any question to see its answer and solution.</p>
-          </section>
+            }
+          />
         ) : null}
         {submitted && !report ? <Loading label="Loading your result" rows={2} /> : null}
 
-        {shown.length && hasHindi ? (
-          <div role="group" aria-label="Language of the question" className="flex justify-end gap-1">
-            {(
-              [
-                ["en", "English"],
-                ["hi", "हिंदी"],
-              ] as const
-            ).map(([key, text]) => (
-              <button
-                key={key}
-                type="button"
-                lang={key}
-                className="chip"
-                data-tone="ssc"
-                aria-pressed={lang === key}
-                onClick={() => chooseLang(key)}
-              >
-                {text}
-              </button>
-            ))}
-          </div>
-        ) : null}
         {shown.length ? (
           <AdvancedQuestionView
             key={q.id}
@@ -667,7 +668,8 @@ export function AdvancedPlayer({
             onChange={setResponse}
             result={result}
             number={renumber ? index + 1 : undefined}
-            source={chapter && exam === "advanced" ? `JEE Advanced ${paperName(q.paperId!)}, question ${q.number}` : q.source}
+            source={source}
+            tools={<BookmarkButton on={bookmarked} onToggle={toggleBookmark} />}
           />
         ) : (
           <div className="panel rounded-xl p-5">
@@ -688,19 +690,23 @@ export function AdvancedPlayer({
       <Dialog
         open={confirm != null}
         onClose={() => setConfirm(null)}
-        title={confirm === "submit" ? "Submit test?" : isTest ? "Take this test again?" : "Clear this practice?"}
+        title={confirm === "submit" ? "Submit test?" : confirm === "finish" ? "Finish practice?" : isTest ? "Take this test again?" : "Clear this practice?"}
       >
         <p className="mt-2">
           {confirm === "submit"
             ? `You answered ${answeredCount} of ${paper.questions.length} questions. You cannot change answers after you submit.`
-            : `Your saved answers for this ${chapter ? "chapter" : custom ? "test" : "paper"} will be removed.`}
+            : confirm === "finish"
+              ? checkedCount
+                ? `You checked ${checkedCount} of ${paper.questions.length} questions, and ${rightCount} ${rightCount === 1 ? "was" : "were"} correct. Your answers stay saved, so you can go on from here later.`
+                : "You have not checked an answer yet. You can come back to these questions at any time."
+              : `Your saved answers for this ${chapter ? "chapter" : custom ? "test" : "paper"} will be removed.`}
         </p>
         <div className="mt-6 flex justify-end gap-2">
           <button type="button" className="btn btn-ghost" onClick={() => setConfirm(null)}>
-            Cancel
+            {confirm === "finish" || confirm === "submit" ? "Keep going" : "Cancel"}
           </button>
-          <button type="button" className="btn btn-primary" onClick={confirm === "submit" ? submit : restart}>
-            {confirm === "submit" ? "Submit test" : isTest ? "Start again" : "Clear answers"}
+          <button type="button" className="btn btn-primary" onClick={confirm === "submit" ? submit : confirm === "finish" ? leave : restart}>
+            {confirm === "submit" ? "Submit test" : confirm === "finish" ? "Finish practice" : isTest ? "Start again" : "Clear answers"}
           </button>
         </div>
       </Dialog>

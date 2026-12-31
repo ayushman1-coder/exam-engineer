@@ -294,9 +294,9 @@ function structureProse(text: string): string {
   t = t.replace(/\s*(Match\s+LIST[- ]*I\b[^\n]*)/gi, "\n\n$1");
   t = t.replace(/List[- ]*Iwith\s*List[- ]*I[l1]/gi, "List-I with List-II");
   t = t.replace(/LIST[- ]*l\b/gi, "List-II");
-  t = t.replace(/\s*((?:Codes?|Choose the correct)\b[^\n]*)/gi, "\n\n$1");
-  // Strip Choose… if it leaked into the same paragraph after list rows
-  t = t.replace(/\s*(Choose the correct answer from the options given below:?)/gi, "\n\n$1");
+  // "Choose the correct…" starts its own line, unless it ends a sentence, as in
+  // "In the light of the above statements, choose the correct answer".
+  t = t.replace(/\s*\b((?:Codes?|Choose the correct)\b[^\n]*)/gi, (_, line: string) => (/^[a-z]/.test(line) ? ` ${line}` : `\n\n${line}`));
   t = t.replace(/\s*(Case\s*[-–:]?\s*(?:I{1,3}|[0-9]+)\s*:)/gi, "\n\n$1");
   // List-II roman rows: I. / II. / III. / IV.
   t = t.replace(/(^|[\n.])\s*((?:I{1,3}|IV))\s*[\.:)]\s+/gm, "$1\n$2. ");

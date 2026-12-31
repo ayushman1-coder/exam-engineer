@@ -5,8 +5,8 @@ import { TestLauncher } from "@/components/advanced/TestLauncher";
 import { PaperPage } from "@/components/PaperPage";
 import { Sketch } from "@/components/Sketch";
 import { durationText } from "@/lib/duration";
-import { marks, subjectLabel } from "@/lib/labels";
-import { ndaPaperInfo, ndaWithoutKey } from "@/lib/nda";
+import { marks, neighbours, subjectLabel } from "@/lib/labels";
+import { ndaPaperInfo, ndaPapers, ndaWithoutKey } from "@/lib/nda";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -50,6 +50,14 @@ export default async function NdaPaperPage({ params }: Props) {
           detail: `${s.questions} questions, ${s.marks} marks`,
           practice: { href: `/nda/${info.id}/practice?subject=${subject}`, paperId: info.id },
         })),
+      }}
+      more={{
+        title: info.year ? "More NDA papers" : "More practice papers",
+        links: neighbours(
+          ndaPapers().filter((p) => Boolean(p.year) === Boolean(info.year)),
+          info.id,
+          (p) => ({ href: `/nda/${p.id}`, label: p.title }),
+        ),
       }}
       notes={[
         ...rules,

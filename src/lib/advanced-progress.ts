@@ -15,7 +15,7 @@ export type TestState = {
   marked: Record<string, true>;
   visited: Record<string, true>;
   current?: string;
-  submitted?: { at: string; marks: number; total: number };
+  submitted?: { at: string; marks: number; total: number; wrong?: string[]; right?: string[] };
 };
 
 /** Small record used by the paper list. */
@@ -62,4 +62,28 @@ export function saveTest(id: string, state: TestState | null) {
     const { marks, total } = state.submitted;
     write(key("summary", id), { ...loadSummary(id), lastTest: { marks, total } });
   }
+}
+
+/** Every question answered wrongly or correctly in the shared question screen, in practice and in finished tests. */
+export function playerOutcomes() {
+  const wrong = new Set<string>();
+  const right = new Set<string>();
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const name = localStorage.key(i) || "";
+      if (name.startsWith(key("practice", ""))) {
+        for (const [id, outcome] of Object.entries(read<PracticeState>(name)?.checked || {})) {
+          if (outcome === "correct") right.add(id);
+          if (outcome === "incorrect" || outcome === "partial") wrong.add(id);
+        }
+      } else if (name.startsWith(key("test", ""))) {
+        const done = read<TestState>(name)?.submitted;
+        done?.wrong?.forEach((id) => wrong.add(id));
+        done?.right?.forEach((id) => right.add(id));
+      }
+    }
+  } catch {
+    /* storage is blocked */
+  }
+  return { wrong, right };
 }

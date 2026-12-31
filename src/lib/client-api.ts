@@ -48,8 +48,3 @@ export function formatDuration(totalSeconds: number | null | undefined) {
   if (m > 0) return `${m} min`;
   return `${n}s`;
 }
-
-export function formatPct(value: number | null | undefined, digits = 1) {
-  if (value == null || Number.isNaN(Number(value))) return "—";
-  return `${Number(value).toFixed(digits)}%`;
-}

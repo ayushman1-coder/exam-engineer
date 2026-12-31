@@ -1,16 +1,18 @@
 "use client";
 
 import clsx from "clsx";
-import { ArrowLeft, ArrowRight, Bookmark, Download, Flag } from "lucide-react";
+import { ArrowLeft, ArrowRight, Download, Flag } from "lucide-react";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { BookmarkButton } from "@/components/BookmarkButton";
 import { ExamFrame, SubjectButtons, useArrowKeys } from "@/components/ExamFrame";
 import { MathText } from "@/components/MathText";
 import { OptionList } from "@/components/OptionList";
 import { QuestionCard } from "@/components/QuestionCard";
 import { PALETTE_COLORS, PALETTE_LEGEND, PaletteLegend, QuestionPalette } from "@/components/QuestionPalette";
 import { ReportDialog } from "@/components/ReportDialog";
+import { ScoreBoard, type ScoreRow } from "@/components/ScoreBoard";
 import { Tick } from "@/components/Tick";
 import { Timer } from "@/components/Timer";
 import { Dialog } from "@/components/ui/Dialog";
@@ -23,8 +25,7 @@ import {
   setDeviceBookmark,
 } from "@/lib/attempt-state";
 import { logAnswers } from "@/lib/day-log";
-import { formatPct } from "@/lib/client-api";
-import { marks, subjectLabel } from "@/lib/labels";
+import { subjectLabel } from "@/lib/labels";
 import { downloadAttemptPdf } from "@/lib/pdf-report";
 
 type AttemptQuestion = {
@@ -208,13 +209,13 @@ export default function AttemptClient() {
     currentIdRef.current = target.question_id;
     startedRef.current = Date.now();
     setIndex(questions.findIndex((x) => x.position === position));
-    void flushTime(target.question_id, previousId);
+    void flushTime(target.question_id, previousId).catch(() => undefined);
   }
 
   async function saveAnswer(
     extra: { markForReview?: boolean; clear?: boolean; andNext?: boolean } = {},
-  ) {
-    if (!current || !q || submitted) return;
+  ): Promise<boolean> {
+    if (!current || !q || submitted) return false;
     setBusy(true);
     setError(null);
     const seconds = Math.max(0, Math.round((Date.now() - startedRef.current) / 1000));
@@ -223,6 +224,11 @@ export default function AttemptClient() {
       activeSecondsDelta: seconds,
       state: loadAttemptState(id),
     };
+    if (!extra.clear && q.type === "numerical" && numerical !== "" && !Number.isFinite(Number(numerical))) {
+      setBusy(false);
+      setError("Enter a number, such as 12 or -0.5.");
+      return false;
+    }
     if (extra.clear) {
       body.selectedOption = null;
       body.numericalValue = null;
@@ -234,23 +240,29 @@ export default function AttemptClient() {
       // Explicit true/false so Save & Next clears a previous "marked for review" colour.
       body.markedForReview = Boolean(extra.markForReview);
     }
-    const res = await fetch(`/api/attempts/${id}/answer`, {
-      method: "POST",
-      credentials: "include",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify(body),
-    });
-    const json = await res.json();
-    if (!res.ok) {
+    try {
+      const res = await fetch(`/api/attempts/${id}/answer`, {
+        method: "POST",
+        credentials: "include",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      const json = await res.json();
+      if (!res.ok) throw new Error(json.error || "Save failed");
+      rememberAttemptResponse(id, json);
+      if (isPractice) logAnswers(1);
+      startedRef.current = Date.now();
+      await reload();
+    } catch (e) {
+      setError(
+        e instanceof TypeError
+          ? "Your answer was not saved. Check your internet connection and try again."
+          : `${e instanceof Error ? e.message : "Your answer was not saved"}. Please try again.`,
+      );
+      return false;
+    } finally {
       setBusy(false);
-      setError(json.error || "Save failed");
-      return;
     }
-    rememberAttemptResponse(id, json);
-    if (isPractice) logAnswers(1);
-    startedRef.current = Date.now();
-    await reload();
-    setBusy(false);
     if (extra.andNext && index < questions.length - 1) {
       const next = questions[index + 1];
       if (next) {
@@ -266,10 +278,22 @@ export default function AttemptClient() {
             activeSecondsDelta: 0,
             state: loadAttemptState(id),
           }),
-        });
+        }).catch(() => undefined);
       }
       setIndex((i) => i + 1);
+      window.scrollTo({ top: 0 });
     }
+    return true;
+  }
+
+  /** In a test, an answer that was chosen but not saved yet is kept before the question is left. */
+  async function keepChoice() {
+    if (!isTest || submitted || !current || !q) return;
+    const changed =
+      q.type === "numerical"
+        ? numerical.trim() !== (current.numerical_value != null ? String(current.numerical_value) : "")
+        : selected !== current.selected_option;
+    if (changed) await saveAnswer({ markForReview: /marked/.test(current.status) });
   }
 
   async function submit(auto = false) {
@@ -281,7 +305,9 @@ export default function AttemptClient() {
     submittingRef.current = true;
     setBusy(true);
     setConfirmSubmit(false);
+    setError(null);
     try {
+      await keepChoice();
       await flushTime(null);
       const res = await fetch(`/api/attempts/${id}/submit`, {
         method: "POST",
@@ -291,21 +317,27 @@ export default function AttemptClient() {
       });
       const json = await res.json();
       if (!res.ok) {
-        setError(json.error || "Submit failed");
+        setError(`${json.error || "The set was not submitted"}. Your answers are saved. Please try again.`);
         return;
       }
       rememberAttemptResponse(id, json);
       if (isTest) logAnswers(questions.filter((x) => x.selected_option || x.numerical_value != null).length);
       await reload();
+      window.scrollTo({ top: 0 });
+    } catch {
+      setError("The set was not submitted. Your answers are saved. Check your internet connection and try again.");
     } finally {
       setBusy(false);
       submittingRef.current = false;
     }
   }
 
-  const onExpire = useCallback(() => {
-    submit(true);
-  }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
+  // The timer calls the newest submit, which knows the answer that is on the screen.
+  const submitRef = useRef(submit);
+  useEffect(() => {
+    submitRef.current = submit;
+  });
+  const onExpire = useCallback(() => void submitRef.current(true), []);
 
   async function toggleBookmark() {
     if (!q) return;
@@ -383,7 +415,7 @@ export default function AttemptClient() {
 
   const go = (position: number) => {
     setPaletteOpen(false);
-    void jump(position);
+    void keepChoice().then(() => jump(position));
     window.scrollTo({ top: 0 });
   };
   useArrowKeys(
@@ -466,6 +498,19 @@ export default function AttemptClient() {
     </>
   );
 
+  const scoreRows: ScoreRow[] = sections.map((section) => {
+    const n = (right: boolean | null) => section.items.filter((x) => x.is_correct === right).length;
+    const own = (data.items || []).filter((x: any) => (x.question?.subject_id || "").toLowerCase() === section.key);
+    return {
+      subject: section.key,
+      marks: own.reduce((sum: number, x: any) => sum + Number(x.response?.marksAwarded || 0), 0),
+      total: own.reduce((sum: number, x: any) => sum + Number(x.question?.marks ?? 4), 0),
+      correct: n(true),
+      incorrect: n(false),
+      unattempted: n(null),
+    };
+  });
+
   const checked = Boolean(
     feedback && reveal && (current.selected_option != null || current.numerical_value != null || submitted),
   );
@@ -477,7 +522,7 @@ export default function AttemptClient() {
       disabled={busy || last}
       onClick={() => go(current.position + 1)}
     >
-      Next <ArrowRight aria-hidden size={18} />
+      Next <ArrowRight aria-hidden size={18} className="max-sm:hidden" />
     </button>
   );
 
@@ -549,19 +594,21 @@ export default function AttemptClient() {
               <>
                 <button
                   type="button"
-                  className="btn btn-secondary px-3 sm:px-4"
+                  className="btn btn-secondary"
                   disabled={busy}
+                  aria-label="Mark for review and go to the next question"
                   onClick={() => saveAnswer({ markForReview: true, andNext: true })}
                 >
-                  Mark for review
+                  Mark <span className="max-sm:hidden">for review</span>
                 </button>
                 <button
                   type="button"
-                  className="btn btn-ghost px-3 max-sm:order-last max-sm:w-full"
+                  className="btn btn-ghost"
+                  aria-label="Clear answer"
                   disabled={busy || (selected == null && numerical === "")}
                   onClick={() => saveAnswer({ clear: true })}
                 >
-                  Clear answer
+                  Clear <span className="max-sm:hidden">answer</span>
                 </button>
                 <button
                   type="button"
@@ -577,27 +624,7 @@ export default function AttemptClient() {
         }
       >
         {submitted ? (
-          <section className="panel rounded-xl p-4 sm:p-6">
-            <h2>Your score</h2>
-            <p className="mt-1 font-display text-4xl font-extrabold">
-              {marks(attempt.marks_obtained)}{" "}
-              <span className="text-xl font-semibold text-muted">out of {attempt.total_marks ?? 0}</span>
-            </p>
-            <dl className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
-              {[
-                ["Correct", attempt.correct_count],
-                ["Incorrect", attempt.incorrect_count],
-                ["Not attempted", attempt.unattempted_count],
-                ["Accuracy", formatPct(attempt.accuracy)],
-              ].map(([name, value]) => (
-                <div key={name}>
-                  <dt className="text-sm text-muted">{name}</dt>
-                  <dd className="font-display text-xl font-bold">{value}</dd>
-                </div>
-              ))}
-            </dl>
-            <p className="mt-4">Open any question to see its answer and solution.</p>
-          </section>
+          <ScoreBoard rows={scoreRows} practice={isPractice} />
         ) : null}
 
         <QuestionCard
@@ -609,16 +636,7 @@ export default function AttemptClient() {
           images={stemImages}
           tools={
             <>
-              <button
-                type="button"
-                className="btn btn-ghost btn-icon"
-                aria-pressed={bookmarked}
-                aria-label={bookmarked ? "Remove bookmark" : "Bookmark this question"}
-                title={bookmarked ? "Remove bookmark" : "Bookmark this question"}
-                onClick={toggleBookmark}
-              >
-                <Bookmark aria-hidden size={20} fill={bookmarked ? "currentColor" : "none"} />
-              </button>
+              <BookmarkButton on={bookmarked} onToggle={toggleBookmark} />
               {/* Reports need a database. Without one the server returns the attempt itself. */}
               {data.state ? null : (
                 <button
@@ -641,7 +659,7 @@ export default function AttemptClient() {
             <input
               value={numerical}
               disabled={submitted || practiceLocked}
-              onChange={(e) => setNumerical(e.target.value)}
+              onChange={(e) => setNumerical(e.target.value.replace("−", "-").replace(/[^0-9.\-]/g, "").slice(0, 16))}
               className="field mt-2 max-w-xs text-lg font-normal"
               inputMode="decimal"
               autoComplete="off"

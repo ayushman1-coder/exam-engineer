@@ -1,0 +1,28 @@
+import type { MetadataRoute } from "next";
+import { advancedPapers } from "@/lib/advanced";
+import { bitsatPapers } from "@/lib/bitsat";
+import { catalogPaperList, catalogYears } from "@/lib/catalog";
+import { ndaPapers, ndaYears } from "@/lib/nda";
+import { neetPapers } from "@/lib/neet";
+import { SITE_URL } from "@/lib/site";
+import { sscPapers } from "@/lib/ssc";
+
+export const dynamic = "force-static";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const under = (base: string, list: Array<{ id: string }>) => list.map((p) => `${base}/${p.id}`);
+  return [
+    "",
+    ...["/years", "/chapters", "/custom-test", "/search", "/ssc", "/your-data"],
+    ...["advanced", "neet", "bitsat", "nda"].flatMap((e) => [`/${e}`, `/${e}/chapters`]),
+    "/nda/practice-papers",
+    ...catalogYears().map((y) => `/years/${y.year}`),
+    ...ndaYears().map((y) => `/nda/years/${y}`),
+    ...under("/papers", catalogPaperList({})),
+    ...under("/advanced", advancedPapers()),
+    ...under("/neet", neetPapers()),
+    ...under("/bitsat", bitsatPapers()),
+    ...under("/nda", ndaPapers()),
+    ...under("/ssc", sscPapers()),
+  ].map((path) => ({ url: `${SITE_URL}${path}` }));
+}

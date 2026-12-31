@@ -250,6 +250,12 @@
   .btn-ghost:hover:not(:disabled) { background: color-mix(in oklab, var(--fg) 8%, transparent); }
   .btn-icon { padding: 0; width: 2.75rem; flex: none; }
 
+  /* The buttons under a question stay on one line, on any phone. */
+  .exam-actions .btn { white-space: nowrap; }
+  @media (max-width: 39.99rem) {
+    .exam-actions .btn:not(.btn-icon) { padding-inline: 0.7rem; font-size: 0.9375rem; }
+  }
+
   .field {
     display: block;
     width: 100%;
@@ -285,6 +291,13 @@
   }
   a.row:hover, button.row:hover { background: var(--brand-tint); }
 
+  /* A year that opens to show its papers. */
+  .year-fold > summary { display: flex; align-items: center; gap: 1rem; min-height: 4.25rem; list-style: none; }
+  .year-fold > summary::-webkit-details-marker { display: none; }
+  .year-fold > summary:hover { background: var(--brand-tint); }
+  .year-fold > summary .fold-arrow { transition: rotate 160ms; }
+  .year-fold[open] > summary .fold-arrow { rotate: 180deg; }
+
   /* A register: rows on hairlines. Two columns when there is room. */
   .ruled { display: grid; column-gap: 2.5rem; border-top: 1px solid var(--border); }
   .ruled > li { border-bottom: 1px solid var(--rule); }
@@ -305,6 +318,7 @@
   .chip:hover { border-color: var(--fg); }
   a.chip { display: inline-flex; align-items: center; }
   .chip[aria-pressed="true"], .chip[aria-current="true"] { background: var(--tone, var(--fg)); border-color: var(--tone, var(--fg)); color: var(--bg-elevated); font-weight: 680; }
+  .chip[data-on] { background: var(--tone-tint); border-color: var(--tone); color: var(--tone); font-weight: 680; }
   .chip[data-tone="main"][aria-pressed="true"] { background: var(--brand-fill); border-color: var(--brand-fill); color: var(--brand-on); }
 
   /* The answer bubble. Filled means chosen, everywhere on the site. */
@@ -366,7 +380,38 @@
     background: var(--bg-elevated);
     box-shadow: var(--shadow);
   }
+  /* On a phone the exam list rises from the bottom edge. */
+  @media (max-width: 63.99rem) {
+    .dialog-sheet {
+      width: 100%;
+      max-width: 36rem;
+      max-height: calc(100dvh - 3rem);
+      margin: auto auto 0 !important;
+      padding-bottom: calc(1.25rem + env(safe-area-inset-bottom));
+      border-radius: 1rem 1rem 0 0;
+    }
+    .dialog-sheet[open] { animation: rise 200ms ease-out; }
+  }
   .dialog::backdrop { background: rgb(14 24 20 / 0.55); backdrop-filter: blur(2px); }
+
+  /* The menu at the foot of a phone. */
+  .tab-item {
+    display: flex;
+    width: 100%;
+    height: 4rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.125rem;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    font-weight: 620;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  .tab-item[data-active] { color: var(--fg); }
+  .tab-icon { display: flex; align-items: center; justify-content: center; width: 3.25rem; height: 1.875rem; border-radius: 99px; transition: background-color 120ms; }
+  .tab-item[data-active] .tab-icon { background: var(--brand-fill); color: var(--brand-on); }
 
   .skeleton { border-radius: 0.5rem; background: color-mix(in oklab, var(--fg) 8%, transparent); }
 
@@ -460,6 +505,7 @@
   }
 }
 
+@keyframes rise { from { translate: 0 2rem; opacity: 0.4; } }
 @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
