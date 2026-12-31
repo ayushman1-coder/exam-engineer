@@ -9,8 +9,13 @@ import type { AdvancedImage } from "@/lib/advanced-types";
 const escapeHtml = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+/** Very small figures are shown larger, so that they can be read on a phone. */
 function imageHtml(img: AdvancedImage) {
-  return `<img src="${escapeHtml(img.url)}" alt="${escapeHtml(img.alt)}" width="${img.w}" height="${img.h}" loading="lazy" class="adv-figure" />`;
+  const longest = Math.max(img.w, img.h);
+  const scale = longest > 0 && longest < 100 ? Math.min(2, 110 / longest) : 1;
+  const w = Math.round(img.w * scale);
+  const h = Math.round(img.h * scale);
+  return `<img src="${escapeHtml(img.url)}" alt="${escapeHtml(img.alt)}" width="${w}" height="${h}" loading="lazy" class="adv-figure" />`;
 }
 
 /**
