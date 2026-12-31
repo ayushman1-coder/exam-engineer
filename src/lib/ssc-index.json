@@ -6963,7 +6963,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2019-t1-2019-06-04-s1",
@@ -6975,8 +6976,8 @@
    "shift": 1,
    "title": "SSC CGL 2018 Tier 1, 4 Jun 2019, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2018, Tier 1, 4 June 2019, shift 1",
-   "questions": 97,
-   "marks": 194,
+   "questions": 95,
+   "marks": 190,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -6984,8 +6985,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 23,
-     "marks": 46
+     "questions": 21,
+     "marks": 42
     },
     "general_awareness": {
      "questions": 24,
@@ -7001,7 +7002,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 3
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2019-t1-2019-06-04-s2",
@@ -7013,8 +7015,8 @@
    "shift": 2,
    "title": "SSC CGL 2018 Tier 1, 4 Jun 2019, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2018, Tier 1, 4 June 2019, shift 2",
-   "questions": 98,
-   "marks": 196,
+   "questions": 95,
+   "marks": 190,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -7022,16 +7024,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 22,
+     "marks": 44
     },
     "general_awareness": {
      "questions": 24,
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -7039,7 +7041,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 2
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-04-s3",
@@ -7077,7 +7080,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 13
+   "leftOut": 13,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-06-s1",
@@ -7115,7 +7119,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 13
+   "leftOut": 13,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-06-s2",
@@ -7153,7 +7158,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 14
+   "leftOut": 14,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-06-s3",
@@ -7191,7 +7197,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 17
+   "leftOut": 17,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-07-s1",
@@ -7229,7 +7236,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 17
+   "leftOut": 17,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-07-s2",
@@ -7267,7 +7275,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 16
+   "leftOut": 16,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-07-s3",
@@ -7305,7 +7314,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 21
+   "leftOut": 21,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-10-s1",
@@ -7343,7 +7353,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 15
+   "leftOut": 15,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-10-s2",
@@ -7355,8 +7366,8 @@
    "shift": 2,
    "title": "SSC CGL 2018 Tier 1, 10 Jun 2019, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2018, Tier 1, 10 June 2019, shift 2",
-   "questions": 89,
-   "marks": 178,
+   "questions": 88,
+   "marks": 176,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -7368,8 +7379,8 @@
      "marks": 36
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 21,
@@ -7381,7 +7392,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 11
+   "leftOut": 12,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-10-s3",
