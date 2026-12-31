@@ -6064,8 +6064,8 @@
    "shift": 1,
    "title": "SSC CGL 2022 Tier 1, 1 Dec 2022, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2022, Tier 1, 1 December 2022, shift 1",
-   "questions": 98,
-   "marks": 196,
+   "questions": 95,
+   "marks": 190,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -6073,16 +6073,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 23,
      "marks": 46
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
@@ -6090,7 +6090,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 2
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-01-s2",
@@ -6102,8 +6103,8 @@
    "shift": 2,
    "title": "SSC CGL 2022 Tier 1, 1 Dec 2022, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2022, Tier 1, 1 December 2022, shift 2",
-   "questions": 93,
-   "marks": 186,
+   "questions": 90,
+   "marks": 180,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -6111,16 +6112,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 24,
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 20,
@@ -6128,7 +6129,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 7
+   "leftOut": 10,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-01-s3",
@@ -6140,8 +6142,8 @@
    "shift": 3,
    "title": "SSC CGL 2022 Tier 1, 1 Dec 2022, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2022, Tier 1, 1 December 2022, shift 3",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -6149,8 +6151,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -6166,7 +6168,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-01-s4",
@@ -6204,7 +6207,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-02-s1",
@@ -6216,8 +6220,8 @@
    "shift": 1,
    "title": "SSC CGL 2022 Tier 1, 2 Dec 2022, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2022, Tier 1, 2 December 2022, shift 1",
-   "questions": 93,
-   "marks": 186,
+   "questions": 91,
+   "marks": 182,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -6225,16 +6229,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 24,
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -6242,7 +6246,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 7
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-02-s2",
@@ -6280,7 +6285,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-02-s3",
@@ -6292,8 +6298,8 @@
    "shift": 3,
    "title": "SSC CGL 2022 Tier 1, 2 Dec 2022, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2022, Tier 1, 2 December 2022, shift 3",
-   "questions": 95,
-   "marks": 190,
+   "questions": 93,
+   "marks": 186,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -6301,16 +6307,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -6318,7 +6324,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 7,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-03-s4",
@@ -6356,7 +6363,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-05-s1",
@@ -6394,7 +6402,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-05-s2",
@@ -6406,8 +6415,8 @@
    "shift": 2,
    "title": "SSC CGL 2022 Tier 1, 5 Dec 2022, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2022, Tier 1, 5 December 2022, shift 2",
-   "questions": 89,
-   "marks": 178,
+   "questions": 86,
+   "marks": 172,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -6415,8 +6424,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 19,
-     "marks": 38
+     "questions": 17,
+     "marks": 34
     },
     "general_awareness": {
      "questions": 23,
@@ -6427,12 +6436,13 @@
      "marks": 46
     },
     "english": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     }
    },
    "hindi": true,
-   "leftOut": 11
+   "leftOut": 14,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-05-s3",
@@ -6470,7 +6480,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 7
+   "leftOut": 7,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-08-s3",
@@ -6765,8 +6776,8 @@
    "shift": 1,
    "title": "SSC CGL 2021 Tier 1, 21 Apr 2022, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2021, Tier 1, 21 April 2022, shift 1",
-   "questions": 91,
-   "marks": 182,
+   "questions": 89,
+   "marks": 178,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -6782,16 +6793,17 @@
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 19,
+     "marks": 38
     }
    },
    "hindi": true,
-   "leftOut": 9
+   "leftOut": 11,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2020-t1-2020-08-13-s1",
