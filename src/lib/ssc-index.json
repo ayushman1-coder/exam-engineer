@@ -4001,8 +4001,8 @@
    "shift": 1,
    "title": "SSC CGL 2024 Tier 1, 23 Sep 2024, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2024, Tier 1, 23 September 2024, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -4010,23 +4010,25 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 2,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-23-s2",
@@ -4064,7 +4066,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-23-s3",
@@ -4076,8 +4079,8 @@
    "shift": 3,
    "title": "SSC CGL 2024 Tier 1, 23 Sep 2024, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2024, Tier 1, 23 September 2024, shift 3",
-   "questions": 95,
-   "marks": 190,
+   "questions": 92,
+   "marks": 184,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -4085,8 +4088,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 25,
@@ -4097,12 +4100,13 @@
      "marks": 50
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 19,
+     "marks": 38
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 8,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-24-s1",
@@ -4114,8 +4118,8 @@
    "shift": 1,
    "title": "SSC CGL 2024 Tier 1, 24 Sep 2024, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2024, Tier 1, 24 September 2024, shift 1",
-   "questions": 92,
-   "marks": 184,
+   "questions": 91,
+   "marks": 182,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -4123,8 +4127,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 25,
@@ -4140,7 +4144,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 8
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-24-s2",
@@ -4152,8 +4157,8 @@
    "shift": 2,
    "title": "SSC CGL 2024 Tier 1, 24 Sep 2024, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2024, Tier 1, 24 September 2024, shift 2",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -4161,8 +4166,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -4178,7 +4183,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-24-s3",
@@ -4216,7 +4222,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-25-s1",
