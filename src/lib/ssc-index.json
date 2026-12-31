@@ -13408,7 +13408,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-03-10-s4",
@@ -13420,8 +13421,8 @@
    "shift": 4,
    "title": "SSC CHSL 2022 Tier 1, 10 Mar 2023, Shift 4",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2022, Tier 1, 10 March 2023, shift 4",
-   "questions": 100,
-   "marks": 200,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -13437,15 +13438,17 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 2,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-03-13-s1",
@@ -13482,7 +13485,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-03-13-s2",
@@ -13494,8 +13498,8 @@
    "shift": 2,
    "title": "SSC CHSL 2022 Tier 1, 13 Mar 2023, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2022, Tier 1, 13 March 2023, shift 2",
-   "questions": 99,
-   "marks": 198,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -13515,12 +13519,13 @@
      "marks": 50
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 2,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-03-13-s3",
@@ -13558,7 +13563,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-03-13-s4",
@@ -13596,7 +13602,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 4
+   "leftOut": 4,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2022-t1-2022-03-14-s1",
