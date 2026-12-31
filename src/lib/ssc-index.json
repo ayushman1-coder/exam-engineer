@@ -7431,7 +7431,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 9
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-11-s1",
@@ -7469,7 +7470,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 9
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-11-s2",
@@ -7507,7 +7509,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 9
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-11-s3",
@@ -7545,7 +7548,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 9
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-12-s1",
@@ -7583,7 +7587,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 9
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-12-s2",
@@ -7595,8 +7600,8 @@
    "shift": 2,
    "title": "SSC CGL 2018 Tier 1, 12 Jun 2019, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2018, Tier 1, 12 June 2019, shift 2",
-   "questions": 86,
-   "marks": 172,
+   "questions": 85,
+   "marks": 170,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -7608,8 +7613,8 @@
      "marks": 36
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 18,
@@ -7621,7 +7626,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 14
+   "leftOut": 15,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-12-s3",
@@ -7633,8 +7639,8 @@
    "shift": 3,
    "title": "SSC CGL 2018 Tier 1, 12 Jun 2019, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2018, Tier 1, 12 June 2019, shift 3",
-   "questions": 91,
-   "marks": 182,
+   "questions": 90,
+   "marks": 180,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -7646,8 +7652,8 @@
      "marks": 36
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 23,
@@ -7659,7 +7665,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 9
+   "leftOut": 10,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-13-s1",
@@ -7697,7 +7704,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 10
+   "leftOut": 10,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-13-s2",
@@ -7735,7 +7743,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 11
+   "leftOut": 11,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-13-s3",
@@ -7773,7 +7782,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 11
+   "leftOut": 11,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t1-2019-06-19-s3",
@@ -7811,7 +7821,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 16
+   "leftOut": 16,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2018-t2-2019-09-11-english",
@@ -8005,7 +8016,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 7
+   "leftOut": 7,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2017-t1-2017-08-10-s2",
