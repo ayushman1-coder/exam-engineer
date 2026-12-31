@@ -5,14 +5,14 @@ import SearchClient from "./SearchClient";
 
 export const metadata: Metadata = {
   title: "Search questions — Exam Engineer",
-  description: "Find JEE Main questions by a word or phrase from the question.",
+  description: "Find questions of JEE Main, JEE Advanced, NEET, BITSAT, NDA and SSC by the words in them.",
 };
 
 export default function Page() {
   return (
     <div className="space-y-6">
       <PageHeader title="Search" sketch={<Sketch name="lens" />}>
-        Find JEE Main questions by a word or phrase from the question.
+        Find questions of every exam here by the words in them.
       </PageHeader>
       <SearchClient />
     </div>

@@ -39,6 +39,8 @@ const SUBJECTS: Record<ExamKey, string[]> = {
   neet: ["physics", "chemistry", "botany", "zoology"],
   bitsat: ["physics", "chemistry", "english", "logical_reasoning", "mathematics"],
   nda: ["mathematics", "english", "physics", "chemistry", "general_science", "history_and_polity", "geography", "current_affairs"],
+  cgl: ["reasoning", "quantitative_aptitude", "english", "general_awareness", "computer", "finance"],
+  chsl: ["reasoning", "quantitative_aptitude", "english", "general_awareness", "computer"],
 };
 const TYPES: Record<ExamKey, CustomType[]> = {
   main: ["one", "number"],
@@ -46,7 +48,11 @@ const TYPES: Record<ExamKey, CustomType[]> = {
   neet: ["one"],
   bitsat: ["one"],
   nda: ["one"],
+  cgl: ["one"],
+  chsl: ["one"],
 };
+/** Exams whose questions are not sorted by chapter. */
+const NO_CHAPTERS: ExamKey[] = ["cgl", "chsl"];
 /** Names of the question types in the JEE Main catalog. */
 const MAIN_TYPES: Partial<Record<CustomType, string[]>> = {
   one: ["mcq_single", "assert_reason"],
@@ -88,6 +94,7 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
 
   const allSubjects = CUSTOM_SUBJECTS.filter((s) => exams.some((e) => SUBJECTS[e].includes(s)));
   const allTypes = (Object.keys(CUSTOM_TYPE_LABEL) as CustomType[]).filter((t) => exams.some((e) => TYPES[e].includes(t)));
+  const sorted = subjects.filter((s) => chapters.some((c) => c.subject === s && exams.some((e) => c.exams.includes(e))));
   const inExams = (c: CustomChapter) => exams.some((e) => c.exams.includes(e));
 
   useEffect(() => {
@@ -199,6 +206,12 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
               BITSAT questions and some NDA questions are original practice questions. They have no year, so choosing a year leaves them out.
             </p>
           ) : null}
+          {exams.some((e) => NO_CHAPTERS.includes(e)) ? (
+            <p className="mt-1 text-sm text-muted">
+              SSC questions are not sorted by chapter, so choosing a chapter leaves them out. Most can be read in Hindi too, with the
+              switch above the question.
+            </p>
+          ) : null}
         </div>
         <FilterPanel
           title="Subjects"
@@ -207,7 +220,7 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
           onChange={chooseSubjects}
         />
         {subjects.length ? (
-          subjects.map((s) => (
+          sorted.map((s) => (
             <details key={s}>
               <summary className="min-h-11 content-center font-semibold">
                 {subjectLabel(s)} chapters{" "}
@@ -231,14 +244,16 @@ export function CustomTestForm({ chapters, years: allYears }: { chapters: Custom
             </details>
           ))
         ) : (
-          <p className="text-muted">Choose a subject to pick its chapters.</p>
+          exams.every((e) => NO_CHAPTERS.includes(e)) ? null : <p className="text-muted">Choose a subject to pick its chapters.</p>
         )}
-        <FilterPanel
-          title="Question types"
-          options={allTypes.map((t) => ({ value: t, label: CUSTOM_TYPE_LABEL[t] }))}
-          selected={types}
-          onChange={setTypes}
-        />
+        {allTypes.length > 1 ? (
+          <FilterPanel
+            title="Question types"
+            options={allTypes.map((t) => ({ value: t, label: CUSTOM_TYPE_LABEL[t] }))}
+            selected={types}
+            onChange={setTypes}
+          />
+        ) : null}
         <FilterPanel title="Years" options={allYears.map((y) => ({ value: y, label: y }))} selected={years} onChange={setYears} />
       </div>
 

@@ -16,8 +16,10 @@ import { Loading } from "@/components/ui/Loading";
 import {
   loadPractice,
   loadTest,
+  logTest,
   savePractice,
   saveTest,
+  tallyOf,
   type PracticeState,
   type TestState,
 } from "@/lib/advanced-progress";
@@ -198,7 +200,7 @@ export function AdvancedPlayer({
     if (paper && test) saveTest(id, { ...test, current: paper.questions[index]?.id });
   }, [id, paper, test, index]);
   useEffect(() => {
-    if (paper && !isTest) savePractice(id, { ...practice, current: paper.questions[index]?.id });
+    if (paper && !isTest) savePractice(id, { ...practice, current: paper.questions[index]?.id }, paper.questions);
   }, [id, paper, isTest, practice, index]);
 
   const loadReport = useCallback(
@@ -324,10 +326,15 @@ export function AdvancedPlayer({
     try {
       const marked = await loadReport(test);
       logAnswers(Object.keys(test.responses).length);
+      const at = new Date().toISOString();
+      if (paper) {
+        const outcomes = Object.fromEntries(Object.entries(marked.results).map(([x, r]) => [x, r.outcome]));
+        logTest({ id, title: paper.title, at, marks: marked.marks, total: marked.total, by: tallyOf(paper.questions, outcomes) });
+      }
       setTest({
         ...test,
         submitted: {
-          at: new Date().toISOString(),
+          at,
           marks: marked.marks,
           total: marked.total,
           wrong: Object.entries(marked.results).flatMap(([x, r]) => (r.outcome === "incorrect" || r.outcome === "partial" ? [x] : [])),
@@ -341,7 +348,7 @@ export function AdvancedPlayer({
       setBusy(false);
       submitting.current = false;
     }
-  }, [test, loadReport]);
+  }, [test, loadReport, paper, id]);
 
   function restart() {
     setConfirm(null);

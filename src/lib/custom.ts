@@ -20,23 +20,35 @@ import { sscPack, sscPaperInfo } from "./ssc";
 import { hasUsableLatex } from "./option-text";
 import type { QuestionDetail } from "./types";
 
-/** Made by scripts/copy-catalog-assets.mjs. */
-type Row = [exam: ExamKey, id: string, pack: string, subject: string, chapter: string | null, year: number, type: string];
+/** Questions that share everything but their number. Made by scripts/copy-catalog-assets.mjs. */
+type Group = { exam: ExamKey; pack: string; subject: string; chapter: string | null; year: number; type: string; ids: string[] };
+type StoredGroup = [exam: ExamKey, pack: string, subject: string, chapter: string | null, year: number, type: string, start: string, rest: string];
+type Row = { id: string; exam: ExamKey; pack: string; subject: string };
 
 /** A test opens at most this many papers of one exam, unless it needs more to fill up. */
 const PACKS_PER_EXAM = 10;
 
-let rowsCache: Promise<Row[]> | undefined;
-async function indexRows(): Promise<Row[]> {
-  rowsCache ??= (async () => {
+let groupsCache: Promise<Group[]> | undefined;
+async function indexGroups(): Promise<Group[]> {
+  groupsCache ??= (async () => {
     const bytes = (await readLocalFile("custom-index.json.gz")) ?? (await readAssetFile("custom-index.json.gz"));
     if (!bytes) throw new Error("Custom test index not found");
-    return JSON.parse(gunzipSync(bytes).toString("utf8")) as Row[];
+    return (JSON.parse(gunzipSync(bytes).toString("utf8")) as StoredGroup[]).map(
+      ([exam, pack, subject, chapter, year, type, start, rest]) => ({
+        exam,
+        pack,
+        subject,
+        chapter,
+        year,
+        type,
+        ids: rest.split(" ").map((end) => start + end),
+      }),
+    );
   })();
   try {
-    return await rowsCache;
+    return await groupsCache;
   } catch (err) {
-    rowsCache = undefined;
+    groupsCache = undefined;
     throw err;
   }
 }
@@ -57,12 +69,15 @@ export const customCountsSchema = z
   });
 export const customIdsSchema = z.array(z.string().min(3).max(120)).min(1).max(MAX_CUSTOM);
 
+/** Subjects of a few SSC Tier 2 papers. A test has them only when they are asked for. */
+const TIER_2_ONLY = new Set(["computer", "finance"]);
+
 function matcher(f: CustomFilters) {
-  return ([exam, , pack, subject, chapter, year, type]: Row) => {
+  return ({ exam, pack, subject, chapter, year, type }: Group) => {
     // JEE Main keeps its papers and its chapters apart: never count a question twice.
     if (exam === "main" && (chapter != null) !== f.chapters.length > 0) return false;
     if (f.chapters.length && (!chapter || !f.chapters.includes(chapter))) return false;
-    if (f.subjects.length && !f.subjects.includes(subject)) return false;
+    if (f.subjects.length ? !f.subjects.includes(subject) : TIER_2_ONLY.has(subject)) return false;
     if (f.years.length && !f.years.includes(year)) return false;
     if (f.papers?.length && !f.papers.includes(pack)) return false;
     return !f.types.length || (f.types as string[]).includes(type);
@@ -72,14 +87,16 @@ function matcher(f: CustomFilters) {
 export async function countCustom(filters: CustomFilters): Promise<ExamCounts> {
   const out: ExamCounts = perExam(() => 0);
   const matches = matcher(filters);
-  for (const row of await indexRows()) if (matches(row)) out[row[0]] += 1;
+  for (const group of await indexGroups()) if (matches(group)) out[group.exam] += group.ids.length;
   return out;
 }
 
 /** How many questions of one chapter each paper of an exam has, without the ones that cannot be marked. */
 export async function chapterPaperCounts(exam: ExamKey, chapter: string): Promise<Map<string, number>> {
   const out = new Map<string, number>();
-  for (const [e, , pack, , c] of await indexRows()) if (e === exam && c === chapter) out.set(pack, (out.get(pack) || 0) + 1);
+  for (const g of await indexGroups()) {
+    if (g.exam === exam && g.chapter === chapter) out.set(g.pack, (out.get(g.pack) || 0) + g.ids.length);
+  }
   return out;
 }
 
@@ -94,10 +111,14 @@ function shuffled<T>(list: T[]): T[] {
 
 /** Random questions of one exam, shared evenly between its subjects. */
 function pick(pool: Row[], need: number): Row[] {
-  const subjects = [...new Set(pool.map((r) => r[3]))];
+  const subjects = [...new Set(pool.map((r) => r.subject))];
   const share = Math.ceil(need / subjects.length);
   const byPack = new Map<string, Row[]>();
-  for (const r of pool) byPack.set(r[2], [...(byPack.get(r[2]) || []), r]);
+  for (const r of pool) {
+    const same = byPack.get(r.pack);
+    if (same) same.push(r);
+    else byPack.set(r.pack, [r]);
+  }
 
   // Few papers, so that opening the test stays fast. More are added while a subject is short.
   const chosen = new Map<string, Row[]>(subjects.map((s) => [s, []]));
@@ -106,7 +127,7 @@ function pick(pool: Row[], need: number): Row[] {
   for (const rows of shuffled([...byPack.values()])) {
     const short = subjects.some((s) => chosen.get(s)!.length < share);
     if (used >= PACKS_PER_EXAM && found >= need && !short) break;
-    for (const r of rows) chosen.get(r[3])!.push(r);
+    for (const r of rows) chosen.get(r.subject)!.push(r);
     used += 1;
     found += rows.length;
   }
@@ -120,21 +141,21 @@ function pick(pool: Row[], need: number): Row[] {
 
 /** Ids of the questions of a new test, by subject and then by exam. Null when an exam has too few. */
 export async function pickCustom(filters: CustomFilters, counts: ExamCounts): Promise<string[] | null> {
-  const rows = (await indexRows()).filter(matcher(filters));
+  const groups = (await indexGroups()).filter(matcher(filters));
   const picked: Row[] = [];
   for (const exam of EXAMS) {
     if (!counts[exam]) continue;
-    const pool = rows.filter((r) => r[0] === exam);
+    const pool = groups.flatMap(({ exam: e, pack, subject, ids }) => (e === exam ? ids.map((id) => ({ id, exam: e, pack, subject })) : []));
     if (pool.length < counts[exam]) return null;
     picked.push(...pick(pool, counts[exam]));
   }
-  const rank = (r: Row) => CUSTOM_SUBJECTS.indexOf(r[3] as (typeof CUSTOM_SUBJECTS)[number]) * 10 + EXAMS.indexOf(r[0]);
-  return picked.sort((a, b) => rank(a) - rank(b)).map((r) => r[1]);
+  const rank = (r: Row) => CUSTOM_SUBJECTS.indexOf(r.subject as (typeof CUSTOM_SUBJECTS)[number]) * 10 + EXAMS.indexOf(r.exam);
+  return picked.sort((a, b) => rank(a) - rank(b)).map((r) => r.id);
 }
 
-function mainSource(q: QuestionDetail) {
-  const paper = q.paper_id ? catalogPaper(q.paper_id) : null;
-  if (!paper) return `JEE Main ${q.year ?? ""}`.trim();
+function mainSource(paperId: string | null, year: number | null) {
+  const paper = paperId ? catalogPaper(paperId) : null;
+  if (!paper) return `${year && year < 2013 ? "AIEEE" : "JEE Main"} ${year || ""}`.trim();
   return `JEE Main, ${dateLabel(paper.exam_date) || paper.year}, ${sittingLabel(paper).toLowerCase()}`;
 }
 
@@ -165,7 +186,7 @@ function fromMain(q: QuestionDetail): AdvancedQuestion {
         }),
     match: null,
     marking: { full: q.marks ?? 4, negative: isNumber ? -(q.negative_marks ?? 0) : -1, partial: [], perRow: null, note: null },
-    source: mainSource(q),
+    source: mainSource(q.paper_id, q.year),
     format: "main",
     answer: {
       // For one correct option, "A,B" means that either is accepted. For several, it is the whole set.
@@ -182,8 +203,7 @@ function fromMain(q: QuestionDetail): AdvancedQuestion {
   };
 }
 
-/** SSC questions are not in the custom test form yet, but bookmarks and revision open them by id. */
-type PackExam = Exclude<ExamKey, "main"> | "ssc";
+type PackExam = "advanced" | "neet" | "bitsat" | "nda" | "ssc";
 
 /** "2026_P2_PHY_Q14" → "2026-paper-2", "neet-2025_BOT_Q101" → "neet-2025" */
 function packOf(id: string): { exam: PackExam; pack: string } | null {
@@ -198,6 +218,21 @@ function packOf(id: string): { exam: PackExam; pack: string } | null {
   if (ndaPaperInfo(pack)) return { exam: "nda", pack };
   if (sscPaperInfo(pack)) return { exam: "ssc", pack };
   return neetPaperInfo(pack) ? { exam: "neet", pack } : null;
+}
+
+/** Where a question comes from, in words: "NEET 2025, question 12". */
+export function questionSource(id: string, year: number, number: number): string {
+  if (id.includes(":")) {
+    const paper = id.replace(/:q\d+$/i, "");
+    return mainSource(paper, year) + (catalogPaper(paper) ? `, question ${number}` : "");
+  }
+  const at = packOf(id);
+  if (!at) return "";
+  const paper = at.exam === "advanced" ? advancedPaperInfo(at.pack) : null;
+  const title = paper
+    ? `JEE Advanced ${paper.year} Paper ${paper.paper}`
+    : (neetPaperInfo(at.pack) ?? bitsatPaperInfo(at.pack) ?? ndaPaperInfo(at.pack) ?? sscPaperInfo(at.pack))?.title;
+  return `${title}, question ${number}`;
 }
 
 /** The questions with their answers, in the order asked for. Unknown ids are left out. Server only. */
