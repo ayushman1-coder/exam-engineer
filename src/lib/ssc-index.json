@@ -4584,8 +4584,8 @@
    "shift": 1,
    "title": "SSC CGL 2023 Tier 1, 14 Jul 2023, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2023, Tier 1, 14 July 2023, shift 1",
-   "questions": 99,
-   "marks": 198,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -4593,8 +4593,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 24,
@@ -4610,7 +4610,8 @@
     }
    },
    "hindi": false,
-   "leftOut": 1
+   "leftOut": 2,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-14-s2",
@@ -4622,8 +4623,8 @@
    "shift": 2,
    "title": "SSC CGL 2023 Tier 1, 14 Jul 2023, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2023, Tier 1, 14 July 2023, shift 2",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -4643,11 +4644,13 @@
      "marks": 50
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-14-s3",
@@ -4685,7 +4688,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-14-s4",
@@ -4722,7 +4726,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-17-s1",
@@ -4734,8 +4739,8 @@
    "shift": 1,
    "title": "SSC CGL 2023 Tier 1, 17 Jul 2023, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2023, Tier 1, 17 July 2023, shift 1",
-   "questions": 94,
-   "marks": 188,
+   "questions": 93,
+   "marks": 186,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -4755,12 +4760,13 @@
      "marks": 48
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 19,
+     "marks": 38
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 7,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-17-s2",
@@ -4798,7 +4804,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-17-s3",
