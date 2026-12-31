@@ -12935,7 +12935,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-08-14-s2",
@@ -12973,7 +12974,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-08-17-s1",
@@ -13011,7 +13013,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-08-17-s2",
@@ -13023,8 +13026,8 @@
    "shift": 2,
    "title": "SSC CHSL 2023 Tier 1, 17 Aug 2023, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2023, Tier 1, 17 August 2023, shift 2",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -13040,8 +13043,8 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 20,
@@ -13049,7 +13052,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t2-2023-11-02-s1",
@@ -13091,7 +13095,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 11
+   "leftOut": 11,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t2-2023-01-10-sNone",
@@ -13103,8 +13108,8 @@
    "shift": null,
    "title": "SSC CHSL 2023 Tier 2, 10 Jan 2024",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2023, Tier 2, 10 January 2024",
-   "questions": 125,
-   "marks": 375,
+   "questions": 124,
+   "marks": 372,
    "durationSeconds": 8100,
    "marking": {
     "full": 3,
@@ -13124,8 +13129,8 @@
      "marks": 90
     },
     "english": {
-     "questions": 30,
-     "marks": 90
+     "questions": 29,
+     "marks": 87
     },
     "computer": {
      "questions": 15,
@@ -13133,7 +13138,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 10
+   "leftOut": 11,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-03-09-s1",
