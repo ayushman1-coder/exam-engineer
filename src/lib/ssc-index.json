@@ -128,8 +128,8 @@
    "shift": 2,
    "title": "SSC CGL 2026 Tier 1, 1 Oct 2026, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2026, Tier 1, 1 October 2026, shift 2",
-   "questions": 92,
-   "marks": 184,
+   "questions": 91,
+   "marks": 182,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -149,12 +149,12 @@
      "marks": 48
     },
     "english": {
-     "questions": 18,
-     "marks": 36
+     "questions": 17,
+     "marks": 34
     }
    },
    "hindi": true,
-   "leftOut": 8,
+   "leftOut": 9,
    "solutions": true
   },
   {
@@ -557,8 +557,8 @@
    "shift": 3,
    "title": "SSC CGL 2026 Tier 1, 8 Oct 2026, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2026, Tier 1, 8 October 2026, shift 3",
-   "questions": 89,
-   "marks": 178,
+   "questions": 88,
+   "marks": 176,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -574,8 +574,8 @@
      "marks": 42
     },
     "quantitative_aptitude": {
-     "questions": 21,
-     "marks": 42
+     "questions": 20,
+     "marks": 40
     },
     "english": {
      "questions": 22,
@@ -583,7 +583,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 11,
+   "leftOut": 12,
    "solutions": true
   },
   {
@@ -752,8 +752,8 @@
    "shift": 2,
    "title": "SSC CGL 2026 Tier 1, 10 Oct 2026, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2026, Tier 1, 10 October 2026, shift 2",
-   "questions": 91,
-   "marks": 182,
+   "questions": 90,
+   "marks": 180,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -765,8 +765,8 @@
      "marks": 48
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "quantitative_aptitude": {
      "questions": 24,
@@ -778,7 +778,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 9,
+   "leftOut": 10,
    "solutions": true
   },
   {
@@ -791,8 +791,8 @@
    "shift": 3,
    "title": "SSC CGL 2026 Tier 1, 10 Oct 2026, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2026, Tier 1, 10 October 2026, shift 3",
-   "questions": 92,
-   "marks": 184,
+   "questions": 91,
+   "marks": 182,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -812,12 +812,12 @@
      "marks": 48
     },
     "english": {
-     "questions": 19,
-     "marks": 38
+     "questions": 18,
+     "marks": 36
     }
    },
    "hindi": true,
-   "leftOut": 8,
+   "leftOut": 9,
    "solutions": true
   },
   {
@@ -1883,8 +1883,8 @@
    "shift": 1,
    "title": "SSC CGL 2025 Tier 1, 17 Sep 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 17 September 2025, shift 1",
-   "questions": 97,
-   "marks": 194,
+   "questions": 96,
+   "marks": 192,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -1896,8 +1896,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -1909,7 +1909,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 3,
+   "leftOut": 4,
    "solutions": true
   },
   {
@@ -2234,8 +2234,8 @@
    "shift": 1,
    "title": "SSC CGL 2025 Tier 1, 20 Sep 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2025, Tier 1, 20 September 2025, shift 1",
-   "questions": 96,
-   "marks": 192,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -2243,8 +2243,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 25,
@@ -2260,7 +2260,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 4,
+   "leftOut": 6,
    "solutions": true
   },
   {
@@ -3913,8 +3913,8 @@
    "shift": 1,
    "title": "SSC CGL 2024 Tier 1, 19 Sep 2024, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2024, Tier 1, 19 September 2024, shift 1",
-   "questions": 94,
-   "marks": 188,
+   "questions": 93,
+   "marks": 186,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -3934,12 +3934,12 @@
      "marks": 50
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 19,
+     "marks": 38
     }
    },
    "hindi": true,
-   "leftOut": 6,
+   "leftOut": 7,
    "solutions": true
   },
   {
@@ -4498,8 +4498,8 @@
    "shift": 1,
    "title": "SSC CGL 2024 Tier 2, 18 Jan 2025, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2024, Tier 2, 18 January 2025, shift 1",
-   "questions": 143,
-   "marks": 429,
+   "questions": 142,
+   "marks": 426,
    "durationSeconds": 8100,
    "marking": {
     "full": 3,
@@ -4519,8 +4519,8 @@
      "marks": 87
     },
     "english": {
-     "questions": 41,
-     "marks": 123
+     "questions": 40,
+     "marks": 120
     },
     "computer": {
      "questions": 20,
@@ -4528,7 +4528,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 7,
+   "leftOut": 8,
    "solutions": true
   },
   {
@@ -5012,8 +5012,8 @@
    "shift": 4,
    "title": "SSC CGL 2023 Tier 1, 18 Jul 2023, Shift 4",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2023, Tier 1, 18 July 2023, shift 4",
-   "questions": 94,
-   "marks": 188,
+   "questions": 93,
+   "marks": 186,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -5021,8 +5021,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -5038,7 +5038,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 6,
+   "leftOut": 7,
    "solutions": true
   },
   {
@@ -6220,8 +6220,8 @@
    "shift": 1,
    "title": "SSC CGL 2022 Tier 1, 2 Dec 2022, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2022, Tier 1, 2 December 2022, shift 1",
-   "questions": 91,
-   "marks": 182,
+   "questions": 90,
+   "marks": 180,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -6229,8 +6229,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 23,
-     "marks": 46
+     "questions": 22,
+     "marks": 44
     },
     "general_awareness": {
      "questions": 24,
@@ -6246,7 +6246,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 9,
+   "leftOut": 10,
    "solutions": true
   },
   {
@@ -8857,8 +8857,8 @@
    "shift": 2,
    "title": "SSC CGL 2013 Tier 1, 19 May 2013, Shift 2",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2013, Tier 1, 19 May 2013, shift 2",
-   "questions": 178,
-   "marks": 178,
+   "questions": 177,
+   "marks": 177,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8866,8 +8866,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 47,
-     "marks": 47
+     "questions": 46,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 45,
@@ -8883,7 +8883,7 @@
     }
    },
    "hindi": false,
-   "leftOut": 22,
+   "leftOut": 23,
    "solutions": true
   },
   {
@@ -8923,8 +8923,8 @@
    "shift": 1,
    "title": "SSC CGL 2012 Tier 1, 1 Jul 2012, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2012, Tier 1, 1 July 2012, shift 1",
-   "questions": 170,
-   "marks": 170,
+   "questions": 169,
+   "marks": 169,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -8944,12 +8944,12 @@
      "marks": 28
     },
     "english": {
-     "questions": 48,
-     "marks": 48
+     "questions": 47,
+     "marks": 47
     }
    },
    "hindi": false,
-   "leftOut": 30,
+   "leftOut": 31,
    "solutions": true
   },
   {
@@ -11428,8 +11428,8 @@
    "shift": 3,
    "title": "SSC CHSL 2025 Tier 1, 28 Nov 2025, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 28 November 2025, shift 3",
-   "questions": 96,
-   "marks": 192,
+   "questions": 95,
+   "marks": 190,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -11449,12 +11449,12 @@
      "marks": 50
     },
     "english": {
-     "questions": 22,
-     "marks": 44
+     "questions": 21,
+     "marks": 42
     }
    },
    "hindi": true,
-   "leftOut": 4,
+   "leftOut": 5,
    "solutions": true
   },
   {
@@ -14322,8 +14322,8 @@
    "shift": 2,
    "title": "SSC CHSL 2020 Tier 1, 12 Apr 2021, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2020, Tier 1, 12 April 2021, shift 2",
-   "questions": 99,
-   "marks": 198,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14331,8 +14331,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -14348,7 +14348,7 @@
     }
    },
    "hindi": true,
-   "leftOut": 1,
+   "leftOut": 2,
    "solutions": true
   },
   {
@@ -18079,8 +18079,8 @@
    "shift": 1,
    "title": "SSC CHSL 2016 Tier 1, 1 Feb 2017, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2016, Tier 1, 1 February 2017, shift 1",
-   "questions": 85,
-   "marks": 170,
+   "questions": 84,
+   "marks": 168,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -18100,12 +18100,12 @@
      "marks": 40
     },
     "english": {
-     "questions": 19,
-     "marks": 38
+     "questions": 18,
+     "marks": 36
     }
    },
    "hindi": false,
-   "leftOut": 15,
+   "leftOut": 16,
    "solutions": true
   },
   {
@@ -18508,82 +18508,6 @@
    "shift": 1,
    "title": "SSC CHSL 2013 Tier 1, 27 Oct 2013, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2013, Tier 1, 27 October 2013, shift 1",
-   "questions": 183,
-   "marks": 183,
-   "durationSeconds": 7200,
-   "marking": {
-    "full": 1,
-    "negative": -0.25
-   },
-   "subjects": {
-    "reasoning": {
-     "questions": 49,
-     "marks": 49
-    },
-    "general_awareness": {
-     "questions": 50,
-     "marks": 50
-    },
-    "quantitative_aptitude": {
-     "questions": 38,
-     "marks": 38
-    },
-    "english": {
-     "questions": 46,
-     "marks": 46
-    }
-   },
-   "hindi": false,
-   "leftOut": 17
-  },
-  {
-   "id": "ssc-chsl-2013-t1-2013-10-27-s2",
-   "exam": "SSC CHSL",
-   "sscExam": "chsl",
-   "tier": 1,
-   "year": 2013,
-   "date": "2013-10-27",
-   "shift": 2,
-   "title": "SSC CHSL 2013 Tier 1, 27 Oct 2013, Shift 2",
-   "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2013, Tier 1, 27 October 2013, shift 2",
-   "questions": 177,
-   "marks": 177,
-   "durationSeconds": 7200,
-   "marking": {
-    "full": 1,
-    "negative": -0.25
-   },
-   "subjects": {
-    "reasoning": {
-     "questions": 50,
-     "marks": 50
-    },
-    "general_awareness": {
-     "questions": 47,
-     "marks": 47
-    },
-    "quantitative_aptitude": {
-     "questions": 37,
-     "marks": 37
-    },
-    "english": {
-     "questions": 43,
-     "marks": 43
-    }
-   },
-   "hindi": false,
-   "leftOut": 23
-  },
-  {
-   "id": "ssc-chsl-2012-t1-2012-10-21-s1",
-   "exam": "SSC CHSL",
-   "sscExam": "chsl",
-   "tier": 1,
-   "year": 2012,
-   "date": "2012-10-21",
-   "shift": 1,
-   "title": "SSC CHSL 2012 Tier 1, 21 Oct 2012, Shift 1",
-   "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2012, Tier 1, 21 October 2012, shift 1",
    "questions": 179,
    "marks": 179,
    "durationSeconds": 7200,
@@ -18601,8 +18525,47 @@
      "marks": 48
     },
     "quantitative_aptitude": {
-     "questions": 43,
-     "marks": 43
+     "questions": 38,
+     "marks": 38
+    },
+    "english": {
+     "questions": 44,
+     "marks": 44
+    }
+   },
+   "hindi": false,
+   "leftOut": 21,
+   "solutions": true
+  },
+  {
+   "id": "ssc-chsl-2013-t1-2013-10-27-s2",
+   "exam": "SSC CHSL",
+   "sscExam": "chsl",
+   "tier": 1,
+   "year": 2013,
+   "date": "2013-10-27",
+   "shift": 2,
+   "title": "SSC CHSL 2013 Tier 1, 27 Oct 2013, Shift 2",
+   "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2013, Tier 1, 27 October 2013, shift 2",
+   "questions": 171,
+   "marks": 171,
+   "durationSeconds": 7200,
+   "marking": {
+    "full": 1,
+    "negative": -0.25
+   },
+   "subjects": {
+    "reasoning": {
+     "questions": 49,
+     "marks": 49
+    },
+    "general_awareness": {
+     "questions": 46,
+     "marks": 46
+    },
+    "quantitative_aptitude": {
+     "questions": 37,
+     "marks": 37
     },
     "english": {
      "questions": 39,
@@ -18610,7 +18573,47 @@
     }
    },
    "hindi": false,
-   "leftOut": 21
+   "leftOut": 29,
+   "solutions": true
+  },
+  {
+   "id": "ssc-chsl-2012-t1-2012-10-21-s1",
+   "exam": "SSC CHSL",
+   "sscExam": "chsl",
+   "tier": 1,
+   "year": 2012,
+   "date": "2012-10-21",
+   "shift": 1,
+   "title": "SSC CHSL 2012 Tier 1, 21 Oct 2012, Shift 1",
+   "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2012, Tier 1, 21 October 2012, shift 1",
+   "questions": 177,
+   "marks": 177,
+   "durationSeconds": 7200,
+   "marking": {
+    "full": 1,
+    "negative": -0.25
+   },
+   "subjects": {
+    "reasoning": {
+     "questions": 48,
+     "marks": 48
+    },
+    "general_awareness": {
+     "questions": 48,
+     "marks": 48
+    },
+    "quantitative_aptitude": {
+     "questions": 43,
+     "marks": 43
+    },
+    "english": {
+     "questions": 38,
+     "marks": 38
+    }
+   },
+   "hindi": false,
+   "leftOut": 23,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2012-t1-2012-10-21-s2",
@@ -18622,8 +18625,8 @@
    "shift": 2,
    "title": "SSC CHSL 2012 Tier 1, 21 Oct 2012, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2012, Tier 1, 21 October 2012, shift 2",
-   "questions": 179,
-   "marks": 179,
+   "questions": 174,
+   "marks": 174,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18631,24 +18634,25 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 47,
-     "marks": 47
+     "questions": 46,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 43,
      "marks": 43
     },
     "quantitative_aptitude": {
-     "questions": 40,
-     "marks": 40
+     "questions": 39,
+     "marks": 39
     },
     "english": {
-     "questions": 49,
-     "marks": 49
+     "questions": 46,
+     "marks": 46
     }
    },
    "hindi": false,
-   "leftOut": 21
+   "leftOut": 26,
+   "solutions": true
   }
  ]
 }
