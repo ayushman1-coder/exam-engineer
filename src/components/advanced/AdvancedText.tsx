@@ -18,6 +18,9 @@ function imageHtml(img: AdvancedImage) {
   return `<img src="${escapeHtml(img.url)}" alt="${escapeHtml(img.alt)}" width="${w}" height="${h}" loading="lazy" class="adv-figure" />`;
 }
 
+/** A fraction inside a fraction is set in the large style, since its digits are too small to read otherwise. */
+const NESTED_FRACTION = /\\frac\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\\frac/;
+
 /**
  * JEE Advanced content is clean Markdown with KaTeX formulas, so it skips the
  * OCR repairs in MathText. `[[IMG1]]` marks the place of the first figure.
@@ -26,8 +29,9 @@ function imageHtml(img: AdvancedImage) {
 export function renderAdvanced(text: string, images: AdvancedImage[] = []) {
   const math: string[] = [];
   const src = text.replace(/\$\$([\s\S]+?)\$\$|(?<!\\)\$((?:[^$\\]|\\[^$])+?)\$/g, (_, block?: string, inline?: string) => {
+    const tex = block ?? inline ?? "";
     math.push(
-      katex.renderToString(block ?? inline ?? "", {
+      katex.renderToString(NESTED_FRACTION.test(tex) ? `\\displaystyle ${tex}` : tex, {
         displayMode: block != null,
         throwOnError: false,
         strict: "ignore",
