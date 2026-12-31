@@ -1,89 +1,28 @@
-import {
-  catalogFilterQuestions,
-  catalogQuestionListItem,
-} from "@/lib/catalog";
-import { databaseReady, sql } from "@/lib/db";
-import { getOptionalGuestId } from "@/lib/guest";
 import { json, jsonError } from "@/lib/http";
-import { countQuestions, listQuestionIds } from "@/lib/questions";
+import { searchQuestions } from "@/lib/search";
+import type { SearchExam } from "@/lib/search-types";
+import { SEARCH_EXAMS } from "@/lib/search-words.mjs";
 
-async function catalogSearch(q: string, limit: number, offset: number) {
-  const listed = await catalogFilterQuestions({
-    search: q,
-    limit,
-    offset,
-    order: "newest",
-  });
-  return json({
-    q,
-    total: listed.total,
-    offset,
-    limit,
-    questions: listed.questions.map((question) => ({
-      ...catalogQuestionListItem(question),
-      stem_latex: (question.stem_latex || "").slice(0, 900),
-    })),
-  });
-}
-
+/** Questions of every exam that have all the words, newest first. Answers are never in the index. */
 export async function GET(req: Request) {
-  await getOptionalGuestId();
   const sp = new URL(req.url).searchParams;
-  // Longer than any phrase in a question is of no use, and each search reads every paper.
   const q = (sp.get("q") ?? "").trim().slice(0, 100);
   if (q.length < 2) return jsonError("Type at least two letters", 400);
-
-  const limit = Math.min(Math.max(Number(sp.get("limit") ?? 30) || 30, 1), 100);
-  const offset = Math.max(Number(sp.get("offset") ?? 0) || 0, 0);
-  const filters = { search: q, limit, offset, order: "original" as const };
-
-  if (!(await databaseReady())) {
-    try {
-      return await catalogSearch(q, limit, offset);
-    } catch (err) {
-      console.error("search catalog", err);
-      return jsonError("Search is unavailable", 503);
-    }
-  }
-
+  const exam = sp.get("exam") || undefined;
+  if (exam && !SEARCH_EXAMS.includes(exam)) return jsonError("Invalid request", 400);
+  const whole = (name: string, fallback: number, max: number) =>
+    Math.min(Math.max(Math.floor(Number(sp.get(name) ?? fallback)) || 0, 0), max);
   try {
-    const [total, ids] = await Promise.all([
-      countQuestions(filters),
-      listQuestionIds(filters),
-    ]);
-
-    if (!ids.length) {
-      return json({ q, total, offset, limit, questions: [] });
-    }
-
-    const rows = await sql<{
-      id: string;
-      subject_id: string;
-      chapter_id: string | null;
-      chapter_name: string | null;
-      year: number | null;
-      type: string;
-      q_no: number | null;
-      stem_latex: string;
-    }>(
-      `select q.id, q.subject_id, q.chapter_id, c.name as chapter_name,
-              q.year, q.type, q.q_no, left(q.stem_latex, 900) as stem_latex
-       from questions q
-       left join chapters c on c.id = q.chapter_id
-       where q.id = any($1)`,
-      [ids],
+    return json(
+      await searchQuestions(q, {
+        exam: exam as SearchExam | undefined,
+        subject: sp.get("subject")?.slice(0, 40) || undefined,
+        offset: whole("offset", 0, 100_000),
+        limit: Math.max(1, whole("limit", 30, 50)),
+      }),
     );
-    const byId = new Map(rows.map((r) => [r.id, r]));
-    const questions = ids.map((id) => byId.get(id)).filter(Boolean);
-
-    return json({ q, total, offset, limit, questions });
   } catch (err) {
     console.error("search", err);
-    try {
-      return await catalogSearch(q, limit, offset);
-    } catch (catalogErr) {
-      console.error("search catalog", catalogErr);
-      return jsonError("Search is unavailable", 503);
-    }
+    return jsonError("Search is unavailable", 503);
   }
 }

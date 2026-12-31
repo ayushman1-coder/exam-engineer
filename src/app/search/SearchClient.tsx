@@ -1,69 +1,96 @@
 "use client";
 
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
-import { Suspense, useEffect, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { QuestionPreview } from "@/components/QuestionPreview";
 import { Loading } from "@/components/ui/Loading";
 import { apiGet } from "@/lib/client-api";
-import { count } from "@/lib/labels";
-import { startAttempt } from "@/lib/start-attempt";
-import { useRouter } from "next/navigation";
+import { EXAM_PLACES } from "@/lib/exams";
+import { count, subjectLabel } from "@/lib/labels";
+import { openQuestions } from "@/lib/open-questions";
+import type { SearchExam, SearchResult } from "@/lib/search-types";
 
-type Hit = { id: string; subject_id: string; chapter_name: string | null; year: number | null; stem_latex: string };
+const PAGE = 30;
+/** The most questions that one practice set opens from here. */
+const MAX_SET = 100;
 
 const TRY = [
   ["physics", "capacitor"],
   ["physics", "moment of inertia"],
-  ["physics", "photoelectric"],
   ["chemistry", "benzene"],
   ["chemistry", "buffer solution"],
-  ["chemistry", "hybridisation"],
   ["mathematics", "parabola"],
   ["mathematics", "probability"],
-  ["mathematics", "determinant"],
+  ["biology", "photosynthesis"],
+  ["biology", "human heart"],
+  ["reasoning", "blood relation"],
+  ["quantitative_aptitude", "compound interest"],
+  ["general_awareness", "Mughal emperor"],
+  ["english", "synonym"],
 ] as const;
+
+type Choice = { q: string; exam: SearchExam | null; subject: string | null };
+const n = (x: number) => x.toLocaleString("en-IN");
 
 function SearchInner() {
   const sp = useSearchParams();
   const router = useRouter();
   const [q, setQ] = useState(sp.get("q") || "");
-  const [done, setDone] = useState<{ q: string; total: number; hits: Hit[] } | null>(null);
+  const [choice, setChoice] = useState<Choice | null>(null);
+  const [done, setDone] = useState<SearchResult | null>(null);
   const [loading, setLoading] = useState(false);
+  const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // Only the newest search may answer: a slow older one is ignored.
+  const latest = useRef(0);
 
-  async function run(query: string) {
-    const text = query.trim();
+  const run = useCallback(async (next: Choice, offset = 0) => {
+    const text = next.q.trim();
     if (text.length < 2) return setError("Type at least two letters.");
+    const mine = ++latest.current;
+    const query = new URLSearchParams({ q: text });
+    if (next.exam) query.set("exam", next.exam);
+    if (next.subject) query.set("subject", next.subject);
+    if (!offset) window.history.replaceState(null, "", `?${query}`);
+    setChoice({ ...next, q: text });
     setLoading(true);
     setError(null);
-    window.history.replaceState(null, "", `?q=${encodeURIComponent(text)}`);
+    query.set("offset", String(offset));
+    query.set("limit", String(PAGE));
     try {
-      const d = await apiGet<{ total: number; questions: Hit[] }>(`/api/search?q=${encodeURIComponent(text)}`);
-      setDone({ q: text, total: d.total, hits: d.questions || [] });
+      const d = await apiGet<SearchResult>(`/api/search?${query}`);
+      if (mine !== latest.current) return;
+      setDone((before) => (offset && before ? { ...d, questions: [...before.questions, ...d.questions] } : d));
     } catch {
-      setError("Search is not working right now. Please try again.");
+      if (mine === latest.current) setError("The search did not work. Check your internet connection and try again.");
     } finally {
-      setLoading(false);
+      if (mine === latest.current) setLoading(false);
     }
-  }
+  }, []);
 
   useEffect(() => {
     const first = sp.get("q");
-    if (first) void run(first);
+    if (!first) return;
+    const exam = EXAM_PLACES.find((e) => e.key === sp.get("exam"))?.key ?? null;
+    void run({ q: first, exam, subject: sp.get("subject") });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  async function open(ids: string[], title: string) {
+  async function open(ids: string[]) {
     setError(null);
+    setBusy(true);
     try {
-      router.push(
-        await startAttempt({ mode: "practice", sourceType: "custom", title, questionIds: ids, count: ids.length, order: "q_no" }),
-      );
+      router.push(await openQuestions(ids, `Search, ${choice?.q}`));
     } catch (e) {
       setError(e instanceof Error ? e.message : "The question did not open. Please try again.");
+      setBusy(false);
     }
   }
+
+  const found = done ? Object.values(done.exams).reduce((a, b) => a + b, 0) : 0;
+  const subjects = done ? Object.entries(done.subjects).sort((a, b) => b[1] - a[1]) : [];
+  const shown = done?.questions || [];
 
   return (
     <div className="space-y-6">
@@ -72,7 +99,7 @@ function SearchInner() {
         className="flex max-w-2xl gap-2"
         onSubmit={(e) => {
           e.preventDefault();
-          void run(q);
+          void run({ q, exam: choice?.exam ?? null, subject: null });
         }}
       >
         <input
@@ -85,7 +112,7 @@ function SearchInner() {
           aria-label="Search questions"
           autoFocus
         />
-        <button className="btn btn-primary" type="submit" disabled={loading}>
+        <button className="btn btn-primary" type="submit">
           Search
         </button>
       </form>
@@ -94,8 +121,8 @@ function SearchInner() {
           {error}
         </p>
       ) : null}
-      {loading ? <Loading label="Searching" /> : null}
-      {!loading && !done && !error ? (
+
+      {!done && !loading && !error ? (
         <section>
           <h2>Words to try</h2>
           <ul className="mt-3 flex flex-wrap gap-2">
@@ -107,7 +134,7 @@ function SearchInner() {
                   className="chip min-h-11 border-tone text-tone"
                   onClick={() => {
                     setQ(word);
-                    void run(word);
+                    void run({ q: word, exam: null, subject: null });
                   }}
                 >
                   {word}
@@ -115,39 +142,96 @@ function SearchInner() {
               </li>
             ))}
           </ul>
-          <p className="mt-5 max-w-[60ch] text-muted">
-            Looking for a whole topic? The{" "}
+          <p className="mt-5 max-w-[62ch] text-muted">
+            Every word you type must be in the question, in any order. You can also search the SSC questions in Hindi. For a whole
+            topic, the{" "}
             <Link href="/chapters" className="link">
               chapter lists
             </Link>{" "}
-            have every question of it in one place.
+            are better.
           </p>
         </section>
       ) : null}
-      {!loading && done ? (
-        done.hits.length ? (
-          <>
-            <div className="flex flex-wrap items-center justify-between gap-3">
+
+      {done && choice && found ? (
+        <div className="space-y-3">
+          <div role="group" aria-label="Exam" className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              className="chip min-h-11"
+              aria-pressed={!choice.exam}
+              onClick={() => run({ ...choice, exam: null, subject: null })}
+            >
+              All exams <span className="opacity-75">{n(found)}</span>
+            </button>
+            {EXAM_PLACES.filter((e) => done.exams[e.key]).map((e) => (
+              <button
+                key={e.key}
+                type="button"
+                data-tone={e.key}
+                className="chip min-h-11"
+                aria-pressed={choice.exam === e.key}
+                onClick={() => run({ ...choice, exam: e.key, subject: null })}
+              >
+                {e.label} <span className="opacity-75">{n(done.exams[e.key]!)}</span>
+              </button>
+            ))}
+          </div>
+          {subjects.length > 1 || choice.subject ? (
+            <div role="group" aria-label="Subject" className="flex flex-wrap gap-x-5">
+              {[null, ...subjects.map(([s]) => s)].map((s) => (
+                <button
+                  key={s ?? "all"}
+                  type="button"
+                  aria-pressed={choice.subject === s}
+                  className={`min-h-11 font-semibold ${choice.subject === s ? "chalk-line bg-[position:center_bottom_0.2rem] text-fg" : "text-muted hover:text-fg"}`}
+                  onClick={() => run({ ...choice, subject: s })}
+                >
+                  {s ? subjectLabel(s) : "All subjects"}
+                  {s ? <span className="font-normal"> {n(done.subjects[s]!)}</span> : null}
+                </button>
+              ))}
+            </div>
+          ) : null}
+        </div>
+      ) : null}
+
+      {loading && !shown.length ? <Loading label="Searching" /> : null}
+      {done && !(loading && !shown.length) ? (
+        shown.length ? (
+          <div className={loading ? "opacity-60" : undefined}>
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
               <p aria-live="polite">
                 {count(done.total, "question")} with “{done.q}”
-                {done.total > done.hits.length ? `. Showing the first ${done.hits.length}` : ""}.
+                {done.total > shown.length ? `. The newest ${shown.length} are shown` : ""}.
               </p>
-              <button type="button" className="btn btn-secondary" onClick={() => open(done.hits.map((h) => h.id), `Search, ${done.q}`)}>
-                Practise these {done.hits.length}
+              <button type="button" className="btn btn-secondary" disabled={busy} onClick={() => open(shown.slice(0, MAX_SET).map((h) => h.id))}>
+                Practise {shown.length > MAX_SET ? `the first ${MAX_SET}` : shown.length === 1 ? "this question" : `these ${shown.length}`}
               </button>
             </div>
             <ul className="space-y-3">
-              {done.hits.map((h) => (
-                <QuestionPreview key={h.id} question={h}>
-                  <button type="button" className="btn btn-ghost -mt-2 -mr-2 px-3 text-brand" onClick={() => open([h.id], `Search, ${done.q}`)}>
+              {shown.map((h) => (
+                <QuestionPreview
+                  key={h.id}
+                  question={{ id: h.id, subject_id: h.subject, chapter_name: h.chapter, source: h.source, stem_latex: h.stem }}
+                >
+                  <button type="button" disabled={busy} className="btn btn-ghost -mt-2 -mr-2 px-3 text-brand" onClick={() => open([h.id])}>
                     Open
                   </button>
                 </QuestionPreview>
               ))}
             </ul>
-          </>
+            {done.total > shown.length && choice ? (
+              <button type="button" className="btn btn-secondary mt-5" disabled={loading} onClick={() => run(choice, shown.length)}>
+                Show {Math.min(PAGE, done.total - shown.length)} more
+              </button>
+            ) : null}
+          </div>
         ) : (
-          <p aria-live="polite">No question has “{done.q}” in it. Try one word, or a different spelling.</p>
+          <div className="panel rounded-xl p-5 sm:p-6" aria-live="polite">
+            <h2>No question has “{done.q}” in it</h2>
+            <p className="mt-1 max-w-[60ch] text-muted">Every word must be in the question. Use fewer words, or check the spelling.</p>
+          </div>
         )
       ) : null}
     </div>
