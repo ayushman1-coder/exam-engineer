@@ -3548,8 +3548,8 @@
    "shift": 1,
    "title": "SSC CGL 2024 Tier 1, 13 Sep 2024, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2024, Tier 1, 13 September 2024, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 97,
+   "marks": 194,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -3557,23 +3557,25 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 23,
+     "marks": 46
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 3,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-13-s2",
@@ -3611,7 +3613,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-13-s3",
@@ -3623,8 +3626,8 @@
    "shift": 3,
    "title": "SSC CGL 2024 Tier 1, 13 Sep 2024, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2024, Tier 1, 13 September 2024, shift 3",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -3632,8 +3635,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -3649,7 +3652,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-17-s1",
@@ -3661,8 +3665,8 @@
    "shift": 1,
    "title": "SSC CGL 2024 Tier 1, 17 Sep 2024, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2024, Tier 1, 17 September 2024, shift 1",
-   "questions": 99,
-   "marks": 198,
+   "questions": 98,
+   "marks": 196,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -3682,12 +3686,13 @@
      "marks": 48
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 2,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-17-s2",
@@ -3725,7 +3730,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-17-s3",
@@ -3763,7 +3769,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2024-t1-2024-09-18-s1",
