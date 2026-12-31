@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ChapterSlate } from "./ChapterSlate";
 
 export type ExamRow = {
   key: string;
@@ -9,6 +10,8 @@ export type ExamRow = {
   questions: number;
   papersHref: string;
   chaptersHref?: string;
+  /** The chapter whose drawing stands for the exam. */
+  drawing: string;
 };
 
 const n = (x: number) => x.toLocaleString("en-IN");
@@ -17,7 +20,7 @@ const n = (x: number) => x.toLocaleString("en-IN");
 export function ExamRegister({ rows }: { rows: ExamRow[] }) {
   return (
     <div>
-      <div aria-hidden className="grid grid-cols-[13rem_minmax(0,1fr)_5rem_6rem_15rem] gap-x-6 border-b-2 border-fg pb-2 text-sm font-semibold text-muted max-lg:hidden">
+      <div aria-hidden className="grid grid-cols-[18rem_minmax(0,1fr)_5rem_6rem_13rem] gap-x-6 border-b-2 border-fg pb-2 text-sm font-semibold text-muted max-lg:hidden">
         <span>Exam</span>
         <span>What is here</span>
         <span className="text-right">Papers</span>
@@ -29,9 +32,10 @@ export function ExamRegister({ rows }: { rows: ExamRow[] }) {
           <li
             key={r.key}
             data-tone={r.key}
-            className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1 border-b border-border py-4 lg:grid-cols-[13rem_minmax(0,1fr)_5rem_6rem_15rem]"
+            className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-1 border-b border-border py-4 lg:grid-cols-[18rem_minmax(0,1fr)_5rem_6rem_13rem]"
           >
-            <h3>
+            <h3 className="flex items-center gap-4">
+              <ChapterSlate id={r.drawing} className="h-14 w-20 shrink-0" />
               <Link href={r.papersHref} className="year text-[1.625rem] leading-tight decoration-2 underline-offset-4 hover:underline">
                 {r.name}
               </Link>

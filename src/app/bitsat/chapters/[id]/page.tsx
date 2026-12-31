@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PaperChapterSetup, type ChapterGroup } from "@/components/PaperChapterSetup";
-import { Sketch, SUBJECT_SKETCH } from "@/components/Sketch";
+import { ChapterSketch } from "@/components/Sketch";
+import { YearTally } from "@/components/YearTally";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { bitsatChapterPage, bitsatPaperInfo } from "@/lib/bitsat";
 import { chapterPaperCounts } from "@/lib/custom";
@@ -30,13 +31,17 @@ export default async function Page({ params }: Props) {
     <div className="space-y-6">
       <PageHeader
         title={info.name}
-        sketch={<Sketch name={SUBJECT_SKETCH[info.subject] || "stopwatch"} />}
+        sketch={<ChapterSketch id={info.id} subject={info.subject} />}
+        drawing
         back={{ href: `/bitsat/chapters?subject=${info.subject}`, label: `${subjectLabel(info.subject)} chapters` }}
       >
         BITSAT practice questions, {count(info.questions, "question")}. Each set is picked at random. A year is the year whose
         pattern the paper follows.
       </PageHeader>
-      <PaperChapterSetup exam="bitsat" id={info.id} title={info.name} questions={info.questions} groups={groups} minutesEach={1.4} />
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_21rem]">
+        <PaperChapterSetup exam="bitsat" id={info.id} title={info.name} questions={info.questions} groups={groups} minutesEach={1.4} />
+        <YearTally title="Questions by pattern year" rows={groups} />
+      </div>
     </div>
   );
 }

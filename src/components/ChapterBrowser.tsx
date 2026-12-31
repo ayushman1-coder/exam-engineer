@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { count, subjectLabel } from "@/lib/labels";
+import { ChapterSlate } from "./ChapterSlate";
 
 export type ChapterItem = {
   id: string;
@@ -23,7 +24,7 @@ function YearBars({ recent, years }: { recent: number[]; years: number[] }) {
       role="img"
       aria-label={`Questions a year: ${recent.map((n, i) => `${years[i]}: ${n}`).join(", ")}`}
       title={recent.map((n, i) => `${years[i]}: ${n}`).join("\n")}
-      className="flex h-7 w-24 shrink-0 items-end gap-[3px]"
+      className="flex h-7 w-16 shrink-0 items-end gap-[2px] sm:w-24 sm:gap-[3px]"
     >
       {recent.map((n, i) => (
         <span key={i} className="flex-1 rounded-[1.5px] bg-tone" style={{ height: n ? `${Math.max(14, (n / top) * 100)}%` : "2px", opacity: n ? 0.35 + 0.65 * (n / top) : 0.3 }} />
@@ -111,8 +112,9 @@ export function ChapterBrowser({
           <ul className="ruled ruled-2">
             {list.map((c) => (
               <li key={c.id} data-tone={c.subject}>
-                <Link href={c.href} className="row group h-full min-h-16">
-                  <span className="min-w-0">
+                <Link href={c.href} className="row group h-full min-h-16 gap-3 sm:gap-4">
+                  <ChapterSlate id={c.id} className="h-13 w-19 shrink-0" />
+                  <span className="min-w-0 flex-1">
                     <span className="block leading-snug font-semibold group-hover:underline group-hover:decoration-tone group-hover:decoration-2 group-hover:underline-offset-4">{c.name}</span>
                     <span className="block text-sm text-muted tabular-nums">
                       {words ? `${subjectLabel(c.subject)}, ` : ""}

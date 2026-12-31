@@ -127,6 +127,7 @@ function examRows(): ExamRow[] {
   return [
     row(catalogPaperList({}), {
       key: "main",
+      drawing: "physics-ray-optics",
       name: "JEE Main",
       about: "By date and shift. It was called AIEEE until 2012.",
       papersHref: "/years",
@@ -134,6 +135,7 @@ function examRows(): ExamRow[] {
     }),
     row(advancedPapers(), {
       key: "advanced",
+      drawing: "physics-laws-of-motion",
       name: "JEE Advanced",
       about: "Paper 1 and Paper 2, with the marking of each year.",
       papersHref: "/advanced",
@@ -141,6 +143,7 @@ function examRows(): ExamRow[] {
     }),
     row(neetPapers(), {
       key: "neet",
+      drawing: "biology-helix",
       name: "NEET",
       about: "NEET (UG) and the AIPMT papers before it.",
       papersHref: "/neet",
@@ -148,6 +151,7 @@ function examRows(): ExamRow[] {
     }),
     row(ndaPapers().filter((p) => p.year), {
       key: "nda",
+      drawing: "geography",
       name: "NDA",
       about: "Mathematics and the General Ability Test, twice a year.",
       papersHref: "/nda",
@@ -155,12 +159,14 @@ function examRows(): ExamRow[] {
     }),
     row(sscPapers(), {
       key: "ssc",
+      drawing: "logical-reasoning",
       name: "SSC",
       about: "CGL and CHSL, shift by shift. Most can be read in Hindi too.",
       papersHref: "/ssc",
     }),
     row(bitsatPapers(), {
       key: "bitsat",
+      drawing: "chemistry-alcohols-phenols-and-ethers",
       name: "BITSAT",
       years: `Patterns of ${Math.min(...pattern)} to ${Math.max(...pattern)}`,
       about: "Original practice papers: BITS Pilani does not release its own.",

@@ -471,6 +471,33 @@
   .sketch { overflow: visible; }
   .sketch text { font-family: var(--font-hand); fill: var(--fg); }
 
+  /* The drawing of a chapter goes up line by line, once, as the page opens. */
+  .sketch-draws path[pathLength] { stroke-dasharray: 1; animation: draw 620ms ease-out both; animation-delay: calc(var(--n) * 45ms); }
+  .sketch-draws text { animation: appear 300ms ease-out 900ms both; }
+
+  /* A small slate in a wooden frame, with one drawing on it. */
+  .slate {
+    display: block;
+    overflow: hidden;
+    padding: 3px 5px;
+    border-radius: 0.375rem;
+    background: #1e3f33;
+    box-shadow: inset 0 0 0 1.5px #a0703f, inset 0 0 0 2.5px rgb(0 0 0 / 0.25);
+  }
+  .slate img { width: 100%; height: 100%; object-fit: contain; }
+  a:hover > .slate { background: #265041; }
+  .wall .slate { padding: 0.5rem; background: rgb(0 0 0 / 0.16); }
+  .wall a:hover > .slate { background: rgb(0 0 0 / 0.26); }
+  /* Not practised yet: only the ghost of the drawing, as after the duster. */
+  .slate[data-dim] { box-shadow: inset 0 0 0 1.5px var(--border); }
+  .slate[data-dim] img { opacity: 0.3; filter: grayscale(1); }
+  a:hover > .slate[data-dim] img, a:focus-visible > .slate[data-dim] img { opacity: 0.65; filter: none; }
+
+  /* The score, ringed by hand. */
+  .ringed { position: relative; padding: 0.7rem 1.5rem 0.8rem; margin-left: -0.5rem; }
+  .ringed > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+  .ringed > svg path { stroke: var(--omr); stroke-width: 3.5; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+
   .tick path { stroke-dasharray: 1; animation: draw 420ms ease-out both; }
 
   /* The answer sheet. Printed in one ink, with timing marks down the edge. */
@@ -508,6 +535,7 @@
 }
 
 @keyframes rise { from { translate: 0 2rem; opacity: 0.4; } }
+@keyframes appear { from { opacity: 0; } }
 @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
