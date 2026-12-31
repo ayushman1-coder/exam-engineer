@@ -12,14 +12,14 @@ A free practice site for Indian entrance and recruitment exams: previous-year pa
 
 | Exam | Papers | Questions |
 |---|---|---|
-| JEE Main | 193 papers, 2009 to 2026, and 100 chapters | 16,560 by year, 17,078 by chapter |
+| JEE Main | 193 papers, 2009 to 2026, and 100 chapters | 16,560 by year, 17,077 by chapter |
 | JEE Advanced | 40 papers, 2007 to 2026 | 2,298 |
 | NEET and AIPMT | 28 papers, 2005 to 2026 | 4,959 |
 | NDA | 70 papers, 2009 to 2026, and 4 practice papers | 9,990 |
-| SSC CGL and CHSL | 483 papers, 2010 to 2026, in English and Hindi | Over 47,900 |
+| SSC CGL and CHSL | 483 papers, 2010 to 2026, in English and Hindi | 47,822 |
 | BITSAT | 23 original practice papers | 3,330 |
 
-Every question has a worked solution, except in some SSC CHSL papers, where solutions are being added.
+Every question has a worked solution.
 
 ## Features
 
