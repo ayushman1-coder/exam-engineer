@@ -24,6 +24,23 @@ export function ScoreBoard({ rows, practice = false, actions }: { rows: ScoreRow
   const sum = (key: "marks" | "total" | "correct" | "partial" | "incorrect" | "unattempted") =>
     tidy(rows.reduce((n, r) => n + (r[key] || 0), 0));
   const tried = sum("correct") + sum("partial") + sum("incorrect");
+  const share = tried ? sum("correct") / tried : 0;
+  const best = rows
+    .map((r) => ({ subject: r.subject, tried: r.correct + (r.partial || 0) + r.incorrect, right: r.correct }))
+    .filter((r) => r.tried >= 3)
+    .sort((a, b) => b.right / b.tried - a.right / a.tried);
+  const [top, low] = [best[0], best.at(-1)];
+  const remark = !tried
+    ? "Nothing answered yet."
+    : top && low && top !== low && top.right / top.tried - low.right / low.tried >= 0.15
+      ? `${subjectLabel(top.subject)} went best. Look at ${subjectLabel(low.subject)} again.`
+      : share >= 0.9
+        ? "Excellent. Very little to correct."
+        : share >= 0.7
+          ? "Good work. Read the few you missed."
+          : share >= 0.4
+            ? "A fair start. Go through the wrong ones."
+            : "Read the solutions, then try this set again.";
   const facts = [
     ["Accuracy", tried ? `${Math.round((sum("correct") / tried) * 100)}%` : "None yet"],
     ["Correct", sum("correct")],
@@ -37,13 +54,17 @@ export function ScoreBoard({ rows, practice = false, actions }: { rows: ScoreRow
         <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
           <div>
             <h2 className="chalk text-[1.625rem] leading-tight text-[var(--main)]">{practice ? "Your practice" : "Your score"}</h2>
-            <p className="mt-1 font-display text-5xl leading-none font-extrabold tracking-[-0.035em] tabular-nums sm:text-6xl">
+            <p className="ringed mt-3 w-fit font-display text-5xl leading-none font-extrabold tracking-[-0.035em] tabular-nums sm:text-6xl">
               {practice ? sum("correct") : marks(sum("marks"))}{" "}
               <span className="text-xl font-semibold tracking-normal text-muted">
                 {practice ? `of ${tried} correct` : `out of ${sum("total")}`}
               </span>
+              <svg viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden fill="none">
+                <path pathLength={1} d="M118 7 C52 1 6 16 5 41 C4 68 62 76 112 74 C166 72 197 58 195 36 C193 13 142 3 74 9" />
+              </svg>
             </p>
           </div>
+          <p className="chalk max-w-[22ch] text-2xl leading-snug max-sm:order-last sm:text-right">{remark}</p>
           {actions}
         </div>
         <dl className="mt-6 flex flex-wrap gap-x-10 gap-y-3">

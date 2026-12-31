@@ -1,4 +1,6 @@
 import type { Drawable } from "roughjs/bin/core";
+import { chapterDrawing } from "@/lib/chapter-drawing";
+import { drawChapter } from "./drawings/chapters";
 import { C, arrow, curve, gen, o, shade } from "./drawings/chalk";
 
 /**
@@ -153,8 +155,7 @@ export const SUBJECT_SKETCH: Record<string, SketchName> = {
   biology: "helix",
 };
 
-export function Sketch({ name, className }: { name: SketchName; className?: string }) {
-  const { shapes, labels = [] } = DRAWINGS[name]!();
+function Slate({ shapes, labels = [], className }: Drawing & { className?: string }) {
   return (
     <svg viewBox="0 0 340 216" aria-hidden className={`sketch ${className || ""}`} fill="none" strokeLinecap="round" strokeLinejoin="round">
       {shapes.flatMap((shape, i) =>
@@ -164,6 +165,8 @@ export function Sketch({ name, className }: { name: SketchName; className?: stri
             d={p.d}
             stroke={p.stroke}
             strokeWidth={p.strokeWidth}
+            style={{ "--n": i } as React.CSSProperties}
+            pathLength={shape.options.strokeLineDash ? undefined : 1}
             fill={p.fill || "none"}
             strokeDasharray={shape.options.strokeLineDash?.join(" ")}
             // Shading is lighter than the outline, like the side of a chalk.
@@ -178,4 +181,15 @@ export function Sketch({ name, className }: { name: SketchName; className?: stri
       ))}
     </svg>
   );
+}
+
+export function Sketch({ name, className }: { name: SketchName; className?: string }) {
+  return <Slate {...DRAWINGS[name]!()} className={className} />;
+}
+
+/** The drawing of one chapter. It is drawn stroke by stroke when the page opens. */
+export function ChapterSketch({ id, subject }: { id: string; subject: string }) {
+  const key = chapterDrawing(id);
+  if (!key) return <Sketch name={SUBJECT_SKETCH[subject] || "stopwatch"} />;
+  return <Slate {...drawChapter(key)} className="sketch-draws" />;
 }

@@ -9,13 +9,14 @@ import { formatDuration } from "@/lib/client-api";
 import { answered, loadResults, percent, sum, zero, type Counts, type Results } from "@/lib/results";
 import { useAttempts } from "@/lib/use-attempts";
 import { AttemptRows } from "./AttemptRows";
+import { ChapterWall, type WallExam } from "./ChapterWall";
 import { EmptyState } from "./EmptyState";
 import { SubjectBars } from "./ResultBars";
 import { SavedSetRows, useUsedSets } from "./SavedSetRows";
 import { StudyDays } from "./StudyDays";
 import { Loading } from "./ui/Loading";
 
-export function DashboardView({ sets }: { sets: SavedSet[] }) {
+export function DashboardView({ sets, wall }: { sets: SavedSet[]; wall: WallExam[] }) {
   const attempts = useAttempts();
   const [seconds, setSeconds] = useState(0);
   const used = useUsedSets(sets);
@@ -41,6 +42,7 @@ export function DashboardView({ sets }: { sets: SavedSet[] }) {
           exams
         />
         <StudyDays />
+        <ChapterWall exams={wall} scores={results.chapters} />
       </div>
     );
   }
@@ -128,6 +130,8 @@ export function DashboardView({ sets }: { sets: SavedSet[] }) {
           </section>
         ) : null}
       </div>
+
+      <ChapterWall exams={wall} scores={results.chapters} />
     </div>
   );
 }

@@ -23,6 +23,7 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/restore.test.mjs tests/security.test.mjs",
     "catalog": "node scripts/build-catalog.mjs",
+    "drawings": "node scripts/draw-chapters.mjs",
     "migrate": "node scripts/migrate.mjs",
     "seed": "node scripts/seed.mjs",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
