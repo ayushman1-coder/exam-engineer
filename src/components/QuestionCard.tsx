@@ -3,6 +3,7 @@
 import { chapterLabel, questionTypeLabel, subjectLabel } from "@/lib/labels";
 import { MathText } from "./MathText";
 import { QuestionSheet } from "./QuestionSheet";
+import { retryImage } from "@/lib/retry-image";
 
 export function QuestionCard({
   qNo,
@@ -47,9 +48,7 @@ export function QuestionCard({
               src={img.url}
               alt={img.alt || "Figure"}
               className="max-h-[24rem] w-auto max-w-full rounded-md bg-white p-2 ring-1 ring-border"
-              onError={(e) => {
-                (e.currentTarget as HTMLImageElement).style.display = "none";
-              }}
+              onError={retryImage}
             />
           ))}
         </div>

@@ -2,6 +2,7 @@
 
 import { hasUsableLatex } from "@/lib/option-text";
 import { MathText } from "./MathText";
+import { retryImage } from "@/lib/retry-image";
 
 export function OptionList({
   options,
@@ -49,12 +50,11 @@ export function OptionList({
               {showImage ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
+                  key={opt.image_url!}
                   src={opt.image_url!}
                   alt={`Option ${opt.label}`}
                   className="mt-1 max-h-48 max-w-full rounded bg-white p-2"
-                  onError={(e) => {
-                    (e.currentTarget as HTMLImageElement).style.display = "none";
-                  }}
+                  onError={retryImage}
                 />
               ) : null}
               {!showLatex && !showImage ? (
