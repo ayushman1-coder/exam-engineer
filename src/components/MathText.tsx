@@ -165,7 +165,8 @@ function renderLatex(src: string, displayMode: boolean) {
 type Part = { type: "text" | "math"; value: string; display: boolean };
 
 function endsWithWord(value: string) {
-  return /[A-Za-z0-9),.]$/.test(value);
+  // A colon alone or after a digit, as in "$a$:$b$" or "2:$x$", can be a ratio and stays tight.
+  return /[A-Za-z0-9),.]$|[A-Za-z)\]°][:;!?]$/.test(value);
 }
 
 function startsWithWord(value: string) {
