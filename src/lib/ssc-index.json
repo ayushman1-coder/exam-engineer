@@ -13853,8 +13853,8 @@
    "shift": 1,
    "title": "SSC CHSL 2022 Tier 2, 26 Jun 2023, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2022, Tier 2, 26 June 2023, shift 1",
-   "questions": 125,
-   "marks": 375,
+   "questions": 124,
+   "marks": 372,
    "durationSeconds": 8100,
    "marking": {
     "full": 3,
@@ -13874,8 +13874,8 @@
      "marks": 90
     },
     "english": {
-     "questions": 30,
-     "marks": 90
+     "questions": 29,
+     "marks": 87
     },
     "computer": {
      "questions": 15,
@@ -13883,7 +13883,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 10
+   "leftOut": 11,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2022-t1-2022-05-24-s3",
@@ -14167,8 +14168,8 @@
    "shift": 1,
    "title": "SSC CHSL 2021 Tier 1, 27 May 2022, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2021, Tier 1, 27 May 2022, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14188,11 +14189,13 @@
      "marks": 50
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2022-t1-2022-05-27-s2",
@@ -14229,7 +14232,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2022-t1-2022-05-27-s3",
@@ -14266,7 +14270,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2021-t1-2021-04-12-s1",
@@ -14278,8 +14283,8 @@
    "shift": 1,
    "title": "SSC CHSL 2020 Tier 1, 12 Apr 2021, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2020, Tier 1, 12 April 2021, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14291,8 +14296,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -14303,7 +14308,9 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2021-t1-2021-04-12-s2",
@@ -14315,8 +14322,8 @@
    "shift": 2,
    "title": "SSC CHSL 2020 Tier 1, 12 Apr 2021, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2020, Tier 1, 12 April 2021, shift 2",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14332,15 +14339,17 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2021-t1-2021-04-12-s3",
@@ -14352,8 +14361,8 @@
    "shift": 3,
    "title": "SSC CHSL 2020 Tier 1, 12 Apr 2021, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2020, Tier 1, 12 April 2021, shift 3",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14369,15 +14378,17 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2021-t1-2021-04-13-s1",
@@ -14414,7 +14425,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2021-t1-2021-04-13-s2",
@@ -14452,7 +14464,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 4
+   "leftOut": 4,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2021-t1-2021-04-13-s3",
@@ -14464,8 +14477,8 @@
    "shift": 3,
    "title": "SSC CHSL 2020 Tier 1, 13 Apr 2021, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2020, Tier 1, 13 April 2021, shift 3",
-   "questions": 99,
-   "marks": 198,
+   "questions": 96,
+   "marks": 192,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14481,8 +14494,8 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 21,
+     "marks": 42
     },
     "english": {
      "questions": 25,
@@ -14490,7 +14503,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 4,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2021-t1-2021-04-15-s1",
@@ -14528,7 +14542,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2021-t1-2021-04-15-s2",
@@ -14540,8 +14555,47 @@
    "shift": 2,
    "title": "SSC CHSL 2020 Tier 1, 15 Apr 2021, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2020, Tier 1, 15 April 2021, shift 2",
-   "questions": 100,
-   "marks": 200,
+   "questions": 98,
+   "marks": 196,
+   "durationSeconds": 3600,
+   "marking": {
+    "full": 2,
+    "negative": -0.5
+   },
+   "subjects": {
+    "reasoning": {
+     "questions": 23,
+     "marks": 46
+    },
+    "general_awareness": {
+     "questions": 25,
+     "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 25,
+     "marks": 50
+    },
+    "english": {
+     "questions": 25,
+     "marks": 50
+    }
+   },
+   "hindi": true,
+   "leftOut": 2,
+   "solutions": true
+  },
+  {
+   "id": "ssc-chsl-2021-t1-2021-04-15-s3",
+   "exam": "SSC CHSL",
+   "sscExam": "chsl",
+   "tier": 1,
+   "year": 2020,
+   "date": "2021-04-15",
+   "shift": 3,
+   "title": "SSC CHSL 2020 Tier 1, 15 Apr 2021, Shift 3",
+   "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2020, Tier 1, 15 April 2021, shift 3",
+   "questions": 95,
+   "marks": 190,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14557,45 +14611,8 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 26,
-     "marks": 52
-    },
-    "english": {
-     "questions": 25,
-     "marks": 50
-    }
-   },
-   "hindi": true
-  },
-  {
-   "id": "ssc-chsl-2021-t1-2021-04-15-s3",
-   "exam": "SSC CHSL",
-   "sscExam": "chsl",
-   "tier": 1,
-   "year": 2020,
-   "date": "2021-04-15",
-   "shift": 3,
-   "title": "SSC CHSL 2020 Tier 1, 15 Apr 2021, Shift 3",
-   "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2020, Tier 1, 15 April 2021, shift 3",
-   "questions": 97,
-   "marks": 194,
-   "durationSeconds": 3600,
-   "marking": {
-    "full": 2,
-    "negative": -0.5
-   },
-   "subjects": {
-    "reasoning": {
-     "questions": 25,
-     "marks": 50
-    },
-    "general_awareness": {
-     "questions": 25,
-     "marks": 50
-    },
-    "quantitative_aptitude": {
-     "questions": 22,
-     "marks": 44
+     "questions": 21,
+     "marks": 42
     },
     "english": {
      "questions": 25,
@@ -14603,7 +14620,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 3
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2021-t1-2021-04-16-s1",
@@ -14640,7 +14658,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2021-t1-2021-04-16-s2",
@@ -14678,7 +14697,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-12-s1",
