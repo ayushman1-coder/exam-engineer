@@ -4,9 +4,9 @@ import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { TestLauncher } from "@/components/advanced/TestLauncher";
 import { PaperPage } from "@/components/PaperPage";
 import { Sketch } from "@/components/Sketch";
-import { bitsatPaperInfo } from "@/lib/bitsat";
+import { bitsatPaperInfo, bitsatPapers } from "@/lib/bitsat";
 import { durationText } from "@/lib/duration";
-import { subjectLabel } from "@/lib/labels";
+import { neighbours, subjectLabel } from "@/lib/labels";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -44,6 +44,10 @@ export default async function BitsatPaperPage({ params }: Props) {
           detail: `${s.questions} questions, ${s.marks} marks`,
           practice: { href: `/bitsat/${info.id}/practice?subject=${subject}`, paperId: info.id },
         })),
+      }}
+      more={{
+        title: "More BITSAT papers",
+        links: neighbours(bitsatPapers(), info.id, (p) => ({ href: `/bitsat/${p.id}`, label: p.title })),
       }}
       notes={[
         ...RULES,

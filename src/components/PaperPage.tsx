@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FullscreenChoice } from "@/components/FullscreenChoice";
 import { PracticeLink } from "@/components/PracticeStart";
 import { PageHeader } from "@/components/ui/PageHeader";
@@ -16,6 +17,7 @@ export function PaperPage({
   launcher,
   parts,
   notes,
+  more,
 }: {
   title: string;
   back: { href: string; label: string };
@@ -27,18 +29,20 @@ export function PaperPage({
   launcher: React.ReactNode;
   parts: { title: string; rows: Array<{ key: string; name: string; detail: string; practice?: PartPractice }> };
   notes?: string[];
+  /** Papers beside this one: the other shifts of a day, or the years before and after. */
+  more?: { title: string; links: Array<{ href: string; label: string }> };
 }) {
   return (
-    <div className="space-y-8">
+    <div className="space-y-10">
       <PageHeader title={title} back={back} sketch={sketch}>
         {facts}
         {progress}
       </PageHeader>
       <div data-tone={tone}>{launcher}</div>
-      <div className="grid gap-8 md:grid-cols-2">
+      <div className="grid gap-x-14 gap-y-10 md:grid-cols-2">
         <section>
           <h2>{parts.title}</h2>
-          <ul className="mt-3 -ml-3.5">
+          <ul className="mt-3 border-t-2 border-fg">
             {parts.rows.map((r) => {
               const body = (
                 <>
@@ -49,13 +53,13 @@ export function PaperPage({
                 </>
               );
               return (
-                <li key={r.key} data-tone={r.key}>
+                <li key={r.key} data-tone={r.key} className="border-b border-rule">
                   {r.practice ? (
-                    <PracticeLink {...r.practice} facts={`${r.name}: ${r.detail}`} className="row">
+                    <PracticeLink {...r.practice} facts={`${r.name}: ${r.detail}`} className="row -mx-3 rounded-none px-3">
                       {body}
                     </PracticeLink>
                   ) : (
-                    <div className="row">{body}</div>
+                    <div className="row px-0">{body}</div>
                   )}
                 </li>
               );
@@ -65,7 +69,7 @@ export function PaperPage({
         {notes?.length ? (
           <section>
             <h2>About this paper</h2>
-            <ul className="mt-3 max-w-[60ch] list-disc space-y-2 pl-5">
+            <ul className="mt-3 max-w-[60ch] list-disc space-y-2 border-t-2 border-fg pt-3 pl-5 marker:text-muted">
               {notes.map((n) => (
                 <li key={n}>{n}</li>
               ))}
@@ -73,6 +77,20 @@ export function PaperPage({
           </section>
         ) : null}
       </div>
+      {more?.links.length ? (
+        <section data-tone={tone}>
+          <h2>{more.title}</h2>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {more.links.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="chip min-h-11">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
     </div>
   );
 }

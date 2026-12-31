@@ -1,12 +1,18 @@
 import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import { AppShell } from "@/components/AppShell";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Exam Engineer — JEE Main, JEE Advanced, NEET, BITSAT and NDA Practice",
-  description:
-    "Practise JEE Main, JEE Advanced and NEET previous year questions by year and chapter, sit BITSAT and NDA practice papers, create custom tests, simulate exams, and analyse performance.",
+  metadataBase: new URL(SITE_URL),
+  title: "Exam Engineer — JEE, NEET, NDA, SSC and BITSAT practice",
+  description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
+  openGraph: { type: "website", siteName: SITE_NAME, locale: "en_IN" },
+  twitter: { card: "summary_large_image" },
+  appleWebApp: { title: SITE_NAME },
+  formatDetection: { telephone: false },
 };
 
 export const viewport: Viewport = {

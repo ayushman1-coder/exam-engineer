@@ -6,9 +6,9 @@ import { PracticeLink } from "@/components/PracticeStart";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { TestLauncher } from "@/components/advanced/TestLauncher";
 import { TYPE_LABEL, type AdvancedType } from "@/lib/advanced-types";
-import { subjectLabel } from "@/lib/labels";
+import { neighbours, subjectLabel } from "@/lib/labels";
 import { durationText } from "@/lib/duration";
-import { neetPaperInfo, SECTION_B_LIMIT, type NeetPaperInfo } from "@/lib/neet";
+import { neetPaperInfo, neetPapers, SECTION_B_LIMIT, type NeetPaperInfo } from "@/lib/neet";
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -98,6 +98,10 @@ export default async function NeetPaperPage({ params }: Props) {
         })),
       }}
       notes={notes}
+      more={{
+        title: "More NEET papers",
+        links: neighbours(neetPapers(), info.id, (p) => ({ href: `/neet/${p.id}`, label: p.title })),
+      }}
     />
   );
 }

@@ -3,45 +3,50 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { deviceBookmarks, deviceIncorrectIds, deviceStats, type DeviceStats } from "@/lib/attempt-state";
-import { loadSummary, type PaperSummary } from "@/lib/advanced-progress";
-import { customSetHref, loadCustomSets } from "@/lib/custom-sets";
+import { loadSummary } from "@/lib/advanced-progress";
+import { loadCustomSets } from "@/lib/custom-sets";
+import type { SavedSet } from "@/lib/saved-sets";
 import { formatDuration } from "@/lib/client-api";
-import { marks, subjectLabel } from "@/lib/labels";
+import { subjectLabel } from "@/lib/labels";
 import { useAttempts } from "@/lib/use-attempts";
 import { AttemptRows } from "./AttemptRows";
 import { EmptyState } from "./EmptyState";
+import { SavedSetRows, useUsedSets } from "./SavedSetRows";
 import { StudyDays } from "./StudyDays";
 import { Loading } from "./ui/Loading";
 
-type Set = { id: string; name: string; href: string; total: number };
-type Used = Set & { summary: PaperSummary };
-
-export function DashboardView({ sets }: { sets: Set[] }) {
+export function DashboardView({ sets }: { sets: SavedSet[] }) {
   const attempts = useAttempts();
   const [stats, setStats] = useState<DeviceStats | null>(null);
-  const [used, setUsed] = useState<Used[]>([]);
+  const used = useUsedSets(sets);
+  const [custom, setCustom] = useState({ checked: 0, right: 0, tests: 0, sets: 0 });
   const [saved, setSaved] = useState({ wrong: 0, bookmarks: 0 });
 
   useEffect(() => {
     setStats(deviceStats());
-    const custom = loadCustomSets().map((s) => ({ id: s.id, name: s.title, href: customSetHref(s), total: s.ids.length }));
-    setUsed([...custom, ...sets].map((s) => ({ ...s, summary: loadSummary(s.id) })).filter((s) => s.summary.checked || s.summary.lastTest));
+    const own = loadCustomSets().map((x) => loadSummary(x.id));
+    setCustom({
+      checked: own.reduce((n, x) => n + (x.checked || 0), 0),
+      right: own.reduce((n, x) => n + (x.right || 0), 0),
+      tests: own.filter((x) => x.lastTest).length,
+      sets: own.length,
+    });
     setSaved({ wrong: deviceIncorrectIds().length, bookmarks: deviceBookmarks().length });
-  }, [sets]);
+  }, []);
 
-  if (!attempts || !stats) return <Loading label="Loading your progress" />;
+  if (!attempts || !stats || !used) return <Loading label="Loading your progress" />;
 
-  const checked = stats.solved + used.reduce((n, s) => n + (s.summary.checked || 0), 0);
-  const right = stats.correct + used.reduce((n, s) => n + (s.summary.right || 0), 0);
-  if (!attempts.length && !used.length) {
+  const checked = stats.solved + used.reduce((n, s) => n + (s.summary.checked || 0), 0) + custom.checked;
+  const right = stats.correct + used.reduce((n, s) => n + (s.summary.right || 0), 0) + custom.right;
+  if (!attempts.length && !used.length && !custom.sets) {
     return (
       <div className="space-y-6">
-      <StudyDays />
-      <EmptyState
-        title="Nothing here yet"
-        body="Practise a chapter or take a paper. Your answers, scores and the questions you got wrong will collect on this page."
-        action={{ href: "/", label: "Choose a paper" }}
-      />
+        <EmptyState
+          title="Your first question starts this page"
+          body="Practise a chapter or take a paper. Your answers, your scores and the questions you got wrong collect here. Choose an exam to begin."
+          exams
+        />
+        <StudyDays />
       </div>
     );
   }
@@ -55,7 +60,7 @@ export function DashboardView({ sets }: { sets: Set[] }) {
         {[
           ["Questions checked", checked.toLocaleString("en-IN")],
           ["Correct", checked ? `${Math.round((right / checked) * 100)}%` : "None yet"],
-          ["Tests finished", String(done.filter((a) => a.mode === "test").length + used.filter((s) => s.summary.lastTest).length)],
+          ["Tests finished", String(done.filter((a) => a.mode === "test").length + used.filter((s) => s.summary.lastTest).length + custom.tests)],
           ["Time on JEE Main", formatDuration(stats.seconds)],
         ].map(([name, value]) => (
           <div key={name} className="flex flex-col-reverse">
@@ -75,22 +80,15 @@ export function DashboardView({ sets }: { sets: Set[] }) {
       <div className="grid items-start gap-10 lg:grid-cols-2">
         {used.length ? (
           <section>
-            <h2 className="mb-3">JEE Advanced, NEET, BITSAT, NDA and mixed tests</h2>
-            <ul className="panel rounded-xl p-2">
-              {used.slice(0, 8).map((s) => (
-                <li key={s.id}>
-                  <Link href={s.href} className="row">
-                    <span className="font-semibold">{s.name}</span>
-                    <span className="text-right text-muted">
-                      {s.summary.checked ? <span className="block">{s.summary.checked} of {s.total} practised</span> : null}
-                      {s.summary.lastTest ? (
-                        <span className="block">Test: {marks(s.summary.lastTest.marks)} of {s.summary.lastTest.total}</span>
-                      ) : null}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <div className="mb-3 flex items-baseline justify-between gap-4">
+              <h2>Papers and chapters of other exams</h2>
+              {used.length > 6 ? (
+                <Link href="/history" className="link shrink-0">
+                  See all {used.length}
+                </Link>
+              ) : null}
+            </div>
+            <SavedSetRows sets={used.slice(0, 6)} />
           </section>
         ) : null}
 
@@ -108,7 +106,7 @@ export function DashboardView({ sets }: { sets: Set[] }) {
 
         {stats.subjects.length ? (
           <section>
-            <h2 className="mb-4">Correct answers by subject</h2>
+            <h2 className="mb-4">JEE Main answers by subject</h2>
             <SubjectBars subjects={stats.subjects} />
           </section>
         ) : null}
@@ -117,7 +115,7 @@ export function DashboardView({ sets }: { sets: Set[] }) {
           <section>
             <h2>Revise</h2>
             <p className="mt-2 max-w-[48ch]">
-              You have {saved.wrong} JEE Main {saved.wrong === 1 ? "question" : "questions"} to try again and{" "}
+              You have {saved.wrong} {saved.wrong === 1 ? "question" : "questions"} to try again and{" "}
               {saved.bookmarks} bookmarked.
             </p>
             <Link href="/revision" className="btn btn-primary mt-4">

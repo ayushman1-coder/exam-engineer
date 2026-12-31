@@ -1,33 +1,28 @@
 "use client";
 
 import clsx from "clsx";
-import { Atom, BookOpenText, ChartColumn, Landmark, Leaf, Moon, Search, Shield, SlidersHorizontal, Sun, Timer } from "lucide-react";
+import { BookOpenText, ChartColumn, House, Moon, Search, SlidersHorizontal, Sun } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { EXAM_PLACES } from "@/lib/exams";
 import { leaveFullscreen } from "@/lib/fullscreen";
 import { useTheme } from "@/lib/use-theme";
+import { Dialog } from "./ui/Dialog";
 
-const NAV = [
-  { href: "/years", label: "JEE Main", short: "Main", icon: BookOpenText, also: ["/chapters", "/papers"] },
-  { href: "/advanced", label: "JEE Advanced", short: "Advanced", icon: Atom, also: [] },
-  { href: "/neet", label: "NEET", icon: Leaf, also: [] },
-  { href: "/bitsat", label: "BITSAT", icon: Timer, also: [] },
-  { href: "/nda", label: "NDA", icon: Shield, also: [] },
-  { href: "/ssc", label: "SSC", icon: Landmark, also: [] },
-  { href: "/custom-test", label: "Custom test", short: "Custom", icon: SlidersHorizontal, also: [] },
-  {
-    href: "/dashboard",
-    label: "My progress",
-    short: "Progress",
-    icon: ChartColumn,
-    also: ["/history", "/revision", "/bookmarks", "/analytics", "/reports"],
-  },
-];
+type Place = { href: string; label: string; also: readonly string[] };
+const CUSTOM: Place = { href: "/custom-test", label: "Custom test", also: [] };
+const PROGRESS: Place = {
+  href: "/dashboard",
+  label: "My progress",
+  also: ["/history", "/revision", "/bookmarks", "/analytics", "/reports"],
+};
+const NAV: Place[] = [...EXAM_PLACES, CUSTOM, PROGRESS];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || "/";
   const { theme, toggle } = useTheme();
+  const [examsOpen, setExamsOpen] = useState(false);
   const inQuestionScreen =
     pathname.startsWith("/attempt/") || /^\/(advanced|neet|bitsat|nda|ssc|custom-test)\/(chapters\/)?[^/]+\/(practice|test)$/.test(pathname);
   // Full screen belongs to the question screen only.
@@ -35,10 +30,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     if (!inQuestionScreen) return;
     return leaveFullscreen;
   }, [inQuestionScreen]);
+  useEffect(() => setExamsOpen(false), [pathname]);
   if (inQuestionScreen) return <>{children}</>;
 
   const under = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
-  const isActive = (item: (typeof NAV)[number]) => [item.href, ...item.also].some(under);
+  const isActive = (item: Place) => [item.href, ...item.also].some(under);
+  const exam = EXAM_PLACES.find(isActive);
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -47,7 +44,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </a>
       <header className="board sticky top-0 z-40 border-b border-rule">
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-4">
-          <Link href="/" className="flex items-center gap-2.5 font-display text-[1.1875rem] font-extrabold tracking-[-0.025em] whitespace-nowrap">
+          <Link href="/" className="flex min-h-11 items-center gap-2.5 font-display text-[1.1875rem] font-extrabold tracking-[-0.025em] whitespace-nowrap">
             <Mark />
             Exam Engineer
           </Link>
@@ -70,7 +67,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </ul>
           </nav>
           <div className="ml-auto flex">
-            <Link href="/search" className="btn btn-ghost btn-icon" aria-label="Search questions">
+            <Link href="/search" className="btn btn-ghost btn-icon max-lg:hidden" aria-label="Search questions">
               <Search aria-hidden size={20} />
             </Link>
             <button
@@ -89,47 +86,81 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         {children}
       </main>
 
-      <footer className="mx-auto w-full max-w-6xl px-4 pt-10 pb-10 text-sm text-muted max-lg:pb-28">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 border-t border-border pt-6">
-          <p className="flex items-center gap-2.5 font-display font-bold text-fg">
-            <Mark small />
-            Exam Engineer
-          </p>
-          <p className="max-w-[56ch] md:mr-auto">An independent practice site. It is not run by, or linked to, any exam authority or coaching institute.</p>
-          <Link href="/your-data" className="link">
-            Your data
-          </Link>
+      <footer className="mx-auto w-full max-w-6xl px-4 pt-14 pb-10 text-sm text-muted max-lg:pb-28">
+        <div className="grid gap-x-10 gap-y-6 border-t border-border pt-6 md:grid-cols-[minmax(0,1fr)_auto]">
+          <div>
+            <p className="flex items-center gap-2.5 font-display font-bold text-fg">
+              <Mark small />
+              Exam Engineer
+            </p>
+            <p className="mt-2 max-w-[56ch]">An independent practice site. It is not run by, or linked to, any exam authority or coaching institute.</p>
+          </div>
+          <ul className="flex flex-wrap content-start gap-x-6 md:max-w-md md:justify-end">
+            {[...NAV, { href: "/search", label: "Search" }, { href: "/your-data", label: "Your data" }].map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="inline-flex min-h-11 items-center font-semibold hover:text-fg hover:underline sm:min-h-8">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </footer>
 
-      {/* Phones and tablets: the same places, within reach of the thumb. */}
+      {/* Phones and tablets: five places, within reach of the thumb. The exams open as a list. */}
       <nav
         aria-label="Main"
         className="panel fixed inset-x-0 bottom-0 z-40 border-t border-border pb-[env(safe-area-inset-bottom)] lg:hidden"
       >
-        <ul className="grid grid-cols-8">
-          {NAV.map((item) => {
-            const active = isActive(item);
-            return (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  aria-current={active ? "page" : undefined}
-                  className={clsx(
-                    "flex h-16 flex-col items-center justify-center gap-0.5 text-[0.625rem] font-semibold tracking-tight min-[400px]:text-[0.6875rem] whitespace-nowrap sm:text-xs",
-                    active ? "text-fg" : "text-muted",
-                  )}
-                >
-                  <span className={clsx("flex h-7 w-10 items-center justify-center rounded-full", active && "bg-brand-fill text-brand-on")}>
-                    <item.icon aria-hidden size={21} />
-                  </span>
-                  {item.short || item.label}
-                </Link>
-              </li>
-            );
-          })}
+        <ul className="mx-auto grid max-w-xl grid-cols-5">
+          <li>
+            <Link href="/" aria-current={pathname === "/" ? "page" : undefined} className="tab-item" data-active={pathname === "/" || undefined}>
+              <span className="tab-icon">
+                <House aria-hidden size={22} />
+              </span>
+              Home
+            </Link>
+          </li>
+          <li>
+            <button type="button" className="tab-item" data-active={exam ? true : undefined} aria-haspopup="dialog" onClick={() => setExamsOpen(true)}>
+              <span className="tab-icon">
+                <BookOpenText aria-hidden size={22} />
+              </span>
+              Exams
+            </button>
+          </li>
+          {[
+            { ...CUSTOM, short: "My test", icon: SlidersHorizontal },
+            { ...PROGRESS, short: "Progress", icon: ChartColumn },
+            { href: "/search", label: "Search", short: "Search", also: [], icon: Search },
+          ].map((item) => (
+            <li key={item.href}>
+              <Link href={item.href} aria-current={isActive(item) ? "page" : undefined} className="tab-item" data-active={isActive(item) || undefined}>
+                <span className="tab-icon">
+                  <item.icon aria-hidden size={22} />
+                </span>
+                {item.short}
+              </Link>
+            </li>
+          ))}
         </ul>
       </nav>
+
+      <Dialog open={examsOpen} onClose={() => setExamsOpen(false)} title="Choose an exam" sheet>
+        <ul className="ruled mt-4">
+          {EXAM_PLACES.map((e) => (
+            <li key={e.key} data-tone={e.key}>
+              <Link href={e.href} className="row min-h-15 max-sm:py-2" aria-current={exam?.key === e.key ? "page" : undefined} onClick={() => setExamsOpen(false)}>
+                <span className="shrink-0 font-display text-xl whitespace-nowrap font-extrabold tracking-[-0.02em] text-tone">{e.label}</span>
+                <span className="text-right text-sm text-muted">{e.about}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <button type="button" className="btn btn-secondary mt-5 w-full" onClick={() => setExamsOpen(false)}>
+          Close
+        </button>
+      </Dialog>
     </div>
   );
 }

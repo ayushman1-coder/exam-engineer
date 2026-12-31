@@ -353,7 +353,7 @@ export type CatalogQuestionFilters = {
   search?: string;
   limit?: number;
   offset?: number;
-  order?: "original" | "random" | "q_no";
+  order?: "original" | "random" | "q_no" | "newest";
 };
 
 function matchesCatalogFilters(question: QuestionDetail, filters: CatalogQuestionFilters) {
@@ -404,6 +404,7 @@ function sortCatalogQuestions(questions: QuestionDetail[], order: CatalogQuestio
     return rows;
   }
   rows.sort((a, b) => {
+    if (order === "newest" && a.year !== b.year) return (b.year ?? 0) - (a.year ?? 0);
     if (order === "q_no") {
       const rank = (subject: string) =>
         subject === "physics" ? 1 : subject === "chemistry" ? 2 : subject === "mathematics" ? 3 : 4;

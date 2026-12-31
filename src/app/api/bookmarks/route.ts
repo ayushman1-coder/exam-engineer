@@ -41,7 +41,7 @@ export async function POST(req: Request) {
   } catch {
     return jsonError("Invalid JSON body", 400);
   }
-  const parsed = z.object({ questionId: z.string().min(1) }).safeParse(body);
+  const parsed = z.object({ questionId: z.string().min(1).max(160) }).safeParse(body);
   if (!parsed.success) return jsonError("Invalid body", 400);
   const exists = await sqlOne<{ id: string }>(
     `select id from questions where id=$1`,
@@ -67,7 +67,7 @@ export async function DELETE(req: Request) {
   } catch {
     return jsonError("Invalid JSON body", 400);
   }
-  const parsed = z.object({ questionId: z.string().min(1) }).safeParse(body);
+  const parsed = z.object({ questionId: z.string().min(1).max(160) }).safeParse(body);
   if (!parsed.success) return jsonError("Invalid body", 400);
   await sql(`delete from bookmarks where guest_id=$1 and question_id=$2`, [
     guestId,

@@ -1,16 +1,28 @@
 "use client";
 
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
 import { QuestionPreview } from "@/components/QuestionPreview";
 import { Loading } from "@/components/ui/Loading";
-import { PageHeader } from "@/components/ui/PageHeader";
 import { apiGet } from "@/lib/client-api";
 import { count } from "@/lib/labels";
 import { startAttempt } from "@/lib/start-attempt";
 import { useRouter } from "next/navigation";
 
 type Hit = { id: string; subject_id: string; chapter_name: string | null; year: number | null; stem_latex: string };
+
+const TRY = [
+  ["physics", "capacitor"],
+  ["physics", "moment of inertia"],
+  ["physics", "photoelectric"],
+  ["chemistry", "benzene"],
+  ["chemistry", "buffer solution"],
+  ["chemistry", "hybridisation"],
+  ["mathematics", "parabola"],
+  ["mathematics", "probability"],
+  ["mathematics", "determinant"],
+] as const;
 
 function SearchInner() {
   const sp = useSearchParams();
@@ -55,7 +67,6 @@ function SearchInner() {
 
   return (
     <div className="space-y-6">
-      <PageHeader title="Search">Find JEE Main questions by a word or phrase from the question.</PageHeader>
       <form
         role="search"
         className="flex max-w-2xl gap-2"
@@ -70,6 +81,7 @@ function SearchInner() {
           onChange={(e) => setQ(e.target.value)}
           className="field"
           placeholder="For example, capacitor"
+          maxLength={100}
           aria-label="Search questions"
           autoFocus
         />
@@ -83,6 +95,35 @@ function SearchInner() {
         </p>
       ) : null}
       {loading ? <Loading label="Searching" /> : null}
+      {!loading && !done && !error ? (
+        <section>
+          <h2>Words to try</h2>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {TRY.map(([subject, word]) => (
+              <li key={word}>
+                <button
+                  type="button"
+                  data-tone={subject}
+                  className="chip min-h-11 border-tone text-tone"
+                  onClick={() => {
+                    setQ(word);
+                    void run(word);
+                  }}
+                >
+                  {word}
+                </button>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 max-w-[60ch] text-muted">
+            Looking for a whole topic? The{" "}
+            <Link href="/chapters" className="link">
+              chapter lists
+            </Link>{" "}
+            have every question of it in one place.
+          </p>
+        </section>
+      ) : null}
       {!loading && done ? (
         done.hits.length ? (
           <>

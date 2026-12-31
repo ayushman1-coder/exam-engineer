@@ -16,6 +16,7 @@ import { CUSTOM_SUBJECTS, CUSTOM_TYPES, EXAMS, MAX_CUSTOM, perExam, type CustomF
 import { dateLabel, sittingLabel } from "./labels";
 import { ndaPack, ndaPaperInfo } from "./nda";
 import { neetPack, neetPaperInfo, neetSubjectOf } from "./neet";
+import { sscPack, sscPaperInfo } from "./ssc";
 import { hasUsableLatex } from "./option-text";
 import type { QuestionDetail } from "./types";
 
@@ -181,7 +182,8 @@ function fromMain(q: QuestionDetail): AdvancedQuestion {
   };
 }
 
-type PackExam = Exclude<ExamKey, "main">;
+/** SSC questions are not in the custom test form yet, but bookmarks and revision open them by id. */
+type PackExam = Exclude<ExamKey, "main"> | "ssc";
 
 /** "2026_P2_PHY_Q14" → "2026-paper-2", "neet-2025_BOT_Q101" → "neet-2025" */
 function packOf(id: string): { exam: PackExam; pack: string } | null {
@@ -194,6 +196,7 @@ function packOf(id: string): { exam: PackExam; pack: string } | null {
   if (!id.includes("_")) return null;
   if (bitsatPaperInfo(pack)) return { exam: "bitsat", pack };
   if (ndaPaperInfo(pack)) return { exam: "nda", pack };
+  if (sscPaperInfo(pack)) return { exam: "ssc", pack };
   return neetPaperInfo(pack) ? { exam: "neet", pack } : null;
 }
 
@@ -210,9 +213,9 @@ export async function customQuestions(ids: string[]) {
     if (at) packs.set(at.pack, at.exam);
   }
   for (const [id, exam] of packs) {
-    const pack = await { advanced: advancedPack, neet: neetPack, bitsat: bitsatPack, nda: ndaPack }[exam](id);
+    const pack = await { advanced: advancedPack, neet: neetPack, bitsat: bitsatPack, nda: ndaPack, ssc: sscPack }[exam](id);
     if (!pack) continue;
-    const info = neetPaperInfo(id) ?? bitsatPaperInfo(id) ?? ndaPaperInfo(id);
+    const info = neetPaperInfo(id) ?? bitsatPaperInfo(id) ?? ndaPaperInfo(id) ?? sscPaperInfo(id);
     for (const q of pack.questions) {
       if (!wanted.has(q.id)) continue;
       if (q.passageId && pack.passages[q.passageId]) passages[q.passageId] = pack.passages[q.passageId]!;

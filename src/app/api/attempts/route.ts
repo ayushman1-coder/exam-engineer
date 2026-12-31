@@ -22,9 +22,9 @@ const createSchema = z.object({
   mode: z.enum(["practice", "test"]),
   sourceType: z.enum(["paper", "chapter", "custom", "revision", "bookmark"]),
   title: z.string().min(1).max(200),
-  paperId: z.string().min(1).optional().nullable(),
+  paperId: z.string().min(1).max(120).optional().nullable(),
   filter: z.record(z.string(), z.unknown()).optional(),
-  questionIds: z.array(z.string().min(1)).max(500).optional(),
+  questionIds: z.array(z.string().min(1).max(160)).max(500).optional(),
   count: z.number().int().min(1).max(500).optional(),
   durationSeconds: z.number().int().min(0).max(60 * 60 * 12).optional().nullable(),
   order: z.enum(["original", "random", "q_no"]).optional(),
@@ -76,7 +76,7 @@ export async function POST(req: Request) {
 
   const parsed = createSchema.safeParse(body);
   if (!parsed.success) {
-    return jsonError("Invalid request", 400, { details: parsed.error.flatten() });
+    return jsonError("Invalid request", 400);
   }
 
   const data = parsed.data;

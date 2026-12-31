@@ -97,7 +97,7 @@ export async function POST(req: Request) {
   }
   const parsed = schema.safeParse(body);
   if (!parsed.success) {
-    return jsonError("Invalid request", 400, { details: parsed.error.flatten() });
+    return jsonError("Invalid request", 400);
   }
 
   const q = await sqlOne<{ id: string }>(

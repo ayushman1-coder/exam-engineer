@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MainPaperStatus } from "@/components/MainPaperStatus";
+import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { catalogPaperList, catalogYears } from "@/lib/catalog";
 import { count, dateLabel, sittingLabel } from "@/lib/labels";
@@ -19,11 +20,15 @@ export default async function YearPage({ params }: Props) {
   const months = [...new Set(papers.map((p) => p.session_label || "Other"))];
   const years = catalogYears().map((y) => y.year);
   const at = years.indexOf(year);
+  // Said once at the top when every paper has the same number.
+  const each = papers.every((p) => p.question_count === papers[0]!.question_count) ? papers[0]!.question_count : null;
 
   return (
     <div className="space-y-10">
-      <PageHeader title={`JEE Main ${year}`} back={{ href: "/years", label: "All years" }}>
-        {count(papers.length, "paper")}, {count(papers.reduce((n, p) => n + p.question_count, 0), "question")}
+      <PageHeader title={`JEE Main ${year}`} back={{ href: "/years", label: "All years" }} sketch={<Sketch name="lens" />}>
+        {each && papers.length > 1
+          ? `${count(papers.length, "paper")} with ${count(each, "question")} each. Choose a date and shift.`
+          : `${count(papers.length, "paper")}, ${count(papers.reduce((n, p) => n + p.question_count, 0), "question")}.`}
       </PageHeader>
       {months.map((month) => {
         const list = papers.filter((p) => (p.session_label || "Other") === month);
@@ -43,7 +48,7 @@ export default async function YearPage({ params }: Props) {
                           <Link href={`/papers/${p.id}`} className="row -mx-3 px-3">
                             <span className="font-semibold">{sittingLabel(p)}</span>
                             <span className="text-right text-muted tabular-nums">
-                              <MainPaperStatus id={p.id} fallback={count(p.question_count, "question")} />
+                              <MainPaperStatus id={p.id} fallback={each ? <span className="font-semibold text-brand">Open</span> : count(p.question_count, "question")} />
                             </span>
                           </Link>
                         </li>

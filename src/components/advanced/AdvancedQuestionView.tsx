@@ -4,6 +4,8 @@ import clsx from "clsx";
 import { Check } from "lucide-react";
 import { Tick } from "@/components/Tick";
 import { MathText } from "@/components/MathText";
+import { QuestionSheet } from "@/components/QuestionSheet";
+import { subjectLabel } from "@/lib/labels";
 import { AdvancedText } from "./AdvancedText";
 import { TYPE_LABEL } from "@/lib/advanced-types";
 import type {
@@ -47,7 +49,7 @@ function RichText({
       {text ? <MathText latex={text} /> : null}
       {images?.map((img) => (
         // eslint-disable-next-line @next/next/no-img-element
-        <img key={img.url} src={img.url} alt={img.alt} className="adv-figure max-h-96 w-auto" />
+        <img key={img.url} src={img.url} alt={img.alt || "Figure"} className="adv-figure max-h-96 w-auto" />
       ))}
     </div>
   );
@@ -76,10 +78,10 @@ function ListColumn({ title, items }: { title: string; items: AdvancedOption[] }
   );
 }
 
-/** The accepted answer in words. */
 /** A dropped question can have no answer at all. */
 const hasAnswer = (a: AdvancedAnswer) => a.options != null || a.values != null || a.matches != null || a.value != null || !!a.ranges?.length;
 
+/** The accepted answer in words. */
 export function answerText(answer: AdvancedAnswer) {
   if (answer.matches) {
     return Object.entries(answer.matches)
@@ -111,6 +113,7 @@ export function AdvancedQuestionView({
   result,
   number,
   source,
+  tools,
 }: {
   question: AdvancedPublicQuestion;
   passage?: AdvancedPassage | null;
@@ -121,6 +124,7 @@ export function AdvancedQuestionView({
   number?: number;
   /** The paper that the question comes from. */
   source?: string;
+  tools?: React.ReactNode;
 }) {
   const locked = Boolean(result);
   const multi = q.type === "multiple_correct";
@@ -152,22 +156,30 @@ export function AdvancedQuestionView({
 
   return (
     <div className="space-y-4">
-      <div className="panel rounded-xl p-4 sm:p-6">
-        <div className="mb-3">
-          <h2>Question {number ?? q.number}</h2>
-          <p className="text-sm text-muted">
-            {[
-              source,
-              typeof q.section === "string"
-                ? `Section ${q.section}${q.section === "B" ? " (any 10 of 15 are marked)" : ""}`
-                : null,
-              TYPE_LABEL[q.type],
-              written ? "Write your answer, then compare it with the model answer" : markingText(q.marking),
-            ]
-              .filter(Boolean)
-              .join(". ")}
-          </p>
-        </div>
+      <QuestionSheet
+        number={number ?? q.number}
+        tone={q.subject}
+        tools={tools}
+        about={
+          <>
+            <p>
+              <span className="font-semibold text-tone">{subjectLabel(q.subject)}</span>
+              {source ? `, ${source}` : null}
+            </p>
+            <p>
+              {[
+                typeof q.section === "string"
+                  ? `Section ${q.section}${q.section === "B" ? " (any 10 of 15 are marked)" : ""}`
+                  : null,
+                TYPE_LABEL[q.type],
+                written ? "Write your answer, then compare it with the model answer" : markingText(q.marking),
+              ]
+                .filter(Boolean)
+                .join(". ")}
+            </p>
+          </>
+        }
+      >
         {passage ? (
           <div className="mb-5 rounded-lg bg-background p-4">
             <h3 className="mb-2">Passage</h3>
@@ -183,7 +195,7 @@ export function AdvancedQuestionView({
             ))}
           </div>
         ) : null}
-      </div>
+      </QuestionSheet>
 
       {q.options.length ? (
         <div

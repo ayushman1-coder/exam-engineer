@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ExamRegister, type ExamRow } from "@/components/ExamRegister";
 import { OmrSheet, type SheetBubble, type SheetRow } from "@/components/OmrSheet";
 import { DailyQuestion } from "@/components/DailyQuestion";
 import { ResumeLink } from "@/components/ResumeLink";
@@ -10,8 +11,9 @@ import dailyIds from "@/lib/daily-questions.json";
 import { bitsatChapterPages, bitsatPapers } from "@/lib/bitsat";
 import { catalogChapters, catalogPaperList } from "@/lib/catalog";
 import { count, subjectLabel } from "@/lib/labels";
-import { ndaChapterPages } from "@/lib/nda";
+import { ndaChapterPages, ndaPapers } from "@/lib/nda";
 import { neetChapters, neetPapers } from "@/lib/neet";
+import { sscPapers } from "@/lib/ssc";
 
 function sheetRows(): SheetRow[] {
   const main = catalogPaperList({});
@@ -108,41 +110,87 @@ function subjects() {
   ];
 }
 
-export default function HomePage() {
-  const sum = (list: Array<{ questions?: number; question_count?: number }>) =>
-    list.reduce((n, p) => n + (p.questions ?? p.question_count ?? 0), 0);
-  const total = sum(catalogPaperList({})) + sum(advancedPapers()) + sum(neetPapers());
+function examRows(): ExamRow[] {
+  const row = (
+    papers: Array<{ year?: number | null; questions?: number; question_count?: number }>,
+    rest: Omit<ExamRow, "papers" | "questions" | "years"> & { years?: string },
+  ): ExamRow => {
+    const years = papers.flatMap((p) => (p.year ? [p.year] : []));
+    return {
+      years: `${Math.min(...years)} to ${Math.max(...years)}`,
+      ...rest,
+      papers: papers.length,
+      questions: papers.reduce((n, p) => n + (p.questions ?? p.question_count ?? 0), 0),
+    };
+  };
+  const pattern = bitsatPapers().flatMap((p) => (p.patternYear ? [p.patternYear] : []));
+  return [
+    row(catalogPaperList({}), {
+      key: "main",
+      name: "JEE Main",
+      about: "By date and shift. It was called AIEEE until 2012.",
+      papersHref: "/years",
+      chaptersHref: "/chapters",
+    }),
+    row(advancedPapers(), {
+      key: "advanced",
+      name: "JEE Advanced",
+      about: "Paper 1 and Paper 2, with the marking of each year.",
+      papersHref: "/advanced",
+      chaptersHref: "/advanced/chapters",
+    }),
+    row(neetPapers(), {
+      key: "neet",
+      name: "NEET",
+      about: "NEET (UG) and the AIPMT papers before it.",
+      papersHref: "/neet",
+      chaptersHref: "/neet/chapters",
+    }),
+    row(ndaPapers().filter((p) => p.year), {
+      key: "nda",
+      name: "NDA",
+      about: "Mathematics and the General Ability Test, twice a year.",
+      papersHref: "/nda",
+      chaptersHref: "/nda/chapters",
+    }),
+    row(sscPapers(), {
+      key: "ssc",
+      name: "SSC",
+      about: "CGL and CHSL, shift by shift. Most can be read in Hindi too.",
+      papersHref: "/ssc",
+    }),
+    row(bitsatPapers(), {
+      key: "bitsat",
+      name: "BITSAT",
+      years: `Patterns of ${Math.min(...pattern)} to ${Math.max(...pattern)}`,
+      about: "Original practice papers: BITS Pilani does not release its own.",
+      papersHref: "/bitsat",
+      chaptersHref: "/bitsat/chapters",
+    }),
+  ];
+}
 
+export default function HomePage() {
   const list = subjects();
+  const exams = examRows();
+  const real = exams.filter((e) => e.key !== "bitsat").reduce((n, e) => n + e.questions, 0);
 
   return (
     <div className="space-y-20">
-      <section className="board bleed relative -mt-8 grid items-center gap-x-14 gap-y-12 pt-12 pb-22 lg:grid-cols-[minmax(0,1.12fr)_minmax(0,1fr)] lg:pt-16 lg:pb-26">
+      <section className="board bleed relative -mt-8 grid items-center gap-x-14 gap-y-12 pt-10 pb-22 lg:grid-cols-[minmax(0,1.12fr)_minmax(0,1fr)] lg:pt-16 lg:pb-26">
         <div className="space-y-6">
           <h1 className="text-[clamp(2.4rem,1.6rem+2.6vw,3.6rem)] leading-[1.03] font-extrabold tracking-[-0.038em]">
-            Every question JEE and NEET have asked, ready to practise.
+            Practise real exam papers, one question at a time.
           </h1>
           <p className="max-w-[44ch] text-lg text-muted">
-            {total.toLocaleString("en-IN")} questions from JEE Main, JEE Advanced and NEET papers, each with a worked solution.
-            Practise one chapter, or sit a full paper against the clock. Free, with no sign-up. There are also practice papers for{" "}
-            <Link href="/bitsat" className="link">
-              BITSAT
-            </Link>{" "}
-,{" "}
-            <Link href="/nda" className="link">
-              NDA
-            </Link>{" "}
-            and{" "}
-            <Link href="/ssc" className="link">
-              SSC CGL and CHSL
-            </Link>
-            .
+            {real.toLocaleString("en-IN")} questions from the papers of JEE Main, JEE Advanced, NEET, NDA and SSC. Work through one
+            chapter, or sit a full paper against the clock. Free, with no sign-up.
           </p>
-          <div className="flex flex-wrap gap-3 pt-1">
-            <Link href="#papers" className="btn btn-primary px-5">
-              Choose a paper
+          <div className="flex flex-wrap gap-2 pt-1 sm:gap-3">
+            <Link href="#exams" className="btn btn-primary px-3 max-sm:text-[0.9375rem] sm:px-5">
+              Choose your exam
             </Link>
-            <Link href="/custom-test" className="btn btn-secondary px-5">
+            <Link href="/custom-test" className="btn btn-secondary px-3 max-sm:text-[0.9375rem] sm:px-5">
               Make your own test
             </Link>
           </div>
@@ -161,10 +209,15 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section id="exams" className="scroll-mt-24">
+        <h2 className="mb-6 text-[1.9375rem] tracking-[-0.025em]">Choose your exam</h2>
+        <ExamRegister rows={exams} />
+      </section>
+
       <section>
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
           <div>
-            <h2 className="text-[1.9375rem] tracking-[-0.025em]">Start with a subject</h2>
+            <h2 className="text-[1.9375rem] tracking-[-0.025em]">Or start with a subject</h2>
             <p className="mt-1 text-muted">Questions from every year, sorted by chapter.</p>
           </div>
           <MotionButton />
@@ -194,9 +247,11 @@ export default function HomePage() {
       </section>
 
       <section id="papers" className="scroll-mt-24">
-        <h2 className="text-[1.9375rem] tracking-[-0.025em]">Every paper on one answer sheet</h2>
-        <p className="mt-1 mb-6 text-muted">Fill a bubble to open that paper. It stays filled once you have started it. The BITSAT
-          papers are practice papers on each year’s pattern.</p>
+        <h2 className="text-[1.9375rem] tracking-[-0.025em]">Your answer sheet, year by year</h2>
+        <p className="mt-1 mb-6 max-w-[68ch] text-muted">
+          One bubble for each JEE, NEET and BITSAT paper. It fills in once you have started that paper. NDA and SSC papers are on
+          their own pages, for <Link href="/nda" className="link">NDA</Link> and <Link href="/ssc" className="link">SSC</Link>.
+        </p>
         <OmrSheet rows={sheetRows()} />
       </section>
     </div>

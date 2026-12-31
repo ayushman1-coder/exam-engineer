@@ -64,6 +64,8 @@ test("pages send the security headers", async () => {
   assert.ok(!csp.includes("unsafe-eval"));
   assert.equal(headers.get("x-content-type-options"), "nosniff");
   assert.equal(headers.get("x-frame-options"), "DENY");
+  assert.equal(headers.get("cross-origin-opener-policy"), "same-origin");
+  assert.equal(headers.get("cross-origin-resource-policy"), "same-origin");
   assert.equal(headers.get("x-powered-by"), null);
 });
 
@@ -168,6 +170,15 @@ test("JEE Advanced, NEET, BITSAT, NDA, SSC and custom papers hold no answers", a
     assert.equal(res.status, 200, res.text.slice(0, 200));
     assert.deepEqual(answersIn(res.data), []);
   }
+});
+
+test("SSC questions opened from saved lists hold no answers", async () => {
+  const pack = await call("/api/ssc/papers/ssc-cgl-2026-t1-2026-09-30-s2");
+  const id = pack.data.paper.questions[0].id;
+  const res = await call("/api/custom/questions", { method: "POST", body: { ids: [id] } });
+  assert.equal(res.status, 200);
+  assert.equal(res.data.questions[0].id, id);
+  for (const key of ["answer", "solution", "note", "cancelled"]) assert.ok(!(key in res.data.questions[0]), key);
 });
 
 test("the session cookie is safe", async () => {

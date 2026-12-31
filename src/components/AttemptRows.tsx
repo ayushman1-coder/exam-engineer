@@ -2,6 +2,13 @@ import Link from "next/link";
 import type { DeviceAttempt } from "@/lib/attempt-state";
 import { dateLabel, marks } from "@/lib/labels";
 
+/** Marks for a test. A practice set is judged on what was tried, not on the whole paper. */
+export function AttemptScore({ attempt: a }: { attempt: DeviceAttempt }) {
+  if (a.mode === "test") return `${marks(a.marks_obtained)} of ${a.total_marks ?? 0} marks`;
+  const right = a.correct_count ?? 0;
+  return `${right} of ${right + (a.incorrect_count ?? 0)} correct`;
+}
+
 export function AttemptRows({ attempts }: { attempts: DeviceAttempt[] }) {
   return (
     <ul className="panel rounded-xl p-2">
@@ -19,7 +26,7 @@ export function AttemptRows({ attempts }: { attempts: DeviceAttempt[] }) {
               {a.status === "in_progress" ? (
                 <span className="text-brand">Continue</span>
               ) : (
-                `${marks(a.marks_obtained)} of ${a.total_marks ?? 0}`
+                <AttemptScore attempt={a} />
               )}
             </span>
           </Link>
