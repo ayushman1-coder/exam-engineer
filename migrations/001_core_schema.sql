@@ -1,4 +1,4 @@
--- Exam Engineer — core schema (Phase 1+)
+-- Core schema
 
 create table if not exists subjects (
   id text primary key,

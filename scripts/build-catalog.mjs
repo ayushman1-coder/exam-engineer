@@ -1,6 +1,6 @@
 /**
- * Build a read-only catalog from seed/bank.json.gz plus the solution overlay.
- * Production can list years/chapters and run practice when Postgres is missing.
+ * Build the JEE Main catalog from seed/bank.json.gz: an index, one pack for each
+ * paper and chapter, and a light list for search. The site needs no database.
  */
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -9,7 +9,6 @@ import { gunzipSync, gzipSync } from "node:zlib";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BANK = path.join(ROOT, "seed", "bank.json.gz");
-const OVERLAY = path.join(ROOT, "seed", "overlays", "changed_questions.json");
 const INDEX_OUT = path.join(ROOT, "src", "lib", "catalog-index.json");
 const PACK_ROOT = path.join(ROOT, "seed", "catalog");
 
@@ -178,21 +177,6 @@ function writeQuestionsLite(questions) {
 }
 
 const bank = JSON.parse(gunzipSync(readFileSync(BANK)).toString("utf8"));
-const overlay = new Map();
-try {
-  const parsed = JSON.parse(readFileSync(OVERLAY, "utf8"));
-  for (const question of parsed.questions || []) {
-    if (question?.id) overlay.set(question.id, question);
-  }
-} catch (err) {
-  console.warn("catalog overlay skipped:", err.message);
-}
-
-function merged(question) {
-  const patch = overlay.get(question.id);
-  return patch ? { ...question, ...patch, id: question.id } : question;
-}
-
 rmSync(PACK_ROOT, { recursive: true, force: true });
 mkdirSync(PACK_ROOT, { recursive: true });
 mkdirSync(path.dirname(INDEX_OUT), { recursive: true });
@@ -203,7 +187,7 @@ for (const paper of bank.papers || []) {
   const examDate = paper.exam_date || null;
   const sessionLabel = paper.session_label || sessionFromDate(examDate, paper.id);
   const questions = (paper.questions || []).map((question) =>
-    normalizeQuestion(merged(question), {
+    normalizeQuestion(question, {
       paperId: paper.id,
       year: paper.year,
       shift: paper.shift ?? null,
@@ -221,8 +205,6 @@ for (const paper of bank.papers || []) {
     shift: paper.shift ?? null,
     session_label: sessionLabel,
     question_count: questions.length,
-    source_page_url: null,
-    source_pdf_url: null,
     bySubject,
     types,
   });
@@ -239,7 +221,7 @@ for (const chapter of bank.chapters || []) {
   const id = chapter.id || `${subject}:${slug}`;
   const name = chapter.name || titleFromSlug(slug);
   const questions = (chapter.questions || []).map((question) =>
-    normalizeQuestion(merged(question), {
+    normalizeQuestion(question, {
       chapterId: id,
       chapterName: name,
       subject,
@@ -278,5 +260,5 @@ writeFileSync(INDEX_OUT, JSON.stringify(index) + "\n");
 writeFileSync(path.join(PACK_ROOT, "index.json"), JSON.stringify(index) + "\n");
 writeQuestionsLite(liteQuestions);
 console.log(
-  `catalog: ${papers.length} papers, ${chapters.length} chapters, ${liteQuestions.length} lite questions, overlay ${overlay.size}`,
+  `catalog: ${papers.length} papers, ${chapters.length} chapters, ${liteQuestions.length} lite questions`,
 );

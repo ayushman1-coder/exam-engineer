@@ -3,9 +3,11 @@
  * Start one first with `npm run preview`, then run `npm test`.
  */
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 
 const BASE = process.env.BASE_URL || "http://localhost:8787";
+const read = (file) => JSON.parse(readFileSync(new URL(`../src/lib/${file}`, import.meta.url), "utf8"));
 const ANSWER_FIELDS = ["correct_option", "correct_value", "solution_latex", "answer", "solution"];
 
 async function call(path, { method = "GET", body, raw, headers = {}, cookie, site = "same-origin" } = {}) {
@@ -106,70 +108,30 @@ test("a timed JEE Main test holds no answers and no session id before it is subm
   assert.equal(twice.status, 409);
 });
 
-test("JEE Advanced, NEET, BITSAT, NDA, SSC and custom papers hold no answers", async () => {
+test("the papers, chapters and custom tests of every exam hold no answers", async () => {
+  for (const exam of ["advanced", "neet", "bitsat", "nda", "ssc"]) {
+    const { papers } = read(`${exam}-index.json`);
+    const { chapters } = read(`${exam}-chapters.json`);
+    const chapterId = (c) => (exam === "bitsat" || exam === "nda" ? `${exam}-${c.id}` : c.id);
+    const paths = [
+      // SSC has hundreds of papers in the same format, so one in ten is enough.
+      ...papers.filter((_, i) => exam !== "ssc" || i % 10 === 0).map((p) => `/api/${exam}/papers/${p.id}`),
+      ...(exam === "ssc" ? [] : [`/api/${exam}/chapters/${chapterId(chapters[0])}`]),
+    ];
+    for (const path of paths) {
+      const res = await call(path);
+      assert.equal(res.status, 200, `${path}: ${res.text.slice(0, 200)}`);
+      assert.deepEqual(answersIn(res.data), [], path);
+    }
+  }
   const custom = await call("/api/custom", {
     method: "POST",
     body: { filters: { subjects: [], chapters: [], years: [], types: [] }, counts: { main: 5, advanced: 5, neet: 5, bitsat: 5, nda: 5 } },
   });
   assert.equal(custom.status, 201);
-  for (const res of [
-    await call("/api/advanced/papers/2026-paper-1"),
-    await call("/api/advanced/chapters/physics-capacitance"),
-    await call("/api/neet/papers/neet-2025"),
-    await call("/api/bitsat/papers/bitsat-practice-1"),
-    await call("/api/bitsat/papers/bitsat-2024"),
-    await call("/api/ssc/papers/ssc-cgl-2025-t1-2025-09-17-s1"),
-    await call("/api/ssc/papers/ssc-cgl-2018-t1-2019-06-06-s1"),
-    await call("/api/ssc/papers/ssc-cgl-2018-t2-2019-09-11-english"),
-    await call("/api/ssc/papers/ssc-chsl-2024-t1-2024-07-01-s1"),
-    await call("/api/ssc/papers/ssc-cgl-2025-t2-2026-01-19-s1"),
-    await call("/api/nda/papers/nda-practice-1-general-ability"),
-    await call("/api/nda/papers/nda-practice-2-general-ability"),
-    await call("/api/nda/papers/nda-2021-1-mathematics"),
-    await call("/api/nda/papers/nda-2021-1-general-ability"),
-    await call("/api/nda/papers/nda-2021-2-mathematics"),
-    await call("/api/nda/papers/nda-2019-1-general-ability"),
-    await call("/api/nda/papers/nda-2019-2-general-ability"),
-    await call("/api/nda/papers/nda-2018-2-general-ability"),
-    await call("/api/nda/papers/nda-2018-1-general-ability"),
-    await call("/api/nda/papers/nda-2017-2-general-ability"),
-    await call("/api/nda/papers/nda-2017-1-general-ability"),
-    await call("/api/nda/papers/nda-2020-1-general-ability"),
-    await call("/api/nda/papers/nda-2022-1-general-ability"),
-    await call("/api/nda/papers/nda-2026-1-general-ability"),
-    await call("/api/nda/papers/nda-2025-2-general-ability"),
-    await call("/api/nda/papers/nda-2025-1-general-ability"),
-    await call("/api/nda/papers/nda-2011-1-general-ability"),
-    await call("/api/nda/papers/nda-2012-2-general-ability"),
-    await call("/api/nda/papers/nda-2013-1-general-ability"),
-    await call("/api/nda/papers/nda-2014-2-general-ability"),
-    await call("/api/nda/papers/nda-2014-1-general-ability"),
-    await call("/api/nda/papers/nda-2015-2-general-ability"),
-    await call("/api/nda/papers/nda-2015-1-general-ability"),
-    await call("/api/nda/papers/nda-2016-1-general-ability"),
-    await call("/api/nda/papers/nda-2016-2-general-ability"),
-    await call("/api/nda/papers/nda-2023-2-general-ability"),
-    await call("/api/nda/papers/nda-2024-2-general-ability"),
-    await call("/api/nda/papers/nda-2024-1-general-ability"),
-    await call("/api/nda/papers/nda-2023-1-general-ability"),
-    await call("/api/nda/papers/nda-2022-2-general-ability"),
-    await call("/api/nda/papers/nda-2013-2-general-ability"),
-    await call("/api/nda/papers/nda-2012-1-general-ability"),
-    await call("/api/nda/papers/nda-2011-2-general-ability"),
-    await call("/api/nda/papers/nda-2010-2-general-ability"),
-    await call("/api/nda/papers/nda-2010-1-general-ability"),
-    await call("/api/nda/papers/nda-2009-2-general-ability"),
-    await call("/api/nda/papers/nda-2009-1-general-ability"),
-    await call("/api/nda/papers/nda-2026-2-general-ability"),
-    await call("/api/neet/chapters/neet-physics-units-and-dimensions"),
-    await call("/api/bitsat/chapters/bitsat-physics-units-and-dimensions"),
-    await call("/api/nda/chapters/nda-mathematics-probability"),
-    await call("/api/nda/chapters/nda-english-reading-comprehension"),
-    await call("/api/custom/questions", { method: "POST", body: { ids: custom.data.ids } }),
-  ]) {
-    assert.equal(res.status, 200, res.text.slice(0, 200));
-    assert.deepEqual(answersIn(res.data), []);
-  }
+  const questions = await call("/api/custom/questions", { method: "POST", body: { ids: custom.data.ids } });
+  assert.equal(questions.status, 200);
+  assert.deepEqual(answersIn(questions.data), []);
 });
 
 test("SSC questions opened from saved lists hold no answers", async () => {
