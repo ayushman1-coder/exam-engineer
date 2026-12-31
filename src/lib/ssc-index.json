@@ -15122,7 +15122,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-15-s3",
@@ -15160,7 +15161,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-16-s1",
@@ -15197,7 +15199,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2018-t1-2018-07-01-s3",
@@ -15349,7 +15352,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 2
+   "leftOut": 2,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2019-t1-2019-07-03-s1",
@@ -15361,8 +15365,8 @@
    "shift": 1,
    "title": "SSC CHSL 2018 Tier 1, 3 Jul 2019, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2018, Tier 1, 3 July 2019, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -15370,8 +15374,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -15386,7 +15390,9 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2019-t1-2019-07-03-s2",
@@ -15423,7 +15429,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2019-t1-2019-07-03-s3",
@@ -15460,7 +15467,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2019-t1-2019-07-04-s1",
@@ -15497,7 +15505,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2019-t1-2019-07-04-s2",
@@ -15534,7 +15543,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2019-t1-2019-07-04-s3",
@@ -15571,7 +15581,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2019-t1-2019-07-05-s1",
