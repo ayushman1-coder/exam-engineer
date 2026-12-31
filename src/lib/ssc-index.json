@@ -12702,7 +12702,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-08-09-s2",
@@ -12714,8 +12715,8 @@
    "shift": 2,
    "title": "SSC CHSL 2023 Tier 1, 9 Aug 2023, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2023, Tier 1, 9 August 2023, shift 2",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -12723,8 +12724,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -12740,7 +12741,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-08-10-s1",
@@ -12777,7 +12779,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-08-10-s2",
@@ -12789,8 +12792,8 @@
    "shift": 2,
    "title": "SSC CHSL 2023 Tier 1, 10 Aug 2023, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2023, Tier 1, 10 August 2023, shift 2",
-   "questions": 94,
-   "marks": 188,
+   "questions": 93,
+   "marks": 186,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -12810,12 +12813,13 @@
      "marks": 48
     },
     "english": {
-     "questions": 21,
-     "marks": 42
+     "questions": 20,
+     "marks": 40
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 7,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-08-11-s1",
@@ -12827,8 +12831,8 @@
    "shift": 1,
    "title": "SSC CHSL 2023 Tier 1, 11 Aug 2023, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2023, Tier 1, 11 August 2023, shift 1",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -12836,8 +12840,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -12853,7 +12857,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-08-11-s2",
@@ -12891,7 +12896,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2023-t1-2023-08-14-s1",
