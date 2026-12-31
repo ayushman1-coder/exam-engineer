@@ -14,11 +14,11 @@ export default function YourDataPage() {
         <h2>What is saved, and where</h2>
         <p>
           <strong>In this browser:</strong> your answers, scores, bookmarks, custom tests, practice days and colour theme.
-          Other people cannot see them, unless they use this browser. They do not move to your other devices.
+          Other people cannot see them, unless they use this browser. They do not move to your other devices by themselves.
         </p>
         <p>
-          <strong>One cookie:</strong> a random number that is set when you start a JEE Main set, so that the set stays
-          yours. It holds nothing about you and expires after 400 days.
+          <strong>One cookie:</strong> a random number that is set when you start or open a JEE Main set, so that the set
+          stays yours. It holds nothing about you and expires after 400 days.
         </p>
         <p>
           <strong>On the server:</strong> your answers are sent there to be marked. The site is hosted by Cloudflare, which

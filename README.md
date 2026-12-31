@@ -27,7 +27,7 @@ Every question has a worked solution, except in some SSC CHSL papers, where solu
 - **Timed tests** with the marking scheme of the paper
 - **Custom tests** from one exam or several, by subject, chapter, year and question type
 - **Search** in the questions of every exam, by the words in them, and in Hindi for SSC
-- **Progress**: bookmarks, revision of wrong answers, history and analytics, kept in the browser
+- **Progress**: bookmarks, revision of wrong answers, history and analytics, kept in the browser, with a file to move it to another device
 - **Any screen**: phone, tablet and desktop, light and dark, with a full-screen mode
 - **Private**: no account, no adverts and no tracking. Visitors can download or delete their data
 

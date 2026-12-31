@@ -47,6 +47,8 @@ After a change to `seed/bank.json.gz`, run `npm run catalog` and commit both.
 | `custom:v1:sets` | Custom tests |
 | `pyq_theme`, `question-lang` | Theme and question language |
 
+`/your-data` downloads these entries as one JSON file and restores it on another device. `src/lib/progress-file.ts` checks every entry of the file and adds it to what is already there, so a new kind of entry has to be added to it too. An attempt restored on a new device gets its own copy on the server, tied to the session of that device.
+
 ## Optional database
 
 With `DATABASE_URL` set, JEE Main attempts, bookmarks and reports are saved in PostgreSQL. `npm run migrate` creates the tables from `migrations/`, and `npm run seed` loads the question bank. Personal rows belong to a guest session and are deleted with it.

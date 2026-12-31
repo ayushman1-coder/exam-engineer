@@ -10,7 +10,8 @@ The main boundary is between the browser and the Worker: nothing that the browse
 |---|---|
 | Answers seen during a timed test | Answers are removed on the server. Ids are checked against an index before a file is opened |
 | Question packs opened directly | `/seed` and `/__catalog` are refused, also with encoded addresses |
-| Another visitor's attempt read or changed | Random ids. The owner always comes from an HTTP-only cookie |
+| Another visitor's attempt read or changed | Random ids. The owner always comes from an HTTP-only cookie, and each session only reaches its own copy |
+| A changed progress file | Every entry is checked before it is saved. Text from it is escaped like all question text |
 | Forged scores | The server marks every answer and ignores marks sent by the browser |
 | Requests from other sites | Routes that change something accept same-origin requests only. No CORS headers |
 | Script injection | Question text is escaped, KaTeX runs without trusted commands, and a content security policy allows the site's own files only |
@@ -25,9 +26,9 @@ The main boundary is between the browser and the Worker: nothing that the browse
 
 - No key, token or password was found in the files, the packed question data or the history of the code.
 - `npm audit` reports 0 known vulnerabilities.
-- `npm test` passes all 14 tests against the built Worker.
+- `npm test` passes all 26 tests, 17 of them against the built Worker.
 
-The tests cover security headers, access to question files, answers in timed tests of every exam, cookie flags, access to other visitors' attempts, cross-site requests, malformed and oversized input, forged marks and attempts, caching, deletion of a session, and the request limit.
+The tests cover security headers, access to question files, answers in timed tests of every exam, cookie flags, access to other visitors' attempts, cross-site requests, malformed and oversized input, forged marks and attempts, restored progress files, caching, deletion of a session, and the request limit.
 
 ## Known limits
 
