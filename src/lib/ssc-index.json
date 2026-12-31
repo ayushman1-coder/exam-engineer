@@ -5779,7 +5779,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-26-s1",
@@ -5791,8 +5792,8 @@
    "shift": 1,
    "title": "SSC CGL 2023 Tier 1, 26 Jul 2023, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2023, Tier 1, 26 July 2023, shift 1",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -5804,8 +5805,8 @@
      "marks": 50
     },
     "general_awareness": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "quantitative_aptitude": {
      "questions": 25,
@@ -5817,7 +5818,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-26-s2",
@@ -5855,7 +5857,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-26-s3",
@@ -5893,7 +5896,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 7
+   "leftOut": 7,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-26-s4",
@@ -5905,8 +5909,8 @@
    "shift": 4,
    "title": "SSC CGL 2023 Tier 1, 26 Jul 2023, Shift 4",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2023, Tier 1, 26 July 2023, shift 4",
-   "questions": 95,
-   "marks": 190,
+   "questions": 93,
+   "marks": 186,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -5914,8 +5918,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -5926,12 +5930,13 @@
      "marks": 50
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 19,
+     "marks": 38
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 7,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-27-s1",
@@ -5969,7 +5974,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-27-s2",
@@ -6006,7 +6012,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-27-s3",
@@ -6044,7 +6051,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-12-01-s1",
@@ -6718,8 +6726,8 @@
    "shift": 1,
    "title": "SSC CGL 2021 Tier 1, 20 Apr 2022, Shift 1",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2021, Tier 1, 20 April 2022, shift 1",
-   "questions": 98,
-   "marks": 196,
+   "questions": 92,
+   "marks": 184,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -6727,24 +6735,25 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 22,
+     "marks": 44
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 23,
-     "marks": 46
+     "questions": 21,
+     "marks": 42
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
    "hindi": true,
-   "leftOut": 2
+   "leftOut": 8,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2022-t1-2022-04-21-s1",
