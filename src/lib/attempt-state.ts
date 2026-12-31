@@ -24,6 +24,8 @@ export type DeviceAttempt = {
   correct_count: number | null;
   incorrect_count: number | null;
   question_ids: string[];
+  source_type?: string;
+  filter_json?: { chapterIds?: string[] } | null;
 };
 type DeviceItem = { question_id: string; is_correct: boolean | null; active_seconds?: number };
 type DeviceState = { attempt: DeviceAttempt; items: DeviceItem[]; savedAt?: number };
@@ -113,35 +115,51 @@ export function rememberSubjects(pairs: Array<[string, string | null | undefined
   if (changed) write(SUBJECTS, all);
 }
 
-export type DeviceStats = {
-  solved: number;
-  correct: number;
-  incorrect: number;
-  seconds: number;
-  subjects: Array<{ subject: string; correct: number; solved: number }>;
-};
+/** Seconds spent on JEE Main questions. */
+export const deviceSeconds = () =>
+  deviceStates().reduce((n, { items }) => n + items.reduce((sum, item) => sum + (item.active_seconds || 0), 0), 0);
 
-export function deviceStats(): DeviceStats {
+type MainCounts = { right: number; partial: number; wrong: number };
+
+/** JEE Main answers by subject and by chapter, and its finished tests, for the analytics page. */
+export function deviceMainResults() {
   const names = read<Record<string, string>>(SUBJECTS) || {};
-  const subjects = new Map<string, { subject: string; correct: number; solved: number }>();
-  const out: DeviceStats = { solved: 0, correct: 0, incorrect: 0, seconds: 0, subjects: [] };
-  for (const { items } of deviceStates()) {
+  const subjects: Record<string, MainCounts> = {};
+  const chapters = new Map<string, MainCounts & { key: string; name: string; exam: "main"; href: string }>();
+  const tests: Array<{ id: string; title: string; exam: "main"; at: string; marks: number; total: number; href: string }> = [];
+  for (const { attempt, items } of deviceStates()) {
+    const ids = attempt.source_type === "chapter" ? attempt.filter_json?.chapterIds : undefined;
+    const chapter = ids?.length === 1 ? ids[0]! : null;
     for (const item of items) {
-      out.seconds += item.active_seconds || 0;
       if (item.is_correct == null) continue;
-      out.solved += 1;
-      if (item.is_correct) out.correct += 1;
-      else out.incorrect += 1;
-      const subject = names[item.question_id];
-      if (!subject) continue;
-      const row = subjects.get(subject) || { subject, correct: 0, solved: 0 };
-      row.solved += 1;
-      if (item.is_correct) row.correct += 1;
-      subjects.set(subject, row);
+      const side = item.is_correct ? "right" : "wrong";
+      (subjects[names[item.question_id] || ""] ??= { right: 0, partial: 0, wrong: 0 })[side] += 1;
+      if (!chapter) continue;
+      const row = chapters.get(chapter) || {
+        right: 0,
+        partial: 0,
+        wrong: 0,
+        key: chapter,
+        name: attempt.title.replace(/^JEE Main,?\s*/, ""),
+        exam: "main" as const,
+        href: `/chapters/${chapter}`,
+      };
+      row[side] += 1;
+      chapters.set(chapter, row);
+    }
+    if (attempt.mode === "test" && attempt.status !== "in_progress" && attempt.total_marks) {
+      tests.push({
+        id: attempt.id,
+        title: attempt.title.replaceAll(" · ", ", "),
+        exam: "main",
+        at: attempt.submitted_at || attempt.started_at || "",
+        marks: Number(attempt.marks_obtained || 0),
+        total: Number(attempt.total_marks),
+        href: `/attempt/${attempt.id}`,
+      });
     }
   }
-  out.subjects = [...subjects.values()];
-  return out;
+  return { subjects, chapters: [...chapters.values()], tests };
 }
 
 /**

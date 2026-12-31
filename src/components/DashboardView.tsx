@@ -2,43 +2,37 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { deviceBookmarks, deviceIncorrectIds, deviceStats, type DeviceStats } from "@/lib/attempt-state";
-import { loadSummary } from "@/lib/advanced-progress";
+import { deviceBookmarks, deviceIncorrectIds, deviceSeconds } from "@/lib/attempt-state";
 import { loadCustomSets } from "@/lib/custom-sets";
 import type { SavedSet } from "@/lib/saved-sets";
 import { formatDuration } from "@/lib/client-api";
-import { subjectLabel } from "@/lib/labels";
+import { answered, loadResults, percent, sum, zero, type Counts, type Results } from "@/lib/results";
 import { useAttempts } from "@/lib/use-attempts";
 import { AttemptRows } from "./AttemptRows";
 import { EmptyState } from "./EmptyState";
+import { SubjectBars } from "./ResultBars";
 import { SavedSetRows, useUsedSets } from "./SavedSetRows";
 import { StudyDays } from "./StudyDays";
 import { Loading } from "./ui/Loading";
 
 export function DashboardView({ sets }: { sets: SavedSet[] }) {
   const attempts = useAttempts();
-  const [stats, setStats] = useState<DeviceStats | null>(null);
+  const [seconds, setSeconds] = useState(0);
   const used = useUsedSets(sets);
-  const [custom, setCustom] = useState({ checked: 0, right: 0, tests: 0, sets: 0 });
+  const [results, setResults] = useState<Results | null>(null);
+  const [customSets, setCustomSets] = useState(0);
   const [saved, setSaved] = useState({ wrong: 0, bookmarks: 0 });
 
   useEffect(() => {
-    setStats(deviceStats());
-    const own = loadCustomSets().map((x) => loadSummary(x.id));
-    setCustom({
-      checked: own.reduce((n, x) => n + (x.checked || 0), 0),
-      right: own.reduce((n, x) => n + (x.right || 0), 0),
-      tests: own.filter((x) => x.lastTest).length,
-      sets: own.length,
-    });
+    setSeconds(deviceSeconds());
+    setResults(loadResults(sets));
+    setCustomSets(loadCustomSets().length);
     setSaved({ wrong: deviceIncorrectIds().length, bookmarks: deviceBookmarks().length });
-  }, []);
+  }, [sets]);
 
-  if (!attempts || !stats || !used) return <Loading label="Loading your progress" />;
+  if (!attempts || !used || !results) return <Loading label="Loading your progress" />;
 
-  const checked = stats.solved + used.reduce((n, s) => n + (s.summary.checked || 0), 0) + custom.checked;
-  const right = stats.correct + used.reduce((n, s) => n + (s.summary.right || 0), 0) + custom.right;
-  if (!attempts.length && !used.length && !custom.sets) {
+  if (!attempts.length && !used.length && !customSets) {
     return (
       <div className="space-y-6">
         <EmptyState
@@ -50,6 +44,11 @@ export function DashboardView({ sets }: { sets: SavedSet[] }) {
       </div>
     );
   }
+  const subjects: Record<string, Counts> = {};
+  for (const rows of Object.values(results.subjects)) {
+    for (const [s, c] of Object.entries(rows)) subjects[s] = sum([subjects[s] || zero(), c]);
+  }
+  const all = sum(Object.values(results.exams));
   const open = attempts.filter((a) => a.status === "in_progress");
   const done = attempts.filter((a) => a.status !== "in_progress");
 
@@ -58,10 +57,10 @@ export function DashboardView({ sets }: { sets: SavedSet[] }) {
       <StudyDays />
       <dl className="flex flex-wrap gap-x-12 gap-y-5">
         {[
-          ["Questions checked", checked.toLocaleString("en-IN")],
-          ["Correct", checked ? `${Math.round((right / checked) * 100)}%` : "None yet"],
-          ["Tests finished", String(done.filter((a) => a.mode === "test").length + used.filter((s) => s.summary.lastTest).length + custom.tests)],
-          ["Time on JEE Main", formatDuration(stats.seconds)],
+          ["Answers", answered(all).toLocaleString("en-IN")],
+          ["Correct", answered(all) ? `${percent(all)}%` : "None yet"],
+          ["Tests finished", String(results.tests.length)],
+          ["Time on JEE Main", formatDuration(seconds)],
         ].map(([name, value]) => (
           <div key={name} className="flex flex-col-reverse">
             <dt className="text-muted">{name}</dt>
@@ -104,10 +103,15 @@ export function DashboardView({ sets }: { sets: SavedSet[] }) {
           </section>
         ) : null}
 
-        {stats.subjects.length ? (
+        {Object.keys(subjects).length ? (
           <section>
-            <h2 className="mb-4">JEE Main answers by subject</h2>
-            <SubjectBars subjects={stats.subjects} />
+            <div className="mb-4 flex items-baseline justify-between gap-4">
+              <h2>Correct answers by subject</h2>
+              <Link href="/analytics" className="link shrink-0">
+                Analytics
+              </Link>
+            </div>
+            <SubjectBars subjects={subjects} />
           </section>
         ) : null}
 
@@ -125,28 +129,5 @@ export function DashboardView({ sets }: { sets: SavedSet[] }) {
         ) : null}
       </div>
     </div>
-  );
-}
-
-export function SubjectBars({ subjects }: { subjects: DeviceStats["subjects"] }) {
-  return (
-    <ul className="space-y-4">
-      {subjects.map((s) => {
-        const pct = Math.round((s.correct / s.solved) * 100);
-        return (
-          <li key={s.subject} data-tone={s.subject}>
-            <div className="flex justify-between">
-              <span className="font-semibold">{subjectLabel(s.subject)}</span>
-              <span>
-                {pct}% <span className="text-muted">({s.correct} of {s.solved})</span>
-              </span>
-            </div>
-            <div className="mt-1.5 h-2.5 overflow-hidden rounded-full bg-border">
-              <div className="h-full rounded-full bg-tone" style={{ width: `${pct}%` }} />
-            </div>
-          </li>
-        );
-      })}
-    </ul>
   );
 }

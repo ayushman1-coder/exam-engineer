@@ -154,8 +154,10 @@
 [data-tone="neet"] { --tone: var(--neet); --tone-tint: var(--neet-tint); }
 [data-tone="bitsat"] { --tone: var(--bitsat); --tone-tint: var(--bitsat-tint); }
 [data-tone="nda"] { --tone: var(--nda); --tone-tint: var(--nda-tint); }
-[data-tone="ssc"] { --tone: var(--ssc); --tone-tint: var(--ssc-tint); }
+[data-tone="ssc"], [data-tone="cgl"], [data-tone="chsl"] { --tone: var(--ssc); --tone-tint: var(--ssc-tint); }
 [data-tone="general_awareness"] { --tone: var(--advanced); --tone-tint: var(--advanced-tint); }
+[data-tone="computer"] { --tone: var(--neet); --tone-tint: var(--neet-tint); }
+[data-tone="finance"] { --tone: var(--nda); --tone-tint: var(--nda-tint); }
 [data-tone="quantitative_aptitude"] { --tone: var(--mathematics); --tone-tint: var(--mathematics-tint); }
 [data-tone="reasoning"] { --tone: var(--reasoning); --tone-tint: var(--reasoning-tint); }
 [data-tone="english"] { --tone: var(--english); --tone-tint: var(--english-tint); }
