@@ -18313,8 +18313,8 @@
    "shift": 1,
    "title": "SSC CHSL 2016 Tier 1, 7 Feb 2017, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2016, Tier 1, 7 February 2017, shift 1",
-   "questions": 93,
-   "marks": 186,
+   "questions": 91,
+   "marks": 182,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -18322,8 +18322,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -18334,12 +18334,13 @@
      "marks": 36
     },
     "english": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     }
    },
    "hindi": false,
-   "leftOut": 7
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2015-t1-2015-11-15-s1",
@@ -18351,8 +18352,8 @@
    "shift": 1,
    "title": "SSC CHSL 2015 Tier 1, 15 Nov 2015, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2015, Tier 1, 15 November 2015, shift 1",
-   "questions": 166,
-   "marks": 166,
+   "questions": 157,
+   "marks": 157,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18360,12 +18361,12 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 50,
-     "marks": 50
+     "questions": 43,
+     "marks": 43
     },
     "general_awareness": {
-     "questions": 49,
-     "marks": 49
+     "questions": 47,
+     "marks": 47
     },
     "quantitative_aptitude": {
      "questions": 27,
@@ -18377,7 +18378,8 @@
     }
    },
    "hindi": false,
-   "leftOut": 34
+   "leftOut": 43,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2015-t1-2015-11-15-s2",
@@ -18389,8 +18391,8 @@
    "shift": 2,
    "title": "SSC CHSL 2015 Tier 1, 15 Nov 2015, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2015, Tier 1, 15 November 2015, shift 2",
-   "questions": 170,
-   "marks": 170,
+   "questions": 165,
+   "marks": 165,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18398,8 +18400,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 48,
-     "marks": 48
+     "questions": 44,
+     "marks": 44
     },
     "general_awareness": {
      "questions": 48,
@@ -18410,12 +18412,13 @@
      "marks": 33
     },
     "english": {
-     "questions": 41,
-     "marks": 41
+     "questions": 40,
+     "marks": 40
     }
    },
    "hindi": false,
-   "leftOut": 30
+   "leftOut": 35,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2014-t1-2014-11-16-s1",
@@ -18427,8 +18430,8 @@
    "shift": 1,
    "title": "SSC CHSL 2014 Tier 1, 16 Nov 2014, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2014, Tier 1, 16 November 2014, shift 1",
-   "questions": 173,
-   "marks": 173,
+   "questions": 169,
+   "marks": 169,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18436,8 +18439,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 47,
-     "marks": 47
+     "questions": 45,
+     "marks": 45
     },
     "general_awareness": {
      "questions": 46,
@@ -18448,12 +18451,13 @@
      "marks": 40
     },
     "english": {
-     "questions": 40,
-     "marks": 40
+     "questions": 38,
+     "marks": 38
     }
    },
    "hindi": false,
-   "leftOut": 27
+   "leftOut": 31,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2014-t1-2014-11-16-s2",
@@ -18465,8 +18469,8 @@
    "shift": 2,
    "title": "SSC CHSL 2014 Tier 1, 16 Nov 2014, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2014, Tier 1, 16 November 2014, shift 2",
-   "questions": 175,
-   "marks": 175,
+   "questions": 171,
+   "marks": 171,
    "durationSeconds": 7200,
    "marking": {
     "full": 1,
@@ -18474,8 +18478,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 47,
-     "marks": 47
+     "questions": 45,
+     "marks": 45
     },
     "general_awareness": {
      "questions": 46,
@@ -18486,12 +18490,13 @@
      "marks": 34
     },
     "english": {
-     "questions": 48,
-     "marks": 48
+     "questions": 46,
+     "marks": 46
     }
    },
    "hindi": false,
-   "leftOut": 25
+   "leftOut": 29,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2013-t1-2013-10-27-s1",
