@@ -523,7 +523,8 @@
  * and the negative margin gives that room back.
  */
 @layer components {
-  .scroll-x { overflow-x: auto; overflow-y: hidden; padding-block: 0.5rem; margin-block: -0.25rem; }
+  /* The 4px keep a formula at the end of a line from calling up a scroll bar that is not needed. */
+  .scroll-x { overflow-x: auto; overflow-y: hidden; padding-block: 0.5rem; padding-inline-end: 4px; margin-block: -0.25rem; }
 }
 
 /* JEE Advanced content */
