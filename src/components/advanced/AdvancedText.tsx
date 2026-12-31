@@ -3,7 +3,7 @@
 import clsx from "clsx";
 import katex from "katex";
 import { marked } from "marked";
-import { useMemo } from "react";
+import { useLayoutEffect, useMemo, useRef } from "react";
 import type { AdvancedImage } from "@/lib/advanced-types";
 
 const escapeHtml = (s: string) =>
@@ -54,6 +54,45 @@ export function renderAdvanced(text: string, images: AdvancedImage[] = []) {
   return body + images.filter((_, i) => !used.has(i)).map(imageHtml).join("");
 }
 
+/** The smallest size, as a share of the normal one, to which wide content shrinks. */
+const MIN_FIT = 0.66;
+const MIN_TABLE_FIT = 0.8;
+
+/**
+ * Makes a formula or table that is wider than its place (mostly on a phone) small
+ * enough to fit. What is still too wide at the smallest size scrolls sideways.
+ */
+function fitWide(root: HTMLElement) {
+  for (const el of root.querySelectorAll<HTMLElement>("[data-fit]")) {
+    el.style.fontSize = "";
+    delete el.dataset.fit;
+  }
+  const shrink = (el: HTMLElement, share: number) => {
+    const size = parseFloat(getComputedStyle(el).fontSize);
+    el.style.fontSize = `${(size * Math.max(MIN_FIT, share)).toFixed(2)}px`;
+    el.dataset.fit = "";
+  };
+  for (const table of root.querySelectorAll<HTMLElement>("table")) {
+    // A table narrows less than its letters do, so this takes a few steps.
+    for (let share = 0.95; share >= MIN_TABLE_FIT && table.scrollWidth > table.clientWidth + 1; share -= 0.05) {
+      table.style.fontSize = "";
+      shrink(table, share);
+    }
+  }
+  for (const box of root.querySelectorAll<HTMLElement>("p, li, .katex-display")) {
+    if (box.scrollWidth <= box.clientWidth + 1) continue;
+    const style = getComputedStyle(box);
+    const room = box.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+    for (const formula of box.querySelectorAll<HTMLElement>(".katex")) {
+      const widest = Math.max(
+        0,
+        ...Array.from(formula.querySelectorAll(".katex-html > span"), (part) => part.getBoundingClientRect().width),
+      );
+      if (widest > room) shrink(formula, (room / widest) * 0.99);
+    }
+  }
+}
+
 export function AdvancedText({
   text,
   images,
@@ -64,5 +103,24 @@ export function AdvancedText({
   className?: string;
 }) {
   const html = useMemo(() => renderAdvanced(text, images), [text, images]);
-  return <div className={clsx("adv-text", className)} dangerouslySetInnerHTML={{ __html: html }} />;
+  const ref = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const root = ref.current;
+    if (!root) return;
+    let live = true;
+    let width = -1;
+    const observer = new ResizeObserver(() => {
+      if (root.clientWidth === width) return;
+      width = root.clientWidth;
+      fitWide(root);
+    });
+    observer.observe(root);
+    // The formula fonts can arrive late, and they change the widths.
+    void document.fonts?.ready.then(() => live && fitWide(root));
+    return () => {
+      live = false;
+      observer.disconnect();
+    };
+  }, [html]);
+  return <div ref={ref} className={clsx("adv-text", className)} dangerouslySetInnerHTML={{ __html: html }} />;
 }

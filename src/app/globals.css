@@ -491,10 +491,16 @@
 .adv-text ol > li::before { content: counter(list-item) "."; }
 .adv-text .katex { font-size: 1.08em; }
 .adv-text .katex-display { margin: 0.6rem 0; padding: 0.2rem 0; }
+.adv-text .katex-display > .katex { white-space: normal; }
 /* Tables (match lists, data tables, model answers) scroll sideways on narrow screens. */
 .adv-text table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 0.95em; }
 .adv-text th, .adv-text td { border: 1px solid var(--border); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; overflow-wrap: normal; min-width: 2.5rem; }
 .adv-text th { background: var(--bg); font-weight: 600; }
+/* On a phone a wide table is set tighter, and long words may break with a hyphen. */
+@media (max-width: 640px) {
+  .adv-text table { font-size: 0.85em; line-height: 1.45; }
+  .adv-text th, .adv-text td { padding: 0.3rem 0.35rem; min-width: 0; hyphens: auto; }
+}
 .adv-figure {
   display: block;
   height: auto;
