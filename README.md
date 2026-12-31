@@ -12,7 +12,7 @@ A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-yea
 - **JEE Advanced** – Paper 1 and Paper 2 from 2007 to 2026, chapter-wise practice, and timed tests that use each year's marking scheme
 - **NEET and AIPMT** – year-wise papers in practice and test mode
 - **BITSAT** – an original full-length practice paper on the pattern of every year since 2005, and practice by chapter
-- **NDA** – previous year papers with answers checked against the official UPSC key, and original practice papers, for Mathematics and the General Ability Test, by year or by chapter
+- **NDA** – every Mathematics and General Ability paper from 2009 to 2026 and four original practice papers, by year or by chapter, with a solution for every question. Answers follow the UPSC key where one is published
 - **Custom tests** – from JEE Main, JEE Advanced, NEET, BITSAT, NDA or a mix, by subject, chapter, year and question type
 - **Full screen** – for any paper or test
 - **Progress** – bookmarks, revision, history and analytics, kept in the browser
