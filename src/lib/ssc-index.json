@@ -10166,7 +10166,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-14-s2",
@@ -10178,8 +10179,8 @@
    "shift": 2,
    "title": "SSC CHSL 2025 Tier 1, 14 Nov 2025, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 14 November 2025, shift 2",
-   "questions": 94,
-   "marks": 188,
+   "questions": 91,
+   "marks": 182,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -10199,12 +10200,13 @@
      "marks": 46
     },
     "english": {
-     "questions": 21,
-     "marks": 42
+     "questions": 18,
+     "marks": 36
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-14-s3",
@@ -10216,43 +10218,6 @@
    "shift": 3,
    "title": "SSC CHSL 2025 Tier 1, 14 Nov 2025, Shift 3",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 14 November 2025, shift 3",
-   "questions": 100,
-   "marks": 200,
-   "durationSeconds": 3600,
-   "marking": {
-    "full": 2,
-    "negative": -0.5
-   },
-   "subjects": {
-    "reasoning": {
-     "questions": 25,
-     "marks": 50
-    },
-    "general_awareness": {
-     "questions": 25,
-     "marks": 50
-    },
-    "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
-    },
-    "english": {
-     "questions": 25,
-     "marks": 50
-    }
-   },
-   "hindi": true
-  },
-  {
-   "id": "ssc-chsl-2025-t1-2025-11-15-s1",
-   "exam": "SSC CHSL",
-   "sscExam": "chsl",
-   "tier": 1,
-   "year": 2025,
-   "date": "2025-11-15",
-   "shift": 1,
-   "title": "SSC CHSL 2025 Tier 1, 15 Nov 2025, Shift 1",
-   "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 15 November 2025, shift 1",
    "questions": 96,
    "marks": 192,
    "durationSeconds": 3600,
@@ -10279,7 +10244,47 @@
     }
    },
    "hindi": true,
-   "leftOut": 4
+   "leftOut": 4,
+   "solutions": true
+  },
+  {
+   "id": "ssc-chsl-2025-t1-2025-11-15-s1",
+   "exam": "SSC CHSL",
+   "sscExam": "chsl",
+   "tier": 1,
+   "year": 2025,
+   "date": "2025-11-15",
+   "shift": 1,
+   "title": "SSC CHSL 2025 Tier 1, 15 Nov 2025, Shift 1",
+   "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 15 November 2025, shift 1",
+   "questions": 95,
+   "marks": 190,
+   "durationSeconds": 3600,
+   "marking": {
+    "full": 2,
+    "negative": -0.5
+   },
+   "subjects": {
+    "reasoning": {
+     "questions": 25,
+     "marks": 50
+    },
+    "general_awareness": {
+     "questions": 25,
+     "marks": 50
+    },
+    "quantitative_aptitude": {
+     "questions": 25,
+     "marks": 50
+    },
+    "english": {
+     "questions": 20,
+     "marks": 40
+    }
+   },
+   "hindi": true,
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-15-s2",
@@ -10291,8 +10296,8 @@
    "shift": 2,
    "title": "SSC CHSL 2025 Tier 1, 15 Nov 2025, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2025, Tier 1, 15 November 2025, shift 2",
-   "questions": 95,
-   "marks": 190,
+   "questions": 93,
+   "marks": 186,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -10312,12 +10317,13 @@
      "marks": 44
     },
     "english": {
-     "questions": 23,
-     "marks": 46
+     "questions": 21,
+     "marks": 42
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 7,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-15-s3",
@@ -10355,7 +10361,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2025-t1-2025-11-17-s1",
