@@ -5428,7 +5428,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-21-s3",
@@ -5440,8 +5441,8 @@
    "shift": 3,
    "title": "SSC CGL 2023 Tier 1, 21 Jul 2023, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2023, Tier 1, 21 July 2023, shift 3",
-   "questions": 95,
-   "marks": 190,
+   "questions": 93,
+   "marks": 186,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -5449,8 +5450,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -5461,12 +5462,13 @@
      "marks": 50
     },
     "english": {
-     "questions": 20,
-     "marks": 40
+     "questions": 19,
+     "marks": 38
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 7,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-24-s1",
@@ -5504,7 +5506,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-24-s2",
@@ -5542,7 +5545,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-24-s3",
@@ -5554,8 +5558,8 @@
    "shift": 3,
    "title": "SSC CGL 2023 Tier 1, 24 Jul 2023, Shift 3",
    "session": "Staff Selection Commission, Combined Graduate Level Examination 2023, Tier 1, 24 July 2023, shift 3",
-   "questions": 95,
-   "marks": 190,
+   "questions": 94,
+   "marks": 188,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -5563,8 +5567,8 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
@@ -5580,7 +5584,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-24-s4",
@@ -5618,7 +5623,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-25-s1",
@@ -5656,7 +5662,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-25-s2",
@@ -5694,7 +5701,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 6
+   "leftOut": 6,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-25-s3",
@@ -5732,7 +5740,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 9
+   "leftOut": 9,
+   "solutions": true
   },
   {
    "id": "ssc-cgl-2023-t1-2023-07-25-s4",
