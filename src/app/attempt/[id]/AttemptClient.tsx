@@ -428,7 +428,14 @@ export default function AttemptClient() {
       <div className="mx-auto max-w-xl p-6">
         <h1>This set could not be opened</h1>
         <p className="mt-2">
-          {error}. Sets open only in the browser where they were started, and the oldest ones are removed to save space.
+          {loadAttemptState(id) ? (
+            "Check your internet connection, then open this page again. Your answers are still saved in this browser."
+          ) : (
+            <>
+              It is not saved in this browser. The oldest sets are removed to save space. If you started it on another
+              device, move your progress on the <Link href="/your-data" className="link">Your data</Link> page.
+            </>
+          )}
         </p>
         <Link href="/years" className="btn btn-primary mt-5">
           Choose a paper

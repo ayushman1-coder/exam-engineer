@@ -12,6 +12,6 @@ Exam Engineer works without an account and does not ask for personal details.
 - Names, email addresses, phone numbers, schools, ages and locations are not collected.
 - There are no adverts, no analytics scripts and no tracking on other sites.
 - Cloudflare hosts the site. GitHub holds the code and no visitor data.
-- The page `/your-data` lets visitors download or delete everything.
+- The page `/your-data` lets visitors download everything, restore the file on another device, or delete everything. A restored file is read in the browser. It is not uploaded.
 
 If accounts, feedback forms or a production database are added, this page has to be updated first.

@@ -92,7 +92,7 @@ async function loadSet(id: string, chapter: boolean, exam: Exam): Promise<Questi
   if (exam === "custom") {
     const set = loadCustomSet(id);
     if (!set) {
-      throw new Error("Custom tests open only in the browser where they were made, and this one is not saved here");
+      throw new Error("This custom test is not saved in this browser. If you made it on another device, move your progress on the “Your data” page");
     }
     const body = await apiSend<Pick<QuestionSet, "passages" | "questions">>("/api/custom/questions", "POST", { ids: set.ids });
     return { ...body, title: set.title, durationSeconds: set.seconds };

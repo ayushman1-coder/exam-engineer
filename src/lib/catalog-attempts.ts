@@ -1,5 +1,4 @@
 import { nanoid } from "nanoid";
-import { z } from "zod";
 import {
   catalogChapterQuestions,
   catalogFilterQuestions,
@@ -7,66 +6,17 @@ import {
   catalogQuestionsByIds,
   stripCatalogAnswers,
 } from "./catalog";
+import { MAX_CHAPTERS, attemptStateSchema } from "./attempt-schema";
 import { gradeAnswer } from "./marking";
 import type { AttemptMode, AttemptStatus, PaletteStatus, QuestionDetail } from "./types";
 import { AttemptError, type AttemptQuestionRow, type AttemptRow } from "./attempts";
 
-/** Each chapter is one file to unpack, so a request may not ask for all of them. */
-export const MAX_CHAPTERS = 10;
+export { MAX_CHAPTERS };
 
 export type CatalogAttemptState = {
   attempt: AttemptRow;
   items: AttemptQuestionRow[];
 };
-
-const text = (max: number) => z.string().max(max);
-const count = z.number().int().min(0).max(1e9);
-const score = z.number().finite().nullable();
-
-/** What a browser may send back. Unknown fields are dropped. */
-const stateSchema = z.object({
-  attempt: z.object({
-    id: z.string().regex(/^[\w-]{8,64}$/),
-    mode: z.enum(["practice", "test"]),
-    source_type: z.enum(["paper", "chapter", "custom", "revision", "bookmark"]),
-    title: text(200),
-    paper_id: text(120).nullable(),
-    filter_json: z.object({ chapterIds: z.array(text(120)).max(MAX_CHAPTERS).optional() }).catch({}),
-    question_ids: z.array(text(160)).min(1).max(500),
-    duration_seconds: count.nullable(),
-    started_at: text(40),
-    submitted_at: text(40).nullable(),
-    expires_at: text(40).nullable(),
-    status: z.enum(["in_progress", "submitted", "expired", "abandoned"]),
-    total_marks: score,
-    marks_obtained: score,
-    correct_count: count,
-    incorrect_count: count,
-    unattempted_count: count,
-    accuracy: score,
-    total_active_seconds: count,
-    created_at: text(40),
-  }),
-  items: z
-    .array(
-      z.object({
-        id: text(64),
-        attempt_id: text(64),
-        question_id: text(160),
-        position: count,
-        selected_option: text(16).nullable(),
-        numerical_value: score,
-        is_correct: z.boolean().nullable(),
-        marks_awarded: score,
-        status: z.enum(["not_visited", "not_answered", "answered", "marked_for_review", "answered_marked_for_review"]),
-        active_seconds: count,
-        first_seen_at: text(40).nullable(),
-        last_active_at: text(40).nullable(),
-        answered_at: text(40).nullable(),
-      }),
-    )
-    .max(500),
-});
 
 /** The copy for the browser, without the session id that the cookie keeps from scripts. */
 export function browserState({ attempt, items }: CatalogAttemptState) {
@@ -77,6 +27,8 @@ export function browserState({ attempt, items }: CatalogAttemptState) {
 /** Attempts kept by this server instance. Oldest entries go first, so it cannot grow without limit. */
 const MAX_REMEMBERED = 500;
 const memory = new Map<string, CatalogAttemptState>();
+/** The session is part of the key: a copy restored on another device never touches the first one. */
+const memoryKey = (id: string, guestId: string) => `${guestId}/${id}`;
 
 function paletteStatus(attempted: boolean, marked: boolean): PaletteStatus {
   if (attempted && marked) return "answered_marked_for_review";
@@ -95,16 +47,15 @@ function shuffle<T>(items: T[]): T[] {
 }
 
 export function rememberCatalogAttempt(state: CatalogAttemptState) {
-  memory.delete(state.attempt.id);
-  memory.set(state.attempt.id, state);
+  const key = memoryKey(state.attempt.id, state.attempt.guest_id);
+  memory.delete(key);
+  memory.set(key, state);
   while (memory.size > MAX_REMEMBERED) memory.delete(memory.keys().next().value!);
 }
 
 export function readCatalogAttempt(id: string, guestId: string, incoming?: unknown): CatalogAttemptState | null {
-  const known = memory.get(id);
-  // A state sent by the browser must never replace another guest's attempt.
-  if (known && known.attempt.guest_id !== guestId) return null;
-  const sent = incoming ? stateSchema.safeParse(incoming).data : undefined;
+  const known = memory.get(memoryKey(id, guestId));
+  const sent = incoming ? attemptStateSchema.safeParse(incoming).data : undefined;
   // The owner is always the session cookie, never a field in the request.
   const state =
     sent?.attempt.id === id ? { attempt: { ...sent.attempt, guest_id: guestId }, items: sent.items } : known;

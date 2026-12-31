@@ -189,10 +189,25 @@ test("one visitor cannot open or change another visitor's attempt", async () => 
     const res = await call(`/api/attempts/${a.id}${path}`, { method, cookie: b.cookie, body: method === "POST" ? {} : undefined });
     assert.equal(res.status, 404, `${method} ${path}`);
   }
-  // Sending a copy of the attempt does not take it over.
-  const stolen = await call(`/api/attempts/${a.id}/submit`, { method: "POST", cookie: b.cookie, body: { state: a.data.state } });
-  assert.equal(stolen.status, 404);
+  // Sending a copy of the attempt does not take it over: the other session only gets a copy of its own.
+  const copy = await call(`/api/attempts/${a.id}/submit`, { method: "POST", cookie: b.cookie, body: { state: a.data.state } });
+  assert.equal(copy.status, 200);
+  assert.equal((await call(`/api/attempts/${a.id}/report`, { cookie: a.cookie })).status, 409);
   assert.equal((await call(`/api/attempts/${a.id}`)).status, 401);
+  assert.equal((await call(`/api/attempts/${a.id}`, { cookie: a.cookie })).data.attempt.status, "in_progress");
+});
+
+test("an attempt restored on a new device opens there, and the old device keeps its own", async () => {
+  const a = await start();
+  assert.equal((await call(`/api/attempts/${a.id}`, { method: "POST", body: {} })).status, 401);
+  const opened = await call(`/api/attempts/${a.id}`, { method: "POST", body: { state: a.data.state } });
+  assert.equal(opened.status, 200);
+  assert.deepEqual(answersIn(opened.data), []);
+  const cookie = opened.headers.get("set-cookie").split(";")[0];
+  assert.notEqual(cookie, a.cookie);
+  const done = await call(`/api/attempts/${a.id}/submit`, { method: "POST", cookie, body: { state: opened.data.state } });
+  assert.equal(done.status, 200);
+  assert.equal((await call(`/api/attempts/${a.id}`, { cookie })).data.attempt.status, "submitted");
   assert.equal((await call(`/api/attempts/${a.id}`, { cookie: a.cookie })).data.attempt.status, "in_progress");
 });
 

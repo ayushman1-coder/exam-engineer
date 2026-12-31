@@ -9,7 +9,7 @@ import {
   type CatalogAttemptState,
 } from "@/lib/catalog-attempts";
 import { databaseReady } from "@/lib/db";
-import { getOptionalGuestId } from "@/lib/guest";
+import { GuestQuotaError, clientKeyFromRequest, getOptionalGuestId, getOrCreateGuestId } from "@/lib/guest";
 import { STATE_BYTES, json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
 import { getQuestionsByIds } from "@/lib/questions";
 
@@ -111,8 +111,6 @@ export async function POST(
   const forbidden = requireSameOrigin(req);
   if (forbidden) return forbidden;
   const { id } = await ctx.params;
-  const guestId = await getOptionalGuestId();
-  if (!guestId) return jsonError("No guest session", 401);
   let state: CatalogAttemptState | null = null;
   try {
     const body = (await readJson(req, STATE_BYTES)) as { state?: CatalogAttemptState };
@@ -120,6 +118,15 @@ export async function POST(
   } catch {
     state = null;
   }
+  let guestId: string | null;
+  try {
+    // An attempt restored on a new device arrives before that device has a session.
+    guestId = state ? await getOrCreateGuestId({ clientKey: clientKeyFromRequest(req) }) : await getOptionalGuestId();
+  } catch (err) {
+    if (err instanceof GuestQuotaError) return jsonError(err.message, err.status);
+    throw err;
+  }
+  if (!guestId) return jsonError("No guest session", 401);
   if (await databaseReady()) {
     try {
       const payload = await dbPayload(id, guestId);
