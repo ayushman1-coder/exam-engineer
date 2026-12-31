@@ -18,7 +18,7 @@
 ## Content
 
 - [ ] Question papers: check what the exam authorities allow
-- [ ] Worked solutions: many JEE Main solutions in the data link to or name other websites, and no permission is recorded in this repository. Get permission, or replace them with your own
+- [ ] Worked solutions: some JEE Main solutions were first copied from other websites, and no permission is recorded in this repository. Their links, names and watermarks were removed by 31 December 2026, which does not replace permission. Get permission, or replace them with your own
 - [ ] A contact address for copyright and privacy questions
 
 ## Only before accounts

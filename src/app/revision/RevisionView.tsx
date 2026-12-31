@@ -6,7 +6,7 @@ import { Loading } from "@/components/ui/Loading";
 import { EmptyState } from "@/components/EmptyState";
 import { deviceIncorrectIds } from "@/lib/attempt-state";
 import { count } from "@/lib/labels";
-import { MAX_REVISION, startRevision } from "@/lib/start-revision";
+import { MAX_REVISION, openQuestions } from "@/lib/open-questions";
 import { useBookmarks } from "@/lib/use-bookmarks";
 
 export function RevisionView() {
@@ -21,7 +21,7 @@ export function RevisionView() {
     setBusy(true);
     setError(null);
     try {
-      router.push(await startRevision(ids, title));
+      router.push(await openQuestions(ids.slice(0, MAX_REVISION), title, "random"));
     } catch (e) {
       setError(e instanceof Error ? e.message : "The questions did not open. Please try again.");
       setBusy(false);

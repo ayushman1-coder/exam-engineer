@@ -8,10 +8,11 @@ import { catalogFilters } from "@/lib/catalog";
 import { chapterLabel } from "@/lib/labels";
 import { ndaChapters } from "@/lib/nda";
 import { neetChapters, neetPapers } from "@/lib/neet";
+import { sscPapers } from "@/lib/ssc";
 
 export const metadata: Metadata = {
   title: "Custom test — Exam Engineer",
-  description: "Build your own test from JEE Main, JEE Advanced, NEET and NDA previous-year questions and BITSAT practice questions, or mix them.",
+  description: "Build your own test from the previous-year questions of JEE Main, JEE Advanced, NEET, NDA, SSC CGL and SSC CHSL and from BITSAT practice questions, or mix them.",
 };
 
 /** One list for all exams: most chapters are in more than one, under the same id. */
@@ -46,11 +47,11 @@ function sharedChapters(): CustomChapter[] {
 }
 
 export default function CustomTestPage() {
-  const years = new Set([...catalogFilters().years, ...advancedPapers().map((p) => p.year), ...neetPapers().map((p) => p.year)]);
+  const years = new Set([...catalogFilters().years, ...advancedPapers().map((p) => p.year), ...neetPapers().map((p) => p.year), ...sscPapers().map((p) => p.year!)]);
   return (
     <div className="space-y-6">
       <PageHeader title="Custom test" sketch={<Sketch name="mix" />}>
-        Build a test from JEE Main, JEE Advanced, NEET, BITSAT and NDA questions. Leave a choice empty to include everything in it.
+        Build a test from the questions of any exam here, or mix several. Leave a choice empty to include everything in it.
       </PageHeader>
       <CustomTestForm chapters={sharedChapters()} years={[...years].sort((a, b) => b - a).map(String)} />
     </div>

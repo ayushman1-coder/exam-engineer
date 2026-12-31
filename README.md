@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ayushman1-coder/exam-engineer/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushman1-coder/exam-engineer/actions/workflows/ci.yml)
 
-A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-year questions, **NDA** papers and **BITSAT** practice papers, with timed tests, worked solutions and performance analytics.
+A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-year questions, **NDA** and **SSC CGL and CHSL** papers and **BITSAT** practice papers, with timed tests, worked solutions and performance analytics.
 
 **Live site:** https://exam-engineer.ayushmany845.workers.dev
 
@@ -13,7 +13,8 @@ A practice platform for **JEE Main**, **JEE Advanced** and **NEET** previous-yea
 - **NEET and AIPMT** – year-wise papers in practice and test mode
 - **BITSAT** – an original full-length practice paper on the pattern of every year since 2005, and practice by chapter
 - **NDA** – every Mathematics and General Ability paper from 2009 to 2026 and four original practice papers, by year or by chapter, with a solution for every question. Answers follow the UPSC key where one is published. The few questions with a printing mistake are corrected, and a note says what was changed
-- **Custom tests** – from JEE Main, JEE Advanced, NEET, BITSAT, NDA or a mix, by subject, chapter, year and question type
+- **Custom tests** – from any exam or a mix, SSC CGL and SSC CHSL included, by subject, chapter, year and question type
+- **Search** – every question of every exam, by the words in it, in Hindi too for SSC
 - **Full screen** – for any paper or test
 - **Progress** – bookmarks, revision, history and analytics, kept in the browser
 - **No sign-up** – visitors practise in a guest session and can download or delete their progress

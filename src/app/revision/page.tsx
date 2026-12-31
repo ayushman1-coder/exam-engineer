@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { SectionTabs } from "@/components/ui/SectionTabs";
-import { MAX_REVISION } from "@/lib/start-revision";
+import { MAX_REVISION } from "@/lib/open-questions";
 import { RevisionView } from "./RevisionView";
 
 export const metadata: Metadata = { title: "Revision — Exam Engineer" };

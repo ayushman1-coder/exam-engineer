@@ -9,6 +9,7 @@ import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, r
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { gunzipSync, gzipSync } from "node:zlib";
+import { buildSearchIndex } from "./build-search-index.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = path.join(ROOT, "seed", "catalog");
@@ -27,6 +28,7 @@ const PRACTICE = ["bitsat", "nda", "ssc"].map((exam) => ({
 const ADVANCED_CHAPTERS = path.join(ROOT, "src", "lib", "advanced-chapters.json");
 const NEET_CHAPTERS = path.join(ROOT, "src", "lib", "neet-chapters.json");
 const NEET_INDEX = path.join(ROOT, "src", "lib", "neet-index.json");
+const ADVANCED_INDEX = path.join(ROOT, "src", "lib", "advanced-index.json");
 
 function decodeTree(dir) {
   for (const name of readdirSync(dir)) {
@@ -156,8 +158,9 @@ function buildExamChapters({ exam, src, index, chapters, prefix = "", newestFirs
 }
 
 /**
- * One small row for every question of every exam, so a custom test can be picked
- * without opening each paper: [exam, id, pack, subject, chapter, year, type].
+ * The questions of every exam that can go into a custom test, so that one can be picked without
+ * opening each paper. Questions of one pack, subject, chapter, year and type share a line:
+ * [exam, pack, subject, chapter, year, type, beginning of the ids, "rest of each id"].
  * Written, cancelled and keyless questions are left out: they cannot be marked.
  */
 const CUSTOM_TYPE = {
@@ -174,7 +177,13 @@ const CUSTOM_TYPE = {
 };
 function buildCustomIndex() {
   const read = (file) => JSON.parse(gunzipSync(readFileSync(file)).toString("utf8")).questions || [];
-  const rows = [];
+  const groups = new Map();
+  const add = (exam, id, ...rest) => {
+    const key = JSON.stringify([exam, ...rest]);
+    const ids = groups.get(key);
+    if (ids) ids.push(id);
+    else groups.set(key, [id]);
+  };
   for (const kind of ["papers", "chapters"]) {
     const dir = path.join(SRC, kind);
     for (const name of readdirSync(dir)) {
@@ -185,7 +194,7 @@ function buildCustomIndex() {
         const pack = q.id.replace(/:q\d+$/i, "");
         // JEE Advanced uses the same chapter ids, except this one.
         const chapter = kind === "chapters" ? pack.replace(":", "-").replace(/^chemistry-thermodynamics-c$/, "chemistry-thermodynamics") : null;
-        rows.push(["main", q.id, pack, q.subject_id, chapter, q.year, type]);
+        add("main", q.id, pack, q.subject_id, chapter, q.year, type);
       }
     }
   }
@@ -216,10 +225,19 @@ function buildCustomIndex() {
         const type = CUSTOM_TYPE[q.type];
         if (!type || q.cancelled) continue;
         const subject = subjectOf.get(q.id) ?? q.subject;
-        rows.push([exam, q.id, pack.id, subject, chapterOf.get(q.id) ?? null, pack.year, type]);
+        // SSC CGL and SSC CHSL are two exams in a custom test.
+        const key = exam === "ssc" ? pack.id.split("-")[1] : exam;
+        add(key, q.id, pack.id, subject, chapterOf.get(q.id) ?? null, pack.year, type);
       }
     }
   }
+  const rows = [...groups].map(([key, ids]) => {
+    let start = ids[0];
+    for (const id of ids) while (!id.startsWith(start)) start = start.slice(0, -1);
+    // A single question keeps something after the shared beginning.
+    if (ids.length === 1) start = start.slice(0, -1);
+    return [...JSON.parse(key), start, ids.map((id) => id.slice(start.length)).join(" ")];
+  });
   writeFileSync(path.join(DEST, "custom-index.json.gz"), gzipSync(Buffer.from(JSON.stringify(rows))));
 }
 
@@ -246,7 +264,19 @@ export function copyCatalogAssets() {
     cpSync(src, path.join(DEST, exam), { recursive: true });
     buildExamChapters({ exam, src, index, chapters, prefix: `${exam}-`, newestFirst: true });
   }
-  if ([ADVANCED_SRC, NEET_SRC, ...PRACTICE.map((p) => p.src)].every((dir) => existsSync(dir))) buildCustomIndex();
+  if ([ADVANCED_SRC, NEET_SRC, ...PRACTICE.map((p) => p.src)].every((dir) => existsSync(dir))) {
+    buildCustomIndex();
+    const { questions, words } = buildSearchIndex({
+      catalog: SRC,
+      dest: path.join(DEST, "search"),
+      exams: [
+        { exam: "advanced", dir: ADVANCED_SRC, index: ADVANCED_INDEX, chapters: ADVANCED_CHAPTERS },
+        { exam: "neet", dir: NEET_SRC, index: NEET_INDEX, chapters: NEET_CHAPTERS },
+        ...PRACTICE.map(({ exam, src, index, chapters }) => ({ exam, dir: src, index, chapters })),
+      ],
+    });
+    console.log(`search index: ${questions} questions, ${words} words`);
+  }
 }
 
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);

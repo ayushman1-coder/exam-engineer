@@ -181,6 +181,35 @@ test("SSC questions opened from saved lists hold no answers", async () => {
   for (const key of ["answer", "solution", "note", "cancelled"]) assert.ok(!(key in res.data.questions[0]), key);
 });
 
+test("search covers every exam and holds no answers", async () => {
+  const words = { main: "capacitor", advanced: "capacitor", neet: "photosynthesis", bitsat: "capacitor", nda: "triangle", ssc: "compound interest" };
+  for (const [exam, q] of Object.entries(words)) {
+    const res = await call(`/api/search?q=${encodeURIComponent(q)}&exam=${exam}`);
+    assert.equal(res.status, 200, exam);
+    assert.ok(res.data.total > 0 && res.data.questions.length > 0, exam);
+    assert.ok(res.data.questions.every((x) => x.exam === exam && x.source && x.stem), exam);
+    assert.deepEqual(answersIn(res.data), [], exam);
+  }
+  const hindi = await call(`/api/search?q=${encodeURIComponent("त्रिभुज")}`);
+  assert.ok(hindi.data.exams.ssc > 0, "Hindi");
+  assert.equal((await call("/api/search?q=capacitor&exam=nothing")).status, 400);
+});
+
+test("a custom test can be made from SSC questions", async () => {
+  const filters = { subjects: ["reasoning"], chapters: [], years: [2025], types: [] };
+  const count = await call("/api/custom/count", { method: "POST", body: filters });
+  assert.ok(count.data.available.cgl > 0 && count.data.available.chsl > 0);
+  const made = await call("/api/custom", { method: "POST", body: { filters, counts: { cgl: 5, chsl: 5 } } });
+  assert.equal(made.status, 201);
+  assert.equal(new Set(made.data.ids).size, 10);
+  assert.equal(made.data.ids.filter((id) => id.startsWith("ssc-cgl-2025")).length, 5);
+  assert.equal(made.data.ids.filter((id) => id.startsWith("ssc-chsl-2025")).length, 5);
+  const open = await call("/api/custom/questions", { method: "POST", body: { ids: made.data.ids } });
+  assert.equal(open.data.questions.length, 10);
+  assert.ok(open.data.questions.every((q) => q.subject === "reasoning"));
+  assert.deepEqual(answersIn(open.data), []);
+});
+
 test("the session cookie is safe", async () => {
   const { setCookie } = await start();
   for (const flag of ["HttpOnly", "Secure", "SameSite=lax", "Path=/"]) {

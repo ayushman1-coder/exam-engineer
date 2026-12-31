@@ -51,6 +51,9 @@ async function readBytes(exam: string, name: string): Promise<Buffer> {
   return Buffer.from(await response.arrayBuffer());
 }
 
+/** Papers kept open in memory. A custom test can open many, and the server has little room. */
+const CACHE_LIMIT = 16;
+
 /** The order of the subjects on the chapter pages. */
 const SUBJECT_ORDER = [
   "physics",
@@ -109,6 +112,7 @@ export function practiceExam(exam: string, papers: PracticePaperInfo[], chapterR
       if (!pending) {
         pending = readBytes(exam, `${id}.json.gz`).then((buf) => JSON.parse(gunzipSync(buf).toString("utf8")) as PracticePack);
         cache.set(id, pending);
+        if (cache.size > CACHE_LIMIT) cache.delete(cache.keys().next().value!);
       }
       try {
         return await pending;
