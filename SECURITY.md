@@ -1,20 +1,19 @@
 # Security policy
 
-## Reporting a vulnerability
+## Report a vulnerability
 
-Please do not open a public issue for a security problem. Use **Security → Report a vulnerability** on this repository to send a private report, with:
+Please do not describe a security problem in a public issue. Use **Security → Report a vulnerability** on this repository. If that button is not shown, open an issue that only asks for a private contact, without any details.
+
+A useful report names:
 
 - the page, API route or file affected
-- the steps to reproduce it
+- the steps to reproduce the problem
 - what an attacker could do with it
 
-Only the current `main` branch is supported.
+## Supported version
+
+Only the current `main` branch, which is the live site, is supported.
 
 ## How the project is protected
 
-- Secrets are read from environment variables and never stored in the repository.
-- Requests that change data must come from the site itself.
-- Guest sessions use HTTP-only cookies, and saved data is always looked up by the owner's session.
-- API input is validated, and database queries use parameters.
-- Answers are removed from test papers before they are sent to the browser.
-- Dependencies are checked on every pull request.
+See the [security review](docs/SECURITY_REVIEW.md).

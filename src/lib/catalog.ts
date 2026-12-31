@@ -12,8 +12,6 @@ export type CatalogPaper = {
   shift: number | null;
   session_label: string | null;
   question_count: number;
-  source_page_url: string | null;
-  source_pdf_url: string | null;
   bySubject: Record<string, { total: number; mcq: number; numerical: number; other: number }>;
   types: string[];
 };
@@ -163,8 +161,6 @@ export function catalogPaperList(filters: {
       shift: p.shift,
       session_label: p.session_label,
       question_count: p.question_count,
-      source_page_url: p.source_page_url,
-      source_pdf_url: p.source_pdf_url,
     }));
 }
 

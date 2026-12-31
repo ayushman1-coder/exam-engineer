@@ -5,10 +5,9 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 
-// Copy figures and catalog packs into public/ before Next collects static assets.
-// Cloudflare builds run `opennextjs-cloudflare build`, which invokes `next build`
-// without npm lifecycle scripts.
-spawnSync(process.execPath, [path.join(ROOT, "scripts/extract-assets.mjs")], {
+// Copy figures and question packs into public/ before the build collects its files.
+// This runs here because `opennextjs-cloudflare build` skips npm's prebuild step.
+spawnSync(process.execPath, [path.join(ROOT, "scripts/copy-figures.mjs")], {
   cwd: ROOT,
   stdio: "inherit",
 });
@@ -50,14 +49,6 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ["pg"],
   // Cache Components hang on the Cloudflare Workers runtime (OpenNext / workerd).
   cacheComponents: false,
-  // Keep non-runtime seed material out of the server file trace when possible.
-  outputFileTracingExcludes: {
-    "*": [
-      "./seed/reports/**",
-      "./seed/backups/**",
-      "./seed/**/*.md",
-    ],
-  },
   outputFileTracingIncludes: {
     "/api/**/*": ["./seed/catalog/**/*"],
   },
@@ -89,9 +80,6 @@ const nextConfig: NextConfig = {
       },
     ];
   },
-  // Figures live in public/assets after extract-assets.mjs (static). /api/media
-  // remains available for explicit DB-blob fallbacks; do not rewrite /assets or
-  // Vercel static CDN serving breaks.
   turbopack: {
     rules: {
       "*.css": {

@@ -1,10 +1,8 @@
--- Chapter↔paper content repair (text-level spot fixes).
--- Full stem/option/asset payloads are also applied by scripts/seed.mjs repair
--- path from seed/bank.json.gz + seed/repair-ids.json when the DB already has rows.
---
--- These statements are no-ops on empty DBs (0 rows updated / guarded inserts).
+-- Corrected text for chapter questions that repeat a paper question.
+-- On an empty database these statements change nothing: scripts/seed.mjs loads the
+-- corrected text from seed/bank.json.gz.
 
--- Alternating Current chapter q137: clean paper latex for stem + options A–D.
+-- Alternating current, question 137: question text and options
 update questions
 set stem_latex = 'Primary coil of a transformer is connected to$220\,\mathrm{V}$AC. Primary and secondary turns of the transformer are$100$and$10$respectively. Secondary coil of transformer is connected to two series resistances as shown in figure. The output voltage$(V_{0})$is:',
     search_text = 'Primary coil of a transformer is connected to 220 V AC. Primary and secondary turns of the transformer are 100 and 10 respectively. Secondary coil of transformer is connected to two series resistances as shown in figure. The output voltage V0 is: physics 2024',
@@ -25,7 +23,7 @@ from (values
 ) as v(question_id, label, latex, sort_order)
 where exists (select 1 from questions where id = 'physics:alternating-current:q137');
 
--- Chemistry aldehydes/ketones q097: clean stem with chem formulas + option latex.
+-- Aldehydes and ketones, question 97: question text and options
 update questions
 set stem_latex = 'Isobutyraldehyde on reaction with formaldehyde and $\mathrm{K_2CO_3}$ gives compound ''A''. Compound ''A'' reacts with $\mathrm{KCN}$ and yields compound ''B'', which on hydrolysis gives a stable compound ''C''. The compound ''C'' is',
     correct_option = 'C',
