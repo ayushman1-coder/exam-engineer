@@ -14736,7 +14736,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-12-s2",
@@ -14748,8 +14749,8 @@
    "shift": 2,
    "title": "SSC CHSL 2019 Tier 1, 12 Oct 2020, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2019, Tier 1, 12 October 2020, shift 2",
-   "questions": 99,
-   "marks": 198,
+   "questions": 97,
+   "marks": 194,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14757,16 +14758,16 @@
    },
    "subjects": {
     "reasoning": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "general_awareness": {
      "questions": 25,
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 24,
-     "marks": 48
+     "questions": 23,
+     "marks": 46
     },
     "english": {
      "questions": 25,
@@ -14774,7 +14775,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 3,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-12-s3",
@@ -14812,7 +14814,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 5
+   "leftOut": 5,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-13-s1",
@@ -14824,8 +14827,8 @@
    "shift": 1,
    "title": "SSC CHSL 2019 Tier 1, 13 Oct 2020, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2019, Tier 1, 13 October 2020, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14841,15 +14844,17 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-13-s2",
@@ -14861,8 +14866,8 @@
    "shift": 2,
    "title": "SSC CHSL 2019 Tier 1, 13 Oct 2020, Shift 2",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2019, Tier 1, 13 October 2020, shift 2",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -14878,15 +14883,17 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-13-s3",
@@ -14923,7 +14930,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-14-s1",
@@ -14960,7 +14968,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-14-s2",
@@ -14998,7 +15007,8 @@
     }
    },
    "hindi": true,
-   "leftOut": 1
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-14-s3",
@@ -15035,7 +15045,8 @@
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-15-s1",
@@ -15047,8 +15058,8 @@
    "shift": 1,
    "title": "SSC CHSL 2019 Tier 1, 15 Oct 2020, Shift 1",
    "session": "Staff Selection Commission, Combined Higher Secondary Level Examination 2019, Tier 1, 15 October 2020, shift 1",
-   "questions": 100,
-   "marks": 200,
+   "questions": 99,
+   "marks": 198,
    "durationSeconds": 3600,
    "marking": {
     "full": 2,
@@ -15064,15 +15075,17 @@
      "marks": 50
     },
     "quantitative_aptitude": {
-     "questions": 25,
-     "marks": 50
+     "questions": 24,
+     "marks": 48
     },
     "english": {
      "questions": 25,
      "marks": 50
     }
    },
-   "hindi": true
+   "hindi": true,
+   "leftOut": 1,
+   "solutions": true
   },
   {
    "id": "ssc-chsl-2020-t1-2020-10-15-s2",
