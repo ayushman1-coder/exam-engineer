@@ -198,7 +198,7 @@ With a common ion $c$ :: s'\approx\frac{K_{sp}}{c}\ (\text{AB})
 ## Oxidation number
 - Free element 0. F is $-1$. O is $-2$ (peroxide $-1$, superoxide $-\frac12$, $\ce{OF2}$ $+2$). H is $+1$ (metal hydride $-1$).
 Sum :: \sum(\text{O.N.})=\text{charge}
-Often asked :: \ce{K\overset{+7}{Mn}O4},\quad \ce{K2\overset{+6}{Cr}2O7},\quad \ce{\overset{+6}{Cr}O5},\quad \ce{H2\overset{+6}{S}2O8}
+Often asked :: \ce{K\overset{+7}{Mn}O4},\quad \ce{K2}\overset{+6}{\text{Cr}}{}_2\ce{O7},\quad \ce{\overset{+6}{Cr}O5},\quad \ce{H2}\overset{+6}{\text S}{}_2\ce{O8}
 ! OIL RIG | Oxidation Is Loss, Reduction Is Gain of electrons.
 @ redox | Electrons go from the reducing agent to the oxidising agent
 ## Balancing
@@ -395,7 +395,7 @@ Hydroxides down the group :: \text{more soluble, more basic}
 Sulphates, carbonates down :: \text{less soluble, harder to break by heat}
 ## With oxygen
 - Li gives $\ce{Li2O}$, Na gives $\ce{Na2O2}$, K, Rb, Cs give $\ce{KO2}$ (paramagnetic).
-Blue in ammonia :: \ce{Na + (x+y)NH3 -> [Na(NH3)_x]+ + [e(NH3)_y]-}
+Blue in ammonia :: \ce{Na}+(x+y)\ce{NH3 -> [Na(NH3)_x]+ + [e(NH3)_y]-}
 - Li is like Mg, Be is like Al: both nitride with Li and Mg ($\ce{Li3N}$, $\ce{Mg3N2}$); BeO and $\ce{Al2O3}$ are amphoteric.
 ## Compounds
 *Solvay :: \ce{NaCl + NH3 + CO2 + H2O -> NaHCO3 + NH4Cl}
@@ -428,7 +428,7 @@ Chains of itself :: \ce{C >> Si > Ge \approx Sn}
 - Diamond $sp^3$, hard. Graphite $sp^2$, conducts, 3.35 Å between sheets. $\ce{C60}$: 12 pentagons, 20 hexagons.
 Oxides :: \ce{CO}\ \text{neutral},\ \ce{CO2, SiO2, GeO2}\ \text{acidic},\ \ce{SnO2, PbO2}\ \text{amphoteric}
 Producer gas, water gas :: \ce{CO + N2},\quad \ce{CO + H2}
-Silicones :: \ce{n(CH3)2SiCl2 ->[H2O] [-(CH3)2SiO-]_n}
+Silicones :: n\,\ce{(CH3)2SiCl2 ->[H2O]}\ [\text{–}\ce{(CH3)2SiO}\text{–}]_n
 Glass and HF :: \ce{SiO2 + 6HF -> H2SiF6 + 2H2O}
 Silicates, O shared 0, 1, 2, 3, 4 :: \text{ortho, pyro, ring or chain, sheet, 3D}
 
@@ -620,7 +620,7 @@ Dow :: \ce{C6H5Cl ->[NaOH, 623 K, 300 atm] C6H5OH}
 DDT :: \ce{2C6H5Cl + CCl3CHO ->[H2SO4] DDT}
 Dipole moment :: \ce{CH3Cl > CH3F > CH3Br > CH3I}
 Chloroform in air :: \ce{2CHCl3 + O2 -> 2COCl2 + 2HCl} || Kept in dark bottles, full
-Iodoform :: \ce{CH3CO-},\ \ce{CH3CH(OH)-}\ \text{give yellow }\ce{CHI3}
+Iodoform :: \ce{CH3CO}\text{–},\ \ce{CH3CH(OH)}\text{–}\ \text{give yellow }\ce{CHI3}
 
 # chemistry-alcohols-phenols-and-ethers
 ## Alcohols
@@ -665,14 +665,14 @@ With $\ce{NH2-Z}$ :: \text{OH oxime},\ \ce{NH2}\ \text{hydrazone},\ \text{2,4-DN
 ! Clemmensen: aCid. Wolff–Kishner: alKali | Zn–Hg with HCl; $\ce{N2H4}$ with KOH. Both turn C=O into $\ce{CH2}$.
 $\ce{NaBH4}$, $\ce{LiAlH4}$ :: \text{to alcohol}
 ## With and without alpha H
-*Aldol ($\alpha$-H) :: \ce{2CH3CHO ->[dil. NaOH] CH3CH(OH)CH2CHO ->[heat] CH3CH=CHCHO}
-*Cannizzaro (no $\alpha$-H) :: \ce{2HCHO ->[conc. NaOH] CH3OH + HCOONa}
+*Aldol ($\alpha$-H) :: \ce{2CH3CHO ->[$\text{dil. NaOH}$] CH3CH(OH)CH2CHO ->[heat] CH3CH=CHCHO}
+*Cannizzaro (no $\alpha$-H) :: \ce{2HCHO ->[$\text{conc. NaOH}$] CH3OH + HCOONa}
 ! No alpha, no aldol: call Cannizzaro | HCHO, $\ce{C6H5CHO}$, $\ce{(CH3)3CCHO}$.
 Crossed with benzaldehyde :: \ce{C6H5CHO + CH3COCH3 -> C6H5CH=CHCOCH3}
 Perkin :: \ce{C6H5CHO ->[(CH3CO)2O][CH3COONa] C6H5CH=CHCOOH}
 ## Tests
 - Tollens: silver mirror, all aldehydes. Fehling: red $\ce{Cu2O}$, not aromatic ones.
-*Iodoform :: \ce{CH3CO-}\ \text{or}\ \ce{CH3CH(OH)-}\to\ce{CHI3}\ \text{(yellow)}
+*Iodoform :: \ce{CH3CO}\text{–}\ \text{or}\ \ce{CH3CH(OH)}\text{–}\to\ce{CHI3}\ \text{(yellow)}
 
 # chemistry-carboxylic-acid-derivatives
 ## Making acids
@@ -740,7 +740,7 @@ Two forms :: \alpha:+111^\circ,\quad \beta:+19.2^\circ,\quad \text{mix}:+52.5^\c
 *Isoelectric point :: pI=\frac{pK_1+pK_2}{2}
 - All are optically active except glycine. Zwitterion: $\ce{H3N+-CHR-COO-}$.
 ! PVT TIM HALL | Essential ten: Phe, Val, Thr, Trp, Ile, Met, His, Arg, Leu, Lys.
-Peptide bond :: \ce{-CO-NH-};\quad n\ \text{acids}:\ n-1\ \text{bonds}
+Peptide bond :: \text{–}\ce{CO-NH}\text{–};\quad n\ \text{acids}:\ n-1\ \text{bonds}
 - Primary: order. Secondary: $\alpha$-helix, $\beta$-sheet by H-bonds. Tertiary: folding. Quaternary: many chains. Heat breaks all but the primary.
 - Tests: biuret violet, ninhydrin purple, xanthoproteic yellow.
 ## Nucleic acids
