@@ -5,6 +5,7 @@ import { BookOpenText, ChartColumn, House, Moon, Search, SlidersHorizontal, Sun 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { CONTACT_EMAIL } from "@/lib/contact";
 import { EXAM_PLACES } from "@/lib/exams";
 import { leaveFullscreen } from "@/lib/fullscreen";
 import { useTheme } from "@/lib/use-theme";
@@ -94,6 +95,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               Exam Engineer
             </p>
             <p className="mt-2 max-w-[56ch]">An independent practice site. It is not run by, or linked to, any exam authority or coaching institute.</p>
+            <p className="mt-2">
+              Mistake in a question, or a suggestion? Write to{" "}
+              <a href={`mailto:${CONTACT_EMAIL}`} className="inline-flex min-h-11 items-center font-semibold underline hover:text-fg sm:min-h-8">
+                {CONTACT_EMAIL}
+              </a>
+            </p>
           </div>
           <ul className="flex flex-wrap content-start gap-x-6 md:max-w-md md:justify-end">
             {[...NAV, { href: "/search", label: "Search" }, { href: "/your-data", label: "Your data" }].map((l) => (
