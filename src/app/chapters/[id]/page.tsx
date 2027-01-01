@@ -35,7 +35,7 @@ export default async function Page({ params }: Props) {
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_21rem]">
         <ChapterSetup id={chapter.id} title={name} yearCounts={chapter.yearCounts || {}} />
         <div className="space-y-6">
-          <SheetLink id={chapter.id} />
+          <SheetLink id={chapter.id} exam="main" />
           <YearTally rows={Object.entries(chapter.yearCounts || {}).map(([label, questions]) => ({ label, questions }))} />
         </div>
       </div>

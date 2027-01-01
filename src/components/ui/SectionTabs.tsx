@@ -4,32 +4,33 @@ import clsx from "clsx";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 
-const FORMULAS = { href: "/formulas", label: "Formula sheets" };
+/** The formula sheets of one exam: JEE has no Biology, NEET has no Mathematics. */
+const formulas = (exam: string) => ({ href: `/formulas?exam=${exam}`, label: "Formula sheets" });
 const SETS = {
   main: [
     { href: "/years", label: "By year" },
     { href: "/chapters", label: "By chapter" },
-    FORMULAS,
+    formulas("main"),
   ],
   advanced: [
     { href: "/advanced", label: "By year" },
     { href: "/advanced/chapters", label: "By chapter" },
-    FORMULAS,
+    formulas("advanced"),
   ],
   neet: [
     { href: "/neet", label: "By year" },
     { href: "/neet/chapters", label: "By chapter" },
-    FORMULAS,
+    formulas("neet"),
   ],
   bitsat: [
     { href: "/bitsat", label: "By year" },
     { href: "/bitsat/chapters", label: "By chapter" },
-    FORMULAS,
+    formulas("bitsat"),
   ],
   nda: [
     { href: "/nda", label: "By year" },
     { href: "/nda/chapters", label: "By chapter" },
-    FORMULAS,
+    formulas("nda"),
   ],
   progress: [
     { href: "/dashboard", label: "Overview" },
