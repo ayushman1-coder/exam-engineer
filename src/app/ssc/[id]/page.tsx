@@ -12,7 +12,7 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const info = sscPaperInfo((await params).id);
-  return { title: info ? `${info.title} — Exam Engineer` : "Paper not found" };
+  return { title: info ? `${info.title} — Every PYQ` : "Paper not found" };
 }
 
 export default async function SscPaperPage({ params }: Props) {

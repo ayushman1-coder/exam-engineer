@@ -7,7 +7,7 @@ import { SectionTabs } from "@/components/ui/SectionTabs";
 import { savedSets } from "@/lib/saved-sets";
 import { wallExams } from "@/lib/wall";
 
-export const metadata: Metadata = { title: "My progress — Exam Engineer" };
+export const metadata: Metadata = { title: "My progress — Every PYQ" };
 
 export default function DashboardPage() {
   return (

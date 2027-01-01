@@ -14,7 +14,7 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const info = neetPaperInfo((await params).id);
-  return { title: info ? `${info.title} paper — Exam Engineer` : "Paper not found" };
+  return { title: info ? `${info.title} paper — Every PYQ` : "Paper not found" };
 }
 
 function rules(info: NeetPaperInfo) {

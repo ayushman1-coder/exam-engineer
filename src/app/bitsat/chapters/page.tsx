@@ -6,7 +6,7 @@ import { SectionTabs } from "@/components/ui/SectionTabs";
 import { bitsatChapterPages, bitsatChapterPapers, bitsatPapers } from "@/lib/bitsat";
 
 export const metadata: Metadata = {
-  title: "BITSAT questions by chapter — Exam Engineer",
+  title: "BITSAT questions by chapter — Every PYQ",
   description:
     "BITSAT practice questions sorted by chapter in Physics, Chemistry, Mathematics, English and Logical reasoning, each with a solution.",
 };

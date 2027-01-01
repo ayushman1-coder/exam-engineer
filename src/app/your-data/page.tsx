@@ -3,7 +3,7 @@ import { DataControls } from "@/components/DataControls";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { CONTACT_EMAIL } from "@/lib/contact";
 
-export const metadata: Metadata = { title: "Your data — Exam Engineer" };
+export const metadata: Metadata = { title: "Your data — Every PYQ" };
 
 export default function YourDataPage() {
   return (

@@ -4,7 +4,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import SearchClient from "./SearchClient";
 
 export const metadata: Metadata = {
-  title: "Search questions — Exam Engineer",
+  title: "Search questions — Every PYQ",
   description: "Find questions of JEE Main, JEE Advanced, NEET, BITSAT, NDA and SSC by the words in them.",
 };
 

@@ -7,7 +7,7 @@ import { SectionTabs } from "@/components/ui/SectionTabs";
 import { neetPapers } from "@/lib/neet";
 
 export const metadata: Metadata = {
-  title: "NEET previous year papers — Exam Engineer",
+  title: "NEET previous year papers — Every PYQ",
   description: "Practise every NEET (UG) and AIPMT paper year by year with answers and solutions, or take a timed test.",
 };
 

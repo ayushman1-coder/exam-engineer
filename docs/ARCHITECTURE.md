@@ -1,6 +1,6 @@
 # Architecture
 
-Exam Engineer is a Next.js app (App Router) that runs on Cloudflare Workers through OpenNext. Questions are files that are built into the Worker's assets. Progress stays in the visitor's browser. There are no accounts and there is no database in production.
+Every PYQ is a Next.js app (App Router) that runs on Cloudflare Workers through OpenNext. Questions are files that are built into the Worker's assets. Progress stays in the visitor's browser. There are no accounts and there is no database in production.
 
 ## A question, step by step
 
@@ -46,6 +46,8 @@ After a change to `seed/bank.json.gz`, run `npm run catalog` and commit both.
 | `advanced:v1:*` | Progress of all other exams and of custom tests |
 | `custom:v1:sets` | Custom tests |
 | `pyq_theme`, `question-lang` | Theme and question language |
+
+The entries, the Worker and the repository keep the site's first name, `exam-engineer`. Renaming the entries would lose the progress of every visitor.
 
 `/your-data` downloads these entries as one JSON file and restores it on another device. `src/lib/progress-file.ts` checks every entry of the file and adds it to what is already there, so a new kind of entry has to be added to it too. An attempt restored on a new device gets its own copy on the server, tied to the session of that device.
 

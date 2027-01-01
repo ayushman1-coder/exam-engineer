@@ -1,6 +1,6 @@
 # Privacy
 
-Exam Engineer works without an account and does not ask for personal details.
+Every PYQ works without an account and does not ask for personal details.
 
 | Data | Purpose | Where | How long |
 |---|---|---|---|

@@ -7,7 +7,7 @@ import { advancedChapters } from "@/lib/advanced";
 import chapterIds from "@/lib/advanced-chapters.json";
 
 export const metadata: Metadata = {
-  title: "JEE Advanced questions by chapter — Exam Engineer",
+  title: "JEE Advanced questions by chapter — Every PYQ",
   description: "JEE Advanced previous-year questions sorted by chapter in Physics, Chemistry and Mathematics.",
 };
 

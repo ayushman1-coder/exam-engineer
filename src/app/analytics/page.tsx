@@ -5,7 +5,7 @@ import { SectionTabs } from "@/components/ui/SectionTabs";
 import { savedSets } from "@/lib/saved-sets";
 import { AnalyticsView } from "./AnalyticsView";
 
-export const metadata: Metadata = { title: "Analytics — Exam Engineer" };
+export const metadata: Metadata = { title: "Analytics — Every PYQ" };
 
 export default function AnalyticsPage() {
   return (

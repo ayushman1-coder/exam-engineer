@@ -12,7 +12,7 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const info = bitsatChapterPage((await params).id);
-  return { title: info ? `${info.name}, BITSAT ${subjectLabel(info.subject)} — Exam Engineer` : "Chapter not found" };
+  return { title: info ? `${info.name}, BITSAT ${subjectLabel(info.subject)} — Every PYQ` : "Chapter not found" };
 }
 
 export default async function Page({ params }: Props) {

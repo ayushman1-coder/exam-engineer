@@ -4,7 +4,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { SectionTabs } from "@/components/ui/SectionTabs";
 import { BookmarksView } from "./BookmarksView";
 
-export const metadata: Metadata = { title: "Bookmarks — Exam Engineer" };
+export const metadata: Metadata = { title: "Bookmarks — Every PYQ" };
 
 export default function BookmarksPage() {
   return (

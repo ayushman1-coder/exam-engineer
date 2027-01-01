@@ -8,7 +8,7 @@ import { count } from "@/lib/labels";
 import { ndaExams, ndaPapers, ndaYears } from "@/lib/nda";
 
 export const metadata: Metadata = {
-  title: "NDA papers by year — Exam Engineer",
+  title: "NDA papers by year — Every PYQ",
   description:
     "NDA & NA previous year papers and practice papers for Mathematics and the General Ability Test, with solutions and a timed test.",
 };

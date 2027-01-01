@@ -6,7 +6,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Exam Engineer — JEE, NEET, NDA, SSC and BITSAT practice",
+  title: "Every PYQ — JEE, NEET, NDA, SSC and BITSAT practice",
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
   openGraph: { type: "website", siteName: SITE_NAME, locale: "en_IN" },

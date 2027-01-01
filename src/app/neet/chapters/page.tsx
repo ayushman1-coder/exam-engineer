@@ -7,7 +7,7 @@ import chapterIds from "@/lib/neet-chapters.json";
 import { neetChapters, neetPapers } from "@/lib/neet";
 
 export const metadata: Metadata = {
-  title: "NEET questions by chapter — Exam Engineer",
+  title: "NEET questions by chapter — Every PYQ",
   description: "NEET (UG) and AIPMT previous-year questions sorted by chapter in Physics, Chemistry, Botany and Zoology.",
 };
 

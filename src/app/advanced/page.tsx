@@ -7,7 +7,7 @@ import { SectionTabs } from "@/components/ui/SectionTabs";
 import { advancedPapers } from "@/lib/advanced";
 
 export const metadata: Metadata = {
-  title: "JEE Advanced previous year papers — Exam Engineer",
+  title: "JEE Advanced previous year papers — Every PYQ",
   description: "Practise JEE Advanced Paper 1 and Paper 2 with answers and solutions, or take a timed test.",
 };
 
