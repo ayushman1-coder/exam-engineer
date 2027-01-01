@@ -7,10 +7,10 @@ import { C, gen } from "./chalk";
  * small slate in the chapter lists, where the chalk is thicker and has no labels.
  */
 export type Label = [x: number, y: number, text: string, size: number];
-type Pt = [number, number];
+export type Pt = [number, number];
 const { chalk: k, faint: f, yellow: y, blue: b, pink: p, orange: r, green: g, teal: t, violet: v } = C;
 
-class Pen {
+export class Pen {
   shapes: Drawable[] = [];
   labels: Label[] = [];
   private seed = 7;

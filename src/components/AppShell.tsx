@@ -103,7 +103,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </p>
           </div>
           <ul className="flex flex-wrap content-start gap-x-6 md:max-w-md md:justify-end">
-            {[...NAV, { href: "/search", label: "Search" }, { href: "/your-data", label: "Your data" }].map((l) => (
+            {[...NAV, { href: "/formulas", label: "Formula sheets" }, { href: "/search", label: "Search" }, { href: "/your-data", label: "Your data" }].map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className="inline-flex min-h-11 items-center font-semibold hover:text-fg hover:underline sm:min-h-8">
                   {l.label}

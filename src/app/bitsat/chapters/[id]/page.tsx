@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PaperChapterSetup, type ChapterGroup } from "@/components/PaperChapterSetup";
 import { ChapterSketch } from "@/components/Sketch";
+import { SheetLink } from "@/components/SheetLink";
 import { YearTally } from "@/components/YearTally";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { bitsatChapterPage, bitsatPaperInfo } from "@/lib/bitsat";
@@ -40,7 +41,10 @@ export default async function Page({ params }: Props) {
       </PageHeader>
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_21rem]">
         <PaperChapterSetup exam="bitsat" id={info.id} title={info.name} questions={info.questions} groups={groups} minutesEach={1.4} />
-        <YearTally title="Questions by pattern year" rows={groups} />
+        <div className="space-y-6">
+          <SheetLink id={info.id} />
+          <YearTally title="Questions by pattern year" rows={groups} />
+        </div>
       </div>
     </div>
   );

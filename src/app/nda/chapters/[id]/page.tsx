@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PaperChapterSetup, type ChapterGroup } from "@/components/PaperChapterSetup";
 import { ChapterSketch } from "@/components/Sketch";
+import { SheetLink } from "@/components/SheetLink";
 import { YearTally } from "@/components/YearTally";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { ndaChapterPage, ndaPaperInfo } from "@/lib/nda";
@@ -39,7 +40,10 @@ export default async function Page({ params }: Props) {
       </PageHeader>
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_21rem]">
         <PaperChapterSetup exam="nda" id={info.id} title={info.name} questions={info.questions} groups={groups} minutesEach={info.subject === "mathematics" ? 1.25 : 1} />
-        <YearTally rows={groups} />
+        <div className="space-y-6">
+          <SheetLink id={info.id} />
+          <YearTally rows={groups} />
+        </div>
       </div>
     </div>
   );

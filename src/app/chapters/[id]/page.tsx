@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ChapterSetup } from "@/components/ChapterSetup";
 import { ChapterSketch } from "@/components/Sketch";
+import { SheetLink } from "@/components/SheetLink";
 import { YearTally } from "@/components/YearTally";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { catalogChapter } from "@/lib/catalog";
@@ -33,7 +34,10 @@ export default async function Page({ params }: Props) {
       </PageHeader>
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_21rem]">
         <ChapterSetup id={chapter.id} title={name} yearCounts={chapter.yearCounts || {}} />
-        <YearTally rows={Object.entries(chapter.yearCounts || {}).map(([label, questions]) => ({ label, questions }))} />
+        <div className="space-y-6">
+          <SheetLink id={chapter.id} />
+          <YearTally rows={Object.entries(chapter.yearCounts || {}).map(([label, questions]) => ({ label, questions }))} />
+        </div>
       </div>
     </div>
   );

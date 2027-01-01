@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PaperChapterSetup } from "@/components/PaperChapterSetup";
 import { ChapterSketch } from "@/components/Sketch";
+import { SheetLink } from "@/components/SheetLink";
 import { YearTally } from "@/components/YearTally";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { count, subjectLabel } from "@/lib/labels";
@@ -45,7 +46,10 @@ export default async function Page({ params }: Props) {
             .sort((a, b) => Number(b) - Number(a))
             .map((year) => ({ label: year, questions: yearCounts[year]! }))}
         />
-        <YearTally rows={Object.entries(yearCounts).map(([label, questions]) => ({ label, questions }))} />
+        <div className="space-y-6">
+          <SheetLink id={info.id} />
+          <YearTally rows={Object.entries(yearCounts).map(([label, questions]) => ({ label, questions }))} />
+        </div>
       </div>
     </div>
   );
