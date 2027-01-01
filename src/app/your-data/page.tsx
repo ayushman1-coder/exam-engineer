@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DataControls } from "@/components/DataControls";
 import { PageHeader } from "@/components/ui/PageHeader";
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 export const metadata: Metadata = { title: "Your data — Exam Engineer" };
 
@@ -27,6 +28,16 @@ export default function YourDataPage() {
         <p>There are no adverts, and nothing follows you to other sites.</p>
       </section>
       <DataControls />
+      <section className="max-w-[68ch] space-y-3">
+        <h2>Contact</h2>
+        <p>
+          For questions about your data, write to{" "}
+          <a href={`mailto:${CONTACT_EMAIL}`} className="font-semibold underline">
+            {CONTACT_EMAIL}
+          </a>
+          . If you write, we see your email address and your message, and use them only to answer you.
+        </p>
+      </section>
     </div>
   );
 }

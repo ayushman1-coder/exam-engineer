@@ -2,7 +2,7 @@
 
 ## Report a vulnerability
 
-Please do not describe a security problem in a public issue. Use **Security → Report a vulnerability** on this repository. If that button is not shown, open an issue that only asks for a private contact, without any details.
+Please do not describe a security problem in a public issue. Use **Security → Report a vulnerability** on this repository. If that button is not shown, write to everypyq6@gmail.com.
 
 A useful report names:
 
