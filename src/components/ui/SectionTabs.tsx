@@ -4,26 +4,32 @@ import clsx from "clsx";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 
+const FORMULAS = { href: "/formulas", label: "Formula sheets" };
 const SETS = {
   main: [
     { href: "/years", label: "By year" },
     { href: "/chapters", label: "By chapter" },
+    FORMULAS,
   ],
   advanced: [
     { href: "/advanced", label: "By year" },
     { href: "/advanced/chapters", label: "By chapter" },
+    FORMULAS,
   ],
   neet: [
     { href: "/neet", label: "By year" },
     { href: "/neet/chapters", label: "By chapter" },
+    FORMULAS,
   ],
   bitsat: [
     { href: "/bitsat", label: "By year" },
     { href: "/bitsat/chapters", label: "By chapter" },
+    FORMULAS,
   ],
   nda: [
     { href: "/nda", label: "By year" },
     { href: "/nda/chapters", label: "By chapter" },
+    FORMULAS,
   ],
   progress: [
     { href: "/dashboard", label: "Overview" },

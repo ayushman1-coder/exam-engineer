@@ -4,6 +4,7 @@ import { bitsatPapers } from "@/lib/bitsat";
 import { catalogPaperList, catalogYears } from "@/lib/catalog";
 import { ndaPapers, ndaYears } from "@/lib/nda";
 import { neetPapers } from "@/lib/neet";
+import { sheetList } from "@/lib/sheets";
 import { SITE_URL } from "@/lib/site";
 import { sscPapers } from "@/lib/ssc";
 
@@ -13,11 +14,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const under = (base: string, list: Array<{ id: string }>) => list.map((p) => `${base}/${p.id}`);
   return [
     "",
-    ...["/years", "/chapters", "/custom-test", "/search", "/ssc", "/your-data"],
+    ...["/years", "/chapters", "/custom-test", "/search", "/formulas", "/ssc", "/your-data"],
     ...["advanced", "neet", "bitsat", "nda"].flatMap((e) => [`/${e}`, `/${e}/chapters`]),
     "/nda/practice-papers",
     ...catalogYears().map((y) => `/years/${y.year}`),
     ...ndaYears().map((y) => `/nda/years/${y}`),
+    ...sheetList().map((s) => `/formulas/${s.key}`),
     ...under("/papers", catalogPaperList({})),
     ...under("/advanced", advancedPapers()),
     ...under("/neet", neetPapers()),

@@ -4,6 +4,7 @@ import { Sketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { SectionTabs } from "@/components/ui/SectionTabs";
 import { advancedChapters } from "@/lib/advanced";
+import { sheetKey } from "@/lib/sheets";
 import chapterIds from "@/lib/advanced-chapters.json";
 
 export const metadata: Metadata = {
@@ -36,6 +37,7 @@ export default function AdvancedChaptersPage() {
           questions: c.questions,
           recent: YEARS.map((y) => idsOf.get(c.id)?.filter((id) => id.startsWith(`${y}_`)).length || 0),
           href: `/advanced/chapters/${c.id}/practice`,
+          sheet: sheetKey(c.id) ? `/formulas/${sheetKey(c.id)}` : undefined,
         }))}
       />
     </div>

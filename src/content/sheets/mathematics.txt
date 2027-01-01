@@ -1,0 +1,882 @@
+# mathematics-basic-of-mathematics
+## Algebra
+*Squares, cubes :: (a\pm b)^2=a^2\pm2ab+b^2,\quad (a\pm b)^3=a^3\pm b^3\pm3ab(a\pm b)
+Factors :: a^3\pm b^3=(a\pm b)(a^2\mp ab+b^2)
+Three letters :: a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)
+If $a+b+c=0$ :: a^3+b^3+c^3=3abc
+Powers :: a^ma^n=a^{m+n},\quad (a^m)^n=a^{mn},\quad a^{-n}=\frac1{a^n}
+## Logarithms
+@ log | $\log_a x$ rises if $a>1$, falls if $0<a<1$
+*Rules :: \log mn=\log m+\log n,\quad \log\frac mn=\log m-\log n,\quad \log m^k=k\log m
+Change of base :: \log_ba=\frac{\log a}{\log b}=\frac{1}{\log_ab}
+Useful :: a^{\log_ax}=x,\quad a^{\log_bc}=c^{\log_ba},\quad \log_{a^k}x=\tfrac1k\log_ax
+Meaningful when :: x>0,\ a>0,\ a\ne1
+*Inequality :: \log_ax>\log_ay\iff x>y\ (a>1),\quad x<y\ (0<a<1)
+## Modulus and inequalities
+*Modulus :: |x|<a\iff-a<x<a,\quad |x|>a\iff x<-a\ \text{or}\ x>a
+Triangle :: \big||a|-|b|\big|\le|a+b|\le|a|+|b| || Right side is equal if $ab\ge0$
+Means :: \frac{a+b}{2}\ge\sqrt{ab}\ge\frac{2ab}{a+b}\quad(a,b>0)
+- Wavy curve: mark the zeros, start with $+$ on the far right, change sign at each odd power.
+- Multiplying by a negative number turns the inequality round.
+## Ratio
+If $\frac ab=\frac cd$ :: \frac{a+b}{a-b}=\frac{c+d}{c-d}
+
+# mathematics-sets-and-relations
+## Sets
+@ venn | Shared part is counted once
+*Two sets :: n(A\cup B)=n(A)+n(B)-n(A\cap B)
+*Three sets :: n(A\cup B\cup C)=\sum n(A)-\sum n(A\cap B)+n(A\cap B\cap C)
+Only $A$ :: n(A-B)=n(A)-n(A\cap B)
+Exactly one of two :: n(A)+n(B)-2n(A\cap B)
+Exactly two of three :: \sum n(A\cap B)-3n(A\cap B\cap C)
+Subsets :: 2^n,\quad \text{proper }2^n-1,\quad \text{non-empty }2^n-1
+Power set of power set :: n(P(P(A)))=2^{2^n}
+De Morgan :: (A\cup B)'=A'\cap B',\quad (A\cap B)'=A'\cup B'
+Spreading :: A\cap(B\cup C)=(A\cap B)\cup(A\cap C)
+Difference :: A-B=A\cap B',\quad A\triangle B=(A-B)\cup(B-A)
+## Relations
+Pairs :: n(A\times B)=mn,\quad \text{relations}=2^{mn}
+Common :: n\big((A\times B)\cap(B\times A)\big)=\big(n(A\cap B)\big)^2
+! RST: same, swap, chain | Reflexive $aRa$; Symmetric $aRb\Rightarrow bRa$; Transitive $aRb,bRc\Rightarrow aRc$. All three: equivalence.
+*On $n$ elements: reflexive, symmetric :: 2^{n^2-n},\quad 2^{n(n+1)/2}
+Reflexive and symmetric :: 2^{n(n-1)/2}
+Antisymmetric :: 2^n\cdot3^{n(n-1)/2}
+Equivalence relations, $n=1$ to 5 :: 1,\ 2,\ 5,\ 15,\ 52
+
+# mathematics-functions
+## Domain
+- Under a square root: $\ge0$. Below a fraction: $\ne0$. In a log: $>0$, base $>0$ and $\ne1$. In $\sin^{-1}$, $\cos^{-1}$: $[-1,1]$.
+## Ranges to know
+*$a\sin x+b\cos x$ :: [-\sqrt{a^2+b^2},\ \sqrt{a^2+b^2}]
+$x+\frac1x$ :: (-\infty,-2]\cup[2,\infty)
+$ax^2+bx+c$, $a>0$ :: \left[-\frac{D}{4a},\infty\right)
+## Counting, $m$ elements to $n$
+@ mapping | One-one: no two arrows meet. Onto: nobody is left out
+*All, one-one :: n^m,\quad {}^nP_m\ (n\ge m)
+Onto :: \sum_{r=0}^{n}(-1)^r\,{}^nC_r(n-r)^m
+One-one and onto :: n!
+Rising, never falling :: {}^nC_m,\quad {}^{n+m-1}C_m
+## Kinds
+*Even, odd :: f(-x)=f(x),\quad f(-x)=-f(x)
+Split :: f(x)=\frac{f(x)+f(-x)}{2}+\frac{f(x)-f(-x)}{2}
+Period :: f(ax+b)\to\frac{T}{|a|}
+Periods :: \sin x,\cos x:2\pi;\quad \tan x,|\sin x|:\pi;\quad \{x\}:1
+Inverse :: f(f^{-1}(x))=x,\quad (g\circ f)^{-1}=f^{-1}\circ g^{-1} || Mirror in $y=x$
+## Greatest integer
+Parts :: x=[x]+\{x\},\quad 0\le\{x\}<1
+*Minus :: [x]+[-x]=0\ (x\in\mathbb Z),\ -1\ \text{otherwise}
+Adding :: [x]+\left[x+\tfrac1n\right]+\dots+\left[x+\tfrac{n-1}n\right]=[nx]
+## Functional equations
+$f(x+y)=f(x)+f(y)$ :: f(x)=kx
+$f(x+y)=f(x)f(y)$ :: f(x)=a^{kx}
+$f(xy)=f(x)+f(y)$ :: f(x)=k\log x
+$f(x)f(\frac1x)=f(x)+f(\frac1x)$ :: f(x)=1\pm x^n
+## Shifts
+- $f(x-a)$: right. $f(x)+a$: up. $f(-x)$: mirror in the $y$-axis. $|f(x)|$: lower part folds up. $f(|x|)$: right half copied to the left.
+
+# mathematics-quadratic-equation
+## Roots
+*Roots :: x=\frac{-b\pm\sqrt{b^2-4ac}}{2a},\quad D=b^2-4ac
+*Sum, product :: \alpha+\beta=-\frac ba,\quad \alpha\beta=\frac ca
+Difference :: |\alpha-\beta|=\frac{\sqrt D}{|a|}
+From roots :: x^2-(\alpha+\beta)x+\alpha\beta=0
+Powers :: \alpha^2+\beta^2=S^2-2P,\quad \alpha^3+\beta^3=S^3-3PS
+*Newton :: aS_{n}+bS_{n-1}+cS_{n-2}=0,\quad S_n=\alpha^n+\beta^n
+- $D>0$: two real. $D=0$: equal. $D<0$: complex pair. $D$ a perfect square with rational $a,b,c$: rational roots.
+- $a+b+c=0$: one root is 1. $a-b+c=0$: one root is $-1$.
+## Graph
+@ parabola | Vertex at $-\frac{b}{2a}$
+Vertex :: \left(-\frac b{2a},\,-\frac D{4a}\right)
+*Always positive, negative :: a>0,D<0;\quad a<0,D<0
+## Where the roots are
+Both above $k$ :: D\ge0,\ af(k)>0,\ -\tfrac b{2a}>k
+$k$ between them :: af(k)<0
+Just one in $(p,q)$ :: f(p)f(q)<0
+Both in $(p,q)$ :: D\ge0,\ af(p)>0,\ af(q)>0,\ p<-\tfrac b{2a}<q
+## Two equations
+Both roots same :: \frac{a_1}{a_2}=\frac{b_1}{b_2}=\frac{c_1}{c_2}
+One root same :: (c_1a_2-c_2a_1)^2=(a_1b_2-a_2b_1)(b_1c_2-b_2c_1)
+## Cubic $ax^3+bx^2+cx+d$
+Sums :: \sum\alpha=-\frac ba,\quad \sum\alpha\beta=\frac ca,\quad \alpha\beta\gamma=-\frac da
+
+# mathematics-complex-number
+## Basics
+Powers of $i$ :: i^2=-1,\ i^3=-i,\ i^4=1;\quad \text{four in a row add to }0
+*Modulus, conjugate :: |z|=\sqrt{a^2+b^2},\quad z\bar z=|z|^2
+Real, imaginary :: \frac{z+\bar z}{2},\quad \frac{z-\bar z}{2i}
+Rules :: |z_1z_2|=|z_1||z_2|,\quad \arg(z_1z_2)=\arg z_1+\arg z_2
+Argument by quarter :: \theta,\ \pi-\theta,\ -\pi+\theta,\ -\theta
+@ argand | Length $|z|$, angle $\arg z$
+*Triangle :: \big||z_1|-|z_2|\big|\le|z_1\pm z_2|\le|z_1|+|z_2|
+Squares :: |z_1+z_2|^2+|z_1-z_2|^2=2(|z_1|^2+|z_2|^2)
+## Polar form
+Euler :: z=re^{i\theta}=r(\cos\theta+i\sin\theta)
+*De Moivre :: (\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta
+Square root of $a+ib$, $b>0$ :: \pm\left(\sqrt{\frac{|z|+a}{2}}+i\sqrt{\frac{|z|-a}{2}}\right)
+## Roots of one
+*Cube roots :: \omega=\frac{-1+i\sqrt3}{2},\quad 1+\omega+\omega^2=0,\quad \omega^3=1
+Factors :: a^3+b^3+c^3-3abc=(a+b+c)(a+b\omega+c\omega^2)(a+b\omega^2+c\omega)
+$n$th roots :: z_k=e^{2\pi ik/n},\quad \text{sum }0,\quad \text{product }(-1)^{n-1}
+## Shapes
+Circle :: |z-z_0|=r
+Equal distance :: |z-z_1|=|z-z_2|\ \text{(perpendicular bisector)}
+Ellipse, hyperbola :: |z-z_1|\pm|z-z_2|=\text{constant}
+Circle from a ratio :: \left|\frac{z-z_1}{z-z_2}\right|=k\ne1
+Turning by $\alpha$ :: \frac{z_3-z_1}{z_2-z_1}=\frac{|z_3-z_1|}{|z_2-z_1|}e^{i\alpha}
+Equilateral :: z_1^2+z_2^2+z_3^2=z_1z_2+z_2z_3+z_3z_1
+
+# mathematics-sequences-and-series
+## Arithmetic
+*Term, sum :: a_n=a+(n-1)d,\quad S_n=\frac n2[2a+(n-1)d]=\frac n2(a+l)
+From the sum :: a_n=S_n-S_{n-1}
+$a,b,c$ in AP :: 2b=a+c
+Take three, four :: a-d,a,a+d;\quad a-3d,a-d,a+d,a+3d
+## Geometric
+*Term, sum :: a_n=ar^{n-1},\quad S_n=\frac{a(r^n-1)}{r-1}
+*Endless, $|r|<1$ :: S_\infty=\frac{a}{1-r}
+$a,b,c$ in GP :: b^2=ac
+@ gp | Half, quarter, eighth, ... fill one whole
+## Means
+*Order :: AM\ge GM\ge HM,\quad GM^2=AM\cdot HM\ (\text{two numbers})
+Two numbers :: \frac{a+b}{2},\quad \sqrt{ab},\quad \frac{2ab}{a+b}
+$n$ means between $a$ and $b$ :: d=\frac{b-a}{n+1},\quad r=\left(\frac ba\right)^{1/(n+1)}
+Quadratic from means :: x^2-2Ax+G^2=0
+HP :: \text{reciprocals are in AP}
+## Special sums
+*First $n$ :: \sum n=\frac{n(n+1)}2,\quad \sum n^2=\frac{n(n+1)(2n+1)}6,\quad \sum n^3=\left[\frac{n(n+1)}2\right]^2
+Odd, even :: n^2,\quad n(n+1)
+Arithmetic × geometric, endless :: \frac{a}{1-r}+\frac{dr}{(1-r)^2}
+Breaking up :: \frac1{n(n+1)}=\frac1n-\frac1{n+1}
+Three together :: \sum\frac1{n(n+1)(n+2)}=\frac12\left[\frac12-\frac1{(n+1)(n+2)}\right]
+Factorials :: n\cdot n!=(n+1)!-n!
+- Differences in AP: $a_n=An^2+Bn+C$.
+Endless with $e$ :: e^x=1+x+\frac{x^2}{2!}+\dots,\quad \ln(1+x)=x-\frac{x^2}2+\frac{x^3}3-\dots
+
+# mathematics-permutation-combination
+## Arrange and choose
+*Arrange, choose :: {}^nP_r=\frac{n!}{(n-r)!},\quad {}^nC_r=\frac{n!}{r!(n-r)!}
+Rules :: {}^nC_r={}^nC_{n-r},\quad {}^nC_r+{}^nC_{r-1}={}^{n+1}C_r
+Ratio :: \frac{{}^nC_r}{{}^nC_{r-1}}=\frac{n-r+1}{r}
+! AND multiplies, OR adds | The whole chapter in one line.
+*With repeats :: \frac{n!}{p!\,q!\,r!}
+Around a table :: (n-1)!,\quad \text{necklace }\frac{(n-1)!}{2}
+- Always together: tie them as one. Never together: place the others first, then fill the gaps.
+@ gaps | 4 others make 5 gaps
+At least one from $n$ :: 2^n-1
+From $p$, $q$, $r$ alike :: (p+1)(q+1)(r+1)-1
+## Sharing
+*Alike things to $r$ people :: {}^{n+r-1}C_{r-1},\quad \text{each gets one: }{}^{n-1}C_{r-1}
+Different things to $r$ people :: r^n
+Into groups of $a,b,c$ :: \frac{n!}{a!\,b!\,c!} || Divide by 2! if two groups are equal in size and not named
+Derangements :: D_n=n!\left(1-\frac1{1!}+\frac1{2!}-\dots\right):\ 0,1,2,9,44
+## Counting shapes
+Diagonals :: \frac{n(n-3)}2
+Lines, triangles, $m$ points in a line :: {}^nC_2-{}^mC_2+1,\quad {}^nC_3-{}^mC_3
+Parallelograms :: {}^mC_2\cdot{}^nC_2
+Rectangles, squares in $n\times n$ :: \left[\frac{n(n+1)}2\right]^2,\quad \frac{n(n+1)(2n+1)}6
+## Numbers
+Power of prime $p$ in $n!$ :: \left[\frac np\right]+\left[\frac n{p^2}\right]+\dots
+Divisors of $p^aq^b$ :: (a+1)(b+1),\quad \text{sum }\frac{p^{a+1}-1}{p-1}\cdot\frac{q^{b+1}-1}{q-1}
+Sum of all numbers made, digits once :: (n-1)!\,(\text{digit sum})\,(11\dots1)
+
+# mathematics-binomial-theorem
+## Expansion
+*Theorem :: (x+y)^n=\sum_{r=0}^n{}^nC_r\,x^{n-r}y^r
+*General term :: T_{r+1}={}^nC_r\,x^{n-r}y^r
+@ pascal | Each number is the sum of the two above it
+Middle term :: n\text{ even: }T_{\frac n2+1};\quad n\text{ odd: two, }T_{\frac{n+1}2},T_{\frac{n+3}2}
+From the end :: r\text{th from the end}=T_{n-r+2}
+No $x$ in $\left(ax^p+\frac b{x^q}\right)^n$ :: r=\frac{np}{p+q}
+Greatest term in $(1+x)^n$ :: m=\frac{(n+1)|x|}{1+|x|},\ \ T_{[m]+1} || If $m$ is whole, $T_m$ and $T_{m+1}$ are equal
+Rational terms :: \text{both powers must be whole}
+## Sums of coefficients ($C_r={}^nC_r$)
+*All :: \sum C_r=2^n,\quad C_0+C_2+\dots=C_1+C_3+\dots=2^{n-1}
+Put $x=1$ :: \text{sum of all coefficients}
+With $r$ :: \sum rC_r=n2^{n-1},\quad \sum r^2C_r=n(n+1)2^{n-2}
+Divided :: \sum\frac{C_r}{r+1}=\frac{2^{n+1}-1}{n+1}
+*Squares :: \sum C_r^2={}^{2n}C_n
+Products :: \sum{}^mC_r\,{}^nC_{k-r}={}^{m+n}C_k
+Stick :: {}^rC_r+{}^{r+1}C_r+\dots+{}^nC_r={}^{n+1}C_{r+1}
+## Any power, $|x|<1$
+Series :: (1+x)^n=1+nx+\frac{n(n-1)}{2!}x^2+\dots
+Quick ones :: (1-x)^{-1}=\sum x^r,\quad (1-x)^{-2}=\sum(r+1)x^r
+Many terms :: \text{coefficient}=\frac{n!}{p!\,q!\,r!},\quad \text{terms in }(x_1+\dots+x_k)^n:{}^{n+k-1}C_{k-1}
+## Remainders
+- Write the base as (multiple $\pm1$): $7^{2n}=(50-1)^n$. Then only the last terms matter.
+
+# mathematics-matrices
+## Multiplying
+- $(m\times n)(n\times p)=m\times p$. Row goes into column. In general $AB\ne BA$.
+@ rowcol | Row by column
+Trace :: tr(A+B)=tr\,A+tr\,B,\quad tr(AB)=tr(BA)
+## Transpose and inverse
+*Turned round :: (AB)^T=B^TA^T,\quad (AB)^{-1}=B^{-1}A^{-1}
+! Socks then shoes: undo shoes first | Why the order turns round in $(AB)^{-1}$ and $(AB)^T$.
+*Inverse :: A^{-1}=\frac{adj\,A}{|A|},\quad A(adj\,A)=|A|I
+Two by two :: \begin{bmatrix}a&b\\c&d\end{bmatrix}^{-1}=\frac1{ad-bc}\begin{bmatrix}d&-b\\-c&a\end{bmatrix}
+## Kinds
+Symmetric, skew :: A^T=A,\quad A^T=-A || Skew: zeros on the diagonal
+*Any matrix :: A=\tfrac12(A+A^T)+\tfrac12(A-A^T)
+Orthogonal :: AA^T=I,\quad |A|=\pm1
+Idempotent, involutory, nilpotent :: A^2=A,\quad A^2=I,\quad A^k=O
+Odd skew :: |A|=0
+Count: symmetric, skew entries free :: \frac{n(n+1)}2,\quad \frac{n(n-1)}2
+## Equation of the matrix
+*Cayley–Hamilton, $2\times2$ :: A^2-(tr\,A)A+|A|I=O
+In general :: |A-\lambda I|=0\ \text{is true for }A
+Turning :: \begin{bmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{bmatrix}^n=\begin{bmatrix}\cos n\theta&-\sin n\theta\\\sin n\theta&\cos n\theta\end{bmatrix}
+Shift :: \begin{bmatrix}1&a\\0&1\end{bmatrix}^n=\begin{bmatrix}1&na\\0&1\end{bmatrix}
+If $A=I+B$, $B^k=O$ :: A^n=I+nB+\frac{n(n-1)}2B^2+\dots
+
+# mathematics-determinants
+## Value
+@ signs | Chess-board signs
+Cofactor :: C_{ij}=(-1)^{i+j}M_{ij},\quad |A|=\sum_ja_{ij}C_{ij}
+- A row with the cofactors of another row gives 0.
+- Two rows equal or in proportion: 0. Swap two rows: sign changes. $R_i\to R_i+kR_j$: no change.
+## Powers, order $n$
+*Number out :: |kA|=k^n|A|,\quad |AB|=|A||B|,\quad |A^{-1}|=\frac1{|A|}
+*Adjoint :: |adj\,A|=|A|^{n-1},\quad |adj(adj\,A)|=|A|^{(n-1)^2}
+More :: adj(AB)=adj\,B\cdot adj\,A,\quad adj(kA)=k^{n-1}adj\,A,\quad adj(adj\,A)=|A|^{n-2}A
+## Known values
+*Vandermonde :: \begin{vmatrix}1&a&a^2\\1&b&b^2\\1&c&c^2\end{vmatrix}=(a-b)(b-c)(c-a)
+With cubes :: \begin{vmatrix}1&a&a^3\\1&b&b^3\\1&c&c^3\end{vmatrix}=(a-b)(b-c)(c-a)(a+b+c)
+Round :: \begin{vmatrix}a&b&c\\b&c&a\\c&a&b\end{vmatrix}=3abc-a^3-b^3-c^3
+Area of a triangle :: \tfrac12\left|\begin{vmatrix}x_1&y_1&1\\x_2&y_2&1\\x_3&y_3&1\end{vmatrix}\right|
+Derivative :: \text{one row at a time, then add}
+## Three equations
+*Cramer :: x=\frac{\Delta_1}\Delta,\quad y=\frac{\Delta_2}\Delta,\quad z=\frac{\Delta_3}\Delta
+- $\Delta\ne0$: one answer. $\Delta=0$ and some $\Delta_i\ne0$: none. All zero: endless or none, so check.
+*All right sides 0 :: \Delta\ne0:\ \text{only }(0,0,0);\quad \Delta=0:\ \text{endless}
+
+# mathematics-trigonometric-ratios-identities
+## Basics
+*Squares :: \sin^2\theta+\cos^2\theta=1,\quad 1+\tan^2\theta=\sec^2\theta,\quad 1+\cot^2\theta=\csc^2\theta
+@ astc | All, Sin, Tan, Cos are positive
+! Add Sugar To Coffee | Quarter 1 All, 2 Sin, 3 Tan, 4 Cos positive.
+! Pandit Badri Prasad, Har Har Bole | $\sin=\frac PH$, $\cos=\frac BH$, $\tan=\frac PB$.
+Values, sin 0° to 90° :: 0,\ \tfrac12,\ \tfrac1{\sqrt2},\ \tfrac{\sqrt3}2,\ 1
+15°, 18°, 36° :: \sin15^\circ=\tfrac{\sqrt3-1}{2\sqrt2},\quad \sin18^\circ=\tfrac{\sqrt5-1}4,\quad \cos36^\circ=\tfrac{\sqrt5+1}4
+Arc, sector :: l=r\theta,\quad A=\tfrac12r^2\theta
+## Adding angles
+*sin, cos :: \sin(A\pm B)=\sin A\cos B\pm\cos A\sin B,\quad \cos(A\pm B)=\cos A\cos B\mp\sin A\sin B
+*tan :: \tan(A\pm B)=\frac{\tan A\pm\tan B}{1\mp\tan A\tan B}
+Useful :: \sin(A+B)\sin(A-B)=\sin^2A-\sin^2B
+## Twice, thrice
+*Double :: \sin2A=2\sin A\cos A=\frac{2t}{1+t^2},\quad \cos2A=\frac{1-t^2}{1+t^2}\ \ (t=\tan A)
+Again :: \cos2A=2\cos^2A-1=1-2\sin^2A
+Triple :: \sin3A=3\sin A-4\sin^3A,\quad \cos3A=4\cos^3A-3\cos A
+## Sum and product
+Sum to product :: \sin C+\sin D=2\sin\tfrac{C+D}2\cos\tfrac{C-D}2
+Cos difference :: \cos C-\cos D=-2\sin\tfrac{C+D}2\sin\tfrac{C-D}2
+Product to sum :: 2\sin A\cos B=\sin(A+B)+\sin(A-B)
+## Special
+60° trick :: \sin\theta\sin(60^\circ-\theta)\sin(60^\circ+\theta)=\tfrac14\sin3\theta || Same with cos; tan gives $\tan3\theta$
+Cos chain :: \cos A\cos2A\cdots\cos2^{n-1}A=\frac{\sin2^nA}{2^n\sin A}
+AP of angles :: \sum_{k=0}^{n-1}\sin(a+kd)=\frac{\sin(nd/2)}{\sin(d/2)}\sin\left(a+\tfrac{(n-1)d}2\right)
+If $A+B+C=\pi$ :: \sum\tan A=\prod\tan A,\quad \sum\sin2A=4\prod\sin A
+Range :: a\sin x+b\cos x\in[-\sqrt{a^2+b^2},\sqrt{a^2+b^2}]
+
+# mathematics-trigonometric-equations
+## General answers ($n\in\mathbb Z$)
+@ sineq | The line cuts the curve again and again
+*$\sin\theta=\sin\alpha$ :: \theta=n\pi+(-1)^n\alpha
+*$\cos\theta=\cos\alpha$ :: \theta=2n\pi\pm\alpha
+*$\tan\theta=\tan\alpha$ :: \theta=n\pi+\alpha
+Any square, $\sin^2,\cos^2,\tan^2$ equal :: \theta=n\pi\pm\alpha
+Zero :: \sin\theta=0:n\pi,\quad \cos\theta=0:(2n+1)\frac\pi2
+One :: \sin\theta=1:2n\pi+\frac\pi2,\quad \cos\theta=1:2n\pi
+Minus one :: \sin\theta=-1:2n\pi-\frac\pi2,\quad \cos\theta=-1:(2n+1)\pi
+## The form $a\cos\theta+b\sin\theta=c$
+*Divide by $\sqrt{a^2+b^2}$ :: \cos(\theta-\phi)=\frac{c}{\sqrt{a^2+b^2}},\quad \tan\phi=\frac ba
+Has an answer if :: |c|\le\sqrt{a^2+b^2}
+## Ways to solve
+- Make all angles and ratios the same. Factor; do not cancel a factor that can be zero.
+- After squaring, test each answer. Leave out angles where tan, sec or a denominator breaks.
+- $\sin x+\cos x=t$ gives $\sin2x=t^2-1$.
+- If the left side is at most $k$ and the right side at least $k$, both must be $k$.
+## Ranges that help
+Squares :: 0\le\sin^2x\le1,\quad \sin^2x+\csc^2x\ge2
+$\sin^4x+\cos^4x$ :: 1-\tfrac12\sin^22x\in[\tfrac12,1]
+$\sin^6x+\cos^6x$ :: 1-\tfrac34\sin^22x\in[\tfrac14,1]
+Inequality :: \sin x>k:\ \text{read the angles from the circle, then add }2n\pi
+
+# mathematics-inverse-trigonometric-functions
+## Main values
+@ arctan | $\tan^{-1}x$ stays between $\pm\frac\pi2$
+*sin, tan, cosec :: \left[-\tfrac\pi2,\tfrac\pi2\right] || Ends left out for tan; 0 left out for cosec
+*cos, cot, sec :: [0,\pi] || Ends left out for cot; $\frac\pi2$ left out for sec
+! Cos, cot and sec never go below zero | Their main values are from 0 to $\pi$.
+## Minus sign
+Comes out :: \sin^{-1}(-x)=-\sin^{-1}x,\ \text{same for tan, cosec}
+Turns to $\pi$ :: \cos^{-1}(-x)=\pi-\cos^{-1}x,\ \text{same for cot, sec}
+## Pairs
+*Partners :: \sin^{-1}x+\cos^{-1}x=\frac\pi2,\quad \tan^{-1}x+\cot^{-1}x=\frac\pi2
+Others :: \csc^{-1}x=\sin^{-1}\tfrac1x,\quad \tan^{-1}x+\tan^{-1}\tfrac1x=\frac\pi2\ (x>0)
+## Adding
+*tan, $xy<1$ :: \tan^{-1}x+\tan^{-1}y=\tan^{-1}\frac{x+y}{1-xy}
+$x,y>0$, $xy>1$ :: \pi+\tan^{-1}\frac{x+y}{1-xy}
+Difference, $xy>-1$ :: \tan^{-1}x-\tan^{-1}y=\tan^{-1}\frac{x-y}{1+xy}
+*Twice, $|x|<1$ :: 2\tan^{-1}x=\tan^{-1}\frac{2x}{1-x^2}=\sin^{-1}\frac{2x}{1+x^2}
+Twice, $x\ge0$ :: 2\tan^{-1}x=\cos^{-1}\frac{1-x^2}{1+x^2}
+sin, cos :: 2\sin^{-1}x=\sin^{-1}(2x\sqrt{1-x^2})\ \left(|x|\le\tfrac1{\sqrt2}\right)
+## Known facts
+1, 2, 3 :: \tan^{-1}1+\tan^{-1}2+\tan^{-1}3=\pi
+Halves :: \tan^{-1}\tfrac12+\tan^{-1}\tfrac13=\frac\pi4
+Undo with care :: \sin^{-1}(\sin x)=x\ \text{only in }[-\tfrac\pi2,\tfrac\pi2]
+Long sums :: \tan^{-1}\frac{1}{1+n+n^2}=\tan^{-1}(n+1)-\tan^{-1}n
+
+# mathematics-properties-of-triangles
+## Main rules
+@ triangle | Side $a$ is opposite angle $A$
+*Sine rule :: \frac a{\sin A}=\frac b{\sin B}=\frac c{\sin C}=2R
+*Cosine rule :: \cos A=\frac{b^2+c^2-a^2}{2bc}
+Projection :: a=b\cos C+c\cos B
+Tangent rule :: \tan\frac{B-C}2=\frac{b-c}{b+c}\cot\frac A2
+## Half angles, $s=\frac{a+b+c}2$
+sin, cos :: \sin\frac A2=\sqrt{\frac{(s-b)(s-c)}{bc}},\quad \cos\frac A2=\sqrt{\frac{s(s-a)}{bc}}
+tan :: \tan\frac A2=\sqrt{\frac{(s-b)(s-c)}{s(s-a)}}=\frac{\Delta}{s(s-a)}
+## Area
+*Area :: \Delta=\tfrac12bc\sin A=\sqrt{s(s-a)(s-b)(s-c)}
+Others :: \Delta=\frac{abc}{4R}=rs=2R^2\sin A\sin B\sin C
+## Circles
+*Outer, inner radius :: R=\frac{abc}{4\Delta},\quad r=\frac\Delta s=4R\sin\tfrac A2\sin\tfrac B2\sin\tfrac C2
+Outside touching :: r_1=\frac{\Delta}{s-a}=s\tan\frac A2,\quad r_1+r_2+r_3-r=4R
+Reciprocals :: \frac1r=\frac1{r_1}+\frac1{r_2}+\frac1{r_3}
+Centres apart :: OI^2=R^2-2Rr,\quad R\ge2r
+Right angle at $C$ :: R=\frac c2,\quad r=\frac{a+b-c}2
+## Lines inside
+Median :: m_a=\tfrac12\sqrt{2b^2+2c^2-a^2}
+Bisector :: t_a=\frac{2bc}{b+c}\cos\frac A2,\quad \text{cuts }a\text{ in }c:b
+Orthocentre :: HA=2R\cos A,\quad HD=2R\cos B\cos C
+Cos sum :: \cos A+\cos B+\cos C=1+\frac rR\le\frac32
+
+# mathematics-heights-and-distances
+## Looking up and down
+@ tower | Up from the ground, down from the top: the same angle
+*Tower :: h=d\tan\theta
+Kite, ladder :: h=l\sin\theta,\quad d=l\cos\theta
+! Pandit Badri Prasad, Har Har Bole | $\sin=\frac PH$, $\cos=\frac BH$, $\tan=\frac PB$.
+Values of tan :: 30^\circ:\tfrac1{\sqrt3},\quad 45^\circ:1,\quad 60^\circ:\sqrt3
+## Two angles, one line
+*Walking $x$ nearer, $\alpha$ to $\beta$ :: h=\frac{x}{\cot\alpha-\cot\beta}
+Two sides of the tower :: d=h(\cot\alpha+\cot\beta)
+Angles make 90°, distances $a,b$ :: h=\sqrt{ab}
+30° then 60° :: \text{walk}=2\times\text{distance left}
+## Two objects
+Flag $p$ on a tower, angles $\alpha$ (foot), $\beta$ (top) :: h=\frac{p\tan\alpha}{\tan\beta-\tan\alpha}
+Two poles $a,b$: lines from top to foot cross at :: \frac{ab}{a+b}
+Cloud and its image in a lake :: H=\frac{h(\tan\beta+\tan\alpha)}{\tan\beta-\tan\alpha} || Seen from height $h$: up $\alpha$, down $\beta$
+## Dividing a triangle
+*m–n rule, $BD:DC=m:n$ :: (m+n)\cot\theta=m\cot\alpha-n\cot\beta
+With base angles :: (m+n)\cot\theta=n\cot B-m\cot C
+- Three points in a line see the same top: use $\cot$ and the cosine rule for the middle point.
+- Same angle from all corners: the foot is the circumcentre.
+
+# mathematics-straight-lines
+## Points
+Distance, mid-point :: \sqrt{(x_2-x_1)^2+(y_2-y_1)^2},\quad \left(\frac{x_1+x_2}2,\frac{y_1+y_2}2\right)
+*Dividing $m:n$ :: \left(\frac{mx_2+nx_1}{m+n},\frac{my_2+ny_1}{m+n}\right)
+Area :: \tfrac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|
+Centroid, incentre :: \frac{\sum x}3,\quad \frac{ax_1+bx_2+cx_3}{a+b+c}
+@ euler | $G$ divides $HO$ as 2 : 1
+## Line
+*Forms :: y=mx+c,\quad y-y_1=m(x-x_1),\quad \frac xa+\frac yb=1
+Normal form :: x\cos\alpha+y\sin\alpha=p
+Going $r$ along it :: x=x_1+r\cos\theta,\quad y=y_1+r\sin\theta
+*Angle :: \tan\theta=\left|\frac{m_1-m_2}{1+m_1m_2}\right|
+Parallel, perpendicular :: m_1=m_2,\quad m_1m_2=-1
+*Point to line :: \frac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}
+Parallel lines apart :: \frac{|c_1-c_2|}{\sqrt{a^2+b^2}}
+*Foot, mirror image :: \frac{x-x_1}a=\frac{y-y_1}b=-k\,\frac{ax_1+by_1+c}{a^2+b^2} || $k=1$ foot, $k=2$ image
+Family :: L_1+\lambda L_2=0
+Angle bisectors :: \frac{a_1x+b_1y+c_1}{\sqrt{a_1^2+b_1^2}}=\pm\frac{a_2x+b_2y+c_2}{\sqrt{a_2^2+b_2^2}}
+- Make both $c$ positive: $+$ gives the bisector with the origin; $a_1a_2+b_1b_2>0$ means that one is obtuse.
+## Two lines together, $ax^2+2hxy+by^2=0$
+Slopes :: m_1+m_2=-\frac{2h}b,\quad m_1m_2=\frac ab
+Angle :: \tan\theta=\left|\frac{2\sqrt{h^2-ab}}{a+b}\right|
+Bisectors :: \frac{x^2-y^2}{a-b}=\frac{xy}h
+Is it two lines? :: abc+2fgh-af^2-bg^2-ch^2=0
+
+# mathematics-circle
+## Equation
+*Centre $(h,k)$ :: (x-h)^2+(y-k)^2=r^2
+*General :: x^2+y^2+2gx+2fy+c=0,\quad \text{centre }(-g,-f),\quad r=\sqrt{g^2+f^2-c}
+Ends of a diameter :: (x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0
+Cut on the axes :: 2\sqrt{g^2-c},\quad 2\sqrt{f^2-c}
+Touches $x$-axis, $y$-axis :: g^2=c,\quad f^2=c
+## Tangent and chord
+@ tangent | Radius meets the tangent at 90°
+*Tangent at a point ($T=0$) :: xx_1+yy_1+g(x+x_1)+f(y+y_1)+c=0
+Slope $m$, $x^2+y^2=a^2$ :: y=mx\pm a\sqrt{1+m^2}
+Length of tangent :: \sqrt{S_1}
+*Chord at distance $p$ :: 2\sqrt{r^2-p^2}
+Chord of contact, chord with mid-point :: T=0,\quad T=S_1
+Pair of tangents :: SS_1=T^2
+Angle between tangents :: 2\tan^{-1}\frac{r}{\sqrt{S_1}}
+Length of chord of contact :: \frac{2rL}{\sqrt{r^2+L^2}}
+See it at 90° (director) :: x^2+y^2=2a^2
+## Two circles, centres $d$ apart
+- Apart: $d>r_1+r_2$, 4 tangents. Touch outside: 3. Cut: 2. Touch inside, $d=|r_1-r_2|$: 1. Inside: 0.
+*Common chord :: S_1-S_2=0
+Cut at 90° :: 2g_1g_2+2f_1f_2=c_1+c_2
+Common tangent, outer, inner :: \sqrt{d^2-(r_1-r_2)^2},\quad \sqrt{d^2-(r_1+r_2)^2}
+Family :: S+\lambda L=0,\quad S_1+\lambda S_2=0
+Secants :: PA\cdot PB=PT^2=S_1
+
+# mathematics-parabola
+## $y^2=4ax$
+@ parabola2 | Any point is equally far from $S$ and the line
+*Focus, directrix :: S(a,0),\quad x=-a,\quad e=1
+Latus rectum :: 4a,\quad \text{ends }(a,\pm2a)
+Distance to focus :: SP=x_1+a
+*Point $t$ :: (at^2,2at)
+Others :: x^2=4ay:\ S(0,a),\ y=-a
+## Tangent
+*At a point :: yy_1=2a(x+x_1),\quad ty=x+at^2
+*Slope $m$ :: y=mx+\frac am,\quad \text{touches at }\left(\frac a{m^2},\frac{2a}m\right)
+Two tangents meet :: \big(at_1t_2,\ a(t_1+t_2)\big)
+Three facts :: \text{at }90^\circ\text{ they meet on the directrix;}\ \text{foot from }S\text{ is on }x=0
+## Normal
+*At $t$ :: y=-tx+2at+at^3
+Slope $m$ :: y=mx-2am-am^3
+Meets again :: t_2=-t_1-\frac2{t_1}
+Three from one point :: m_1+m_2+m_3=0
+## Chord
+Joining $t_1,t_2$ :: (t_1+t_2)y=2x+2at_1t_2
+*Through the focus :: t_1t_2=-1,\quad \text{length}=a\left(t+\frac1t\right)^2=4a\csc^2\theta
+Parts of it :: \frac1{SP}+\frac1{SQ}=\frac1a
+Mid-point $(h,k)$ :: T=S_1
+90° at the vertex :: t_1t_2=-4
+Light :: \text{comes along the axis, goes to the focus}
+
+# mathematics-ellipse
+## $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$, $a>b$
+@ ellipse2 | $SP+S'P=2a$ always
+*Eccentricity :: b^2=a^2(1-e^2),\quad e=\sqrt{1-\frac{b^2}{a^2}}
+Foci, directrices :: (\pm ae,0),\quad x=\pm\frac ae
+*Latus rectum :: \frac{2b^2}a
+Distances :: SP=a-ex_1,\quad S'P=a+ex_1,\quad SP+S'P=2a
+Point :: (a\cos\theta,b\sin\theta)
+Area :: \pi ab
+- If $b>a$: foci $(0,\pm be)$ and $e=\sqrt{1-\frac{a^2}{b^2}}$.
+## Tangent and normal
+*At a point :: \frac{xx_1}{a^2}+\frac{yy_1}{b^2}=1,\quad \frac xa\cos\theta+\frac yb\sin\theta=1
+*Slope $m$ :: y=mx\pm\sqrt{a^2m^2+b^2}
+Normal :: \frac{a^2x}{x_1}-\frac{b^2y}{y_1}=a^2-b^2
+Normal, $\theta$ :: ax\sec\theta-by\csc\theta=a^2-b^2
+*Seen at 90° (director circle) :: x^2+y^2=a^2+b^2
+Feet from foci on a tangent :: \text{lie on }x^2+y^2=a^2;\quad p_1p_2=b^2
+## Chords
+Mid-point :: T=S_1,\quad \text{slope}=-\frac{b^2h}{a^2k}
+Conjugate diameters :: m_1m_2=-\frac{b^2}{a^2}
+Parts of a focal chord :: \frac1{SP}+\frac1{SQ}=\frac{2a}{b^2}
+Largest rectangle inside :: 2ab
+- Light from one focus goes to the other.
+
+# mathematics-hyperbola
+## $\frac{x^2}{a^2}-\frac{y^2}{b^2}=1$
+@ hyperbola2 | The arms come close to the dashed lines
+*Eccentricity :: b^2=a^2(e^2-1),\quad e=\sqrt{1+\frac{b^2}{a^2}}
+Foci, directrices :: (\pm ae,0),\quad x=\pm\frac ae
+Latus rectum :: \frac{2b^2}a
+*Distances :: |SP-S'P|=2a
+Point :: (a\sec\theta,b\tan\theta)
+*Asymptotes :: y=\pm\frac bax,\quad \text{angle }2\tan^{-1}\frac ba
+## Tangent and normal
+At a point :: \frac{xx_1}{a^2}-\frac{yy_1}{b^2}=1,\quad \frac xa\sec\theta-\frac yb\tan\theta=1
+*Slope $m$ :: y=mx\pm\sqrt{a^2m^2-b^2}
+Normal :: \frac{a^2x}{x_1}+\frac{b^2y}{y_1}=a^2+b^2
+Director circle :: x^2+y^2=a^2-b^2\ (a>b)
+! Ellipse to hyperbola: turn $b^2$ into $-b^2$ | Every formula follows, tangent and director circle too.
+## Conjugate and rectangular
+Conjugate :: \frac{y^2}{b^2}-\frac{x^2}{a^2}=1,\quad \frac1{e_1^2}+\frac1{e_2^2}=1
+Rectangular, $a=b$ :: e=\sqrt2
+*$xy=c^2$ :: \left(ct,\frac ct\right)
+Tangent, normal at $t$ :: x+t^2y=2ct,\quad t^3x-ty=c(t^4-1)
+Normal meets again :: t_1^3t_2=-1
+Triangle with asymptotes :: \text{area}=ab,\ \text{and}\ 2c^2\ \text{for }xy=c^2
+Mid-point chord :: T=S_1
+
+# mathematics-limits
+## Standard limits
+*sin, tan :: \lim_{x\to0}\frac{\sin x}x=\lim_{x\to0}\frac{\tan x}x=1
+cos :: \lim_{x\to0}\frac{1-\cos x}{x^2}=\frac12
+*Powers :: \lim_{x\to a}\frac{x^n-a^n}{x-a}=na^{n-1}
+e and log :: \lim_{x\to0}\frac{e^x-1}x=1,\quad \frac{a^x-1}x\to\ln a,\quad \frac{\ln(1+x)}x\to1
+*One to the endless :: \lim f^g=e^{\lim g(f-1)}\quad(f\to1,\ g\to\infty)
+Basic :: \lim_{x\to0}(1+x)^{1/x}=\lim_{n\to\infty}\left(1+\frac1n\right)^n=e
+## Series near 0
+*sin, tan :: \sin x=x-\frac{x^3}6+\dots,\quad \tan x=x+\frac{x^3}3+\dots
+cos, e :: \cos x=1-\frac{x^2}2+\frac{x^4}{24}-\dots,\quad e^x=1+x+\frac{x^2}2+\dots
+log, inverse :: \ln(1+x)=x-\frac{x^2}2+\dots,\quad \sin^{-1}x=x+\frac{x^3}6+\dots,\quad \tan^{-1}x=x-\frac{x^3}3+\dots
+## Ways
+@ limit | It matters where the curve goes, not the point itself
+*L'Hôpital :: \frac00,\frac\infty\infty:\quad \lim\frac fg=\lim\frac{f'}{g'}
+Exists if :: \lim_{x\to a^-}f=\lim_{x\to a^+}f
+Squeeze :: g\le f\le h,\ g,h\to L\Rightarrow f\to L
+$x\to\infty$, fraction :: \text{divide by the highest power}
+Who grows quicker :: \ln x\ll x^n\ll a^x\ll x!
+Greatest integer :: \lim_{n\to\infty}\frac{[nx]}n=x
+Sum to integral :: \lim_{n\to\infty}\frac1n\sum f\left(\frac rn\right)=\int_0^1f(x)\,dx
+- Seven unclear forms: $\frac00,\ \frac\infty\infty,\ 0\cdot\infty,\ \infty-\infty,\ 1^\infty,\ 0^0,\ \infty^0$.
+
+# mathematics-continuity-and-differentiability
+## Continuous
+*At $a$ :: \lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=f(a)
+@ corner | Gap, corner, smooth
+- $[x]$ breaks at whole numbers. Sum, product and chain of continuous functions are continuous.
+In-between value :: f(a)f(b)<0\Rightarrow\text{a root in }(a,b)
+## Differentiable
+*Both sides :: \lim_{h\to0^+}\frac{f(a+h)-f(a)}h=\lim_{h\to0^+}\frac{f(a)-f(a-h)}h
+- Differentiable means continuous; the other way need not be true.
+- No derivative at a corner, a break or an upright tangent. $|x-a|$ has a corner at $a$.
+*$(x-a)|x-a|$ :: \text{smooth at }a
+Count corners of $|g(x)|$ :: \text{where }g=0\text{ and }g'\ne0
+$x^n\sin\frac1x$ at 0 :: n>0\ \text{continuous},\quad n>1\ \text{differentiable}
+Max or min of two :: \text{check where the curves cross}
+## Named theorems
+*Rolle :: f(a)=f(b)\Rightarrow f'(c)=0
+*Lagrange :: f'(c)=\frac{f(b)-f(a)}{b-a}
+! Rolle is Lagrange with level ends | Both need: continuous on $[a,b]$, differentiable in $(a,b)$.
+## From an equation
+$f(x+y)=f(x)+f(y)$ :: f'(x)=f'(0),\quad f=kx
+$f(x+y)=f(x)f(y)$ :: f'(x)=f'(0)f(x),\quad f=e^{kx}
+Two pieces to join at $a$ :: f_1(a)=f_2(a),\quad f_1'(a)=f_2'(a)
+
+# mathematics-differentiation
+## Table
+*Powers, e, log :: (x^n)'=nx^{n-1},\quad (e^x)'=e^x,\quad (a^x)'=a^x\ln a,\quad (\ln x)'=\frac1x
+*sin, cos, tan :: \cos x,\quad -\sin x,\quad \sec^2x
+cot, sec, cosec :: -\csc^2x,\quad \sec x\tan x,\quad -\csc x\cot x
+! Co- words carry minus | cos, cot, cosec and their inverses: the derivative has a minus.
+$\sin^{-1}x$, $\tan^{-1}x$ :: \frac1{\sqrt{1-x^2}},\quad \frac1{1+x^2}
+$\sec^{-1}x$ :: \frac1{|x|\sqrt{x^2-1}}
+$|x|$ :: \frac{|x|}x\ (x\ne0)
+## Rules
+@ secant | Slope of the chord becomes slope of the tangent
+First rule :: f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h
+*Product, quotient :: (uv)'=u'v+uv',\quad \left(\frac uv\right)'=\frac{u'v-uv'}{v^2}
+*Chain :: \frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}
+With $t$ :: \frac{dy}{dx}=\frac{y'(t)}{x'(t)},\quad \frac{d^2y}{dx^2}=\frac{d}{dt}\left(\frac{dy}{dx}\right)\Big/\frac{dx}{dt}
+Hidden $y$, $f(x,y)=0$ :: \frac{dy}{dx}=-\frac{f_x}{f_y}
+Power over power :: (u^v)'=u^v\left(v'\ln u+\frac{vu'}u\right)
+Inverse :: (f^{-1})'(f(a))=\frac1{f'(a)}
+*Of an integral :: \frac d{dx}\int_{g(x)}^{h(x)}f(t)\,dt=f(h)h'-f(g)g'
+Leibniz :: (uv)_n=\sum{}^nC_r\,u_{n-r}v_r
+## Short ways
+Endless root, $y=\sqrt{f+y}$ :: y'=\frac{f'}{2y-1}
+Put $x=\tan\theta$ for :: \tfrac{2x}{1+x^2},\ \tfrac{1-x^2}{1+x^2},\ \tfrac{2x}{1-x^2}
+Put $x=\cos2\theta$ for :: \sqrt{\tfrac{1-x}{1+x}}
+
+# mathematics-application-of-derivatives
+## Rate and small change
+Rate :: \frac{dy}{dt}=\frac{dy}{dx}\cdot\frac{dx}{dt}
+Near $x$ :: f(x+h)\approx f(x)+hf'(x)
+## Tangent and normal
+*Tangent, normal :: y-y_1=m(x-x_1),\quad y-y_1=-\frac1m(x-x_1)
+Angle of two curves :: \tan\theta=\left|\frac{m_1-m_2}{1+m_1m_2}\right|
+Lengths: tangent, normal :: \left|\frac{y\sqrt{1+m^2}}m\right|,\quad |y|\sqrt{1+m^2}
+Below them: subtangent, subnormal :: \left|\frac ym\right|,\quad |ym|
+## Up and down
+*Rising, falling :: f'(x)>0,\quad f'(x)<0
+@ maxmin | Level tangent at top and bottom
+*Highest, lowest :: f'=0;\quad f''<0\ \text{max},\quad f''>0\ \text{min}
+First test :: f':+\to-\ \text{max},\quad -\to+\ \text{min}
+On $[a,b]$ :: \text{compare }f(a),f(b)\text{ and all turning points}
+Bends :: f''>0\ \text{cup},\quad f''<0\ \text{cap},\quad \text{change: inflection}
+! Cup holds water: $f''>0$ and a lowest point | Cap throws it: $f''<0$ and a highest point.
+## Best shapes
+Fixed sum, largest product :: x=y
+Cylinder in a sphere :: h=\frac{2R}{\sqrt3}
+Cone in a sphere :: h=\frac{4R}3
+Cylinder in a cone :: h_{cyl}=\frac H3
+Closed can, least metal :: h=2r
+Open box, square base :: h=\frac x2
+Box from a square sheet $a$ :: \text{cut }\frac a6
+## Theorems
+Rolle, Lagrange :: f'(c)=0,\quad f'(c)=\frac{f(b)-f(a)}{b-a}
+
+# mathematics-indefinite-integration
+## Table (add $+C$)
+*Power, log :: \int x^n=\frac{x^{n+1}}{n+1},\quad \int\frac1x=\ln|x|,\quad \int a^x=\frac{a^x}{\ln a}
+tan, cot :: \ln|\sec x|,\quad \ln|\sin x|
+sec, cosec :: \ln|\sec x+\tan x|,\quad \ln|\csc x-\cot x|
+Squares :: \int\sec^2x=\tan x,\quad \int\csc^2x=-\cot x
+## With $a^2$ and $x^2$
+@ tri | Draw the triangle, read the substitution
+*Fractions :: \int\frac{dx}{x^2+a^2}=\frac1a\tan^{-1}\frac xa,\quad \int\frac{dx}{x^2-a^2}=\frac1{2a}\ln\left|\frac{x-a}{x+a}\right|
+*Roots below :: \int\frac{dx}{\sqrt{a^2-x^2}}=\sin^{-1}\frac xa,\quad \int\frac{dx}{\sqrt{x^2\pm a^2}}=\ln|x+\sqrt{x^2\pm a^2}|
+Root above :: \int\sqrt{a^2-x^2}=\frac x2\sqrt{a^2-x^2}+\frac{a^2}2\sin^{-1}\frac xa
+Root above :: \int\sqrt{x^2\pm a^2}=\frac x2\sqrt{x^2\pm a^2}\pm\frac{a^2}2\ln|x+\sqrt{x^2\pm a^2}|
+## Ways
+*By parts :: \int uv=u\int v-\int\left(u'\int v\right)
+! ILATE | Take as first: Inverse, Log, Algebra, Trig, Exponential.
+*With $e^x$ :: \int e^x[f(x)+f'(x)]dx=e^xf(x)
+With $e^{ax}$ :: \int e^{ax}\sin bx=\frac{e^{ax}}{a^2+b^2}(a\sin bx-b\cos bx)
+Cos :: \int e^{ax}\cos bx=\frac{e^{ax}}{a^2+b^2}(a\cos bx+b\sin bx)
+Top is the derivative :: \int\frac{f'}f=\ln|f|,\quad \int\frac{f'}{\sqrt f}=2\sqrt f
+Partial fractions :: \frac{px+q}{(x-a)(x-b)}=\frac A{x-a}+\frac B{x-b}
+## What to put
+- $\frac1{a+b\sin^2x}$: divide by $\cos^2x$, put $\tan x=t$. $\frac1{a+b\cos x}$: put $\tan\frac x2=t$.
+- $\frac{x^2\pm1}{x^4+kx^2+1}$: divide by $x^2$, put $x\mp\frac1x=t$.
+- $\frac1{(ax+b)\sqrt{px+q}}$: put $px+q=t^2$. $\frac1{(ax+b)\sqrt{\text{quadratic}}}$: put $ax+b=\frac1t$.
+- $\sin^mx\cos^nx$: odd power gives $t$ to the other one; $m+n$ even and negative: $\tan x=t$.
+
+# mathematics-definite-integration
+## Properties
+*Main :: \int_a^bf=F(b)-F(a),\quad \int_a^bf=-\int_b^af
+*King :: \int_a^bf(x)dx=\int_a^bf(a+b-x)dx
+! Add the two and halve | When $f(x)+f(a+b-x)=k$, the answer is $\frac{k(b-a)}2$.
+So :: \int_a^b\frac{f(x)}{f(x)+f(a+b-x)}dx=\frac{b-a}2
+@ evenodd | Even: twice one side. Odd: cancels
+*Even, odd :: \int_{-a}^af=2\int_0^af,\quad 0
+Up to $2a$ :: \int_0^{2a}f=2\int_0^af\ \text{if }f(2a-x)=f(x),\quad 0\ \text{if }-f(x)
+*Period $T$ :: \int_0^{nT}f=n\int_0^Tf,\quad \int_a^{a+T}f=\int_0^Tf
+## Known answers
+*Wallis :: \int_0^{\pi/2}\sin^nx\,dx=\frac{(n-1)(n-3)\cdots}{n(n-2)\cdots}\times\left(\frac\pi2\ \text{if }n\text{ even}\right)
+Log :: \int_0^{\pi/2}\ln\sin x\,dx=-\frac\pi2\ln2
+Log of tan :: \int_0^{\pi/4}\ln(1+\tan x)dx=\frac\pi8\ln2
+$e^x$ below :: \int_{-a}^a\frac{f(x)}{1+e^x}dx=\int_0^af(x)dx\ (f\ \text{even})
+## Tools
+*Leibniz :: \frac d{dx}\int_{g}^{h}f(t)dt=f(h)h'-f(g)g'
+Sum to integral :: \lim_{n\to\infty}\frac1n\sum_{r=1}^{kn}f\left(\frac rn\right)=\int_0^kf(x)dx
+Limits on size :: m(b-a)\le\int_a^bf\le M(b-a)
+Average :: \frac1{b-a}\int_a^bf
+- $|f|$ or $[f]$: break at each zero or jump.
+Part values :: \int_0^n[x]dx=\frac{n(n-1)}2,\quad \int_0^n\{x\}dx=\frac n2
+Inverse :: \int_a^bf+\int_{f(a)}^{f(b)}f^{-1}=bf(b)-af(a)
+
+# mathematics-area-under-curves
+## Basic
+@ area | Upper minus lower, from crossing to crossing
+*With $x$-axis, $y$-axis :: \int_a^b|y|\,dx,\quad \int_c^d|x|\,dy
+*Between curves :: \int_a^b(y_{up}-y_{low})\,dx
+- Draw first. Find where they meet. Use symmetry. Slice along $y$ if that needs fewer pieces.
+## Ready answers
+Circle, ellipse :: \pi a^2,\quad \pi ab
+*$y^2=4ax$ and latus rectum :: \frac{8a^2}3
+*$y^2=4ax$ and $x^2=4by$ :: \frac{16ab}3
+$y^2=4ax$ and $y=mx$ :: \frac{8a^2}{3m^3}
+Parabola and a chord, roots $\alpha,\beta$ :: \frac{|a|}6|\alpha-\beta|^3=\frac{D^{3/2}}{6a^2}
+Parabola's arch :: \tfrac23\times\text{base}\times\text{height}
+One arch of $\sin ax$ :: \frac2a
+$|x|+|y|=a$ :: 2a^2
+$\sqrt x+\sqrt y=\sqrt a$ with axes :: \frac{a^2}6
+Ellipse and its chord $\frac xa+\frac yb=1$ :: \frac{ab}4(\pi-2)
+Circle's segment, angle $\theta$ :: \tfrac12r^2(\theta-\sin\theta)
+## Ways
+Inequalities $y\ge f$, $y\le g$ :: \text{shade both, take the common part}
+Least area with a line through a point :: A=f(m),\quad \frac{dA}{dm}=0
+$f$ and $f^{-1}$ :: 2\times\text{area between }f\text{ and }y=x
+Curve with a letter $a$ :: \text{area}=\text{given}\Rightarrow a
+Shift, turn :: \text{area does not change}
+
+# mathematics-differential-equations
+## Words
+- Order: highest derivative. Degree: its power, once roots and fractions are cleared; not defined if inside sin, log, $e$.
+Curves with $n$ free letters :: \text{order }n
+## Ways
+*Separate :: f(y)\,dy=g(x)\,dx
+Line inside, $f(ax+by+c)$ :: \text{put }ax+by+c=t
+*Homogeneous, $\frac{dy}{dx}=F\left(\frac yx\right)$ :: y=vx,\quad x\frac{dv}{dx}=F(v)-v
+@ family | One equation, a family of curves
+*Linear, $\frac{dy}{dx}+Py=Q$ :: IF=e^{\int P\,dx},\quad y\cdot IF=\int Q\cdot IF\,dx
+Linear in $x$ :: \frac{dx}{dy}+Px=Q,\quad IF=e^{\int P\,dy}
+Bernoulli, $\frac{dy}{dx}+Py=Qy^n$ :: y^{1-n}=t
+Exact pieces :: d(xy)=x\,dy+y\,dx,\quad d\left(\frac yx\right)=\frac{x\,dy-y\,dx}{x^2}
+More :: d\left(\tan^{-1}\frac yx\right)=\frac{x\,dy-y\,dx}{x^2+y^2},\quad d\left(\tfrac12\ln(x^2+y^2)\right)=\frac{x\,dx+y\,dy}{x^2+y^2}
+! IF is the key: multiply, and the left side closes | Left side becomes the derivative of $y\cdot IF$.
+## Uses
+*Growth, decay :: \frac{dN}{dt}=kN\Rightarrow N=N_0e^{kt}
+Cooling :: \frac{dT}{dt}=-k(T-T_0)\Rightarrow T=T_0+Ce^{-kt}
+Curves at 90° to a family :: \frac{dy}{dx}\to-\frac{dx}{dy}
+Tangent meets axes :: \left(x-\frac y{y'},0\right),\quad (0,\,y-xy')
+Integral given :: \text{differentiate both sides first}
+
+# mathematics-vector-algebra
+## Basics
+Length, unit :: |\vec a|=\sqrt{a_1^2+a_2^2+a_3^2},\quad \hat a=\frac{\vec a}{|\vec a|}
+Dividing $m:n$ :: \frac{m\vec b+n\vec a}{m+n}
+In a line :: \vec a=\lambda\vec b
+## Dot
+*Dot :: \vec a\cdot\vec b=|\vec a||\vec b|\cos\theta=a_1b_1+a_2b_2+a_3b_3
+Projection of $\vec a$ on $\vec b$ :: \frac{\vec a\cdot\vec b}{|\vec b|}
+*Square :: |\vec a\pm\vec b|^2=|\vec a|^2+|\vec b|^2\pm2\vec a\cdot\vec b
+Three :: |\vec a+\vec b+\vec c|^2=\sum|\vec a|^2+2(\vec a\cdot\vec b+\vec b\cdot\vec c+\vec c\cdot\vec a)
+## Cross
+@ cross | Right hand: $\vec a$ to $\vec b$, thumb along $\vec a\times\vec b$
+*Cross :: |\vec a\times\vec b|=|\vec a||\vec b|\sin\theta,\quad \vec a\times\vec b=\begin{vmatrix}\hat i&\hat j&\hat k\\a_1&a_2&a_3\\b_1&b_2&b_3\end{vmatrix}
+Area: triangle, parallelogram :: \tfrac12|\vec a\times\vec b|,\quad |\vec a\times\vec b|=\tfrac12|\vec d_1\times\vec d_2|
+*Lagrange :: |\vec a\times\vec b|^2+(\vec a\cdot\vec b)^2=|\vec a|^2|\vec b|^2
+Perpendicular to both :: \pm\frac{\vec a\times\vec b}{|\vec a\times\vec b|}
+## Three vectors
+*Box :: [\vec a\,\vec b\,\vec c]=\vec a\cdot(\vec b\times\vec c)=\text{volume} || Zero if they lie in one plane
+Tetrahedron :: V=\tfrac16[\vec a\,\vec b\,\vec c]
+Sums :: [\vec a+\vec b,\ \vec b+\vec c,\ \vec c+\vec a]=2[\vec a\,\vec b\,\vec c]
+Crosses :: [\vec a\times\vec b,\ \vec b\times\vec c,\ \vec c\times\vec a]=[\vec a\,\vec b\,\vec c]^2
+*Triple cross :: \vec a\times(\vec b\times\vec c)=(\vec a\cdot\vec c)\vec b-(\vec a\cdot\vec b)\vec c
+! BAC minus CAB | $\vec b(\vec a\cdot\vec c)-\vec c(\vec a\cdot\vec b)$.
+
+# mathematics-three-dimensional-geometry
+## Direction
+*Direction cosines :: l^2+m^2+n^2=1,\quad \sin^2\alpha+\sin^2\beta+\sin^2\gamma=2
+From ratios :: l=\frac a{\sqrt{a^2+b^2+c^2}}
+Angle :: \cos\theta=\frac{a_1a_2+b_1b_2+c_1c_2}{\sqrt{\sum a_1^2}\sqrt{\sum a_2^2}}
+## Line
+*Line :: \frac{x-x_1}a=\frac{y-y_1}b=\frac{z-z_1}c=\lambda,\quad \vec r=\vec a+\lambda\vec b
+Foot from a point :: \text{take }(x_1+a\lambda,\dots),\ \text{make the dot product }0
+Point to line :: d=\frac{|(\vec p-\vec a)\times\vec b|}{|\vec b|}
+@ skew | Shortest join is at 90° to both
+*Skew lines :: d=\frac{|(\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)|}{|\vec b_1\times\vec b_2|} || Zero: they meet
+Parallel lines :: d=\frac{|(\vec a_2-\vec a_1)\times\vec b|}{|\vec b|}
+## Plane
+*Forms :: ax+by+cz+d=0,\quad \vec r\cdot\vec n=p,\quad \frac xa+\frac yb+\frac zc=1
+Through three points :: [\vec r-\vec a,\ \vec b-\vec a,\ \vec c-\vec a]=0
+*Point to plane :: \frac{|ax_1+by_1+cz_1+d|}{\sqrt{a^2+b^2+c^2}}
+Parallel planes :: \frac{|d_1-d_2|}{\sqrt{a^2+b^2+c^2}}
+Foot, image :: \frac{x-x_1}a=\frac{y-y_1}b=\frac{z-z_1}c=-k\,\frac{ax_1+by_1+cz_1+d}{a^2+b^2+c^2} || $k=1$ foot, $k=2$ image
+Plane through the meeting line :: P_1+\lambda P_2=0
+Angle: two planes, line and plane :: \cos\theta=\frac{|\vec n_1\cdot\vec n_2|}{|\vec n_1||\vec n_2|},\quad \sin\theta=\frac{|\vec b\cdot\vec n|}{|\vec b||\vec n|}
+Meeting line goes along :: \vec n_1\times\vec n_2
+Lines in one plane :: (\vec a_2-\vec a_1)\cdot(\vec b_1\times\vec b_2)=0
+Sphere (NDA) :: x^2+y^2+z^2+2ux+2vy+2wz+d=0,\ r=\sqrt{u^2+v^2+w^2-d}
+
+# mathematics-probability
+## Basics
+*Or :: P(A\cup B)=P(A)+P(B)-P(A\cap B)
+Not :: P(\bar A)=1-P(A)
+Only one of two :: P(A)+P(B)-2P(A\cap B)
+None :: P(\bar A\cap\bar B)=1-P(A\cup B)
+Odds $a:b$ for :: P=\frac a{a+b}
+! “At least one” is one minus none | $P=1-P(\text{none})$: saves most of the work.
+## Given that
+*Conditional :: P(A|B)=\frac{P(A\cap B)}{P(B)}
+*Free of each other :: P(A\cap B)=P(A)P(B)
+Cannot both happen :: P(A\cap B)=0
+@ tree | Multiply along a branch, add the branches
+Total :: P(E)=\sum P(A_i)P(E|A_i)
+*Bayes :: P(A_i|E)=\frac{P(A_i)P(E|A_i)}{\sum P(A_j)P(E|A_j)}
+## Random variable
+*Mean, variance :: \mu=\sum x_ip_i,\quad \sigma^2=\sum x_i^2p_i-\mu^2,\quad \sum p_i=1
+Scaled :: E(aX+b)=aE(X)+b,\quad Var(aX+b)=a^2Var(X)
+*Binomial :: P(X=r)={}^nC_rp^rq^{n-r},\quad \mu=np,\quad \sigma^2=npq
+Most likely value :: [(n+1)p]
+Poisson :: P(r)=\frac{e^{-\lambda}\lambda^r}{r!}
+First success at $r$ :: q^{r-1}p
+## Counting aids
+- Two dice, sum 2 to 12: 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1 ways out of 36.
+- Pack: 52 cards, 4 suits of 13, 12 face cards, 26 red.
+Turns A, B, A, ... chance $p$ each :: P(\text{first wins})=\frac1{1+q}
+Geometry :: \frac{\text{good length or area}}{\text{whole}}
+
+# mathematics-statistics
+## Middle values
+*Mean :: \bar x=\frac{\sum f_ix_i}{\sum f_i}=A+h\,\frac{\sum f_iu_i}{\sum f_i}
+Two groups :: \bar x=\frac{n_1\bar x_1+n_2\bar x_2}{n_1+n_2}
+Median, groups :: l+\frac{\frac N2-C}f\times h
+Mode, groups :: l+\frac{f_1-f_0}{2f_1-f_0-f_2}\times h
+*Link :: \text{Mode}=3\,\text{Median}-2\,\text{Mean}
+## Spread
+@ bell | Small $\sigma$: tall and thin. Large $\sigma$: low and wide
+Mean deviation :: \frac1n\sum|x_i-a| || Least about the median
+*Variance :: \sigma^2=\frac{\sum x_i^2}n-\bar x^2=\frac1n\sum(x_i-\bar x)^2
+Standard deviation :: \sigma=\sqrt{\text{variance}}
+Coefficient of variation :: \frac\sigma{\bar x}\times100
+*Change every value to $ax+b$ :: \text{mean}\to a\bar x+b,\quad \sigma\to|a|\sigma
+Joining two groups :: \sigma^2=\frac{n_1(\sigma_1^2+d_1^2)+n_2(\sigma_2^2+d_2^2)}{n_1+n_2} || $d_i=\bar x_i-\bar x$
+! Shift changes the mean, not the spread | Adding a number moves everyone together.
+## Ready values
+*First $n$ numbers :: \bar x=\frac{n+1}2,\quad \sigma^2=\frac{n^2-1}{12}
+First $n$ even, odd :: \sigma^2=\frac{n^2-1}3
+AP, difference $d$ :: \sigma^2=\frac{d^2(n^2-1)}{12}
+Wrong entry :: \text{fix }\sum x\text{ and }\sum x^2,\ \text{then start again}
+## Two variables (NDA)
+Correlation :: r=\frac{Cov(x,y)}{\sigma_x\sigma_y},\quad -1\le r\le1
+Regression :: b_{yx}=r\frac{\sigma_y}{\sigma_x},\quad b_{yx}b_{xy}=r^2
+
+# mathematics-mathematical-induction
+## The two steps
+@ domino | First falls; each pushes the next
+*Start, then push on :: P(1)\ \text{true},\quad P(k)\Rightarrow P(k+1)
+! First domino, next domino | Both are needed: start, and the push.
+## Results proved this way
+*Sums :: \sum n=\frac{n(n+1)}2,\quad \sum n^2=\frac{n(n+1)(2n+1)}6,\quad \sum n^3=\left[\frac{n(n+1)}2\right]^2
+Odd numbers :: 1+3+5+\dots+(2n-1)=n^2
+Powers :: 1+r+\dots+r^{n-1}=\frac{r^n-1}{r-1}
+Products :: 1\cdot2+2\cdot3+\dots+n(n+1)=\frac{n(n+1)(n+2)}3
+## What divides what
+Always :: x^n-y^n\ \text{by}\ x-y
+Odd $n$, even $n$ :: x^n+y^n\ \text{by}\ x+y,\quad x^n-y^n\ \text{by}\ x+y
+In a row :: n(n+1)\ \text{by }2,\quad n(n+1)(n+2)\ \text{by }6
+Odd squares :: (2n+1)^2-1\ \text{by }8
+Primes :: n^p-n\ \text{by }p
+## Inequalities
+Powers of 2 :: 2^n>n,\quad 2^n>n^2\ (n\ge5),\quad n!>2^{n}\ (n\ge4)
+Bernoulli :: (1+x)^n\ge1+nx\ (x>-1)
+Quick test :: \text{put }n=1,2,3\text{ in the options}
+
+# mathematics-mathematical-reasoning
+## Joining words
+@ truth | One table to remember
+*And, or :: p\wedge q\ \text{true only if both};\quad p\vee q\ \text{false only if both false}
+*If, then :: p\to q\ \text{false only for }T\to F
+Both ways :: p\leftrightarrow q\ \text{true if they match}
+! True to False is the only lie | The one false case of $p\to q$.
+## Same meaning
+*Without the arrow :: p\to q\equiv\sim p\vee q\equiv\sim q\to\sim p
+Both ways :: p\leftrightarrow q\equiv(p\to q)\wedge(q\to p)
+De Morgan :: \sim(p\wedge q)\equiv\sim p\vee\sim q,\quad \sim(p\vee q)\equiv\sim p\wedge\sim q
+Spreading :: p\wedge(q\vee r)\equiv(p\wedge q)\vee(p\wedge r)
+Swallowing :: p\vee(p\wedge q)\equiv p,\quad p\wedge(p\vee q)\equiv p
+Useful :: p\vee(\sim p\wedge q)\equiv p\vee q,\quad p\wedge(\sim p\vee q)\equiv p\wedge q
+## Opposites
+*Not (if $p$ then $q$) :: \sim(p\to q)\equiv p\wedge\sim q
+Not (if and only if) :: \sim(p\leftrightarrow q)\equiv p\leftrightarrow\sim q
+For all, there is :: \sim(\forall x,\,P)\equiv\exists x,\ \sim P
+## From $p\to q$
+Converse, inverse :: q\to p,\quad \sim p\to\sim q
+*Contrapositive, always the same :: \sim q\to\sim p
+- Always true: tautology, $p\vee\sim p$. Always false: contradiction, $p\wedge\sim p$.
+- “$p$ only if $q$”, “$q$ if $p$”, “$q$ is needed for $p$”, “$p$ is enough for $q$”: all are $p\to q$.
+
+# mathematics-number-systems
+## Factors
+@ hcf | Common part is the HCF, the whole is the LCM
+*HCF and LCM :: HCF\times LCM=a\times b
+Fractions :: HCF=\frac{\text{HCF of tops}}{\text{LCM of bottoms}},\quad LCM=\frac{\text{LCM of tops}}{\text{HCF of bottoms}}
+Number of factors, $N=p^aq^b$ :: (a+1)(b+1)
+Sum of factors :: \frac{p^{a+1}-1}{p-1}\cdot\frac{q^{b+1}-1}{q-1}
+Numbers below $N$ with no common factor :: \phi(N)=N\left(1-\frac1p\right)\left(1-\frac1q\right)
+Zeros at the end of $n!$ :: \left[\frac n5\right]+\left[\frac n{25}\right]+\dots
+## Divides?
+- 3, 9: digit sum. 4: last two digits. 8: last three. 11: alternate sums differ by 0 or a multiple of 11. 7, 11, 13: together 1001.
+## Remainders and last digits
+Division :: N=dq+r,\quad 0\le r<d
+*Fermat, $p$ prime :: a^{p-1}\equiv1\pmod p
+Wilson :: (p-1)!\equiv-1\pmod p
+- Last digit repeats after 4 powers: 2 → 2, 4, 8, 6; 3 → 3, 9, 7, 1; 7 → 7, 9, 3, 1; 8 → 8, 4, 2, 6.
+## Base 2
+*To ordinary :: (1011)_2=8+0+2+1=11
+From ordinary :: \text{divide by }2,\ \text{read the remainders upwards}
+Adding :: 1+1=10,\quad 1+1+1=11
+After the point :: (0.101)_2=\tfrac12+\tfrac18,\quad \text{multiply by 2, read downwards}
+Repeating decimals :: 0.\overline{ab}=\frac{ab}{99},\quad 0.a\overline b=\frac{ab-a}{90}
+! Even primes: only 2. Smallest odd prime: 3. 1 is not prime | 25 primes are below 100.
+
+# mathematics-linear-programming
+## The set-up
+Aim :: Z=ax+by\ \text{(largest or smallest)}
+Limits :: a_1x+b_1y\le c_1,\ \dots,\quad x\ge0,\ y\ge0
+## Solving by graph
+@ lpp | The answer sits at a corner
+- Draw each line. Test $(0,0)$ to choose the side. Shade the common part. Find the corners.
+*Corner rule :: \text{best }Z\text{ is at a corner of the region}
+! Draw, shade, corners, compare | Four steps for every question.
+Two corners give the same best :: \text{every point on the edge between them too}
+Slope of $Z$ equals an edge :: -\frac ab=\text{slope of the edge}
+## Open region
+Largest $M$ at a corner :: \text{real only if }ax+by>M\text{ has no common point}
+Smallest $m$ at a corner :: \text{real only if }ax+by<m\text{ has no common point}
+- No common region: no answer. Region closed on all sides: both a largest and a smallest value.
+Line through $(p,0)$ and $(0,q)$ :: \frac xp+\frac yq=1

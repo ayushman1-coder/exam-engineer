@@ -1,5 +1,6 @@
 "use client";
 
+import { NotebookPen } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
@@ -12,6 +13,8 @@ export type ChapterItem = {
   name: string;
   questions: number;
   href: string;
+  /** The formula sheet, where the chapter opens its questions directly. */
+  sheet?: string;
   /** Questions in each recent year, oldest first. */
   recent: number[];
 };
@@ -111,8 +114,8 @@ export function ChapterBrowser({
           <p className="text-sm text-muted">{barsNote}</p>
           <ul className="ruled ruled-2">
             {list.map((c) => (
-              <li key={c.id} data-tone={c.subject}>
-                <Link href={c.href} className="row group h-full min-h-16 gap-3 sm:gap-4">
+              <li key={c.id} data-tone={c.subject} className={c.sheet ? "flex items-center" : undefined}>
+                <Link href={c.href} className="row group h-full min-h-16 min-w-0 flex-1 gap-3 sm:gap-4">
                   <ChapterSlate id={c.id} className="h-13 w-19 shrink-0" />
                   <span className="min-w-0 flex-1">
                     <span className="block leading-snug font-semibold group-hover:underline group-hover:decoration-tone group-hover:decoration-2 group-hover:underline-offset-4">{c.name}</span>
@@ -124,6 +127,11 @@ export function ChapterBrowser({
                   </span>
                   <YearBars recent={c.recent} years={years} />
                 </Link>
+                {c.sheet ? (
+                  <Link href={c.sheet} aria-label={`Formula sheet: ${c.name}`} title="Formula sheet" className="btn btn-ghost btn-icon text-tone">
+                    <NotebookPen aria-hidden size={20} />
+                  </Link>
+                ) : null}
               </li>
             ))}
           </ul>

@@ -1,0 +1,847 @@
+# chemistry-some-basic-concepts-of-chemistry
+## The mole
+@ mole | Everything passes through the mole
+*Moles :: n=\frac{w}{M}=\frac{N}{N_A}=\frac{V_{STP}}{22.7\ \text{L}} || 22.4 L at 1 atm, 22.7 L at 1 bar; $N_A=6.022\times10^{23}$
+Molar mass of a gas :: M=2\times VD
+Average atomic mass :: \bar A=\frac{\sum A_ix_i}{100}
+Percentage of an element :: \frac{\text{mass of it in 1 mole}}{M}\times100
+Molecular formula :: n\times\text{empirical},\quad n=\frac{M}{\text{empirical mass}}
+## Strength of a solution
+*Molarity, molality :: M=\frac{n}{V(\text L)},\quad m=\frac{n}{W_{solvent}(\text{kg})}
+Mole fraction :: x_A=\frac{n_A}{n_A+n_B}
+Between them :: M=\frac{10\,d\,(w\%)}{M_2},\quad m=\frac{1000M}{1000d-MM_2}
+Molality from mole fraction :: m=\frac{1000\,x_2}{x_1M_1}
+ppm :: \frac{\text{mass of solute}}{\text{mass of solution}}\times10^6
+Mixing, diluting :: M=\frac{M_1V_1+M_2V_2}{V_1+V_2},\quad M_1V_1=M_2V_2
+## Equivalents
+*Normality :: N=M\times n_f,\quad N_1V_1=N_2V_2
+Equivalent mass :: E=\frac{M}{n_f} || $n_f$: H$^+$ of an acid, OH$^-$ of a base, charge of a salt, electrons in redox
+## Reactions
+- Limiting reagent: the one with the smallest $\frac{\text{moles}}{\text{coefficient}}$.
+Yield :: \%=\frac{\text{actual}}{\text{theoretical}}\times100
+Burning a hydrocarbon :: \ce{C_xH_y + (x + y/4) O2 -> x CO2 + y/2 H2O}
+
+# chemistry-structure-of-atom
+## Light and photons
+*Energy :: E=h\nu=\frac{hc}{\lambda}=\frac{1240}{\lambda(\text{nm})}\ \text{eV}
+Photoelectric :: h\nu=h\nu_0+\tfrac12mv^2
+## Bohr atom
+*Radius :: r=0.529\,\frac{n^2}{Z}\ \text{Å}
+*Energy :: E=-13.6\,\frac{Z^2}{n^2}\ \text{eV}=-2.18\times10^{-18}\frac{Z^2}{n^2}\ \text J
+Speed :: v=2.18\times10^6\,\frac Zn\ \text{m/s}
+Angular momentum :: mvr=\frac{nh}{2\pi}
+Lines :: \bar\nu=R_HZ^2\left(\frac1{n_1^2}-\frac1{n_2^2}\right),\quad R_H=109677\ \text{cm}^{-1}
+How many lines :: \frac{\Delta n(\Delta n+1)}{2}
+! Lazy Boys Play Basketball Poorly | Lyman, Balmer, Paschen, Brackett, Pfund end on $n=1,2,3,4,5$.
+## Waves and doubt
+De Broglie :: \lambda=\frac{h}{mv}=\frac{h}{\sqrt{2mK}},\quad 2\pi r=n\lambda
+Heisenberg :: \Delta x\cdot\Delta p\ge\frac{h}{4\pi}
+## Orbitals
+Quantum numbers :: l=0\dots(n-1),\quad m=-l\dots+l,\quad s=\pm\tfrac12
+Count :: n^2\ \text{orbitals},\ 2n^2\ \text{electrons in a shell};\quad 2(2l+1)\ \text{in a subshell}
+*Nodes :: \text{radial }n-l-1,\quad \text{angular }l,\quad \text{total }n-1
+Orbital angular momentum :: \sqrt{l(l+1)}\,\frac{h}{2\pi}
+Spin-only moment :: \mu=\sqrt{n(n+2)}\ \text{BM}
+@ aufbau | Fill along the arrows: least $n+l$ first
+- Exceptions: Cr is $3d^54s^1$, Cu is $3d^{10}4s^1$.
+
+# chemistry-classification-of-elements-and-periodicity-in-properties
+## Which way it grows
+@ trends | Arrows show increase
+- Across a period: size falls; ionisation energy, electron gain and electronegativity rise.
+- Down a group: size rises; the other three fall.
+## Sizes
+*Same electrons :: \ce{N^3- > O^2- > F- > Na+ > Mg^2+ > Al^3+}
+Ions :: \text{cation}<\text{atom}<\text{anion}
+- Ga is about as small as Al (d electrons shield poorly); Zr $\approx$ Hf (lanthanoid contraction).
+## Exceptions asked most
+*Ionisation energy :: \ce{Li < B < Be < C < O < N < F < Ne} || Half-filled N beats O; filled Be beats B
+Electron gain, most negative :: \ce{Cl > F > Br > I},\quad \ce{S > Se > Te > O}
+Electronegativity :: \ce{F > O > N \approx Cl > Br}
+## Formulas
+Effective charge :: Z_{eff}=Z-\sigma
+Pauling :: |\chi_A-\chi_B|=0.208\sqrt{\Delta\ \text{(kcal)}}
+Mulliken :: \chi=\frac{IE+EA}{2}\ (\text{eV}),\quad \chi_P=\frac{\chi_M}{2.8}
+Oxides across a period :: \text{basic}\to\text{amphoteric}\to\text{acidic}
+Names above 100 :: 0\,nil,\,1\,un,\,2\,bi,\,3\,tri,\,4\,quad,\,5\,pent,\,6\,hex,\,7\,sept,\,8\,oct,\,9\,enn
+## Groups by heart
+! LiNa Ki Ruby Cse Friend hai | Group 1: Li, Na, K, Rb, Cs, Fr.
+! Beta Mange Car, Scooter Baap Razi | Group 2: Be, Mg, Ca, Sr, Ba, Ra.
+! Bengan Aloo Gajar In Thela | Group 13: B, Al, Ga, In, Tl.
+! Chacha Singh Gaye Sunder Pahad | Group 14: C, Si, Ge, Sn, Pb.
+! Nani Purani Aise Sab Bigade | Group 15: N, P, As, Sb, Bi.
+! Oh Style Se Tel Polish | Group 16: O, S, Se, Te, Po.
+! Fir Cal Bahar I Aunty | Group 17: F, Cl, Br, I, At.
+! Heena Neena Aur Karina Xerox Rani | Group 18: He, Ne, Ar, Kr, Xe, Rn.
+## First transition row
+! Science Teacher Very Crazy, Man Fell Close to Nice Cute Zebra | Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn.
+
+# chemistry-chemical-bonding-and-molecular-structure
+## Shape from electron pairs
+*Hybridisation number :: H=\tfrac12(V+M-C+A) || V valence electrons, M single-bonded atoms, C positive charge, A negative charge
+@ vsepr | 2 line, 3 triangle, 4 tetrahedron, 5 bipyramid, 6 octahedron
+- $sp$ 180° · $sp^2$ 120° · $sp^3$ 109.5° · $sp^3d$ 120° and 90° · $sp^3d^2$ 90°
+- One lone pair: $\ce{NH3}$ pyramid 107°, $\ce{SF4}$ see-saw, $\ce{BrF5}$ square pyramid.
+- Two lone pairs: $\ce{H2O}$ bent 104.5°, $\ce{ClF3}$ T-shape, $\ce{XeF4}$ square. Three: $\ce{XeF2}$, $\ce{I3-}$ straight.
+Repulsion :: lp\!-\!lp>lp\!-\!bp>bp\!-\!bp
+## Polarity
+*Dipole moment :: \mu=q\times d,\quad \mu=\sqrt{\mu_1^2+\mu_2^2+2\mu_1\mu_2\cos\theta}
+- Zero: $\ce{CO2}$, $\ce{BF3}$, $\ce{CCl4}$, $\ce{PCl5}$, $\ce{SF6}$, $\ce{XeF4}$. And $\ce{NH3 > NF3}$.
+Ionic part :: \%=\frac{\mu_{seen}}{\mu_{ionic}}\times100
+Formal charge :: V-L-\tfrac12B
+Fajans: more covalent if :: \text{small cation, big anion, high charge}
+Lattice energy :: \propto\frac{q_1q_2}{r_++r_-}
+## Molecular orbitals
+*Bond order :: BO=\frac{N_b-N_a}{2}
+Up to 14 electrons :: \sigma_{1s}\,\sigma^*_{1s}\,\sigma_{2s}\,\sigma^*_{2s}\,(\pi_{2p})^2\,\sigma_{2p}\,(\pi^*_{2p})^2\,\sigma^*_{2p}
+Above 14 :: \sigma_{2p}\ \text{comes before}\ \pi_{2p}
+Bond order, 10 to 18 electrons :: 1,\,1.5,\,2,\,2.5,\,3,\,2.5,\,2,\,1.5,\,1
+- $\ce{O2}$ and $\ce{B2}$ are paramagnetic. More bond order: shorter and stronger.
+- Hydrogen bond needs F, O or N. Strength: $\ce{HF > H2O > NH3}$; boiling point: $\ce{H2O > HF > NH3}$.
+
+# chemistry-states-of-matter
+## Gas laws
+@ isotherm | Boyle: $PV$ stays the same on one curve
+*Ideal gas :: PV=nRT,\quad \frac{P_1V_1}{T_1}=\frac{P_2V_2}{T_2}
+Value of $R$ :: 0.0821\ \tfrac{\text{L atm}}{\text{K mol}}=8.314\ \tfrac{\text J}{\text{K mol}}=1.987\ \tfrac{\text{cal}}{\text{K mol}}
+Density :: d=\frac{PM}{RT}
+*Dalton :: P=P_1+P_2+\dots,\quad p_i=x_iP
+Gas over water :: P_{dry}=P-P_{water\ vapour}
+*Graham :: \frac{r_1}{r_2}=\frac{P_1}{P_2}\sqrt{\frac{M_2}{M_1}}
+## Kinetic theory
+Energy of a mole :: KE=\tfrac32RT
+Speeds :: u_{mp}:u_{av}:u_{rms}=\sqrt2:\sqrt{\tfrac8\pi}:\sqrt3 || each $\times\sqrt{RT/M}$
+## Real gases
+Compressibility :: Z=\frac{PV}{nRT} || $Z<1$ attraction wins, $Z>1$ repulsion wins
+*Van der Waals :: \left(P+\frac{an^2}{V^2}\right)(V-nb)=nRT
+Low, high pressure :: Z=1-\frac{a}{VRT},\quad Z=1+\frac{Pb}{RT}
+Boyle, inversion temperature :: T_B=\frac{a}{Rb},\quad T_i=\frac{2a}{Rb}
+*Critical point :: V_c=3b,\quad P_c=\frac{a}{27b^2},\quad T_c=\frac{8a}{27Rb}
+- Bigger $a$: easier to turn into liquid. $b$ is four times the real volume of the molecules.
+## Liquids
+- Vapour pressure and boiling go together; surface tension and viscosity fall when hot.
+
+# chemistry-thermodynamics
+## First law
+*First law :: \Delta U=q+w || $w$ is work done on the system
+Work :: w=-P_{ext}\Delta V
+Reversible, same temperature :: w=-2.303\,nRT\log\frac{V_2}{V_1}
+*Enthalpy :: \Delta H=\Delta U+\Delta n_gRT
+Heat capacity :: q=nC\Delta T,\quad C_p-C_v=R
+Adiabatic :: w=nC_v(T_2-T_1),\quad TV^{\gamma-1}=\text{constant}
+Bomb calorimeter :: \Delta U=-C\,\Delta T\times\frac Mm
+## Enthalpy of reaction
+@ hess | Hess: any road, same change
+*From formation :: \Delta_rH=\sum\Delta_fH(\text{products})-\sum\Delta_fH(\text{reactants})
+From combustion :: \sum\Delta_cH(\text{reactants})-\sum\Delta_cH(\text{products})
+From bonds :: \sum BE(\text{broken})-\sum BE(\text{made})
+Strong acid and base :: \ce{H+ + OH- -> H2O},\quad \Delta H=-57.1\ \text{kJ}
+Kirchhoff :: \Delta H_2-\Delta H_1=\Delta C_p(T_2-T_1)
+Born–Haber :: \Delta_fH=\Delta_{sub}H+IE+\tfrac12BE+EA+U
+## Entropy and free energy
+Entropy :: \Delta S=\frac{q_{rev}}{T},\quad \Delta S=nC_v\ln\frac{T_2}{T_1}+nR\ln\frac{V_2}{V_1}
+Phase change :: \Delta S=\frac{\Delta H}{T_b}
+*Gibbs :: \Delta G=\Delta H-T\Delta S
+*With $K$ and $E$ :: \Delta G^\circ=-2.303RT\log K=-nFE^\circ
+- $\Delta H<0,\ \Delta S>0$: always goes. $\Delta H>0,\ \Delta S<0$: never goes. Otherwise it turns at $T=\frac{\Delta H}{\Delta S}$.
+- Goes by itself: $\Delta G<0$, and $\Delta S_{total}>0$.
+
+# chemistry-chemical-equilibrium
+## Constants
+*For $a\text A+b\text B\rightleftharpoons c\text C+d\text D$ :: K_c=\frac{[C]^c[D]^d}{[A]^a[B]^b}
+*Between them :: K_p=K_c(RT)^{\Delta n_g},\quad K_p=K_xP^{\Delta n_g}
+- Pure solids and liquids are left out. Only temperature changes $K$.
+Reverse, times $n$, added :: \frac1K,\quad K^n,\quad K_1K_2
+@ quotient | Compare $Q$ with $K$
+Reaction quotient :: Q<K\ \text{forward},\quad Q>K\ \text{backward}
+## Dissociation
+*Degree from density :: \alpha=\frac{D-d}{(n-1)d}=\frac{M_{th}-M_{ob}}{(n-1)M_{ob}}
+$\ce{PCl5 <=> PCl3 + Cl2}$ :: K_p=\frac{\alpha^2P}{1-\alpha^2},\quad K_c=\frac{\alpha^2c}{1-\alpha}
+$\ce{N2O4 <=> 2NO2}$ :: K_p=\frac{4\alpha^2P}{1-\alpha^2}
+$\ce{2HI <=> H2 + I2}$ :: K=\frac{\alpha^2}{4(1-\alpha)^2}
+$\ce{NH4HS(s) <=> NH3 + H2S}$ :: K_p=\frac{P^2}{4}
+## Energy
+Free energy :: \Delta G=\Delta G^\circ+RT\ln Q,\quad \Delta G^\circ=-RT\ln K
+*Van 't Hoff :: \log\frac{K_2}{K_1}=\frac{\Delta H^\circ}{2.303R}\left(\frac1{T_1}-\frac1{T_2}\right)
+## Le Chatelier
+! Whatever you do, it undoes | The system moves to cancel the change.
+- More pressure: side with fewer gas moles. Heat: endothermic side. Catalyst: no shift, only quicker.
+- Inert gas at constant volume: no shift. At constant pressure: side with more gas moles.
+
+# chemistry-ionic-equilibrium
+## Acids and bases
+*pH :: pH=-\log[\ce{H+}],\quad pH+pOH=14\ (25^\circ\text C)
+Water :: K_w=[\ce{H+}][\ce{OH-}]=10^{-14}
+*Weak acid :: K_a=\frac{c\alpha^2}{1-\alpha},\quad \alpha\approx\sqrt{\frac{K_a}{c}},\quad [\ce{H+}]=\sqrt{K_ac}
+pH of a weak acid :: pH=\tfrac12(pK_a-\log c)
+Conjugate pair :: K_aK_b=K_w
+Two weak acids :: [\ce{H+}]=\sqrt{K_1c_1+K_2c_2}
+## Buffers
+@ buffer | Flat near half-way: there $pH=pK_a$
+*Acid buffer :: pH=pK_a+\log\frac{[\text{salt}]}{[\text{acid}]}
+Basic buffer :: pOH=pK_b+\log\frac{[\text{salt}]}{[\text{base}]}
+Works in :: pH=pK_a\pm1
+## Salts in water
+Weak acid, strong base :: pH=7+\tfrac12(pK_a+\log c)
+Strong acid, weak base :: pH=7-\tfrac12(pK_b+\log c)
+Both weak :: pH=7+\tfrac12(pK_a-pK_b)
+Middle salt, $\ce{NaHCO3}$ :: pH=\frac{pK_1+pK_2}{2}
+## Solubility
+*For $\ce{A_xB_y}$ :: K_{sp}=x^xy^y\,s^{x+y}
+AB, $\ce{AB2}$, $\ce{AB3}$, $\ce{A2B3}$ :: s^2,\quad 4s^3,\quad 27s^4,\quad 108s^5
+Falls out if :: Q_{ip}>K_{sp}
+With a common ion $c$ :: s'\approx\frac{K_{sp}}{c}\ (\text{AB})
+## Indicators
+- Strong with strong: any. Weak acid, strong base: phenolphthalein (8.3–10). Strong acid, weak base: methyl orange (3.1–4.4).
+
+# chemistry-redox-reactions
+## Oxidation number
+- Free element 0. F is $-1$. O is $-2$ (peroxide $-1$, superoxide $-\frac12$, $\ce{OF2}$ $+2$). H is $+1$ (metal hydride $-1$).
+Sum :: \sum(\text{O.N.})=\text{charge}
+Often asked :: \ce{K\overset{+7}{Mn}O4},\quad \ce{K2\overset{+6}{Cr}2O7},\quad \ce{\overset{+6}{Cr}O5},\quad \ce{H2\overset{+6}{S}2O8}
+! OIL RIG | Oxidation Is Loss, Reduction Is Gain of electrons.
+@ redox | Electrons go from the reducing agent to the oxidising agent
+## Balancing
+- Acid: O with $\ce{H2O}$, H with $\ce{H+}$, charge with $\ce{e-}$. Base: then add $\ce{OH-}$ to both sides for each $\ce{H+}$.
+*Permanganate, acid :: \ce{MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O}
+Permanganate, neutral :: \ce{MnO4- + 2H2O + 3e- -> MnO2 + 4OH-}
+*Dichromate :: \ce{Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O}
+Iodine and hypo :: \ce{I2 + 2S2O3^2- -> 2I- + S4O6^2-}
+Oxalate :: \ce{C2O4^2- -> 2CO2 + 2e-}
+## Equivalents
+*Titration :: n_1M_1V_1=n_2M_2V_2 || $n$ is the electrons for one formula
+n-factor of $\ce{KMnO4}$ :: \text{acid }5,\quad \text{neutral }3,\quad \text{strong base }1
+n-factor of $\ce{K2Cr2O7}$, $\ce{FeC2O4}$, $\ce{H2O2}$ :: 6,\quad 3,\quad 2
+Disproportionation :: E=\frac{M(n_1+n_2)}{n_1n_2}
+Hydrogen peroxide :: \text{volume strength}=11.2\times M
+- Disproportionate: $\ce{Cl2}$, $\ce{P4}$, $\ce{S8}$ in alkali, $\ce{H2O2}$, $\ce{Cu+}$. Fluorine does not.
+
+# chemistry-solid-state
+## Unit cells
+@ cells | Simple 1, body-centred 2, face-centred 4 atoms
+Atoms in a cell :: Z=\tfrac18(\text{corner})+\tfrac12(\text{face})+\tfrac14(\text{edge})+1(\text{centre})
+*Radius :: \text{sc }r=\frac a2,\quad \text{bcc }r=\frac{\sqrt3a}{4},\quad \text{fcc }r=\frac{a}{2\sqrt2}
+Space filled :: 52.4\%,\quad 68\%,\quad 74\%
+Neighbours :: 6,\quad 8,\quad 12
+*Density :: d=\frac{ZM}{a^3N_A}
+## Holes
+- $N$ atoms packed close: $N$ octahedral holes and $2N$ tetrahedral holes.
+Hole size :: r_{oct}=0.414R,\quad r_{tet}=0.225R
+Radius ratio :: 0.225\!-\!0.414:4,\quad 0.414\!-\!0.732:6,\quad 0.732\!-\!1:8
+## Ionic solids
+Rock salt (6:6), 4 units :: a=2(r_++r_-)
+CsCl (8:8), 1 unit :: \sqrt3a=2(r_++r_-)
+ZnS (4:4), 4 units :: \sqrt3a=4(r_++r_-)
+Fluorite, antifluorite :: \ce{CaF2}\ (8:4),\quad \ce{Na2O}\ (4:8)
+Bragg :: n\lambda=2d\sin\theta
+## Defects
+- Schottky: pairs missing, density falls (NaCl, KCl, AgBr). Frenkel: small ion moves to a hole, density same (ZnS, AgCl, AgBr).
+- F-centre: electron in an anion's place gives colour: NaCl yellow, KCl violet, LiCl pink.
+- Group 15 in Si: n-type. Group 13: p-type.
+! Seven crystal systems: “CTO MaTcH R” | Cubic, Tetragonal, Orthorhombic, Monoclinic, Triclinic, Hexagonal, Rhombohedral: 14 Bravais lattices in all.
+
+# chemistry-solutions
+## Vapour pressure
+Henry :: p=K_Hx || Bigger $K_H$: less soluble. Gas dissolves less when hot
+*Raoult :: P=x_AP_A^\circ+x_BP_B^\circ
+In the vapour :: y_A=\frac{x_AP_A^\circ}{P}
+@ raoult | Above the line: positive deviation; below: negative
+- Positive: A–B pull is weaker, $\Delta H>0$, $\Delta V>0$, boils lowest together (ethanol + water, acetone + $\ce{CS2}$).
+- Negative: A–B pull is stronger, $\Delta H<0$, $\Delta V<0$, boils highest together (chloroform + acetone, $\ce{HNO3}$ + water).
+## Colligative properties
+*Lowering of vapour pressure :: \frac{P^\circ-P}{P^\circ}=i\,x_2
+*Boiling point up :: \Delta T_b=iK_bm,\quad K_b=\frac{RT_b^2M_1}{1000\,\Delta H_{vap}}
+*Freezing point down :: \Delta T_f=iK_fm || Water: $K_f=1.86$, $K_b=0.52$ K kg/mol
+*Osmotic pressure :: \pi=iCRT
+Molar mass :: M_2=\frac{1000\,K\,w_2}{\Delta T\,w_1}
+## Van 't Hoff factor
+Meaning :: i=\frac{\text{observed effect}}{\text{normal effect}}=\frac{\text{normal }M}{\text{observed }M}
+*Breaking into $n$ :: i=1+(n-1)\alpha
+Joining $n$ :: i=1-\left(1-\frac1n\right)\alpha
+- NaCl 2, $\ce{K2SO4}$ 3, $\ce{AlCl3}$ 4, $\ce{K4[Fe(CN)6]}$ 5; benzoic acid in benzene $\frac12$.
+- Isotonic: same $\pi$. Red cell swells in a weaker solution, shrinks in a stronger one.
+
+# chemistry-electrochemistry
+## Galvanic cell
+@ cell | Electrons: anode to cathode
+! LOAN | Left Oxidation Anode Negative.
+*Cell potential :: E^\circ_{cell}=E^\circ_{cathode}-E^\circ_{anode}\ (\text{reduction})
+*Nernst :: E=E^\circ-\frac{0.0591}{n}\log Q\ \ (298\ \text K)
+At equilibrium :: E^\circ=\frac{0.0591}{n}\log K
+Free energy :: \Delta G=-nFE,\quad F=96500\ \text C
+Hydrogen electrode :: E=-0.0591\,pH\ (1\ \text{bar})
+Concentration cell :: E=\frac{0.0591}{n}\log\frac{c_2}{c_1}
+Joining half reactions :: n_3E_3=n_1E_1+n_2E_2
+Temperature :: \Delta S=nF\frac{dE}{dT}
+## Electrolysis
+*Faraday :: w=\frac{E\,I\,t}{96500}=ZIt
+Same charge :: \frac{w_1}{w_2}=\frac{E_1}{E_2}
+- At the cathode: higher $E^\circ$ first. At the anode: $\ce{Cl-}$ beats water when concentrated.
+## Conductance
+Conductivity :: \kappa=\frac1R\cdot\frac lA
+*Molar :: \Lambda_m=\frac{1000\,\kappa}{M}
+Strong electrolyte :: \Lambda_m=\Lambda^\circ_m-A\sqrt c
+*Kohlrausch :: \Lambda^\circ_m=\nu_+\lambda^\circ_++\nu_-\lambda^\circ_-
+Weak electrolyte :: \alpha=\frac{\Lambda_m}{\Lambda^\circ_m},\quad K_a=\frac{c\alpha^2}{1-\alpha}
+## Batteries
+Lead storage :: \ce{Pb + PbO2 + 2H2SO4 -> 2PbSO4 + 2H2O}
+Fuel cell :: \ce{2H2 + O2 -> 2H2O}
+Rust :: \ce{Fe2O3.xH2O}
+
+# chemistry-chemical-kinetics
+## Rate
+For $a\text A\to b\text B$ :: r=-\frac1a\frac{d[A]}{dt}=\frac1b\frac{d[B]}{dt}
+*Rate law :: r=k[A]^x[B]^y || Order comes from experiment; molecularity from one step
+Unit of $k$ :: (\text{mol L}^{-1})^{1-n}\,\text{s}^{-1}
+## Integrated laws
+@ orders | Straight line tells the order
+Zero order :: [A]=[A]_0-kt,\quad t_{1/2}=\frac{[A]_0}{2k}
+*First order :: k=\frac{2.303}{t}\log\frac{[A]_0}{[A]}
+*Half-life, first order :: t_{1/2}=\frac{0.693}{k}
+Second order :: \frac1{[A]}=\frac1{[A]_0}+kt,\quad t_{1/2}=\frac{1}{k[A]_0}
+Any order :: t_{1/2}\propto[A]_0^{\,1-n}
+After $n$ half-lives :: [A]=\frac{[A]_0}{2^n}
+First order times :: t_{75\%}=2t_{1/2},\quad t_{99.9\%}\approx10\,t_{1/2},\quad t_{90\%}=3.32\,t_{1/2}
+Gas, $\text A\to\text B+\text C$ :: k=\frac{2.303}{t}\log\frac{P_0}{2P_0-P_t}
+Side by side :: k=k_1+k_2,\quad \frac{[B]}{[C]}=\frac{k_1}{k_2}
+## Temperature
+*Arrhenius :: k=Ae^{-E_a/RT}
+*Two temperatures :: \log\frac{k_2}{k_1}=\frac{E_a}{2.303R}\left(\frac1{T_1}-\frac1{T_2}\right)
+$\log k$ against $\frac1T$ :: \text{slope}=-\frac{E_a}{2.303R}
+Enthalpy :: \Delta H=E_{a,f}-E_{a,b}
+- 10 K hotter: about twice as fast. A catalyst lowers $E_a$ both ways and leaves $\Delta H$ and $K$ alone.
+
+# chemistry-surface-chemistry
+## Adsorption
+- Physical: weak, 20–40 kJ, many layers, falls when hot, can be undone. Chemical: bond, 80–240 kJ, one layer, needs activation, cannot be undone.
+- Always gives out heat: $\Delta H<0$, $\Delta S<0$.
+@ freundlich | Bends, then levels off
+*Freundlich :: \frac xm=kP^{1/n},\quad \log\frac xm=\log k+\frac1n\log P
+Langmuir :: \frac xm=\frac{aP}{1+bP}
+- Easier to liquefy, more adsorbed: $\ce{SO2 > CH4 > H2}$.
+## Catalysts
+! Haber Ferrari, Ostwald Platinum, Contact Vanadium | $\ce{NH3}$: Fe (Mo helps). $\ce{HNO3}$: Pt. $\ce{H2SO4}$: $\ce{V2O5}$.
+- Zeolites choose by shape; ZSM-5 turns alcohol into petrol. Enzymes work best near 310 K, pH 7.4.
+## Colloids
+- Size 1–1000 nm. Solvent-loving: starch, gum, stable. Solvent-hating: metals, sulphides, need a charge.
+Names :: \text{fog: liquid in gas},\ \text{foam: gas in liquid},\ \text{gel: liquid in solid},\ \text{smoke: solid in gas}
+- Tyndall: light is scattered. Brownian: zig-zag. Electrophoresis: particles move in a field.
+- Negative: metals, $\ce{As2S3}$, starch, clay. Positive: $\ce{Fe(OH)3}$, $\ce{Al(OH)3}$, haemoglobin.
+*Hardy–Schulze :: \ce{Al^3+ > Ba^2+ > Na+},\quad \ce{[Fe(CN)6]^4- > PO4^3- > SO4^2- > Cl-} || Higher opposite charge, quicker clotting
+Gold number :: \text{smaller is a better protector (gelatin)}
+- Milk: fat in water. Butter: water in fat. Soap makes micelles above a certain concentration.
+
+# chemistry-general-principles-and-processes-of-isolation-of-metals
+## Ores to know
+- Al: bauxite, cryolite. Fe: haematite, magnetite, siderite, pyrite. Cu: copper pyrites, malachite, cuprite.
+- Zn: zinc blende, calamine, zincite. Pb: galena. Hg: cinnabar. Sn: cassiterite. Ag: argentite.
+! Mala ka Cu, Gale ka Pb | Malachite is copper, galena is lead.
+## Cleaning the ore
+- Froth floatation for sulphides: pine oil collects, cresol steadies froth, NaCN holds back ZnS from PbS.
+Bauxite, Bayer :: \ce{Al2O3 + 2NaOH + 3H2O -> 2Na[Al(OH)4]}
+Silver, gold :: \ce{4Au + 8CN- + 2H2O + O2 -> 4[Au(CN)2]- + 4OH-}
+## To the oxide
+- Calcination: no air, carbonates. Roasting: with air, sulphides: $\ce{2ZnS + 3O2 -> 2ZnO + 2SO2}$.
+## To the metal
+@ ellingham | Lower line reduces the oxide above it
+*Works when :: \Delta G=\Delta H-T\Delta S<0
+Blast furnace, 500–800 K :: \ce{Fe2O3 + 3CO -> 2Fe + 3CO2}
+Hotter part :: \ce{C + CO2 -> 2CO},\quad \ce{CaO + SiO2 -> CaSiO3}
+Copper :: \ce{2Cu2O + Cu2S -> 6Cu + SO2}
+Hall–Héroult :: \ce{2Al2O3 + 3C -> 4Al + 3CO2} || Cryolite and $\ce{CaF2}$ lower the melting point
+Thermite :: \ce{Fe2O3 + 2Al -> Al2O3 + 2Fe}
+## Making it pure
+*Mond, Ni :: \ce{Ni + 4CO ->[330 K] Ni(CO)4 ->[450 K] Ni + 4CO}
+*Van Arkel, Zr, Ti :: \ce{Zr + 2I2 -> ZrI4 ->[1800 K] Zr + 2I2}
+- Distillation: Zn, Hg. Liquation: Sn, Pb. Zone refining: Si, Ge, Ga. Electrolysis: Cu, with Ag and Au in the anode mud.
+! Mond makes Nickel, Van Arkel makes Zircon glow, zones make Silicon pure | Three refinings in one line.
+
+# chemistry-hydrogen
+## Hydrogen
+- Isotopes: $\ce{^1H}$, $\ce{^2H}$ (D), $\ce{^3H}$ (T, radioactive, half-life 12.3 years).
+Laboratory :: \ce{Zn + H2SO4 -> ZnSO4 + H2}
+*Water gas, then shift :: \ce{C + H2O -> CO + H2},\quad \ce{CO + H2O -> CO2 + H2}
+Hydrides :: \text{ionic: NaH};\quad \text{covalent: }\ce{CH4, NH3, B2H6};\quad \text{metallic: }\ce{LaH_{2.87}}
+- Electron deficient: $\ce{B2H6}$. Exact: $\ce{CH4}$. Electron rich: $\ce{NH3}$, $\ce{H2O}$. Groups 7, 8, 9 form none: the hydride gap.
+## Water
+- Ice floats: open cage of hydrogen bonds; densest at 4 °C.
+Temporary hardness :: \ce{Ca(HCO3)2 ->[heat] CaCO3 + H2O + CO2}
+Clark :: \ce{Ca(HCO3)2 + Ca(OH)2 -> 2CaCO3 + 2H2O}
+Magnesium gives :: \ce{Mg(HCO3)2 ->[heat] Mg(OH)2 + 2CO2}
+Permanent: washing soda :: \ce{CaCl2 + Na2CO3 -> CaCO3 + 2NaCl}
+Calgon :: \ce{Na6P6O18}\ (\text{holds Ca}^{2+},\ \text{Mg}^{2+})
+*Hardness :: \frac{\text{mass as }\ce{CaCO3}}{\text{mass of water}}\times10^6\ \text{ppm}
+! Temporary is boiled away: Bi-Carb. Permanent stays: Chloride, Sulphate | The ion decides the hardness.
+## Hydrogen peroxide
+@ peroxide | Open book, not flat
+*Volume strength :: V=11.2\times M=5.6\times N
+Breaks up :: \ce{2H2O2 -> 2H2O + O2}
+As oxidiser :: \ce{PbS + 4H2O2 -> PbSO4 + 4H2O}
+As reducer :: \ce{2MnO4- + 5H2O2 + 6H+ -> 2Mn^2+ + 8H2O + 5O2}
+Made by :: \text{2-ethylanthraquinol}+\ce{O2}
+Heavy water :: \ce{D2O}:\ \text{slows neutrons};\quad \ce{CaC2 + 2D2O -> C2D2 + Ca(OD)2}
+
+# chemistry-s-block-elements
+## Trends
+! LiNa Ki Ruby Cse Friend hai | Li, Na, K, Rb, Cs, Fr.
+! Beta Mange Car, Scooter Baap Razi | Be, Mg, Ca, Sr, Ba, Ra.
+@ flames | Flame colours
+! Li lal, Na peela, K baingani | Li crimson, Na yellow, K violet, Rb red-violet, Cs blue.
+! Ca eent, Sr lal, Ba seb | Ca brick red, Sr crimson, Ba apple green. Be and Mg give no colour.
+*Water around the ion :: \ce{Li+ > Na+ > K+ > Rb+ > Cs+} || Speed in water is the other way
+Strongest reducer in water :: \ce{Li}
+## Solubility and stability, group 2
+Hydroxides down the group :: \text{more soluble, more basic}
+Sulphates, carbonates down :: \text{less soluble, harder to break by heat}
+## With oxygen
+- Li gives $\ce{Li2O}$, Na gives $\ce{Na2O2}$, K, Rb, Cs give $\ce{KO2}$ (paramagnetic).
+Blue in ammonia :: \ce{Na + (x+y)NH3 -> [Na(NH3)_x]+ + [e(NH3)_y]-}
+- Li is like Mg, Be is like Al: both nitride with Li and Mg ($\ce{Li3N}$, $\ce{Mg3N2}$); BeO and $\ce{Al2O3}$ are amphoteric.
+## Compounds
+*Solvay :: \ce{NaCl + NH3 + CO2 + H2O -> NaHCO3 + NH4Cl}
+Then :: \ce{2NaHCO3 ->[heat] Na2CO3 + CO2 + H2O}
+Castner–Kellner :: \ce{2NaCl + 2H2O -> 2NaOH + H2 + Cl2}
+Plaster of Paris :: \ce{2(CaSO4.2H2O) ->[393 K] 2CaSO4.\tfrac12H2O + 3H2O}
+Bleaching powder :: \ce{2Ca(OH)2 + 2Cl2 -> CaCl2 + Ca(OCl)2 + 2H2O}
+Lime water :: \ce{Ca(OH)2 + CO2 -> CaCO3 + H2O},\ \text{then clear with more }\ce{CO2}
+- Names: $\ce{Na2CO3.10H2O}$ washing soda, $\ce{NaHCO3}$ baking soda, $\ce{MgSO4.7H2O}$ Epsom salt, $\ce{CaSO4.2H2O}$ gypsum.
+
+# chemistry-p-block-elements-group-13-14
+## Group 13
+! Bengan Aloo Gajar In Thela | B, Al, Ga, In, Tl.
+Size, first ionisation energy :: \ce{B < Ga < Al < In < Tl},\quad \ce{B > Tl > Ga > Al > In}
+- Inert pair: $+1$ grows steadier down the group, so $\ce{Tl+ > Tl^3+}$.
+*Lewis acids :: \ce{BI3 > BBr3 > BCl3 > BF3} || F gives electrons back to B
+@ diborane | Two B–H–B bridges: 3 centres, 2 electrons
+Diborane :: \ce{3NaBH4 + 4BF3 -> 3NaBF4 + 2B2H6}
+Burns :: \ce{B2H6 + 3O2 -> B2O3 + 3H2O}
+Inorganic benzene :: \ce{3B2H6 + 6NH3 ->[heat] 2B3N3H6 + 12H2}
+Boric acid, a Lewis acid :: \ce{B(OH)3 + 2H2O -> [B(OH)4]- + H3O+}
+Borax :: \ce{Na2[B4O5(OH)4].8H2O} || Bead: $\ce{Co(BO2)2}$ is blue
+Heating boric acid :: \ce{H3BO3 -> HBO2 -> H2B4O7 -> B2O3}
+Aluminium with alkali :: \ce{2Al + 2NaOH + 6H2O -> 2Na[Al(OH)4] + 3H2}
+Alum :: \ce{K2SO4.Al2(SO4)3.24H2O}
+## Group 14
+! Chacha Singh Gaye Sunder Pahad | C, Si, Ge, Sn, Pb.
+Chains of itself :: \ce{C >> Si > Ge \approx Sn}
+- Lead likes $+2$, tin likes $+4$: so $\ce{Pb^4+}$ oxidises and $\ce{Sn^2+}$ reduces.
+- Diamond $sp^3$, hard. Graphite $sp^2$, conducts, 3.35 Å between sheets. $\ce{C60}$: 12 pentagons, 20 hexagons.
+Oxides :: \ce{CO}\ \text{neutral},\ \ce{CO2, SiO2, GeO2}\ \text{acidic},\ \ce{SnO2, PbO2}\ \text{amphoteric}
+Producer gas, water gas :: \ce{CO + N2},\quad \ce{CO + H2}
+Silicones :: \ce{n(CH3)2SiCl2 ->[H2O] [-(CH3)2SiO-]_n}
+Glass and HF :: \ce{SiO2 + 6HF -> H2SiF6 + 2H2O}
+Silicates, O shared 0, 1, 2, 3, 4 :: \text{ortho, pyro, ring or chain, sheet, 3D}
+
+# chemistry-p-block-elements-group-15-16-17-18
+## Group 15
+! Nani Purani Aise Sab Bigade | N, P, As, Sb, Bi.
+Hydrides: base, stability :: \ce{NH3 > PH3 > AsH3 > SbH3 > BiH3}
+Boiling point :: \ce{PH3 < AsH3 < NH3 < SbH3 < BiH3}
+*Haber, Ostwald :: \ce{N2 + 3H2 <=> 2NH3},\quad \ce{4NH3 + 5O2 ->[Pt] 4NO + 6H2O}
+Brown ring :: \ce{[Fe(H2O)5NO]^2+}
+Nitric acid on Cu: dilute, concentrated :: \ce{NO},\quad \ce{NO2}
+@ oxoacids | Count P–OH for basicity, P–H for reducing
+Phosphorus acids :: \ce{H3PO2}\ 1,\quad \ce{H3PO3}\ 2,\quad \ce{H3PO4}\ 3\ \text{basic}
+White phosphorus :: \ce{P4 + 3NaOH + 3H2O -> PH3 + 3NaH2PO2}
+## Group 16
+! Oh Style Se Tel Polish | O, S, Se, Te, Po.
+Hydrides: acid, boiling :: \ce{H2O < H2S < H2Se < H2Te},\quad \ce{H2S < H2Se < H2Te < H2O}
+*Contact process :: \ce{2SO2 + O2 <=>[V2O5] 2SO3},\quad \ce{SO3 + H2SO4 -> H2S2O7}
+Ozone test :: \ce{2I- + H2O + O3 -> 2OH- + I2 + O2}
+Oxoacids of S :: \ce{H2S2O7}\ (\text{S–O–S}),\quad \ce{H2S2O8}\ (\text{O–O}),\quad \ce{H2S2O3}\ (\text{S=S})
+## Group 17
+! Fir Cal Bahar I Aunty | F, Cl, Br, I, At.
+*Bond strength :: \ce{Cl2 > Br2 > F2 > I2}
+Acid strength :: \ce{HF < HCl < HBr < HI},\quad \ce{HClO < HClO2 < HClO3 < HClO4}
+Chlorine with NaOH: cold, hot :: \ce{NaCl + NaOCl},\quad \ce{NaCl + NaClO3}
+Interhalogens :: \ce{ClF3}\ \text{T},\quad \ce{BrF5}\ \text{square pyramid},\quad \ce{IF7}\ \text{pentagonal bipyramid}
+## Group 18
+! Heena Neena Aur Karina Xerox Rani | He, Ne, Ar, Kr, Xe, Rn.
+First compound :: \ce{Xe+[PtF6]-}
+Xenon shapes :: \ce{XeF2}\ \text{line},\ \ce{XeF4}\ \text{square},\ \ce{XeF6}\ \text{bent octahedron},\ \ce{XeO3}\ \text{pyramid},\ \ce{XeOF4}\ \text{square pyramid}
+With water :: \ce{6XeF4 + 12H2O -> 4Xe + 2XeO3 + 24HF + 3O2},\quad \ce{XeF6 + 3H2O -> XeO3 + 6HF}
+
+# chemistry-d-and-f-block-elements
+## Transition metals
+! Science Teacher Very Crazy, Man Fell Close to Nice Cute Zebra | Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn.
+Configuration :: (n-1)d^{1-10}ns^{0-2} || Cr $3d^54s^1$, Cu $3d^{10}4s^1$
+*Magnetic moment :: \mu=\sqrt{n(n+2)}\ \text{BM}
+@ moment | Unpaired electrons: $d^5$ has the most
+For $n=1$ to 5 :: 1.73,\ 2.83,\ 3.87,\ 4.90,\ 5.92
+- Most oxidation states: Mn ($+2$ to $+7$). Only $+3$: Sc. Only $+2$: Zn, which is not a transition metal.
+- Only Cu has $E^\circ(\ce{M^2+/M})>0$: no $\ce{H2}$ from acids. Highest melting in the row: Cr.
+- Colour comes from d–d jumps; $\ce{Sc^3+}$, $\ce{Ti^4+}$, $\ce{Zn^2+}$ have none. $\ce{MnO4-}$ and $\ce{CrO4^2-}$ are coloured by charge transfer.
+- Ions: $\ce{Ti^3+}$ purple, $\ce{V^3+}$ green, $\ce{Cr^3+}$ violet, $\ce{Mn^2+}$ pink, $\ce{Fe^2+}$ green, $\ce{Fe^3+}$ yellow, $\ce{Co^2+}$ pink, $\ce{Ni^2+}$ green, $\ce{Cu^2+}$ blue.
+## Two great oxidisers
+Dichromate, chromate :: \ce{Cr2O7^2-}\ \text{(orange)}\underset{\ce{H+}}{\overset{\ce{OH-}}{\rightleftharpoons}}\ce{CrO4^2-}\ \text{(yellow)}
+*In acid :: \ce{Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O}
+Making permanganate :: \ce{MnO2 ->[KOH, O2] MnO4^2- (green) -> MnO4- (purple)}
+*In acid :: \ce{MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O}
+Heating :: \ce{2KMnO4 -> K2MnO4 + MnO2 + O2}
+Chromyl chloride test :: \ce{CrO2Cl2}\ \text{red vapour}
+## f-block
+! Lala Centre Pe Nahi Padhta, Smart Europe Gaye, Tab Dono Hostel Er Tum Yahan Late | La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu.
+- Lanthanoids: $+3$ is usual; $\ce{Ce^4+}$ oxidises, $\ce{Eu^2+}$ and $\ce{Yb^2+}$ reduce. Actinoids: more states, all radioactive.
+- Lanthanoid contraction: 4f shields poorly, so size falls and $\ce{Zr \approx Hf}$.
+
+# chemistry-coordination-compounds
+## Counting
+Oxidation number, coordination number :: x+\sum(\text{ligands})=\text{charge},\quad CN=\text{donor atoms}
+*EAN :: Z-\text{O.N.}+2\times CN
+- One tooth: $\ce{NH3}$, $\ce{H2O}$, CO. Two: en, ox. Six: EDTA. Two-faced: $\ce{NO2-}$, $\ce{SCN-}$.
+- Name: ligands in A–Z order, then metal with its number; negative complex ends in -ate.
+## Ligand strength
+*Weak to strong :: \ce{I- < Br- < SCN- < Cl- < S^2- < F- < OH- < C2O4^2- < H2O < NCS- < EDTA < NH3 < en < CN- < CO}
+! I Brought Sweets; Clever Students Found Only Oranges, Water, Nachos; Eat Nuts, Enjoy Chocolate Coke | I, Br, SCN, Cl, S, F, OH, ox, water, NCS, EDTA, NH$_3$, en, CN, CO.
+## Crystal field
+@ cft | Octahedral: three down, two up. Tetrahedral: the other way
+Octahedral :: CFSE=(-0.4\,t_{2g}+0.6\,e_g)\Delta_o+\text{pairing}
+Tetrahedral :: \Delta_t=\tfrac49\Delta_o,\quad CFSE=(-0.6\,e+0.4\,t_2)\Delta_t
+- Strong ligand: $\Delta_o>P$, low spin, inner $d^2sp^3$. Weak ligand: high spin, outer $sp^3d^2$.
+Colour :: \Delta=\frac{hc}{\lambda_{absorbed}}
+Moment :: \mu=\sqrt{n(n+2)}
+- CN 4: $\ce{[Ni(CN)4]^2-}$ square, $dsp^2$, no unpaired; $\ce{[NiCl4]^2-}$ tetrahedral, $sp^3$, 2 unpaired; $\ce{Ni(CO)4}$ tetrahedral, 0.
+## Isomers
+- Cis–trans: $\ce{MA2B2}$ square, $\ce{MA4B2}$ octahedral. Fac–mer: $\ce{MA3B3}$.
+- Mirror forms: $\ce{[M(en)3]}$ and cis-$\ce{[M(en)2X2]}$; trans has none.
+- Structure: ionisation, hydrate, linkage, coordination.
+## Uses and stability
+Overall constant :: \beta_n=K_1K_2\dots K_n || Rings (chelates) hold better
+- CO: back bonding makes M–C stronger, C–O weaker. Cis-platin: cancer. EDTA: hardness, lead poisoning. Haemoglobin Fe, chlorophyll Mg, vitamin $\ce{B12}$ Co.
+
+# chemistry-environmental-chemistry
+## Air
+- Troposphere 0–10 km: weather. Stratosphere 10–50 km: ozone.
+Greenhouse gases :: \ce{CO2,\ CH4,\ H2O,\ O3,\ N2O,\ CFC}
+Acid rain, pH below 5.6 :: \ce{2SO2 + O2 + 2H2O -> 2H2SO4},\quad \ce{4NO2 + O2 + 2H2O -> 4HNO3}
+Marble :: \ce{CaCO3 + H2SO4 -> CaSO4 + H2O + CO2}
+CO in blood :: \text{carboxyhaemoglobin, 300 times steadier than with }\ce{O2}
+## Two smogs
+@ smog | London: smoke and fog. Los Angeles: sun and traffic
+- London (classical): cool, damp, $\ce{SO2}$ and smoke, reducing. Photochemical: warm, dry, sunny, $\ce{NO2}$, $\ce{O3}$, PAN, oxidising.
+*Photochemical start :: \ce{NO2 ->[h\nu] NO + O},\quad \ce{O + O2 -> O3}
+## Ozone hole
+Made :: \ce{O2 ->[UV] 2O},\quad \ce{O + O2 -> O3}
+*Destroyed :: \ce{Cl^. + O3 -> ClO^. + O2},\quad \ce{ClO^. + O -> Cl^. + O2}
+! One chlorine, one lakh ozone | A single Cl radical goes round and round.
+## Water
+- BOD: clean below 5 ppm, dirty above 17 ppm. COD is found with $\ce{K2Cr2O7}$.
+- Limits: fluoride 1 ppm (above 2 stains teeth), lead 50 ppb, sulphate 500 ppm, nitrate 50 ppm.
+- Nitrate too high: blue baby. Cadmium: itai-itai. Mercury: Minamata.
+- Eutrophication: phosphate feeds algae, oxygen falls, fish die.
+Green chemistry :: \text{dry-clean with liquid }\ce{CO2},\ \text{bleach with }\ce{H2O2}
+
+# chemistry-general-organic-chemistry
+## Push and pull
+*Pulling ($-I$) :: \ce{NR3+ > NO2 > CN > COOH > F > Cl > Br > I > OR > OH > C6H5 > H}
+Pushing ($+I$) :: \ce{(CH3)3C > (CH3)2CH > C2H5 > CH3 > H}
+Gives by resonance ($+M$) :: \ce{O- > NH2 > OR > NHCOR > C6H5}
+Takes by resonance ($-M$) :: \ce{NO2 > CN > CHO > COR > COOH}
+! Lone pair gives, double bond takes | Atom next to the ring with a lone pair: $+M$. With a multiple bond to O or N: $-M$.
+## Who is steadier
+@ stability | More branches, steadier cation and radical; the carbanion is the other way
+*Carbocation :: \text{benzyl}\approx\text{allyl}>3^\circ>2^\circ>1^\circ>\ce{CH3+} || Aromatic tropylium is best
+Radical :: \text{benzyl, allyl}>3^\circ>2^\circ>1^\circ
+Carbanion :: \text{benzyl, allyl}>\ce{CH3-}>1^\circ>2^\circ>3^\circ
+Alkene :: \text{more }\alpha\text{-H, more hyperconjugation, steadier}
+Aromatic :: \text{flat, ring, }(4n+2)\pi
+## Acids and bases
+*Acids :: \ce{RCOOH > H2CO3 > C6H5OH > H2O > ROH > RC#CH > NH3}
+Phenols, benzoic acids :: \text{pulling group raises, pushing group lowers}
+Base in water, methyl :: 2^\circ>1^\circ>3^\circ>\ce{NH3}
+Base in water, ethyl :: 2^\circ>3^\circ>1^\circ>\ce{NH3}
+Leaving group :: \ce{I- > Br- > Cl- > F-}
+## Formulas
+*Degree of unsaturation :: DU=C+1+\frac{N-H-X}{2}
+Optical isomers, $n$ different centres :: 2^n
+Same ends, $n$ even :: 2^{n-1}+2^{n/2-1}
+! Z = Zame Zide | Z: higher groups on the same side. E: opposite.
+! R goes Right | Lowest group at the back: 1→2→3 clockwise is R, the other way S.
+## Finding elements
+- Carbon, hydrogen: $\ce{CuO}$. Lassaigne: N Prussian blue, S violet with nitroprusside, halogen with $\ce{AgNO3}$.
+Dumas :: \%N=\frac{28}{22400}\cdot\frac Vw\times100
+*Kjeldahl :: \%N=\frac{1.4\,N\,V}{w} || Not for nitro, azo or N in a ring
+Carius :: \%X=\frac{A_X}{M_{AgX}}\cdot\frac{m_{AgX}}{w}\times100
+
+# chemistry-hydrocarbons
+## Alkanes
+Wurtz :: \ce{2RX + 2Na ->[ether] R-R + 2NaX}
+Soda lime :: \ce{RCOONa + NaOH ->[CaO] RH + Na2CO3}
+Kolbe :: \ce{2RCOO- -> R-R + 2CO2 + 2e-}
+*H taken by a radical :: 3^\circ>2^\circ>1^\circ || Bromine is choosy, chlorine is quick
+@ newman | Staggered is lowest, eclipsed is highest
+Boiling point :: \text{more carbon up, more branching down}
+## Alkenes
+Saytzeff :: \text{the alkene with more groups is the main one}
+! The rich get richer | Markovnikov: H goes to the carbon that already has more H.
+*Markovnikov :: \ce{CH3CH=CH2 + HBr -> CH3CHBrCH3}
+With peroxide, HBr only :: \ce{CH3CH2CH2Br}
+Hydroboration :: \ce{RCH=CH2 ->[B2H6][H2O2, OH-] RCH2CH2OH}
+Ozone, then Zn and water :: \ce{R2C=CR2 -> 2 R2C=O}
+Cold dilute $\ce{KMnO4}$ :: \text{syn diol (Baeyer: purple goes)}
+Hot $\ce{KMnO4}$ :: \ce{=CH2 -> CO2},\ \ce{=CHR -> RCOOH},\ \ce{=CR2 -> ketone}
+Bromine :: \text{anti addition}
+## Alkynes
+*Water, $\ce{HgSO4}$ :: \ce{RC#CH -> RCOCH3},\quad \ce{HC#CH -> CH3CHO}
+! Lindlar is Lazy: cis. Sodium is Strong: trans | Lindlar gives the cis alkene, Na in liquid $\ce{NH3}$ the trans.
+End alkyne :: \ce{RC#CH ->[AgNO3, NH3] RC#CAg (white)}
+Three ethynes :: \ce{3C2H2 ->[red hot Fe] C6H6}
+## Benzene
+- Nitration $\ce{HNO3/H2SO4}$ ($\ce{NO2+}$); halogen with $\ce{FeX3}$; Friedel–Crafts with $\ce{AlCl3}$; sulphonation with oleum.
+*Ortho, para and quick :: \ce{OH,\ NH2,\ OR,\ NHCOR,\ R} || Halogens: ortho, para but slow
+Meta and slow :: \ce{NO2},\ \ce{CN},\ \ce{CHO},\ \ce{COR},\ \ce{COOH},\ \ce{SO3H}
+- No Friedel–Crafts on nitrobenzene or aniline.
+Side chain with $\ce{KMnO4}$ :: \text{any benzylic H gives }\ce{C6H5COOH}
+
+# chemistry-haloalkanes-and-haloarenes
+## Making them
+Best from alcohol :: \ce{ROH + SOCl2 -> RCl + SO2 + HCl}
+Lucas order :: 3^\circ>2^\circ>1^\circ
+Finkelstein, Swarts :: \ce{RCl + NaI ->[acetone] RI},\quad \ce{RBr + AgF -> RF}
+Sandmeyer :: \ce{ArN2+ ->[CuCl] ArCl},\quad \ce{ArN2+ ->[KI] ArI}
+Hunsdiecker :: \ce{RCOOAg + Br2 -> RBr + CO2 + AgBr}
+## Substitution
+@ sn2 | $S_N2$: attack from the back, turned inside out
+*$S_N2$ :: r=k[RX][Nu],\quad \ce{CH3}>1^\circ>2^\circ>3^\circ || One step, inversion, likes acetone, DMF, DMSO
+*$S_N1$ :: r=k[RX],\quad \text{benzyl, allyl, }3^\circ>2^\circ>1^\circ || Cation, mixture of both forms, likes water, alcohol
+! 2 for two, 1 for one | $S_N2$: two molecules in the slow step. $S_N1$: only one.
+Leaving :: \ce{R-I > R-Br > R-Cl > R-F}
+With KCN, AgCN :: \ce{RCN},\quad \ce{RNC}
+With $\ce{KNO2}$, $\ce{AgNO2}$ :: \ce{R-O-N=O},\quad \ce{RNO2}
+## Elimination
+*Alcoholic KOH :: \text{Saytzeff alkene};\quad \text{aqueous KOH: alcohol}
+Bulky base, $\ce{(CH3)3CO-}$ :: \text{Hofmann alkene}
+## With metals
+Grignard :: \ce{RX + Mg ->[dry ether] RMgX ->[H2O] RH}
+Wurtz–Fittig, Fittig :: \ce{ArX + RX -> ArR},\quad \ce{2ArX -> Ar-Ar}
+## Aryl halides
+- C–X is partly double, so it is slow. Nitro at ortho or para makes it quick.
+Dow :: \ce{C6H5Cl ->[NaOH, 623 K, 300 atm] C6H5OH}
+DDT :: \ce{2C6H5Cl + CCl3CHO ->[H2SO4] DDT}
+Dipole moment :: \ce{CH3Cl > CH3F > CH3Br > CH3I}
+Chloroform in air :: \ce{2CHCl3 + O2 -> 2COCl2 + 2HCl} || Kept in dark bottles, full
+Iodoform :: \ce{CH3CO-},\ \ce{CH3CH(OH)-}\ \text{give yellow }\ce{CHI3}
+
+# chemistry-alcohols-phenols-and-ethers
+## Alcohols
+From Grignard :: \ce{HCHO}\to1^\circ,\quad \ce{RCHO}\to2^\circ,\quad \ce{R2CO}\to3^\circ
+*Lucas ($\ce{HCl + ZnCl2}$) :: 3^\circ\ \text{at once},\ 2^\circ\ 5\ \text{min},\ 1^\circ\ \text{only when hot}
+! Victor Meyer: Red, Blue, White | 1° red, 2° blue, 3° white (no colour).
+Dehydration :: 3^\circ>2^\circ>1^\circ,\quad \ce{C2H5OH ->[H2SO4, 443 K] C2H4}
+At 413 K :: \ce{2C2H5OH -> C2H5OC2H5}
+*Oxidation :: \ce{RCH2OH ->[PCC] RCHO},\quad \ce{RCH2OH ->[KMnO4] RCOOH},\quad \ce{R2CHOH -> R2CO}
+Hot copper, 573 K :: 1^\circ\to\text{aldehyde},\ 2^\circ\to\text{ketone},\ 3^\circ\to\text{alkene}
+Esters :: \ce{RCOOH + R'OH <=>[H+] RCOOR' + H2O}
+## Phenol
+*Cumene :: \ce{C6H5CH(CH3)2 ->[O2][H+] C6H5OH + CH3COCH3}
+Acid strength :: \text{nitrophenol}>\text{phenol}>\text{cresol}>\text{alcohol}
+@ phenol | New groups go ortho and para
+Kolbe :: \ce{C6H5ONa ->[CO2][H+] salicylic acid}
+Reimer–Tiemann :: \ce{C6H5OH ->[CHCl3, NaOH] salicylaldehyde}
+! Kolbe Carries Carbon dioxide, Reimer Runs on chloRofoRm | Acid from Kolbe, aldehyde from Reimer–Tiemann.
+Bromine water, in $\ce{CS2}$ :: \text{2,4,6-tribromophenol (white)},\quad \text{p-bromophenol}
+Zinc dust :: \ce{C6H5OH + Zn -> C6H6 + ZnO}
+Test :: \ce{FeCl3}:\ \text{violet}
+## Ethers
+*Williamson :: \ce{RONa + R'X -> ROR' + NaX} || $\ce{R'X}$ should be primary
+With HI :: \ce{ROR' + HI -> RI + R'OH} || Smaller group takes I; a 3° group takes it if present
+Anisole :: \ce{C6H5OCH3 + HI -> C6H5OH + CH3I}
+
+# chemistry-aldehydes-and-ketones
+## Making them
+Rosenmund :: \ce{RCOCl ->[H2][Pd/BaSO4] RCHO}
+Stephen :: \ce{RCN ->[SnCl2, HCl][H2O] RCHO}
+Etard :: \ce{C6H5CH3 ->[CrO2Cl2][H2O] C6H5CHO}
+Gattermann–Koch :: \ce{C6H6 ->[CO, HCl][AlCl3] C6H5CHO}
+DIBAL-H :: \ce{RCOOR' -> RCHO},\quad \ce{RCN -> RCHO}
+! Rosy Steps Entered Gate | Rosenmund, Stephen, Etard, Gattermann: all end in an aldehyde.
+## Adding to C=O
+@ carbonyl | The nucleophile comes to the carbon
+*Quickness :: \ce{HCHO > RCHO > C6H5CHO > RCOR > RCOC6H5}
+HCN, $\ce{NaHSO3}$ :: \text{cyanohydrin, white solid}
+Alcohol, dry HCl :: \text{hemiacetal}\to\text{acetal}
+With $\ce{NH2-Z}$ :: \text{OH oxime},\ \ce{NH2}\ \text{hydrazone},\ \text{2,4-DNP orange solid}
+## Reducing
+! Clemmensen: aCid. Wolff–Kishner: alKali | Zn–Hg with HCl; $\ce{N2H4}$ with KOH. Both turn C=O into $\ce{CH2}$.
+$\ce{NaBH4}$, $\ce{LiAlH4}$ :: \text{to alcohol}
+## With and without alpha H
+*Aldol ($\alpha$-H) :: \ce{2CH3CHO ->[dil. NaOH] CH3CH(OH)CH2CHO ->[heat] CH3CH=CHCHO}
+*Cannizzaro (no $\alpha$-H) :: \ce{2HCHO ->[conc. NaOH] CH3OH + HCOONa}
+! No alpha, no aldol: call Cannizzaro | HCHO, $\ce{C6H5CHO}$, $\ce{(CH3)3CCHO}$.
+Crossed with benzaldehyde :: \ce{C6H5CHO + CH3COCH3 -> C6H5CH=CHCOCH3}
+Perkin :: \ce{C6H5CHO ->[(CH3CO)2O][CH3COONa] C6H5CH=CHCOOH}
+## Tests
+- Tollens: silver mirror, all aldehydes. Fehling: red $\ce{Cu2O}$, not aromatic ones.
+*Iodoform :: \ce{CH3CO-}\ \text{or}\ \ce{CH3CH(OH)-}\to\ce{CHI3}\ \text{(yellow)}
+
+# chemistry-carboxylic-acid-derivatives
+## Making acids
+From alcohol, aldehyde, alkyl benzene :: \ce{->[KMnO4] RCOOH}
+Grignard :: \ce{RMgX ->[CO2][H3O+] RCOOH}
+Nitrile, ester :: \ce{RCN ->[H3O+] RCOOH},\quad \ce{RCOOR' ->[H3O+] RCOOH + R'OH}
+## Acid strength
+*Groups that pull :: \ce{CF3COOH > CCl3COOH > CHCl2COOH > ClCH2COOH > CH3COOH}
+Which halogen :: \ce{FCH2COOH > ClCH2COOH > BrCH2COOH}
+Simple ones :: \ce{HCOOH > C6H5COOH > CH3COOH}
+Benzoic :: \text{p-nitro}>\text{benzoic}>\text{p-methyl}>\text{p-methoxy} || Ortho groups raise it
+## Reactions
+@ acylorder | Down the stairs is easy, up is hard
+*Quickness :: \ce{RCOCl > (RCO)2O > RCOOR' > RCONH2}
+! Chalo Aaj Ek Aam | Chloride, Anhydride, Ester, Amide: from quick to slow.
+Chloride :: \ce{RCOOH ->[SOCl2] RCOCl}
+Anhydride :: \ce{2RCOOH ->[P2O5] (RCO)2O}
+*Ester :: \ce{RCOOH + R'OH <=>[H2SO4] RCOOR' + H2O}
+Amide :: \ce{RCOOH ->[NH3][heat] RCONH2}
+Reduce :: \ce{RCOOH ->[LiAlH4] RCH2OH}
+*Hell–Volhard–Zelinsky :: \ce{RCH2COOH ->[Br2][red P] RCHBrCOOH}
+Soda lime :: \ce{RCOONa ->[NaOH, CaO] RH}
+Soap :: \ce{RCOOR' + NaOH -> RCOONa + R'OH}
+Hofmann :: \ce{RCONH2 ->[Br2, KOH] RNH2}
+Heating calcium salt :: \ce{(CH3COO)2Ca -> CH3COCH3 + CaCO3}
+Heating two-acids: oxalic, malonic, succinic :: \ce{HCOOH},\ \ce{CH3COOH},\ \text{ring anhydride}
+## Tests
+- $\ce{NaHCO3}$: bubbles of $\ce{CO2}$; phenol gives none. Formic acid alone reduces Tollens.
+- Neutral $\ce{FeCl3}$: acetic red, benzoic buff.
+
+# chemistry-amines
+## Making them
+Nitro :: \ce{RNO2 ->[Sn, HCl] RNH2}
+Nitrile, amide :: \ce{RCN ->[LiAlH4] RCH2NH2},\quad \ce{RCONH2 ->[LiAlH4] RCH2NH2}
+*Hofmann bromamide :: \ce{RCONH2 + Br2 + 4KOH -> RNH2 + K2CO3 + 2KBr + 2H2O}
+! Hofmann eats one carbon | The amine has one carbon less than the amide.
+Gabriel :: \text{only }1^\circ\ \text{alkyl amines, no aryl}
+## Base strength
+@ aminebase | In water, secondary wins
+*Methyl, ethyl in water :: 2^\circ>1^\circ>3^\circ,\quad 2^\circ>3^\circ>1^\circ
+In gas :: 3^\circ>2^\circ>1^\circ>\ce{NH3}
+Aryl :: \text{p-methoxy}>\text{p-methyl}>\text{aniline}>\text{p-nitro};\quad \text{alkyl}>\ce{NH3}>\text{aryl}
+## Telling them apart
+*Hinsberg ($\ce{C6H5SO2Cl}$) :: 1^\circ\ \text{dissolves in KOH},\ 2^\circ\ \text{does not},\ 3^\circ\ \text{no reaction}
+*Carbylamine, only 1° :: \ce{RNH2 + CHCl3 + 3KOH -> RNC + 3KCl + 3H2O}\ \text{(foul smell)}
+Nitrous acid :: 1^\circ\ \text{alkyl: }\ce{N2};\quad 1^\circ\ \text{aryl: diazonium};\quad 2^\circ:\ \text{yellow oil}
+## Aniline
+Bromine water :: \text{2,4,6-tribromoaniline (white)}
+One group only :: \text{first protect with }\ce{(CH3CO)2O}
+- No Friedel–Crafts: it ties up $\ce{AlCl3}$. Nitration gives about 47% meta.
+## Diazonium salt
+*Making it :: \ce{C6H5NH2 + NaNO2 + 2HCl ->[273-278 K] C6H5N2Cl + NaCl + 2H2O}
+- $\ce{CuCl}$: Cl. $\ce{CuBr}$: Br. $\ce{CuCN}$: CN. $\ce{KI}$: I. $\ce{HBF4}$, heat: F. Warm water: OH. $\ce{H3PO2}$: H.
+! Copper for Cl, Br, CN; Potassium for Iodine | Sandmeyer needs copper, iodine does not.
+Coupling :: \text{phenol: orange},\quad \text{aniline: yellow}
+
+# chemistry-biomolecules
+## Sugars
+@ glucose | $\alpha$-D-glucose: OH on C-1 is below the ring
+- Glucose: aldose, six carbons; HI gives n-hexane, $\ce{Br2}$ water gives gluconic acid, $\ce{HNO3}$ gives saccharic acid.
+Two forms :: \alpha:+111^\circ,\quad \beta:+19.2^\circ,\quad \text{mix}:+52.5^\circ
+*Double sugars :: \text{sucrose}=\text{glucose}+\text{fructose};\ \text{maltose}=2\,\text{glucose};\ \text{lactose}=\text{galactose}+\text{glucose}
+- Sucrose does not reduce. Cellulose: $\beta$-1,4. Starch: amylose $\alpha$-1,4 and amylopectin with $\alpha$-1,6 branches. Glycogen: animal starch.
+## Amino acids and proteins
+*Isoelectric point :: pI=\frac{pK_1+pK_2}{2}
+- All are optically active except glycine. Zwitterion: $\ce{H3N+-CHR-COO-}$.
+! PVT TIM HALL | Essential ten: Phe, Val, Thr, Trp, Ile, Met, His, Arg, Leu, Lys.
+Peptide bond :: \ce{-CO-NH-};\quad n\ \text{acids}:\ n-1\ \text{bonds}
+- Primary: order. Secondary: $\alpha$-helix, $\beta$-sheet by H-bonds. Tertiary: folding. Quaternary: many chains. Heat breaks all but the primary.
+- Tests: biuret violet, ninhydrin purple, xanthoproteic yellow.
+## Nucleic acids
+*Pairs :: A{=}T\ (2\ \text H),\quad G{\equiv}C\ (3\ \text H)
+! PURe As Gold, CUT the PY | Purines: Adenine, Guanine. Pyrimidines: Cytosine, Uracil, Thymine.
+- DNA: deoxyribose, T, two strands. RNA: ribose, U, one strand. Nucleoside = base + sugar; nucleotide adds phosphate.
+## Vitamins
+! KEDA stays in fat | K, E, D, A dissolve in fat; B and C in water.
+- A: night blindness. $\ce{B1}$: beri-beri. $\ce{B2}$: cracked lips. $\ce{B12}$: anaemia. C: scurvy. D: rickets. K: slow clotting.
+
+# chemistry-polymers
+## Kinds
+- Addition: double bonds open, nothing lost. Condensation: small molecule lost.
+- Strength: elastomers < thermoplastics < fibres. Thermosets do not melt again.
+Molar mass :: \bar M_n=\frac{\sum N_iM_i}{\sum N_i},\quad \bar M_w=\frac{\sum N_iM_i^2}{\sum N_iM_i}
+Spread :: PDI=\frac{\bar M_w}{\bar M_n}\ge1
+## Addition
+@ chain | One double bond opens, the next joins
+- Polythene: ethene; low density branched, high density by Ziegler–Natta. Teflon: $\ce{CF2=CF2}$. PVC: $\ce{CH2=CHCl}$. Orlon: $\ce{CH2=CHCN}$.
+- Natural rubber: cis-isoprene. Neoprene: chloroprene. Gutta-percha: trans-isoprene.
+*Buna-S, Buna-N :: \text{butadiene}+\text{styrene},\quad \text{butadiene}+\text{acrylonitrile}
+Sulphur in rubber :: 5\%\ \text{tyre},\quad 30\%\ \text{ebonite}
+## Condensation
+*Nylon-6,6 :: \text{hexamethylenediamine}+\text{adipic acid}
+Nylon-6 :: \text{caprolactam}
+Terylene :: \text{ethylene glycol}+\text{terephthalic acid}
+Bakelite, Novolac :: \text{phenol}+\text{formaldehyde}
+Melamine :: \text{melamine}+\text{formaldehyde}
+Glyptal :: \text{ethylene glycol}+\text{phthalic acid}
+## That rot away
+PHBV :: \text{3-hydroxybutanoic}+\text{3-hydroxypentanoic acid}
+Nylon-2-nylon-6 :: \text{glycine}+\text{aminocaproic acid}
+! S for Styrene, N for Nitrile | Buna-S and Buna-N tell you their second half.
+! Six-six has two sixes | Nylon-6,6: a six-carbon diamine and a six-carbon diacid. Nylon-6: one six-carbon ring.
+
+# chemistry-chemistry-in-everyday-life
+## Medicines
+@ pill | Name the job, then the example
+- Antacid: $\ce{Mg(OH)2}$, ranitidine, cimetidine. Antihistamine: brompheniramine (Dimetapp), terfenadine (Seldane).
+- Pain, without sleep: aspirin, paracetamol. Narcotic: morphine, codeine, heroin.
+- Calming: equanil, chlordiazepoxide, valium, serotonin; barbiturates bring sleep.
+- Birth control: norethindrone, ethynylestradiol (novestrol).
+Aspirin :: \text{salicylic acid}+\ce{(CH3CO)2O}
+## Killing germs
+- Kill (cidal): penicillin, aminoglycosides, ofloxacin. Only stop (static): erythromycin, tetracycline, chloramphenicol.
+! POA kills, ETC only stops | Penicillin, Ofloxacin, Aminoglycosides; Erythromycin, Tetracycline, Chloramphenicol.
+- Broad: chloramphenicol, ampicillin. Narrow: penicillin G. First sulpha drug: prontosil; arsenic drug: salvarsan.
+*Phenol :: 0.2\%\ \text{antiseptic},\quad 1\%\ \text{disinfectant}
+Dettol :: \text{chloroxylenol}+\text{terpineol};\quad \text{bithionol in soap}
+## Food
+- Sweet without sugar: aspartame (100×, cold food only), saccharin (550×), sucralose (600×), alitame (2000×).
+- Keeps food: $\ce{C6H5COONa}$, salts of sorbic acid. Stops going rancid: BHT, BHA.
+## Cleaning
+Soap :: \ce{fat + 3NaOH -> glycerol + 3RCOONa}
+- K soap: soft. Na soap: hard. Soap fails in hard water, detergent does not.
+- Anionic: $\ce{RSO3Na}$, toothpaste. Cationic: quaternary ammonium, hair conditioner. Non-ionic: dish liquid.
+- Branched chain: does not rot in rivers.
+
+# chemistry-practical-chemistry
+## Separating
+- Different boiling points: distil (fractions if under 25 K apart). Breaks when hot: low pressure. Not mixing with water: steam.
+*Retention factor :: R_f=\frac{\text{distance by substance}}{\text{distance by solvent}}
+Steam :: \frac{w_1}{w_2}=\frac{p_1M_1}{p_2M_2}
+## Gases from anions
+- Dilute acid: $\ce{CO3^2-}$ bubbles, $\ce{SO3^2-}$ burning sulphur smell, $\ce{S^2-}$ rotten eggs, $\ce{NO2-}$ brown.
+- Concentrated $\ce{H2SO4}$: $\ce{Cl-}$ white fumes with $\ce{NH3}$, $\ce{Br-}$ red-brown, $\ce{I-}$ violet, $\ce{NO3-}$ brown.
+Nitrate ring :: \ce{[Fe(H2O)5NO]^2+}
+Sulphate :: \ce{Ba^2+ + SO4^2- -> BaSO4}\ \text{(white, stays in acid)}
+Silver: Cl, Br, I :: \text{white, pale yellow, yellow}
+## Groups of cations
+@ groups | One reagent for each step
+! 0 Ammonium; 1 Lead; 2 Copper Arsenic; 3 Iron Aluminium; 4 Co Ni Mn Zn; 5 Ba Sr Ca; 6 Mg | I: HCl. II: $\ce{H2S}$ in acid. III: $\ce{NH4OH}$. IV: $\ce{H2S}$ in base. V: $\ce{(NH4)2CO3}$.
+Copper, deep blue :: \ce{[Cu(NH3)4]^2+}
+Iron(III) :: \ce{[Fe(SCN)]^2+}\ \text{blood red},\quad \ce{Fe4[Fe(CN)6]3}\ \text{blue}
+Nickel :: \text{DMG, rosy red}
+Ammonium, Nessler :: \ce{HgO.Hg(NH2)I}\ \text{brown}
+Sulphides :: \ce{CdS, As2S3}\ \text{yellow},\ \ce{MnS}\ \text{skin},\ \ce{ZnS}\ \text{white},\ \text{others black}
+## Organic groups
+- C=C: bromine water goes clear. –OH: Lucas. Phenol: $\ce{FeCl3}$ violet. –CHO: Tollens. –COOH: $\ce{NaHCO3}$ bubbles. –$\ce{NH2}$: carbylamine.
+## Titration
+*Mohr salt, oxalic with $\ce{KMnO4}$ :: n_1M_1V_1=n_2M_2V_2 || $n$: 1 for $\ce{Fe^2+}$, 2 for oxalic, 5 for $\ce{KMnO4}$; no indicator needed
+- Warm oxalic acid to 60 °C first. Use dilute $\ce{H2SO4}$, never HCl or $\ce{HNO3}$.
+
+# chemistry-nuclear-chemistry
+## Inside the nucleus
+Mass defect, energy :: \Delta m=Zm_p+(A-Z)m_n-M,\quad E=931.5\,\Delta m\ \text{MeV}
+Steady if :: \frac np\approx1\ (Z\le20),\ \text{up to }1.5 || Magic numbers 2, 8, 20, 28, 50, 82, 126
+@ becurve | Highest near iron
+## Changes
+- Too many neutrons: $\beta^-$. Too few: $\beta^+$ or electron capture. Too heavy: $\alpha$.
+*Counting $\alpha$ and $\beta$ :: n_\alpha=\frac{\Delta A}{4},\quad n_\beta=2n_\alpha-\Delta Z || $\Delta Z$ is the fall in $Z$
+Series :: 4n\ \text{Th},\quad 4n+1\ \text{Np},\quad 4n+2\ \text U,\quad 4n+3\ \text{Ac}
+## Rate (always first order)
+*Decay :: \lambda=\frac{2.303}{t}\log\frac{N_0}{N},\quad t_{1/2}=\frac{0.693}{\lambda}
+After $n$ half-lives :: N=\frac{N_0}{2^n}
+Average life :: \tau=1.44\,t_{1/2}
+Activity :: A=\lambda N=\frac{0.693}{t_{1/2}}\cdot\frac wMN_A
+## Dating
+*Carbon-14 :: t=\frac{2.303\times5730}{0.693}\log\frac{A_0}{A}\ \text{years}
+Rock, U to Pb :: t=\frac{2.303}{\lambda}\log\left(1+\frac{\ce{^{206}Pb}}{\ce{^{238}U}}\right)
+## Energy
+Fission, fusion :: \ce{^{235}U + n -> ^{141}Ba + ^{92}Kr + 3n},\quad \ce{^2H + ^3H -> ^4He + n}
+! Alpha eats 4 and 2, beta adds 1 | Alpha: $A-4$, $Z-2$. Beta: $A$ same, $Z+1$.
+- Medicine: $\ce{^{60}Co}$ cancer, $\ce{^{131}I}$ thyroid, $\ce{^{24}Na}$ blood flow.

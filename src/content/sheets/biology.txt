@@ -1,0 +1,909 @@
+# biology-living-world
+## Ladder of names
+@ ladder | Up the ladder: fewer things in common
+! King Philip Came Over For Good Soup | Kingdom, Phylum, Class, Order, Family, Genus, Species. Plants use Division for Phylum.
+Man :: \text{Animalia, Chordata, Mammalia, Primata, Hominidae, }Homo\ sapiens
+Housefly :: \text{Arthropoda, Insecta, Diptera, Muscidae, }Musca\ domestica
+Mango :: \text{Angiospermae, Dicotyledonae, Sapindales, Anacardiaceae, }Mangifera\ indica
+Wheat :: \text{Angiospermae, Monocotyledonae, Poales, Poaceae, }Triticum\ aestivum
+## Writing a name
+*Genus then species :: \textit{Mangifera indica}\ \text{Linn.} || Genus starts with a capital; printed slanting, underlined by hand
+- Endings: family -aceae (plants), -idae (animals); order -ales in plants.
+- Rules: ICBN for plants, ICZN for animals. Two-word names: Linnaeus.
+## Living or not
+- True test of life: metabolism, cells, and sensing the surroundings. Growth and reproduction are not in every case (mule, worker bee).
+## Aids
+- Herbarium: dried pressed plants. Botanical garden: living ones. Key: pairs of choices (couplet, each a lead).
+- Flora: plants of a place. Monograph: one group. Species: can breed together and give fertile young.
+
+# biology-biological-classification
+## Five kingdoms (Whittaker, 1969)
+@ kingdoms | Simple cell at the base, three ways of feeding above
+! My Pet Frog Plays Around | Monera, Protista, Fungi, Plantae, Animalia.
+- Based on: cell type, body, feeding, reproduction, family line.
+## Monera
+- No true nucleus; wall of peptidoglycan. Shapes: coccus round, bacillus rod, vibrio comma, spirillum spiral.
+- Archaebacteria: methanogens (cow's gut), halophiles (salt), thermoacidophiles (hot, acid).
+- Cyanobacteria: chlorophyll $a$; heterocyst fixes nitrogen (*Nostoc*, *Anabaena*). Mycoplasma: no wall, smallest living cell.
+## Protista
+- Diatoms: glass walls. Dinoflagellates: red tide (*Gonyaulax*). Euglena: both ways of feeding. Slime mould: plasmodium.
+- Protozoa: amoeboid, flagellated (*Trypanosoma*: sleeping sickness), ciliated (*Paramoecium*), sporozoan (*Plasmodium*: malaria).
+## Fungi
+Wall, stored food :: \text{chitin},\quad \text{glycogen}
+! Please Ask Baba's Doctor | Phycomycetes, Ascomycetes, Basidiomycetes, Deuteromycetes.
+- Phyco: *Rhizopus*, *Albugo*. Asco (sac): yeast, *Aspergillus*, *Neurospora*. Basidio (club): mushroom, *Puccinia* rust, *Ustilago* smut. Deutero (no sex): *Alternaria*.
+## Outside the kingdoms
+- Virus: protein coat plus DNA or RNA. Viroid: RNA only, potato spindle tuber. Prion: protein only, mad cow. Lichen: alga plus fungus, shows clean air.
+
+# biology-plant-kingdom
+## Algae
+! Green a-b, Brown a-c, Red a-d | Chlorophylls in each class.
+- Chlorophyceae: starch; *Chlamydomonas*, *Volvox*, *Spirogyra*. Phaeophyceae: mannitol, laminarin, fucoxanthin; *Ectocarpus*, *Laminaria*, *Fucus*.
+- Rhodophyceae: floridean starch, phycoerythrin, no flagella; *Polysiphonia*, *Porphyra*, *Gelidium* (agar).
+## On to the land
+@ alternation | One plant body makes gametes, the next makes spores
+*Main body :: \text{moss: }n,\quad \text{fern, pine, flowering plant: }2n
+- Bryophytes: need water to fertilise. Liverwort *Marchantia* (gemma cups); moss *Funaria*, *Sphagnum* (peat).
+- Pteridophytes: first with xylem and phloem. *Selaginella*, *Salvinia*: two kinds of spores, start of the seed habit.
+- Gymnosperms: naked seeds. *Cycas* (coralloid root, cyanobacteria), *Pinus* (mycorrhiza), *Ginkgo*. Tallest: *Sequoia*.
+- Angiosperms: seed in a fruit, double fertilisation. Smallest *Wolffia*, tall *Eucalyptus*.
+! Bina nali, nali, beej, phool | Bryophyte no tubes, pteridophyte tubes, gymnosperm seed, angiosperm flower.
+## Ploidy
+Endosperm :: \text{gymnosperm }n,\quad \text{angiosperm }3n
+## Life cycles
+- Haplontic: *Volvox*, *Spirogyra*. Diplontic: *Fucus*, all seed plants. Haplo-diplontic: mosses, ferns, *Ectocarpus*, *Polysiphonia*.
+
+# biology-animal-kingdom
+## Order of phyla
+! Papa Chale Pahad, Naani Aayi Aam Maang, Ek Haathi Chala | Porifera, Coelenterata, Platyhelminthes, Nematoda (Aschelminthes), Annelida, Arthropoda, Mollusca, Echinodermata, Hemichordata, Chordata. Ctenophora comes after Coelenterata.
+@ coelom | No cavity, half cavity, true cavity
+*Body cavity :: \text{none: flatworm},\quad \text{false: roundworm},\quad \text{true: Annelida onwards}
+Layers :: \text{two: Coelenterata, Ctenophora};\quad \text{three: Platyhelminthes onwards}
+Symmetry :: \text{radial: Coelenterata, Ctenophora, adult Echinodermata};\quad \text{rest two-sided}
+## One mark of each
+- Porifera: canals, collar cells (*Sycon*, *Spongilla*). Coelenterata: stinging cells (*Hydra*, *Physalia*). Ctenophora: 8 comb plates, glow.
+- Platyhelminthes: flame cells (*Taenia*, *Fasciola*). Aschelminthes: *Ascaris*. Annelida: nephridia (*Pheretima*, *Nereis*, leech).
+- Arthropoda: largest phylum, jointed legs, chitin, Malpighian tubules. *Limulus* is a living fossil. Mollusca: second largest, radula (*Pila*, *Octopus*).
+- Echinodermata: water vascular system (*Asterias*, *Ophiura*). Hemichordata: *Balanoglossus*.
+## Chordates
+- Notochord, hollow nerve cord on the back, gill slits. Urochordata *Ascidia*, Cephalochordata *Branchiostoma*.
+*Heart chambers :: \text{fish }2,\ \text{amphibian }3,\ \text{reptile }3\ (\text{crocodile }4),\ \text{bird, mammal }4
+- Cyclostomata: no jaws (*Petromyzon*). Cartilage fish: no air bladder, placoid scales (*Scoliodon*). Bony fish: operculum (*Labeo*).
+- Warm-blooded: birds and mammals only. Egg-laying mammal: *Ornithorhynchus*.
+
+# biology-morphology-of-flowering-plants
+## Root, stem, leaf
+- Tap: dicot. Fibrous: wheat. Adventitious: grass, banyan. Changed roots: carrot, turnip, sweet potato (store), banyan, maize (prop), *Rhizophora* (breathe).
+- Changed stems: potato, ginger, turmeric (store), cucumber (tendril), *Citrus* (thorn), *Opuntia* (flat, green). Changed leaves: pea tendril, cactus spine, onion scales.
+Leaf order :: \text{alternate: china rose},\ \text{opposite: guava},\ \text{whorled: }Alstonia
+## Flower
+@ flower | Ovary above: superior
+Ovary :: \text{superior: mustard, brinjal},\ \text{half: rose, plum},\ \text{inferior: guava, cucumber, sunflower}
+Petals in bud :: \text{valvate: }Calotropis,\ \text{twisted: china rose, cotton},\ \text{imbricate: }Cassia,\ \text{vexillary: pea}
+! MAMa Puts Babies in a FRuit Cot | Placentation: Marginal (pea), Axile (china rose, tomato, lemon), Parietal (mustard), Basal (sunflower, marigold), FRee Central (*Dianthus*, *Primrose*).
+Stamens :: \text{one bundle: china rose},\ \text{two: pea},\ \text{many: citrus}
+## Three families
+Fabaceae (pea) :: \%\ \ K_{(5)}\,C_{1+2+(2)}\,A_{(9)+1}\,\underline G_1 || % two halves the same, $\oplus$ round; line under G: ovary above
+Solanaceae (potato) :: \oplus\ \ K_{(5)}\,C_{(5)}\,A_5\,\underline G_{(2)}
+Liliaceae (onion) :: \oplus\ \ P_{3+3}\,A_{3+3}\,\underline G_{(3)}
+! Pea 9+1, Potato 5, Onion 3+3 | Stamens tell the family.
+## Fruit and seed
+- Mango, coconut: drupe. Apple: false fruit. Banana: no seeds fertilised (parthenocarpic). Maize: one cotyledon (scutellum), aleurone layer.
+
+# biology-anatomy-of-flowering-plants
+## Tissues
+- Parenchyma: thin wall, living. Collenchyma: thick corners, living. Sclerenchyma: thick all round, dead.
+Xylem :: \text{tracheids, vessels, fibres, parenchyma} || Only parenchyma is living
+Phloem :: \text{sieve tubes, companion cells, parenchyma, fibres} || Only fibres are dead
+! Xylem lifts water up; phloem feeds food around | X is one way, P goes both ways.
+- Gymnosperms: no vessels, and no sieve tubes or companion cells.
+## Dicot or monocot
+@ stems | Dicot: ring. Monocot: scattered
+*Stem :: \text{dicot: ring, open, pith};\quad \text{monocot: scattered, closed, no pith}
+Root bundles :: \text{dicot }2\text{ to }4,\quad \text{monocot more than }6
+Root and stem :: \text{root: exarch, radial};\quad \text{stem: endarch, joined}
+Leaf :: \text{dicot: palisade + spongy};\quad \text{monocot: one kind, bulliform cells}
+- Endodermis: Casparian strips of suberin. Guard cells: bean shape in dicots, dumb-bell in grasses.
+## Growing thicker
+Cambium makes :: \text{xylem inside (more)},\quad \text{phloem outside}
+Spring wood, autumn wood :: \text{light, wide vessels};\quad \text{dark, narrow vessels}
+*One ring :: \text{one spring}+\text{one autumn}=1\ \text{year}
+Heartwood, sapwood :: \text{dark, dead centre};\quad \text{light, carries water}
+Periderm :: \text{phellogen}+\text{phellem (cork)}+\text{phelloderm}
+
+# biology-structural-organisation-in-animals
+## Four tissues
+! Every Cat Must Nap | Epithelial, Connective, Muscular, Neural.
+Epithelium :: \text{squamous: vessels, air sacs};\ \text{cuboidal: kidney tubules};\ \text{columnar: stomach, intestine};\ \text{ciliated: bronchioles, fallopian tube}
+Joins :: \text{tight: no leak},\quad \text{adhering: hold},\quad \text{gap: pass ions}
+Connective :: \text{loose: areolar, adipose};\ \text{dense: tendon, ligament};\ \text{special: cartilage, bone, blood}
+! Tendon: muscle To bone. Ligament: bone to bone, Like to Like | Two cords people mix up.
+Muscle :: \text{skeletal: striped, by will};\ \text{smooth: no stripes};\ \text{cardiac: striped, branched, not by will}
+@ tissues | Flat, cube, tall
+## Cockroach
+Body :: \text{head }6,\ \text{thorax }3,\ \text{abdomen }10\ \text{segments}
+- Mouth parts: labrum, mandibles, maxillae, labium, hypopharynx. Blood: open, colourless; heart with 13 chambers.
+- Breathing: 10 pairs of spiracles. Removes waste: Malpighian tubules (uric acid). Crop, gizzard (6 teeth), 6–8 hepatic caeca.
+Young :: \text{ootheca: }14\text{ to }16\text{ eggs},\quad \text{nymph moults }13\text{ times}
+Male :: \text{anal styles, longer wings}
+## Frog
+- Heart 3 chambers; breathes by skin in water, lungs on land; kidney gives urea. Cranial nerves: 10 pairs.
+- Hepatic portal and renal portal systems. Female lays 2500 to 3000 eggs.
+## Earthworm
+- Clitellum: segments 14–16. Nephridia for waste. Closed blood flow.
+
+# biology-cell-the-unit-of-life
+## Sizes
+Smallest, largest :: \text{Mycoplasma }0.3\ \mu\text m,\quad \text{ostrich egg}
+Bacteria, red cell :: 3\text{ to }5\ \mu\text m,\quad 7\ \mu\text m
+*Ribosomes :: 70S=50S+30S\ (\text{bacteria}),\quad 80S=60S+40S
+- 70S is also in mitochondria and chloroplasts. S is how quickly it settles, so the numbers do not add.
+## Parts
+@ cell2 | Each part has one main job
+- Mitochondria: ATP, two membranes, own round DNA. Chloroplast: grana make ATP, stroma makes sugar.
+- Rough ER: protein. Smooth ER: fats. Golgi: packs; *cis* face takes in, *trans* face gives out. Lysosome: digests, acid pH.
+- Together are the endomembrane system: ER, Golgi, lysosome, vacuole. Not mitochondria, chloroplast or peroxisome.
+*Membrane :: \text{red cell: protein }52\%,\ \text{lipid }40\% || Fluid mosaic model, Singer and Nicolson, 1972
+Cilia, flagella :: 9+2,\quad \text{centriole }9+0\ (\text{triplets})
+## Chromosome
+! Middle, Sub, Almost end, End | Metacentric, sub-metacentric, acrocentric, telocentric: where the centromere sits.
+Plastids :: \text{chloro: green},\ \text{chromo: colours},\ \text{leuco: store}
+Leucoplasts :: \text{amylo: starch},\ \text{elaio: oil},\ \text{aleuro: protein}
+- Cell theory: Schleiden and Schwann; Virchow added “cells come from cells”.
+Bacterial cover, outside in :: \text{glycocalyx, wall, membrane}
+Gram stain :: \text{positive: purple, thick wall};\quad \text{negative: pink}
+
+# biology-biomolecules
+## What is in a cell
+Water :: 70\text{ to }90\%,\quad \text{protein }10\text{ to }15\%,\quad \text{nucleic acid }5\text{ to }7\%
+- Most common protein in animals: collagen. In the whole world: RuBisCO.
+## Proteins
+! Order, Coil, Ball, Team | Primary, secondary, tertiary, quaternary structure.
+Bonds :: \text{amino acids: peptide},\ \text{sugars: glycosidic},\ \text{fats: ester},\ \text{nucleotides: phosphodiester}
+Haemoglobin :: 2\alpha+2\beta
+## DNA
+@ helix | One full turn: 34 Å, 10 pairs
+*Chargaff :: A=T,\quad G=C,\quad \frac{A+G}{T+C}=1
+H bonds :: A{=}T:2,\quad G{\equiv}C:3
+One turn :: 34\ \text Å,\quad 10\ \text{pairs},\quad 3.4\ \text Å\text{ each}
+## Enzymes
+*Michaelis–Menten :: v=\frac{V_{max}[S]}{K_m+[S]},\quad v=\tfrac12V_{max}\ \text{at }[S]=K_m
+- Low $K_m$: strong liking. Competitive blocker: $K_m$ up, $V_{max}$ same (malonate for succinic dehydrogenase).
+! Over The HILL | Six classes: Oxidoreductase, Transferase, Hydrolase, Isomerase, Lyase, Ligase (by number: 4 lyase, 5 isomerase, 6 ligase).
+Whole enzyme :: \text{holoenzyme}=\text{apoenzyme}+\text{cofactor}
+Cofactors :: \text{prosthetic (tight), coenzyme (loose, from vitamins), metal: Zn in carboxypeptidase}
+## Others
+Oils :: \text{glycerol}+3\ \text{fatty acids};\quad \text{palmitic }16C,\ \text{arachidonic }20C
+Secondary products :: \text{morphine, codeine, ricin, curcumin, rubber}
+Starch and iodine :: \text{blue};\quad \text{cellulose: none}
+
+# biology-cell-cycle-and-cell-division
+## The cycle
+@ cycle | Most of the time is interphase, over 95%
+*Order :: G_1\to S\to G_2\to M
+*Chromosomes, DNA :: G_1:2n,2C;\quad \text{after }S:2n,4C;\quad \text{after meiosis I: }n,2C;\quad \text{II: }n,C
+Time :: \text{human }24\ \text h,\quad \text{yeast }90\ \text{min}
+- $G_0$: resting, still alive (heart cells).
+## Mitosis
+! I Pray More At Temple | Interphase, Prophase, Metaphase, Anaphase, Telophase.
+- Prophase: threads thicken. Metaphase: line up in the middle, best to study. Anaphase: centromeres split. Telophase: two nuclei.
+- Animal cell: furrow from outside. Plant cell: plate from inside.
+## Meiosis
+! Lazy Zebra Paani Dekh Daud gaya | Leptotene, Zygotene, Pachytene, Diplotene, Diakinesis.
+*What happens :: \text{zygo: pairing},\ \text{pachy: crossing over},\ \text{diplo: chiasmata},\ \text{diakinesis: ends slide}
+- Anaphase I: pairs part. Anaphase II: sister threads part.
+## Counting
+*From one cell, $n$ mitoses in a row :: 2^n\ \text{cells}
+To make $N$ cells :: N-1\ \text{divisions}
+Meioses for $N$ seeds :: N+\tfrac N4
+Kinds of gametes, $n$ pairs :: 2^n
+Threads in metaphase :: 2\times\text{chromosomes}
+
+# biology-transport-in-plants
+## Water potential
+*Water potential :: \Psi_w=\Psi_s+\Psi_p || $\Psi_s$ is always negative; pure water is 0
+@ osmosis | Water goes to the lower $\Psi_w$
+Solute potential :: \Psi_s=-iCRT
+Full cell, limp cell :: \Psi_w=0,\ \Psi_p=-\Psi_s;\quad \Psi_p=0,\ \Psi_w=\Psi_s
+*Solution outside :: \text{weaker: swells};\ \text{same: no change};\ \text{stronger: plasmolysis}
+## Ways to cross
+- Diffusion: no energy. Facilitated: proteins, no energy, can be full. Active: pump, needs ATP, uphill.
+! Symport same, antiport across, uniport alone | Two together, two opposite, one only.
+Soaking up :: \text{imbibition: dry seeds, wood}
+## Up the xylem
+- Apoplast: along walls, quick, stopped at the Casparian strip. Symplast: through cells.
+*Main pull :: \text{cohesion, adhesion, surface tension}+\text{transpiration}
+Root pressure :: \text{guttation at leaf tips, early morning}
+Stomata open :: K^+\ \text{in, water in, guard cells swell}
+Water used :: \text{less than }1\%\ \text{for photosynthesis}
+C4 and C3 :: \text{C4 loses half the water for the same carbon}
+## Down the phloem
+*Pressure flow :: \text{source (leaf, sugar in)}\to\text{sink (root, sugar out)}
+Carried as :: \text{sucrose};\quad \text{both directions}
+Girdling :: \text{bark ring cut: swelling above}
+
+# biology-mineral-nutrition
+## The needed 17
+Large amounts :: \text{C, H, O, N, P, K, S, Ca, Mg}\ (>10\ \text{mmol/kg})
+Small amounts :: \text{Fe, Mn, Cu, Mo, Zn, B, Cl, Ni}
+! C HOPKiNS CaFe, Mighty good | C, H, O, P, K, N, S, Ca, Fe, Mg: ten of the seventeen.
+## Who does what
+- Mg: in chlorophyll, RuBisCO. Mn and Cl: split water. Mo: nitrogenase. Zn: auxin. B: pollen, sugar moving. K: stomata. Ca: cell wall. Fe: cytochromes.
+## When one is short
+@ leafdef | Old leaves first or young leaves first
+*Old leaves first :: \text{N, K, Mg, P} || They move out to young parts
+*Young leaves first :: \text{S, Ca, Fe, B, Cu}
+- Yellow: N, K, Mg, S, Fe, Mn, Zn, Mo. Dead spots: Ca, Mg, Cu, K. Late flowers: N, S, Mo.
+Too much Mn :: \text{brown spots; shortage of Fe, Mg, Ca}
+## Nitrogen
+*Fixing it :: \ce{N2 + 8e- + 8H+ + 16ATP -> 2NH3 + H2 + 16ADP + 16P_i}
+- Nitrogenase (Mo–Fe) hates oxygen; pink leghaemoglobin guards it in root nodules (*Rhizobium*).
+Nitrify :: \ce{NH3 ->[Nitrosomonas] NO2- ->[Nitrobacter] NO3-}
+Denitrify :: \ce{NO3-}\to\ce{N2}:\ \textit{Pseudomonas, Thiobacillus}
+Free fixers :: \textit{Azotobacter}\ (\text{air}),\ \textit{Rhodospirillum}\ (\text{no air}),\ \textit{Frankia}\ (\text{alder})
+To amino acids :: \text{glutamate; then amides: asparagine, glutamine}
+
+# biology-photosynthesis-in-higher-plants
+## Whole story
+*Equation :: \ce{6CO2 + 12H2O ->[light] C6H12O6 + 6H2O + 6O2} || The oxygen comes from water
+Pigments :: \text{chl }a\ \text{blue-green},\ b\ \text{yellow-green},\ \text{xanthophyll yellow},\ \text{carotene yellow-orange}
+## Light part (grana)
+@ zscheme | Electrons go up twice: PS II, then PS I
+Centres :: PS\,II:P_{680},\quad PS\,I:P_{700}
+*Water splits :: \ce{2H2O -> 4H+ + O2 + 4e-}
+Full path, short path :: \text{ATP + NADPH + }\ce{O2};\quad \text{PS I only: ATP}
+ATP comes from :: \text{protons flowing back through ATP synthase }(CF_0,CF_1)
+## Dark part (stroma)
+! Catch, Reduce, Renew | Calvin cycle: carboxylation, reduction, regeneration.
+*For one $\ce{CO2}$ :: 3\,ATP+2\,NADPH
+*For one glucose :: 6\ \text{turns},\ 18\,ATP+12\,NADPH
+C4, one glucose :: 30\,ATP+12\,NADPH
+## C3 and C4
+*First catcher :: C_3:\ RuBP\ (5C);\quad C_4:\ PEP\ (3C)
+First product :: C_3:\ PGA\ (3C);\quad C_4:\ OAA\ (4C)
+- C4: Kranz leaf, two cells, no photorespiration, 30–40 °C (maize, sugarcane, sorghum). C3: 20–25 °C.
+Photorespiration :: RuBP+\ce{O2}:\ \text{no ATP, no sugar, loses }\ce{CO2}
+## Limits
+Blackman :: \text{the factor in shortest supply sets the speed}
+Light fills up at :: 10\%\ \text{of full sun}
+Extra $\ce{CO2}$ fills up :: C_4:360,\quad C_3:450\ \mu\text{L/L}
+
+# biology-respiration-in-plants
+## Glucose to ATP
+*Equation :: \ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O}+\text{energy}
+@ respire | Three places, one chain
+- Glycolysis (cytoplasm): glucose → 2 pyruvate, net 2 ATP, 2 NADH.
+Link step :: \ce{pyruvate -> acetyl CoA + CO2 + NADH}
+*Krebs, one turn :: 3\,NADH+1\,FADH_2+1\,GTP+2\,\ce{CO2}
+*ATP each :: NADH:3,\quad FADH_2:2
+*Total for one glucose :: 38\ ATP\ (36\ \text{with the cytoplasm's loss})
+! Can I Keep Selling Socks For Money, Officer? | Citrate, Isocitrate, Ketoglutarate, Succinyl CoA, Succinate, Fumarate, Malate, Oxaloacetate.
+## Chain in the inner membrane
+- I NADH dehydrogenase, II succinate dehydrogenase, III cytochrome $bc_1$, IV cytochrome $c$ oxidase, V ATP synthase ($F_0$, $F_1$). Oxygen takes the electrons last.
+## Without oxygen
+Yeast, muscle :: \text{ethanol}+\ce{CO2},\quad \text{lactic acid} || Under 7% of the energy; yeast dies near 13% alcohol
+## Respiratory quotient
+*RQ :: \frac{\ce{CO2}\ \text{out}}{\ce{O2}\ \text{in}}
+Values :: \text{sugar }1,\quad \text{protein }0.9,\quad \text{fat }0.7,\quad \text{organic acid}>1,\quad \text{no air }\infty
+Tripalmitin :: \frac{102}{145}=0.7
+- Respiration both builds and breaks: an amphibolic path.
+
+# biology-plant-growth-and-development
+## Growth
+*Steady :: L_t=L_0+rt
+*Doubling :: W_1=W_0e^{rt}
+@ sigmoid | Lag, log, steady: an S
+Phases :: \text{division}\to\text{elongation}\to\text{maturing}
+## Five hormones
+! A Good Cook Eats Apples | Auxin, Gibberellin, Cytokinin, Ethylene, ABA.
+- **Auxin**: roots on cuttings, tip stops side buds, fruit without seed, 2,4-D kills broad weeds. Found by Darwin, Went (oat coleoptile).
+- **Gibberellin**: tall stems, grapes, sugarcane, bolting, malt. Found in bakanae disease of rice.
+- **Cytokinin**: cell division, delays ageing, side shoots. Zeatin from maize, kinetin from herring sperm DNA.
+- **Ethylene**: gas, ripens fruit, leaf fall, more female flowers in cucumber. Ethephon.
+- **ABA**: stress, shuts stomata, seed sleep; works against gibberellin.
+Root or shoot :: \text{auxin more: root};\quad \text{cytokinin more: shoot}
+## Light and cold
+Short day, long day :: \text{flowers below the critical length};\quad \text{above it}
+Day neutral :: \text{tomato, cucumber}
+Seen by :: \text{leaves};\quad \text{pigment: phytochrome}
+Cold to flower :: \text{vernalisation: wheat, barley, rye, cabbage, carrot}
+Changes back :: \text{differentiate}\to\text{dedifferentiate (cork cambium)}\to\text{redifferentiate}
+
+# biology-digestion-and-absorption
+## Teeth and tubes
+*Teeth, adult :: \frac{2123}{2123}\times2=32,\quad \text{milk teeth }20
+Small intestine :: \text{duodenum}\to\text{jejunum}\to\text{ileum}
+! Dow Jones Industrial | Duodenum, Jejunum, Ileum in order.
+@ gut | Food's road, top to bottom
+## Juices
+- Saliva pH 6.8: amylase (30% of starch), lysozyme. Stomach pH 1.8. Bile pH 7–8: no enzyme, breaks fat into drops.
+Cells of the stomach :: \text{chief: pepsinogen},\quad \text{parietal: HCl, intrinsic factor }(B_{12}),\quad \text{neck: mucus}
+*Start-up chain :: \text{trypsinogen}\xrightarrow{\text{enterokinase}}\text{trypsin}\to\text{the rest}
+Pancreas :: \text{trypsin, chymotrypsin, carboxypeptidase, amylase, lipase, nuclease}
+Intestine :: \text{maltase, lactase, sucrase, dipeptidase, nucleosidase}
+Ends as :: \text{sugar: monosaccharides},\ \text{protein: amino acids},\ \text{fat: fatty acid + monoglyceride}
+## Taking in
+- Glucose, amino acids, $\ce{Na+}$: active. Fructose: facilitated. Fat: micelle → chylomicron → lacteal (lymph).
+Where :: \text{mouth: some drugs},\ \text{stomach: water, alcohol},\ \text{small gut: most},\ \text{large gut: water, minerals}
+## Hormones
+- Gastrin: more acid. Secretin: bicarbonate. CCK: bile and enzymes. GIP: less acid.
+## Energy, kcal per gram
+In a bomb, in the body :: \text{carbohydrate }4.1,4.0;\ \text{protein }5.65,4.0;\ \text{fat }9.45,9.0
+Short of protein :: \text{kwashiorkor: swelling};\quad \text{protein and energy: marasmus}
+
+# biology-breathing-and-exchange-of-gases
+## Volumes
+@ spiro | Breathe in all, breathe out all
+Tidal, extra in, extra out, left over :: TV\,500,\quad IRV\,2500\text{ to }3000,\quad ERV\,1000\text{ to }1100,\quad RV\,1100\text{ to }1200\ \text{mL}
+*Vital capacity :: VC=TV+IRV+ERV
+Others :: IC=TV+IRV,\quad EC=TV+ERV,\quad FRC=ERV+RV
+*Whole lung :: TLC=VC+RV
+Each minute :: 12\text{ to }16\ \text{breaths},\quad 6\text{ to }8\ \text L
+## Gas pressures (mm Hg)
+*Oxygen :: \text{air }159,\ \text{air sac }104,\ \text{artery }95,\ \text{vein }40
+*Carbon dioxide :: \text{air }0.3,\ \text{air sac }40,\ \text{artery }40,\ \text{vein }45
+## Carrying
+*Oxygen :: 97\%\ \text{on haemoglobin},\ 3\%\ \text{in plasma} || 100 mL of blood gives 5 mL to tissues
+*Carbon dioxide :: 70\%\ \text{bicarbonate},\ 20\text{ to }25\%\ \text{on Hb},\ 7\%\ \text{dissolved} || 4 mL per 100 mL
+Enzyme :: \ce{CO2 + H2O <=>[carbonic anhydrase] H2CO3 <=> H+ + HCO3-}
+! CADET, face Right! | $\ce{CO2}$, Acid, DPG, Exercise, Temperature: each pushes the oxygen curve to the right, so oxygen is let go.
+## Control and illness
+- Rhythm centre: medulla. Pneumotaxic centre: pons. Most sensitive to $\ce{CO2}$ and $\ce{H+}$.
+- Asthma: bronchi tighten. Emphysema: air sac walls break, smoking.
+
+# biology-body-fluids-and-circulation
+## Blood
+Parts :: \text{plasma }55\%,\quad \text{cells }45\%
+Counts per mm³ :: \text{red }5\text{ to }5.5\ \text{million},\ \text{white }6000\text{ to }8000,\ \text{platelets }1.5\text{ to }3.5\ \text{lakh}
+*White cells :: \text{neutrophil }60\text{–}65,\ \text{lymphocyte }20\text{–}25,\ \text{monocyte }6\text{–}8,\ \text{eosinophil }2\text{–}3,\ \text{basophil }0.5\text{–}1\%
+! Never Let Monkeys Eat Bananas | Neutrophil, Lymphocyte, Monocyte, Eosinophil, Basophil: most to least.
+Red cell lives :: 120\ \text{days},\quad \text{dies in the spleen}
+Clot :: \text{prothrombin}\to\text{thrombin};\quad \text{fibrinogen}\to\text{fibrin}\quad(\ce{Ca^2+})
+## Groups
+*Gives to all, takes from all :: O^-,\quad AB^+
+Rh trouble :: \text{mother Rh}^-,\ \text{second Rh}^+\ \text{baby}
+## Heart
+@ ecg | P: atria act. QRS: ventricles act. T: ventricles rest
+*Output :: CO=SV\times HR=70\times72\approx5\ \text{L/min}
+One beat :: 0.8\ \text s=0.1\ (\text{atria})+0.3\ (\text{ventricles})+0.4\ (\text{rest})
+! Right has three, left has two | Tricuspid valve on the right, bicuspid on the left.
+Sounds :: \text{lub: AV valves shut};\quad \text{dub: semilunar valves shut}
+Signal :: \text{SAN}\to\text{AVN}\to\text{bundle of His}\to\text{Purkinje}
+*Pressure :: 120/80\ \text{normal},\quad 140/90\ \text{high}
+Loops :: \text{lungs, body};\quad \text{hepatic portal: gut}\to\text{liver}
+- Pulmonary artery carries dark blood, pulmonary vein carries bright.
+
+# biology-excretory-products-and-their-elimination
+## What is thrown out
+*Water needed :: \text{ammonia}>\text{urea}>\text{uric acid}
+- Ammonia: bony fish, tadpole. Urea: man, frog, sharks. Uric acid: birds, lizards, insects, land snails.
+## Nephron
+@ nephron | Filter, take back, add
+Path :: \text{Bowman's cup}\to\text{PCT}\to\text{Henle's loop}\to\text{DCT}\to\text{collecting duct}
+*Filtered :: GFR=125\ \text{mL/min}=180\ \text{L/day}
+*Comes out :: 1.5\ \text{L/day}\ (99\%\ \text{taken back}),\quad \text{pH }6,\quad \text{urea }25\text{ to }30\ \text{g}
+Blood to kidneys :: 1100\text{ to }1200\ \text{mL/min}=\tfrac15\ \text{of the heart's output}
+Nephrons :: \text{about one million in each kidney}
+Net push :: P_{blood}-(P_{protein}+P_{cup})
+- PCT: 70–80% of salts and water, all glucose. Down the loop: water out. Up the loop: salt out, no water. DCT: fine adjustment, $\ce{K+}$, $\ce{H+}$.
+Thickness :: 300\to1200\ \text{mOsm/L}\ \text{(cortex to inner medulla)}
+## Control
+! ADH: Adds Dilution by Holding water | More ADH, less urine; less ADH, diabetes insipidus.
+*When pressure falls :: \text{renin}\to\text{angiotensin II}\to\text{aldosterone}:\ \ce{Na+}\ \text{and water kept}
+When pressure is high :: \text{ANF from the heart widens vessels}
+## Words
+- Uremia: urea in blood. Glycosuria: glucose in urine. Ketonuria: ketones. Stones: calcium oxalate. Lungs remove 200 mL $\ce{CO2}$ a minute.
+
+# biology-locomotion-and-movement
+## Muscle
+@ sarcomere | Shortens: I and H get smaller, A stays
+*Sarcomere :: \text{Z line to Z line}=A+\tfrac12I+\tfrac12I
+Filaments :: \text{thin: actin, tropomyosin, troponin};\quad \text{thick: myosin (head is ATPase)}
+! A stays As it is | On shortening, A band same; I band and H zone shrink.
+Steps :: \ce{Ca^2+}\ \text{on troponin}\to\text{site opens}\to\text{cross bridge}\to\text{pull}\to\text{ATP frees}
+Red, white fibres :: \text{myoglobin, many mitochondria, slow to tire};\quad \text{quick, tire soon}
+## Bones: 206
+*Axial 80 :: \text{skull }22,\ \text{hyoid }1,\ \text{ear }6,\ \text{spine }26,\ \text{sternum }1,\ \text{ribs }24
+*Limbs 126 :: \text{arm }30\times2,\ \text{leg }30\times2,\ \text{shoulder }4,\ \text{hip }2
+Spine :: C_7T_{12}L_5S_{(5)}Co_{(4)}
+! Breakfast 7, Lunch 12, Dinner 5 | Neck 7, chest 12, lower back 5 vertebrae.
+Skull :: \text{cranium }8+\text{face }14
+Ribs :: \text{true }7,\ \text{false }3,\ \text{floating }2\ \text{pairs}
+Arm :: \text{humerus, radius, ulna, 8 carpals, 5 metacarpals, 14 phalanges}
+Leg :: \text{femur, tibia, fibula, patella, 7 tarsals, 5 metatarsals, 14 phalanges}
+## Joints
+- Ball and socket: shoulder, hip. Hinge: knee, elbow. Pivot: atlas and axis. Gliding: carpals. Saddle: thumb.
+## Illness
+- Myasthenia gravis: own body attacks the nerve–muscle join. Tetany: low $\ce{Ca^2+}$. Gout: uric acid. Osteoporosis: low estrogen.
+
+# biology-neural-control-and-coordination
+## Nerve impulse
+@ actionpot | Up: sodium in. Down: potassium out
+*At rest :: -70\ \text{mV},\quad \text{pump: }3\,\ce{Na+}\ \text{out},\ 2\,\ce{K+}\ \text{in}
+*Acting :: \ce{Na+}\ \text{rushes in},\ +30\ \text{mV};\quad \text{then }\ce{K+}\ \text{goes out}
+! Na in, K out | On firing sodium comes in first, then potassium leaves.
+Myelin :: \text{signal jumps node to node, quicker}
+Synapse :: \ce{Ca^2+}\ \text{in}\to\text{vesicles open}\to\text{acetylcholine crosses}\to\text{next cell fires}
+## Brain
+Fore, mid, hind :: \text{cerebrum, thalamus, hypothalamus};\ \text{4 swellings};\ \text{pons, cerebellum, medulla}
+- Cerebrum: thinking, two halves joined by corpus callosum. Hypothalamus: heat, hunger, thirst. Cerebellum: balance. Medulla: breathing, heart.
+Covers :: \text{dura}\to\text{arachnoid}\to\text{pia}
+! DAP from the outside | Dura, Arachnoid, Pia.
+Nerves :: 12\ \text{pairs cranial},\quad 31\ \text{pairs spinal}
+Reflex :: \text{receptor}\to\text{afferent}\to\text{cord}\to\text{efferent}\to\text{muscle}
+## Eye and ear
+- Rods: dim light, rhodopsin (vitamin A). Cones: colour (red, green, blue), packed in the fovea. Blind spot: nerve leaves.
+- Ear bones: malleus, incus, stapes. Cochlea: organ of Corti hears. Semicircular canals, utricle, saccule: balance.
+! MIS hears | Malleus, Incus, Stapes: outside to inside; stapes is the smallest bone.
+
+# biology-chemical-coordination-and-integration
+## Glands and hormones
+@ glands | Seven stations of the body
+! FLAT PiG | Front pituitary: FSH, LH, ACTH, TSH, Prolactin, Growth hormone.
+- Back pituitary stores what the hypothalamus makes: oxytocin, ADH.
+- Pineal: melatonin, day and night. Thyroid: $T_3$, $T_4$ (iodine), calcitonin lowers $\ce{Ca^2+}$. Parathyroid: PTH raises $\ce{Ca^2+}$. Thymus: T cells.
+Adrenal cortex, medulla :: \text{cortisol, aldosterone};\quad \text{adrenaline, noradrenaline}
+! Salt, Sugar, Sex: deeper gets sweeter | Outer to inner cortex: mineralocorticoid, glucocorticoid, sex steroids.
+*Pancreas :: \alpha:\ \text{glucagon raises sugar},\quad \beta:\ \text{insulin lowers it}
+Ovary, testis :: \text{estrogen, progesterone};\quad \text{testosterone}
+Heart, kidney, gut :: \text{ANF};\quad \text{erythropoietin};\quad \text{gastrin, secretin, CCK, GIP}
+## How they work
+*Protein hormones :: \text{receptor on the membrane, second messenger: cAMP, }\ce{Ca^2+},IP_3
+*Steroids, thyroid :: \text{receptor inside, switch genes on}
+## Too much, too little
+- Growth hormone: gigantism, acromegaly; dwarfism. Thyroxine: Graves' disease; cretinism, goitre. ADH low: diabetes insipidus. Insulin low: diabetes mellitus.
+- Cortex low: Addison's disease. Cortex high: Cushing's.
+Calcium pair :: \text{PTH up},\quad \text{calcitonin down}
+
+# biology-sexual-reproduction-in-flowering-plants
+## Pollen and egg sac
+Pollen :: \text{microspore mother cell }(2n)\to4\ \text{pollen }(n)
+Inside :: \text{vegetative cell}+\text{generative cell}\to2\ \text{male gametes} || Shed at 2 cells in over 60%
+Coats :: \text{exine: sporopollenin},\quad \text{intine: cellulose and pectin}
+@ embryosac | 7 cells, 8 nuclei
+*Egg sac :: 7\ \text{cells},\ 8\ \text{nuclei}:\ 3\ \text{antipodals}+2\ \text{polar}+2\ \text{synergids}+1\ \text{egg}
+! 3-2-3 | Top three, middle two, bottom three: the eight nuclei.
+## Pollination
+- Same flower: autogamy. Same plant: geitonogamy. Another plant: xenogamy. Never opens: cleistogamous (*Viola*, *Oxalis*, *Commelina*).
+- Water: *Vallisneria*, *Zostera*. Wind: light pollen, feathery stigma. Insects: colour, scent, nectar.
+Stop selfing :: \text{different times, self-incompatible, unisexual flowers}
+For breeders :: \text{emasculate}\to\text{bag}\to\text{dust}\to\text{bag again}
+## Two fertilisations
+*Zygote, endosperm :: n+n=2n,\quad n+2n=3n
+Coconut water :: \text{free nuclei};\quad \text{white meat: cells}
+Becomes :: \text{ovule}\to\text{seed},\ \text{ovary}\to\text{fruit},\ \text{integuments}\to\text{seed coats}
+If plant is $2n=24$ :: \text{egg }12,\ \text{endosperm }36,\ \text{embryo, nucellus }24
+- With endosperm: wheat, maize, castor. Without: pea, groundnut. Perisperm: black pepper, beet.
+- Seed without fertilising: apomixis. Many embryos: polyembryony (*Citrus*). Old seeds: *Lupinus* 10,000 years, date palm 2000.
+
+# biology-human-reproduction
+## Making gametes
+*Sperm :: \text{spermatogonium }2n\to\text{primary }2n\to\text{secondary }n\to\text{spermatid }n\to\text{sperm } || 1 primary gives 4 sperm
+*Egg :: \text{primary }2n\to\text{secondary }n+\text{polar body} || 1 primary gives 1 egg
+Sertoli, Leydig :: \text{feed sperm};\quad \text{make testosterone}
+! LH Leydig, FSH feeds Sertoli | L with L; F with feeding.
+Sperm in one go :: 200\text{ to }300\ \text{million};\quad 60\%\ \text{normal shape},\ 40\%\ \text{strong swimmers}
+Path :: \text{seminiferous tubule}\to\text{rete testis}\to\text{vasa efferentia}\to\text{epididymis}\to\text{vas deferens}
+## The 28 days
+@ menses | LH peak on day 14 lets the egg go
+Days :: 1\text{–}5\ \text{flow},\quad 6\text{–}13\ \text{follicle},\quad 14\ \text{ovulation},\quad 15\text{–}28\ \text{corpus luteum}
+*Hormones :: \text{estrogen first half},\quad \text{LH peak day }14,\quad \text{progesterone second half}
+## From one cell to baby
+- Fertilised in the ampulla. Morula 8–16 cells; the blastocyst sinks into the womb. Inner cell mass: baby.
+Placenta makes :: hCG,\ hPL,\ \text{estrogen, progesterone} || hCG in urine: pregnancy test
+Layers :: \text{ectoderm: skin, nerves};\ \text{mesoderm: muscle, bone, blood};\ \text{endoderm: gut, lungs}
+Milestones :: \text{1 month heart},\ \text{2 limbs},\ \text{3 most organs},\ \text{5 movement},\ \text{6 eyelids part},\ \text{9 ready}
+Birth :: \text{oxytocin: each push calls a stronger one}
+First milk :: \text{colostrum: IgA}
+
+# biology-reproductive-health
+## Birth control
+@ shield | Each method stops one step
+- Natural: avoid days 10–17; breast-feeding up to 6 months. Barrier: condom, diaphragm, cap.
+Copper IUD :: \text{CuT, Cu7, Multiload 375}:\ \ce{Cu^2+}\ \text{slows sperm}
+Hormone IUD :: \text{Progestasert, LNG-20}
+Pills :: 21\ \text{days from day }1\text{ to }5,\ \text{gap }7;\quad \text{Saheli: once a week, no steroid}
+After unsafe sex :: \text{within }72\ \text h
+Surgery :: \text{vasectomy: vas deferens};\quad \text{tubectomy: fallopian tube}
+! Vas in him, tube in her | Which tube is cut in each operation.
+## Help to have a child
+*IVF :: \text{outside the body, then ZIFT (up to 8 cells, tube) or IUT (over 8, womb)}
+GIFT :: \text{egg put in the tube of one who makes none}
+ICSI, AI :: \text{sperm put into the egg};\quad \text{semen put in the womb}
+! Z is for zygote, G for gamete, IC for into the cell | ZIFT, GIFT, ICSI.
+## Pregnancy
+MTP legal since :: 1971\ \text{in India};\quad \text{safest in the first }12\ \text{weeks}
+Amniocentesis :: \text{looks for chromosome faults};\quad \text{banned for finding the sex}
+## Infections
+- Can be cured: gonorrhoea, syphilis, chlamydia, trichomoniasis, genital warts. Not fully: HIV, hepatitis B, genital herpes.
+Programme :: \text{family planning }1951;\quad \text{then RCH}
+
+# biology-principles-of-inheritance-and-variation
+## Mendel
+@ punnett | Tt × Tt gives 1 : 2 : 1
+*One pair :: \text{look }3:1,\quad \text{genes }1:2:1
+*Two pairs :: 9:3:3:1
+Test cross :: 1:1,\quad 1:1:1:1
+$n$ pairs of Aa :: \text{gametes }2^n,\quad \text{looks }2^n,\quad \text{gene sets }3^n
+Chance :: \text{multiply the pairs: }P(AAbb)=\tfrac14\times\tfrac14
+! Tall Round Yellow Green Full: the strong side of pea | Tall, round, yellow seed, green pod, full pod, violet flower, side flower are dominant.
+## Beyond Mendel
+Half-way (snapdragon) :: 1:2:1\ \text{in looks}
+Blood groups :: I^A=I^B>i,\quad 6\ \text{gene sets},\ 4\ \text{groups}
+Two genes, one trait :: 9:7,\ 9:3:4,\ 12:3:1,\ 15:1,\ 13:3
+Skin colour, 3 pairs :: 1:6:15:20:15:6:1
+## Linkage
+*Distance :: 1\%\ \text{recombinants}=1\ \text{cM}\ (\text{Sturtevant})
+## Sex
+- XX–XY: man, fly. XX–XO: grasshopper. ZW–ZZ: birds. Bee: male $n=16$, female $2n=32$.
+## Family charts
+X, recessive :: \text{colour-blindness, haemophilia: more in sons; mother carries}
+Body, recessive :: \text{sickle cell (Glu}\to\text{Val at 6)},\ \text{phenylketonuria, thalassaemia, cystic fibrosis}
+Body, dominant :: \text{myotonic dystrophy}
+*Number faults :: \text{Down: 21 three times, }47;\quad \text{Turner: }45,X0;\quad \text{Klinefelter: }47,XXY
+! Chromosome 16 Alpha, 11 Beta | Genes for the two thalassaemias.
+
+# biology-molecular-basis-of-inheritance
+## DNA
+*Chargaff :: A=T,\ G=C,\quad A+G=T+C
+*Length :: \text{pairs}\times0.34\ \text{nm};\quad 6.6\times10^9\to2.2\ \text m
+@ helix | One turn 3.4 nm, 10 pairs
+Nucleosome :: 200\ \text{pairs},\ 8\ \text{histones}
+How much :: \phi X174:5386,\ \lambda:48502,\ \textit{E. coli}:4.6\times10^6,\ \text{man }3.3\times10^9
+Proof :: \text{Griffith}\to\text{Avery}\to\text{Hershey–Chase}\ (^{32}P,\ ^{35}S)
+## Copying (Meselson–Stahl, $^{15}N$)
+After $n$ rounds :: \text{molecules }2^n,\quad \text{with old strand }2,\quad \text{hybrid share }\frac{2}{2^n}
+Direction :: 5'\to3';\quad \text{leading: one piece},\ \text{lagging: pieces, ligase}
+## DNA to RNA
+! DNA se RNA se Protein | Replication, transcription, translation.
+Unit :: \text{promoter}+\text{gene}+\text{terminator}
+Three enzymes :: \text{Pol I: rRNA},\ \text{Pol II: mRNA},\ \text{Pol III: tRNA, 5S}
+mRNA made ready :: \text{cap}+\text{poly A tail }(200\text{ to }300)+\text{introns out}
+## Code
+*Codons :: 4^3=64,\quad 61\ \text{for }20\ \text{acids},\quad \text{start AUG (Met)}
+! U Are Away, U Are Gone, U Go Away | Stop codons: UAA, UAG, UGA.
+Amino acids from bases :: \frac{\text{bases}}3
+## Switch: lac operon
+- Genes: $i$ (repressor), $z$ ($\beta$-galactosidase), $y$ (permease), $a$ (transacetylase). Lactose takes the repressor away: on.
+## Genome, fingerprint
+Human genes :: 30000,\quad \text{under }2\%\ \text{code};\quad \text{most on chromosome 1 }(2968),\ \text{least on Y }(231)
+Fingerprint :: \text{VNTR, Alec Jeffreys}:\ \text{cut}\to\text{run}\to\text{blot}\to\text{probe}\to\text{film}
+
+# biology-evolution
+## Start of life
+Ages :: \text{universe }13.8,\quad \text{earth }4.5,\quad \text{life about }4\ \text{billion years ago}
+Miller, 1953 :: \ce{CH4 + NH3 + H2 + H2O}\xrightarrow{\text{spark, }800^\circ\text C}\text{amino acids}
+## Same and alike
+@ limbs | One plan, four jobs
+*Homologous :: \text{same plan, other job: arm, wing, flipper};\ \text{divergent}
+*Analogous :: \text{other plan, same job: bird wing, fly wing};\ \text{convergent}
+! HOMe is the same family | Homologous: one ancestor. Analogous: only alike in work.
+- Spreading out from one point: Darwin's finches, Australian marsupials.
+## Hardy–Weinberg
+*Nothing changes :: p+q=1,\quad p^2+2pq+q^2=1
+Steps :: \text{recessive people}=q^2\to q\to p\to2pq
+Broken by :: \text{mutation, gene flow, drift, recombination, selection}
+Selection :: \text{stabilising: middle},\ \text{directional: one end},\ \text{disruptive: both ends}
+- Founder effect: a few start a new group. Industrial melanism: dark moths on sooty trees.
+## Towards man
+! Dry Ramu Ate Happily, Ever New Sweets | Dryopithecus, Ramapithecus, Australopithecus, Homo habilis, Homo erectus, Neanderthal, sapiens.
+Brain, cc :: \textit{habilis }650\text{ to }800,\ \textit{erectus }900,\ \text{Neanderthal }1400
+- Neanderthal buried the dead. *Homo sapiens* came from Africa, 75,000 to 10,000 years ago. Cave art 18,000 years ago.
+Ideas :: \text{Lamarck: use and disuse};\ \text{Darwin: selection};\ \text{de Vries: mutation}
+
+# biology-human-health-and-disease
+## Illness and cause
+- Typhoid: *Salmonella typhi*, Widal. Pneumonia: *Streptococcus*, *Haemophilus*. Cold: rhino virus.
+- Malaria: *Plasmodium*, female *Anopheles*; haemozoin gives chills. Amoebiasis: *Entamoeba*. Filaria: *Wuchereria*, *Culex*. Ringworm: *Microsporum*, *Trichophyton*.
+- Dengue, chikungunya: *Aedes*.
+! Anopheles Malaria, Culex Filaria, Aedes Dengue | AM, CF, AD: three mosquitoes.
+## Defence
+@ antibody | Two heavy, two light chains
+Born with :: \text{skin; acid, tears; white cells; interferon}
+*Antibody :: H_2L_2
+! GAMED | Five kinds: IgG, IgA, IgM, IgE, IgD.
+- G: most, crosses the placenta. A: milk, tears. M: first to come. E: allergy. 
+B cells, T cells :: \text{antibodies};\quad \text{cell-mediated, graft rejection}
+Active, passive :: \text{own body makes, slow, lasts};\quad \text{ready-made, quick, short}
+Allergy :: \text{IgE}\to\text{mast cells}\to\text{histamine}
+Lymph organs :: \text{first: bone marrow, thymus};\quad \text{second: spleen, nodes, tonsils, MALT }(50\%)
+## AIDS
+*HIV :: \text{RNA}\xrightarrow{\text{reverse transcriptase}}\text{DNA};\quad \text{kills helper T cells} || Test: ELISA
+## Cancer
+- Benign stays; malignant spreads (metastasis). Found by biopsy, CT, MRI. Helped by $\alpha$-interferon.
+## Drugs
+- Opioids (morphine, heroin): slow. Cannabinoids: heart. Cocaine: dopamine stays. All habit-forming. Long alcohol use: cirrhosis.
+
+# biology-strategies-for-enhancement-in-food-production
+## Animals
+- Inbreeding: 4 to 6 generations; pure, but weak (inbreeding depression). One out-cross brings strength back.
+Out-cross, cross-breed :: \text{same breed, no kin for 4 to 6 generations};\quad \text{two breeds: Hisardale = Bikaneri ewe}\times\text{Marino ram}
+Two species :: \text{mule}=\text{male donkey}\times\text{mare}
+MOET :: 6\text{ to }8\ \text{eggs each time}
+Honey bee :: \textit{Apis indica}
+## Plants
+@ breed | Collect, cross, choose, test, release
+! Collect, Check, Cross, Choose, Commercial | Five steps of breeding.
+*Wheat, rice :: \text{Sonalika, Kalyan Sona};\quad \text{IR-8, Jaya, Ratna} || Dwarf gene; Norman Borlaug
+Sugarcane :: \textit{Saccharum barberi}\times\textit{S. officinarum}
+Against disease :: \text{wheat Himgiri (rust)},\ \text{cauliflower Pusa Shubhra (black rot)},\ \text{cowpea Pusa Komal},\ \text{chilli Pusa Sadabahar}
+Against insects :: \text{Pusa Gaurav (aphid)},\ \text{Pusa Sem 2, 3},\ \text{Pusa Sawani, Pusa A-4 (borer)}
+Better food :: \text{Atlas 66: protein-rich wheat};\quad \text{iron-rich rice};\quad \text{vitamin A carrot}
+Single cell protein :: \textit{Spirulina},\ \textit{Methylophilus}:\ 250\ \text g\to25\ \text t\ \text{protein a day}
+## Tissue culture
+- One cell can make a whole plant (totipotent). Tip of a sick plant is free of virus. Two bare cells joined: pomato.
+
+# biology-microbes-in-human-welfare
+## At home and in industry
+@ flask | Tiny workers, big jobs
+Curd, bread, toddy :: \textit{Lactobacillus}\ (\text{more }B_{12}),\quad \textit{Saccharomyces cerevisiae}
+Cheese :: \text{Swiss, big holes: }\allowbreak \textit{Propionibacterium sharmanii};\quad \text{Roquefort: a fungus}
+*Acids :: \text{citric: }\textit{Aspergillus niger},\ \text{acetic: }\textit{Acetobacter},\ \text{butyric: }\textit{Clostridium},\ \text{lactic: }\textit{Lactobacillus}
+! Citric–Aspergillus, Acetic–Acetobacter, Butyric–Clostridium: “CA, AA, BC” | Match acid and microbe.
+*Medicines :: \text{penicillin: }\textit{Penicillium notatum};\ \text{cyclosporin A: }\textit{Trichoderma};\ \text{statin: }\textit{Monascus};\ \text{clot buster: }\textit{Streptococcus}
+Not distilled, distilled :: \text{wine, beer};\quad \text{whisky, brandy, rum}
+## Dirty water
+First, then second :: \text{settle solids};\quad \text{air + flocs eat the waste: BOD falls}
+*Biogas :: \ce{CH4 + CO2 + H2},\quad \textit{Methanobacterium}\ (\text{sludge, cow's stomach})
+More BOD :: \text{dirtier water}
+Ganga, Yamuna :: \text{Action Plans}
+## In the field
+Killing pests :: \textit{Bacillus thuringiensis},\ \textit{Trichoderma},\ \text{Nucleopolyhedrovirus},\ \text{ladybird (aphids)},\ \text{dragonfly (mosquito)}
+*Fertiliser :: \textit{Rhizobium},\ \textit{Azospirillum},\ \textit{Azotobacter},\ \textit{Anabaena, Nostoc},\ \textit{Glomus}\ (\text{phosphorus})
+
+# biology-biotechnology-principles-and-processes
+## Tools
+*Naming an enzyme :: EcoRI:\ \textit{Escherichia coli},\ \text{strain RY13, first found}
+@ plasmid | Cut inside a marker to spot the right ones
+*EcoRI cuts :: 5'\text{–G}\downarrow\text{AATTC–}3' || Palindrome: both strands read the same, 5′ to 3′
+Scissors, glue :: \text{restriction enzyme},\quad \text{DNA ligase}
+pBR322 :: ori,\ rop,\ amp^R,\ tet^R;\quad \text{BamHI in }tet^R,\ \text{PstI, PvuI in }amp^R
+Blue, white :: \text{blue: no insert};\quad \text{white: insert in }\beta\text{-galactosidase}
+Carriers :: \text{plasmid, phage};\quad \text{plants: Ti of }\textit{Agrobacterium};\quad \text{animals: retrovirus}
+Into the cell :: \ce{Ca^2+}\text{ and }42^\circ\text C,\quad \text{microinjection},\quad \text{gene gun (gold, tungsten)}
+## Steps
+Break the cell :: \text{bacteria: lysozyme},\ \text{plant: cellulase},\ \text{fungus: chitinase}
+Pull DNA out :: \text{cold ethanol}
+*Gel :: \text{DNA is negative, runs to the anode; small goes far} || Ethidium bromide, UV: orange
+## PCR
+! Dena, Aana, Extend karna | Denature 94 °C, Anneal about 54 °C, Extend 72 °C (*Taq* polymerase from *Thermus aquaticus*).
+*After $n$ rounds :: 2^n;\quad 30\ \text{rounds}\approx10^9
+## Big scale
+Bioreactor :: 100\text{ to }1000\ \text L,\ \text{stirred tank, sparged}
+Cleaning the product :: \text{downstream processing}
+First recombinant DNA :: \text{Cohen and Boyer, }1972
+
+# biology-biotechnology-and-its-applications
+## Crops
+*Bt toxin :: \text{protoxin}\xrightarrow{\text{alkaline gut}}\text{active, makes holes in the gut}
+! Ac-Ab for the boll, Ab for the corn | cryIAc, cryIIAb: cotton bollworm. cryIAb: corn borer.
+RNA interference :: \text{double RNA silences mRNA: }\allowbreak \textit{Meloidogyne incognita}\allowbreak \text{ in tobacco}
+Golden rice :: \text{vitamin A};\quad \text{Flavr Savr tomato: slow softening}
+## Medicine
+@ insulin | A and B joined by S–S
+*Insulin :: A+B\ \text{chains, two S–S links};\quad \text{C piece is cut off} || Eli Lilly, 1983
+Gene therapy, first :: 1990,\ \text{ADA deficiency},\ 4\text{-year-old girl}
+Early finding :: \text{PCR},\ \text{ELISA},\ \text{probe}
+Transgenic :: \alpha\text{-1-antitrypsin: emphysema};\quad \text{Rosie the cow, 1997: human }\alpha\text{-lactalbumin, }2.4\ \text{g/L}
+- Over 95% of transgenic animals are mice.
+## Rules
+In India :: \text{GEAC decides}
+Biopiracy :: \text{using others' resources without leave: Basmati (US patent, 1997), neem, turmeric}
+Three areas :: \text{best catalyst, best conditions, purifying the product}
+
+# biology-organisms-and-populations
+## Number in a place
+*Change :: N_{t+1}=N_t+(B+I)-(D+E) || Born, come in; die, go out
+Rates :: b=\frac{\text{births}}N,\quad d=\frac{\text{deaths}}N,\quad r=b-d
+@ jands | J: no limit. S: stops at $K$
+*Endless food :: \frac{dN}{dt}=rN,\quad N_t=N_0e^{rt}
+*Real world :: \frac{dN}{dt}=rN\left(\frac{K-N}K\right) || Quickest when $N=\frac K2$
+Doubling time :: \frac{0.693}r
+Age pyramid :: \text{triangle: growing},\ \text{bell: steady},\ \text{urn: falling}
+## Living together
+*Signs :: \text{mutualism }{+}{+},\ \text{competition }{-}{-},\ \text{predation, parasitism }{+}{-},\ \text{commensalism }{+}0,\ \text{amensalism }{-}0
+! Mutual both smile, Commensal one smiles, Amensal one cries | $++$, $+0$, $-0$.
+- Mutualism: lichen, mycorrhiza, fig and wasp. Commensalism: orchid on mango, barnacle on whale, clown fish and anemone, egret and cattle.
+- Parasite: cuscuta, liver fluke; cuckoo lays in the crow's nest. Gause: two with the same need cannot stay; warblers share the tree.
+## Fitting in
+Allen :: \text{cold: short ears and legs}
+- Kangaroo rat: no drinking, thick urine. Desert plants: deep stomata, thick cuticle, CAM. High hills: more red cells.
+Four answers :: \text{regulate, conform, migrate, suspend}
+
+# biology-ecosystem
+## Making food
+*Productivity :: NPP=GPP-R
+World, one year :: 170\ \text{billion tons (dry)},\quad \text{sea only }55
+Light plants use :: \text{PAR}<50\%\ \text{of sunlight},\quad 2\text{ to }10\%\ \text{of it caught}
+## Energy
+@ pyramid | Only a tenth climbs each step
+*Ten per cent law :: 1000\to100\to10\to1\ \text J
+! One zero falls at each step | Lindeman's 10% law.
+Chains :: \text{grazing: begins with plants};\quad \text{detritus: begins with dead matter}
+Pyramids :: \text{energy: always upright};\ \text{biomass: upside down in the sea};\ \text{number: upside down on a tree}
+## Breaking down
+! Fragile Little Cups Hold Milk | Fragmentation, Leaching, Catabolism, Humification, Mineralisation.
+- Quick: warm, damp, rich in N and sugar. Slow: lignin, chitin, cold, no air.
+## Taking over
+Bare rock :: \text{lichen}\to\text{moss}\to\text{herb}\to\text{shrub}\to\text{forest}
+Water :: \text{phytoplankton}\to\text{submerged}\to\text{floating}\to\text{reed}\to\text{marsh}\to\text{forest}
+- On bare ground: primary, slow. Where soil remains: secondary, quick. End: climax.
+## Cycles
+Carbon :: 71\%\ \text{in the sea};\quad 4\times10^{13}\ \text{kg fixed a year}
+Phosphorus :: \text{from rock, no gas}
+
+# biology-biodiversity-and-conservation
+## How much
+Known, guessed :: 1.5\ \text{million},\quad 7\ \text{million (Robert May)}
+Animals, plants :: 70\%,\ 22\%;\quad \text{insects}>70\%\ \text{of animals}
+India :: 2.4\%\ \text{land},\quad 8.1\%\ \text{species}
+*More area, more kinds :: \log S=\log C+Z\log A,\quad S=CA^Z
+@ speciesarea | Rises fast, then slowly
+Slope $Z$ :: 0.1\text{ to }0.2,\quad \text{whole continents }0.6\text{ to }1.2
+- Richest near the equator. Three levels: genetic, species, ecological.
+- Rivet idea (Paul Ehrlich): lose a few and it flies, lose more and it falls. David Tilman: more kinds, steadier yield.
+## Why it goes
+! HAO-C | Habitat loss, Alien species, Over-use, Co-extinction: the evil four.
+- Aliens: Nile perch, *Parthenium*, *Lantana*, water hyacinth, African catfish.
+Lost in 500 years :: 784\ \text{species};\quad \text{dodo, quagga, thylacine, Steller's sea cow}
+In danger :: 12\%\ \text{birds},\ 23\%\ \text{mammals},\ 32\%\ \text{amphibians},\ 31\%\ \text{gymnosperms}
+## Saving it
+*In place, out of place :: \text{parks, sanctuaries, sacred groves};\quad \text{zoo, seed bank, frozen gametes}
+Hot spots :: 34;\quad \text{India: Western Ghats–Sri Lanka, Indo-Burma, Himalaya}
+India's count :: 14\ \text{biosphere reserves},\ 90\ \text{parks},\ 448\ \text{sanctuaries}\ \text{(textbook figures)}
+Meetings :: \text{Rio }1992,\quad \text{Johannesburg }2002
+
+# biology-environmental-issues
+## Air
+Electrostatic precipitator :: \text{removes over }99\%\ \text{of dust}
+Scrubber :: \ce{SO2},\ \text{with lime}
+*Dangerous dust :: PM\,2.5\ \mu\text m
+Catalytic converter :: \text{Pt, Pd, Rh}:\ \ce{CO -> CO2},\ \ce{NO -> N2} || Needs petrol without lead
+Noise :: 80\ \text{dB harms},\quad 150\ \text{dB breaks the ear drum}
+## Water
+@ biomag | A little in water, a lot in the bird
+*DDT piles up :: 0.003\ \text{ppb}\to0.04\to0.5\to2\to25\ \text{ppm}
+- Sewage: BOD up, oxygen down, fish die. Nutrients: algal bloom, eutrophication. Hyacinth: terror of Bengal.
+## Warm earth and ozone
+*Share of warming :: \ce{CO2}\,60\%,\ \ce{CH4}\,20\%,\ \text{CFC }14\%,\ \ce{N2O}\,6\%
+Warmer by :: 0.6^\circ\text C\ \text{in a century}
+! Good up high, bad near by | Ozone in the stratosphere guards; near the ground it harms.
+Ozone measured in :: \text{Dobson units}
+Treaties :: \text{Montreal }1987\ (\text{ozone}),\quad \text{Kyoto }1997\ (\text{warming})
+## Land
+Forest wanted :: 33\%\ \text{plains},\ 67\%\ \text{hills}
+- Chipko: Garhwal, 1974. Bishnoi: Amrita Devi, 1731. Joint Forest Management: 1980s.
+- Ahmed Khan, Bangalore: plastic into roads. Ramesh Dagar, Sonipat: farm with no waste. Arcata: marsh cleans sewage.
+Acts :: \text{Water }1974,\ \text{Air }1981,\ \text{Environment }1986
+
+# biology-cells-and-tissues
+## Cell
+@ cell2 | The parts you must be able to name
+- Found by Robert Hooke, 1665 (cork); living cells by Leeuwenhoek; nucleus by Robert Brown, 1831.
+- Mitochondria: power house. Lysosome: suicide bag. Ribosome: protein. Golgi: packing. Plastid: only in plants.
+! Plants have three extra | Wall, plastid, one big vacuole.
+Plant wall, fungus wall :: \text{cellulose},\quad \text{chitin}
+Water into, out of a cell :: \text{weak solution: swells};\quad \text{strong: shrinks}
+Dividing :: \text{mitosis: 2 same cells};\quad \text{meiosis: 4 with half}
+Man's chromosomes :: 46=23\ \text{pairs}
+## Plant tissue
+Growing :: \text{tip: longer},\quad \text{side: thicker},\quad \text{between: grass}
+Simple :: \text{parenchyma, collenchyma, sclerenchyma}
+Carrying :: \text{xylem: water up},\quad \text{phloem: food both ways}
+## Animal tissue
+! Every Cat Must Nap | Epithelial, Connective, Muscular, Neural.
+Tendon, ligament :: \text{muscle to bone},\quad \text{bone to bone}
+Muscles :: \text{striped: by will},\ \text{smooth: gut},\ \text{heart: never tires}
+Nerve cell :: \text{dendrite}\to\text{body}\to\text{axon}
+
+# biology-plants
+## Groups
+! Bina nali, nali, beej, phool | Alga and moss no tubes, fern tubes, gymnosperm seed, angiosperm flower.
+- Algae: *Spirogyra*. Bryophyte: *Funaria*. Pteridophyte: fern. Gymnosperm: *Pinus*, *Cycas*. Angiosperm: mango, wheat.
+One seed-leaf, two :: \text{monocot: parallel veins, fibrous root, petals in 3};\quad \text{dicot: net veins, tap root, petals in 4 or 5}
+## Making food
+*Equation :: \ce{6CO2 + 6H2O ->[light][chlorophyll] C6H12O6 + 6O2}
+Breathing :: \ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O}+\text{energy}
+@ leafwork | Light and $\ce{CO2}$ in, oxygen out
+Water lost :: \text{transpiration, by stomata}
+## Parts
+- Root changed: carrot, radish. Stem changed: potato, ginger, onion (bulb). Leaf changed: cactus spine.
+Carpel, stamen :: \text{female: stigma, style, ovary};\quad \text{male: anther, filament}
+Ovule, ovary :: \text{seed},\quad \text{fruit}
+New plants without seed :: \text{potato (eye)},\ \textit{Bryophyllum}\ (\text{leaf}),\ \text{rose (cutting)}
+## Hormones
+! A Good Cook Eats Apples | Auxin, Gibberellin, Cytokinin, Ethylene, ABA.
+Ripens fruit, closes stomata :: \text{ethylene},\quad \text{ABA}
+Bends :: \text{to light: phototropism},\ \text{down: geotropism}
+Fixes nitrogen :: \textit{Rhizobium}\ \text{in pulses}
+
+# biology-animals
+## No backbone
+! Papa Chale Pahad, Naani Aayi Aam Maang, Ek | Porifera, Coelenterata, Platyhelminthes, Nematoda, Annelida, Arthropoda, Mollusca, Echinodermata.
+- Sponge: pores. Hydra, jellyfish: sting. Tapeworm: flat. *Ascaris*: round. Earthworm, leech: rings. Insects, crab, spider: jointed legs. Snail, octopus: soft. Starfish: spiny skin.
+Largest group :: \text{Arthropoda}
+## Backbone
+*Heart chambers :: \text{fish }2,\ \text{frog }3,\ \text{lizard }3,\ \text{crocodile }4,\ \text{bird, mammal }4
+@ hearts | 2, 3, 4: dark and bright blood kept apart better
+- Breathing: fish gills; frog lungs and skin; insects tracheae; earthworm skin.
+Cold blood, warm blood :: \text{fish, amphibian, reptile};\quad \text{bird, mammal}
+! Bat is a mammal, whale is a mammal, sea horse is a fish | Names that trick.
+- Starfish, jellyfish, silverfish, cuttlefish are not fish. Egg-laying mammals: platypus, echidna.
+## Waste
+Out as :: \text{fish: ammonia},\ \text{man, frog: urea},\ \text{bird, lizard: uric acid}
+## Growing up
+Butterfly :: \text{egg}\to\text{larva}\to\text{pupa}\to\text{adult}
+Frog :: \text{egg}\to\text{tadpole}\to\text{adult}
+
+# biology-human-body
+## Numbers to know
+Bones, muscles :: 206,\quad \text{over }600
+Largest gland, smallest bone :: \text{liver},\quad \text{stapes}
+Teeth :: 32,\quad \text{milk }20;\quad \text{in, ca, pm, mo}=\frac{2123}{2123}
+Heart, breath :: 72\ \text{a minute},\quad 15\ \text{a minute}
+*Blood pressure :: 120/80\ \text{mm Hg}
+Heat :: 37^\circ\text C=98.6^\circ\text F
+## Blood
+@ hearts4 | Right side dark, left side bright
+Path :: \text{body}\to\text{right}\to\text{lungs}\to\text{left}\to\text{body}
+*Groups :: O:\ \text{gives all},\quad AB:\ \text{takes all}
+Red, white, platelets :: \text{carry }\ce{O2},\quad \text{fight},\quad \text{clot}
+## Food
+Mouth, stomach, gut :: \text{amylase: starch};\ \text{pepsin: protein};\ \text{trypsin, lipase: protein, fat}
+Liver, pancreas :: \text{bile};\quad \text{insulin lowers sugar}
+## Brain and nerves
+- Cerebrum thinks, cerebellum balances, medulla keeps heart and lungs going.
+Nerves :: 12\ \text{pairs brain},\quad 31\ \text{pairs cord}
+## Glands
+- Pituitary: master. Thyroid: iodine, goitre. Adrenal: fight or flight. Pancreas: diabetes.
+! Anopheles Malaria, Culex Filaria, Aedes Dengue | Three mosquitoes, three illnesses.
+## Kidney
+Nephron filters :: 180\ \text{L a day},\quad \text{urine }1.5\ \text L
+
+# biology-heredity
+## Mendel's pea
+@ punnett | Tt × Tt
+*One pair, two pairs :: 3:1,\quad 9:3:3:1
+Gene sets :: TT:Tt:tt=1:2:1
+Test cross :: 1:1
+! Strong shows, weak hides | One dominant gene is enough to show; the recessive needs two.
+## Sex
+*Father decides :: XX:\ \text{girl},\quad XY:\ \text{boy},\quad \text{chance }\tfrac12
+Chromosomes :: 46=44+XX\ \text{or}\ XY
+Carried on X :: \text{colour-blindness, haemophilia}
+## Blood groups of children
+O × O :: O\ \text{only}
+AB × O :: A,\ B
+A × B :: \text{any of four}
+AB × AB :: A,\ B,\ AB
+## DNA
+Built of :: \text{sugar}+\text{phosphate}+\text{base}
+*Pairs :: A\text{–}T,\quad G\text{–}C;\quad \text{RNA: U for T}
+Shape found by :: \text{Watson and Crick, }1953
+## Change over time
+- Darwin: natural selection, *Origin of Species*, 1859. Lamarck: use and disuse.
+Same plan; same job :: \text{homologous: arm and wing of a bat};\quad \text{analogous: wing of bird and fly}
+Extra chromosome 21 :: \text{Down syndrome, }47
+
+# biology-nutrition-and-health
+## Vitamins
+@ plate | Half fruit and greens, a quarter grain, a quarter protein
+! KEDA stays in fat | K, E, D, A dissolve in fat; B and C in water.
+*A, B1, B2, B3 :: \text{night blindness, beri-beri, cracked lips, pellagra}
+*B12, C, D, E, K :: \text{anaemia, scurvy, rickets, weak fertility, slow clotting}
+Names :: A\ \text{retinol},\ B_1\ \text{thiamine},\ B_2\ \text{riboflavin},\ C\ \text{ascorbic acid},\ D\ \text{calciferol},\ E\ \text{tocopherol}
+Sun gives :: \text{vitamin D}
+## Minerals
+Iron, iodine, calcium, fluorine :: \text{anaemia, goitre, weak bones, tooth decay}
+## Energy, kcal per gram
+Values :: \text{carbohydrate }4,\quad \text{protein }4,\quad \text{fat }9
+Short of protein :: \text{kwashiorkor};\quad \text{protein and energy: marasmus}
+## Illness by cause
+- Virus: cold, flu, polio, measles, rabies, AIDS, dengue, hepatitis, mumps, chickenpox.
+- Bacteria: TB, typhoid, cholera, tetanus, plague, leprosy, diphtheria, whooping cough.
+- Protozoa: malaria, sleeping sickness, kala-azar, amoebic dysentery. Fungus: ringworm, athlete's foot. Worm: filaria, *Ascaris*.
+! TB, Typhoid, Tetanus: T for bacTeria | Three T illnesses are bacterial.
+## Vaccines
+BCG, DPT, MMR :: \text{TB};\ \text{diphtheria, whooping cough, tetanus};\ \text{measles, mumps, rubella}
+First vaccine :: \text{Edward Jenner, smallpox, }1796
+Penicillin :: \text{Alexander Fleming, }1928

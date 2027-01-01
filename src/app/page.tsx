@@ -13,6 +13,7 @@ import { catalogChapters, catalogPaperList } from "@/lib/catalog";
 import { count, subjectLabel } from "@/lib/labels";
 import { ndaChapterPages, ndaPapers } from "@/lib/nda";
 import { neetChapters, neetPapers } from "@/lib/neet";
+import { sheetList } from "@/lib/sheets";
 import { sscPapers } from "@/lib/ssc";
 
 function sheetRows(): SheetRow[] {
@@ -69,6 +70,12 @@ function subjects() {
     label,
     note: count(chapterCount(exam, subject), "chapter"),
   });
+  const sheets = sheetList();
+  const sheetLink = (subject: string) => ({
+    href: `/formulas?subject=${subject}`,
+    label: "Formula sheets",
+    note: count(sheets.filter((s) => s.subject === subject).length, "chapter"),
+  });
   return [
     {
       key: "physics",
@@ -78,6 +85,7 @@ function subjects() {
         set("neet", "physics", "/neet/chapters?subject=physics", "NEET"),
         set("bitsat", "physics", "/bitsat/chapters?subject=physics", "BITSAT"),
         set("nda", "physics", "/nda/chapters?subject=physics", "NDA"),
+        sheetLink("physics"),
       ],
     },
     {
@@ -88,6 +96,7 @@ function subjects() {
         set("neet", "chemistry", "/neet/chapters?subject=chemistry", "NEET"),
         set("bitsat", "chemistry", "/bitsat/chapters?subject=chemistry", "BITSAT"),
         set("nda", "chemistry", "/nda/chapters?subject=chemistry", "NDA"),
+        sheetLink("chemistry"),
       ],
     },
     {
@@ -97,6 +106,7 @@ function subjects() {
         set("advanced", "mathematics", "/advanced/chapters?subject=mathematics", "JEE Advanced"),
         set("bitsat", "mathematics", "/bitsat/chapters?subject=mathematics", "BITSAT"),
         set("nda", "mathematics", "/nda/chapters?subject=mathematics", "NDA"),
+        sheetLink("mathematics"),
       ],
     },
     {
@@ -105,6 +115,7 @@ function subjects() {
         set("neet", "botany", "/neet/chapters?subject=botany", "NEET Botany"),
         set("neet", "zoology", "/neet/chapters?subject=zoology", "NEET Zoology"),
         { href: "/neet", label: "NEET papers", note: count(neetPapers().length, "paper") },
+        sheetLink("biology"),
       ],
     },
   ];
