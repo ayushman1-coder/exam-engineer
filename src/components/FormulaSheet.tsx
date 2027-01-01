@@ -4,6 +4,7 @@ import SHEETS from "@/content/sheets.json";
 
 type Row =
   | { label: string; tex: string; note?: string; top?: number }
+  | { label: string; say: string; note?: string; top?: number }
   | { fact: string }
   | { trick: string; means: string }
   | { figure: string; caption: string };
@@ -55,6 +56,28 @@ function SheetRow({ row }: { row: Row }) {
         ) : null}
       </div>
     );
+  if ("say" in row)
+    return (
+      <div className="sheet-row">
+        <span className="sheet-label">
+          <Prose>{row.label}</Prose>
+        </span>
+        <span className="sheet-say">
+          {row.top ? (
+            <mark>
+              <Prose>{row.say}</Prose>
+            </mark>
+          ) : (
+            <Prose>{row.say}</Prose>
+          )}
+        </span>
+        {row.note ? (
+          <span className="sheet-note">
+            <Prose>{row.note}</Prose>
+          </span>
+        ) : null}
+      </div>
+    );
   if ("fact" in row)
     return (
       <p className="sheet-fact">
@@ -85,10 +108,10 @@ function SheetRow({ row }: { row: Row }) {
 }
 
 /** The sheet of one chapter, written like a page of a good notebook. */
-export function FormulaSheet({ id, title, subject }: { id: string; title: string; subject: string }) {
+export function FormulaSheet({ id, title, subject, notes }: { id: string; title: string; subject: string; notes?: boolean }) {
   const parts = (SHEETS as Record<string, Part[]>)[id] ?? [];
   return (
-    <article data-tone={subject} className="formula-sheet" aria-label={`${title}: formulas`}>
+    <article data-tone={subject} className="formula-sheet" aria-label={`${title}: ${notes ? "short notes" : "formulas"}`}>
       <p className="sheet-print-title">
         {title} <span>Every PYQ</span>
       </p>

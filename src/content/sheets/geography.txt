@@ -1,0 +1,433 @@
+# geography-earth-and-maps
+## The solar system
+@ globe | The axis leans 23½° from the upright, and the Earth turns from west to east
+! My Very Educated Mother Just Served Us Nachos | Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune: the planets outward from the Sun.
+*Largest; smallest planet => Jupiter; Mercury
+Hottest; brightest planet => Venus, also called the morning and evening star
+Red planet; blue planet => Mars; Earth
+*Inner (rocky) planets => Mercury, Venus, Earth, Mars
+Outer (gas and ice) planets => Jupiter, Saturn, Uranus, Neptune
+Planets with no moon => Mercury and Venus
+Spin from east to west => Venus and Uranus; the others turn from west to east
+Asteroid belt => between Mars and Jupiter
+*Nearest star after the Sun => Proxima Centauri, about 4.2 light years away
+Sunlight reaches the Earth in => about 8 minutes 20 seconds
+Pluto => a dwarf planet since 2006
+## Shape and size of the Earth
+*Shape => geoid, an oblate spheroid: bulged at the Equator, flattened at the Poles
+Equatorial; polar diameter => about 12,756 km; about 12,714 km
+Circumference at the Equator => about 40,075 km
+*Age of the Earth => about 4.6 billion years
+Mean distance from the Sun => about 150 million km (1 astronomical unit)
+Perihelion; aphelion => nearest the Sun, about 3 January; farthest, about 4 July
+## Motions of the Earth
+*Rotation => on its axis, west to east, in 23 hours 56 minutes: causes day and night
+*Revolution => round the Sun in 365 days 6 hours: with the tilt, causes the seasons
+Tilt of the axis => 23½° from the upright, 66½° to the plane of the orbit
+Leap year => the extra 6 hours of four years make one day, 29 February
+*Summer solstice => 21 June: Sun overhead at the Tropic of Cancer, longest day in the north
+Winter solstice => 22 December: Sun overhead at the Tropic of Capricorn
+*Equinoxes => 21 March and 23 September: Sun overhead at the Equator, day and night equal everywhere
+- At the Equator day and night are always nearly equal. Beyond the Arctic and Antarctic Circles a day or a night can last 24 hours or more.
+## Latitude and longitude
+*Latitude => angular distance north or south of the Equator: 0° to 90°; the lines are parallels
+*Longitude => angular distance east or west of the Prime Meridian: 0° to 180°; the lines are meridians
+Important parallels => Equator 0°, Tropics 23½° N and S, Arctic and Antarctic Circles 66½° N and S
+One degree of latitude => about 111 km everywhere
+One degree of longitude => about 111 km at the Equator, zero at the Poles
+*Great circle => cuts the globe into two equal halves: the Equator and every pair of opposite meridians; the shortest route lies along one
+Prime Meridian => 0°, through Greenwich, London
+## Time
+*Earth turns => 360° in 24 hours: 15° in one hour, 1° in 4 minutes
+East of Greenwich; west => time is ahead; time is behind
+*Indian Standard Time => taken from 82½° E, near Prayagraj (Mirzapur): 5 hours 30 minutes ahead of GMT
+International Date Line => about 180°: going west across it add a day, going east lose a day
+! East gain, west lose | Clocks are ahead to the east and behind to the west.
+## Eclipses and the Moon
+*Solar eclipse => Moon between the Sun and the Earth, on a new moon day
+*Lunar eclipse => Earth between the Sun and the Moon, on a full moon day
+Moon goes round the Earth in => about 27⅓ days; new moon to new moon takes about 29½ days
+We see only one face of the Moon => its rotation and revolution take the same time
+Aurora => lights near the Poles, when charged particles of the solar wind strike the upper air
+## Maps
+*Scale => map distance divided by ground distance; 1 : 50,000 means 1 cm shows 0.5 km
+Large scale; small scale map => a small area in detail; a large area with little detail
+Contours => lines joining places of equal height; close lines show a steep slope
+Isobars; isotherms; isohyets => lines of equal pressure; temperature; rainfall
+Map colours => blue water, green plains, yellow to brown highlands, white snow
+Directions => north is at the top; the four cardinal points are N, E, S, W
+
+# geography-landforms-and-rocks
+## Inside the Earth
+@ landform | Folding lifts mountains; molten rock breaks through as a volcano
+*Layers => crust, mantle, core
+Crust => thinnest layer; continental crust is *sial* (silica and aluminium), oceanic crust is *sima* (silica and magnesium)
+*Mantle => the thickest layer, about 2,900 km deep; its soft upper part is the asthenosphere
+Core => *nife* (nickel and iron): outer core liquid, inner core solid
+Mohorovicic discontinuity => between crust and mantle
+Gutenberg discontinuity => between mantle and core
+Most abundant element of the crust => oxygen, then silicon, then aluminium
+## Rocks
+*Igneous => formed from cooled magma or lava; the primary rocks: granite (deep, large crystals), basalt (surface, fine grained)
+*Sedimentary => formed in layers from deposited material; hold fossils: sandstone, limestone, shale, coal
+*Metamorphic => changed by heat and pressure: marble, slate, quartzite, gneiss
+Limestone changes to => marble
+Shale changes to => slate
+Sandstone changes to => quartzite
+Granite changes to => gneiss
+Coal changes to => graphite, and with great pressure to diamond
+Rock cycle => any rock can change into another with time
+## Forces that build
+*Endogenic forces => from inside: folding, faulting, earthquakes, volcanoes
+Exogenic forces => from outside: weathering and erosion by water, wind, ice and waves
+*Fold mountains => Himalayas, Alps, Andes, Rockies: the youngest and highest
+Block mountains (horst) => Vosges, Black Forest, Satpura, Vindhya
+Rift valley (graben) => the Rhine valley, the Narmada and Tapi valleys, the Great Rift Valley of Africa
+Volcanic mountains => Fujiyama, Kilimanjaro, Cotopaxi
+Old fold mountains => Aravallis, Appalachians, Urals
+## Plate tectonics
+*Continental drift => Wegener, 1912: one land mass, Pangaea, in one ocean, Panthalassa
+Pangaea split into => Laurasia in the north and Gondwanaland in the south
+*Plates moving apart => new crust forms: mid-ocean ridges
+*Plates meeting => trenches, fold mountains, volcanoes: the Himalayas rose where the Indian plate met the Eurasian plate
+Plates sliding past => transform faults: San Andreas
+## Earthquakes and volcanoes
+*Focus; epicentre => the point of origin underground; the point on the surface right above it
+P waves => fastest, push and pull, pass through solids and liquids
+*S waves => slower, side to side, pass through solids only: they show that the outer core is liquid
+L waves => surface waves, the most destructive
+Instrument; scales => seismograph; Richter (energy), Mercalli (damage)
+*Ring of Fire => the belt round the Pacific with most volcanoes and earthquakes
+Active; dormant; extinct volcano => Etna, Stromboli; Vesuvius, Fujiyama; Mount Popa (Myanmar)
+Volcano in India => Barren Island, in the Andamans (active); Narcondam (dormant)
+Tsunami => sea waves raised by an undersea earthquake
+## Work of rivers, wind, ice and sea
+*River: upper course => V-shaped valley, gorge, canyon, waterfall, rapids
+River: middle and lower course => meander, ox-bow lake, flood plain, levee, delta, estuary
+*Wind (deserts) => mushroom rock, sand dune, barchan, loess, inselberg
+*Glacier => U-shaped valley, cirque, arête, moraine, fiord, hanging valley
+Sea waves => cliff, cave, arch, stack, beach, spit, lagoon
+Underground water (limestone) => cave, sinkhole, stalactite (hangs from the roof), stalagmite (rises from the floor)
+! V for river, U for glacier | The shape of the valley tells you what cut it.
+## Weathering and soil
+Weathering => breaking of rock in place: physical, chemical, biological
+Erosion => carrying away of the broken material
+Plateaus => Tibet (highest), Deccan, Colorado; plains are made mostly by rivers
+Humus => the decayed matter that makes soil fertile
+
+# geography-climate
+## The atmosphere
+@ climatezones | Slanting rays heat less: the Earth falls into hot, temperate and cold belts
+*Gases of dry air => nitrogen 78%, oxygen 21%, argon 0.93%, carbon dioxide about 0.04%
+*Troposphere => the lowest layer, up to about 8 km at the Poles and 18 km at the Equator: all weather; temperature falls with height
+Normal lapse rate => about 6.5 °C for every 1,000 m
+*Stratosphere => up to about 50 km; has the ozone layer; jets fly here
+Mesosphere => up to about 80 km; the coldest layer; meteors burn here
+*Ionosphere (thermosphere) => reflects radio waves; auroras form here
+Exosphere => the outermost layer
+Ozone layer => absorbs the ultraviolet rays of the Sun
+! The Strong Man Is Excellent | Troposphere, Stratosphere, Mesosphere, Ionosphere, Exosphere, from the ground up.
+## Heat
+Insolation => the energy received from the Sun
+*Albedo => the share of sunlight reflected back; snow has the highest
+Heat moves by => radiation, conduction, convection, and advection (sideways)
+*Land and sea => land heats and cools faster than water
+Temperature falls => with height and with distance from the Equator
+Isotherm => a line joining places with the same temperature
+## Pressure belts and winds
+*Equatorial low => the doldrums, 0° to 5°: calm, rising air
+*Subtropical highs => the horse latitudes, about 30° N and S: sinking dry air, most deserts lie here
+Subpolar lows; polar highs => about 60°; at the Poles
+*Trade winds => from the subtropical highs to the Equator: north-east in the north, south-east in the south
+Westerlies => from the subtropical highs toward 60°: strongest in the south as the Roaring Forties
+Polar easterlies => from the Poles toward 60°
+*Coriolis force => the Earth's rotation turns winds to the right in the north and to the left in the south (Ferrel's law)
+Pressure is measured with => a barometer, in millibars; it falls with height
+## Local winds and storms
+*Sea breeze; land breeze => from sea to land by day; from land to sea by night
+Monsoon => a wind that reverses with the season
+Hot local winds => Loo (north India), Chinook (Rockies), Foehn (Alps), Sirocco (Sahara to Italy)
+Cold local winds => Mistral (France), Bora (Adriatic), Blizzard (polar)
+*Tropical cyclone names => cyclone (Indian Ocean), hurricane (Atlantic), typhoon (China Sea), willy-willy (Australia)
+*Cyclone; anticyclone => low pressure centre, winds spin anticlockwise in the north; high pressure centre, clockwise
+Jet stream => a fast, narrow wind high in the troposphere, flowing west to east
+## Moisture and rain
+Humidity is measured with => a hygrometer
+Dew point => the temperature at which air becomes saturated
+*Convectional rain => hot air rises: daily near the Equator
+*Orographic (relief) rain => air rises over a mountain: the windward side is wet, the leeward side is a rain shadow
+Cyclonic (frontal) rain => warm air rises over cold air
+Clouds => cirrus (high, wispy), cumulus (heaped), stratus (layered), nimbus (rain)
+Cumulonimbus => the thunderstorm cloud
+## Climates of the world
+*Equatorial => hot and wet all year: Amazon and Congo basins; evergreen rainforest
+Savanna (Sudan) => hot, with summer rain: tall grass
+*Hot desert => west sides of continents near 20° to 30°: Sahara, Thar, Atacama, Kalahari
+*Mediterranean => dry summers, wet winters: fruits, olives and grapes
+Monsoon => wet summers, dry winters: South and South-East Asia
+Steppe => temperate grassland: Prairies, Pampas, Veld, Downs
+Taiga => coniferous forest of the cold north
+Tundra => frozen most of the year: mosses and lichens
+Köppen => classified climates by temperature and rainfall
+## Climate of India
+*Type => tropical monsoon
+*South-west monsoon => June to September; reaches Kerala about 1 June; two branches: Arabian Sea and Bay of Bengal
+North-east (retreating) monsoon => October to December: rain for the Tamil Nadu coast
+*Western disturbances => winter rain in north-west India, good for wheat
+Wettest place => Mawsynram, Meghalaya
+Driest region => western Rajasthan and Ladakh
+Pre-monsoon showers => mango showers (Kerala, Karnataka), Kalbaisakhi or Nor'westers (Bengal)
+El Niño; La Niña => warming of the Pacific off Peru, weakens the monsoon; cooling, strengthens it
+Causes of the monsoon => heating of the land, shift of the pressure belt (ITCZ), jet streams
+
+# geography-oceans
+## The oceans
+@ tides | The Moon pulls the water into two bulges: high tide on both sides of the Earth
+! PAISA | Pacific, Atlantic, Indian, Southern, Arctic: the oceans from largest to smallest.
+*Water covers => about 71% of the Earth; about 97% of all water is salt water
+*Largest and deepest ocean => Pacific; its Mariana Trench holds the Challenger Deep, about 11 km
+Busiest ocean => Atlantic; S-shaped, with the Mid-Atlantic Ridge
+Ocean named after a country => Indian Ocean
+Smallest ocean => Arctic
+## The ocean floor
+*Continental shelf => the shallow edge of the land, to about 200 m: richest in fish, oil and gas
+Continental slope => the steep drop beyond the shelf
+Abyssal plain => the deep, flat floor
+*Mid-ocean ridge => an undersea mountain chain where new crust forms
+Trench => the deepest part, where one plate sinks under another
+Seamount; guyot => an undersea peak; a flat-topped one
+## Salt and temperature
+*Average salinity => about 35 parts per thousand
+Most common salt => sodium chloride, then magnesium chloride
+*Salinity is high => where evaporation is high and fresh water is little: near the Tropics, Red Sea, Dead Sea
+Salinity is low => near the Equator (rain), the Poles (ice melt) and river mouths; the Baltic Sea
+Lake Van and the Dead Sea => among the saltiest waters
+Temperature => falls with depth and toward the Poles
+## Currents
+*Cause => winds, the Earth's rotation, differences of temperature and salinity
+*Direction => clockwise in the northern oceans, anticlockwise in the southern
+Warm currents => flow from the Equator toward the Poles, on the western side of oceans
+Cold currents => flow toward the Equator, on the eastern side of oceans
+*Warm => Gulf Stream, North Atlantic Drift, Kuroshio, Brazil, Agulhas, East Australian
+*Cold => Labrador, Canary, Benguela, Humboldt (Peru), California, Oyashio, Falkland
+Where warm and cold currents meet => fog and rich fishing grounds: Grand Banks (Newfoundland), Japan
+Cold currents and deserts => Atacama (Humboldt), Namib and Kalahari (Benguela)
+Gulf Stream => keeps the ports of north-west Europe ice-free
+Sargasso Sea => a calm sea with no coast, inside the North Atlantic gyre
+## Tides
+*Cause => the pull of the Moon mostly, and of the Sun
+Two high and two low tides => each day; successive high tides are about 12 hours 25 minutes apart
+*Spring tide => the highest: Sun, Earth and Moon in a line, at new moon and full moon
+*Neap tide => the lowest: Sun and Moon at right angles, at the first and last quarter
+Highest tides in the world => Bay of Fundy, Canada
+Use of tides => bring ships into shallow ports; clean river mouths; tidal power
+## Waves and reefs
+Wave => raised by wind; the water itself moves in circles, not forward
+Tsunami => raised by an undersea earthquake or volcano
+*Coral reefs => grow in warm, clear, shallow salt water, between 30° N and 30° S
+Kinds of reef => fringing, barrier, atoll
+Largest reef => Great Barrier Reef, off Australia
+Corals in India => Lakshadweep (atolls), Andaman and Nicobar, Gulf of Kutch, Gulf of Mannar
+## Seas, straits and canals
+*Strait => a narrow water joining two seas; an isthmus is a narrow land joining two lands
+Palk Strait => India and Sri Lanka
+*Strait of Malacca => Malaysia and Sumatra: joins the Indian Ocean to the South China Sea
+Strait of Hormuz => Persian Gulf and Gulf of Oman
+Bab-el-Mandeb => Red Sea and Gulf of Aden
+Strait of Gibraltar => Mediterranean Sea and Atlantic Ocean; Spain and Morocco
+Bering Strait => Asia and North America
+Bosphorus => Black Sea and Sea of Marmara
+*Suez Canal => Mediterranean Sea and Red Sea, opened 1869
+*Panama Canal => Atlantic and Pacific Oceans, opened 1914
+
+# geography-physical-geography-of-india
+## Size and place
+@ indiamap | Mountains in the north, the river plain below them, the old plateau in the south
+*Extent => 8°4' N to 37°6' N and 68°7' E to 97°25' E
+*Area and rank => 3.28 million sq km; seventh largest country
+Tropic of Cancer => passes through 8 states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram
+*Standard meridian => 82°30' E
+Land frontier; coastline => about 15,200 km; about 7,500 km with the islands
+Land neighbours => Pakistan, Afghanistan, China, Nepal, Bhutan, Myanmar, Bangladesh
+Longest border => with Bangladesh
+Southern tip of the mainland => Kanniyakumari; of India, Indira Point in the Nicobars
+State with the longest coast => Gujarat
+## The Himalayas
+*Three ranges => Himadri (Greater), Himachal (Lesser), Shiwalik (Outer), from north to south
+Highest peak in India => Kangchenjunga; K2 (Godwin-Austen) lies in the Karakoram
+Highest peak in the world => Mount Everest, 8,849 m, in Nepal
+*Passes => Zoji La and Banihal (Jammu and Kashmir, Ladakh), Shipki La and Rohtang (Himachal), Nathu La and Jelep La (Sikkim), Bomdi La (Arunachal)
+Valleys between Himachal and Shiwalik => duns: Dehra Dun, Patli Dun
+Eastern hills (Purvanchal) => Patkai, Naga, Mizo (Lushai) hills
+Trans-Himalaya => Karakoram, Ladakh and Zaskar ranges
+## The northern plain
+*Made by => the silt of the Indus, Ganga and Brahmaputra
+*Bhabar => the pebble belt at the foot of the hills where streams sink
+*Terai => the wet, marshy belt below it where they reappear
+Bhangar; khadar => old alluvium; new alluvium of the flood plain
+Doab => the land between two rivers
+## The peninsular plateau
+*Nature => the oldest part, of hard crystalline rock; once part of Gondwanaland
+Aravallis => the oldest fold mountains of India; highest peak Guru Shikhar (Mount Abu)
+Vindhya and Satpura => run east to west, with the Narmada between them
+*Western Ghats (Sahyadri) => continuous and higher; passes: Thal Ghat, Bhor Ghat, Pal Ghat
+Eastern Ghats => broken and lower
+Highest peak of the south => Anai Mudi, in Kerala
+Nilgiris => where the two Ghats meet; highest peak Doda Betta
+Deccan Trap => the lava region of Maharashtra, with black soil
+Chota Nagpur plateau => rich in minerals
+## Rivers
+*Himalayan rivers => perennial, fed by snow and rain: Indus, Ganga, Brahmaputra
+*Peninsular rivers => seasonal, fed by rain
+*Ganga => rises at Gangotri as the Bhagirathi; meets the Alaknanda at Devprayag; left bank tributaries Gomti, Ghaghara, Gandak, Kosi; right bank Yamuna and Son
+Yamuna => rises at Yamunotri, joins the Ganga at Prayagraj
+Brahmaputra => Tsangpo in Tibet, Dihang in Arunachal, Jamuna in Bangladesh
+Indus tributaries => Jhelum, Chenab, Ravi, Beas, Satluj
+*East-flowing rivers, with deltas => Mahanadi, Godavari, Krishna, Kaveri
+*West-flowing rivers, with estuaries => Narmada and Tapi, in rift valleys
+Longest peninsular river => Godavari, the Dakshin Ganga
+Largest delta in the world => Sundarbans, of the Ganga and Brahmaputra
+## Coasts and islands
+West coast => Konkan, Kanara and Malabar; narrow, with lagoons (kayals) in Kerala
+East coast => Northern Circars and Coromandel; wide, with deltas
+*Andaman and Nicobar Islands => in the Bay of Bengal; volcanic origin; the Ten Degree Channel divides them
+*Lakshadweep => in the Arabian Sea; coral atolls; capital Kavaratti
+Lakes => Chilika (largest brackish, Odisha), Wular (fresh, Kashmir), Sambhar (salt, Rajasthan), Vembanad (Kerala), Loktak (Manipur)
+## Soils and forests
+*Alluvial => the widest spread; northern plains and deltas; wheat, rice, sugarcane
+*Black (regur) => Deccan lava region; holds water; best for cotton
+Red => on old crystalline rock; red from iron
+*Laterite => heavy rain areas, leached; tea, coffee, cashew
+Desert; mountain soil => Rajasthan; the Himalayan slopes
+Forest types => tropical evergreen, tropical deciduous (the widest), thorn, montane, mangrove
+Mangrove tree of the Sundarbans => sundari
+State with the largest forest area => Madhya Pradesh
+
+# geography-economic-geography
+## Crops and seasons of India
+@ industry | Farm and factory: what is grown or mined decides where industry stands
+*Kharif => sown with the rains in June, cut in autumn: rice, maize, jowar, bajra, cotton, jute, groundnut
+*Rabi => sown in winter, cut in spring: wheat, barley, gram, mustard
+Zaid => the short summer season: watermelon, cucumber, fodder
+*Rice => needs heat and much water: West Bengal, Uttar Pradesh, Punjab
+*Wheat => needs a cool growing season: Uttar Pradesh, Madhya Pradesh, Punjab
+Cotton => black soil: Gujarat, Maharashtra, Telangana
+Jute => hot and wet delta: West Bengal
+Sugarcane => Uttar Pradesh, Maharashtra
+*Tea => hill slopes with heavy rain: Assam, West Bengal (Darjeeling), Tamil Nadu
+Coffee => Karnataka (Kodagu), Kerala
+Rubber; spices => Kerala
+- Figures of production change from year to year. Check the latest Economic Survey for the order of the states.
+## Revolutions in farming
+*Green => food grains, with high-yield seeds, from the 1960s: M. S. Swaminathan in India, Norman Borlaug
+*White => milk, Operation Flood: Verghese Kurien
+Blue => fish
+Yellow => oilseeds
+Golden => fruits, honey, horticulture
+Pink; silver => prawns and onions; eggs
+## Kinds of farming
+Subsistence => for the family's own use
+Shifting (jhum) => slash and burn, in the north-east
+Plantation => one crop on a large estate: tea, coffee, rubber
+Mixed farming => crops and livestock together
+Intensive; extensive => much labour on little land; little labour on much land
+## Minerals of India
+*Iron ore => Odisha, Chhattisgarh (Bailadila), Karnataka (Kudremukh, Ballari), Jharkhand (Singhbhum), Goa
+*Coal => Jharkhand (Jharia, Bokaro), Odisha (Talcher), Chhattisgarh (Korba), West Bengal (Raniganj)
+Lignite => Neyveli, Tamil Nadu
+Manganese => Madhya Pradesh, Maharashtra, Odisha
+*Bauxite (aluminium ore) => Odisha
+*Mica => Jharkhand (Koderma), Andhra Pradesh (Nellore), Rajasthan
+Copper => Rajasthan (Khetri), Madhya Pradesh (Malanjkhand), Jharkhand
+Gold => Karnataka (Kolar, Hutti)
+Diamonds => Panna, Madhya Pradesh
+*Petroleum => Mumbai High, Gujarat (Ankleshwar), Assam (Digboi, the oldest field), Rajasthan (Barmer)
+Uranium; thorium => Jaduguda (Jharkhand); monazite sands of Kerala
+## Power
+Thermal power => the largest source in India; from coal
+*Nuclear power stations => Tarapur (the first, Maharashtra), Rawatbhata (Rajasthan), Kalpakkam and Kudankulam (Tamil Nadu), Narora (Uttar Pradesh), Kakrapar (Gujarat), Kaiga (Karnataka)
+*Dams => Bhakra Nangal (Satluj), Hirakud (Mahanadi), Nagarjuna Sagar (Krishna), Tehri (Bhagirathi), Sardar Sarovar (Narmada), Mettur (Kaveri)
+Damodar Valley Corporation => the first multipurpose project, 1948
+Renewable sources => solar, wind, water, tides, biomass, geothermal
+## Industries of India
+*Iron and steel => Jamshedpur (TISCO, 1907), Bhilai, Rourkela, Durgapur, Bokaro, Visakhapatnam
+Steel plants and their helpers => Bhilai and Bokaro (Soviet Union), Rourkela (Germany), Durgapur (Britain)
+*Cotton textiles => Mumbai, Ahmedabad (the Manchester of India), Coimbatore
+Jute => the Hugli belt, West Bengal
+Silk => Karnataka
+Information technology => Bengaluru, Hyderabad, Pune
+Where industry stands => near raw material, power, labour, transport and market
+## Transport of India
+*Golden Quadrilateral => joins Delhi, Mumbai, Chennai and Kolkata
+North-South; East-West corridor => Srinagar to Kanniyakumari; Silchar to Porbandar
+*Major ports, west coast => Kandla (Deendayal), Mumbai, Jawaharlal Nehru, Mormugao, New Mangalore, Kochi
+*Major ports, east coast => Kolkata-Haldia, Paradip, Visakhapatnam (deepest), Chennai, Ennore, Thoothukudi
+First railway in India => Mumbai to Thane, 1853
+## World resources
+Largest producers to know => rice and wheat: China and India; coffee: Brazil; tea: China and India
+Oil => the Persian Gulf states, Russia, the United States
+Fishing grounds => Grand Banks, North Sea, the seas off Japan and Peru
+Grasslands for grain and cattle => Prairies, Pampas, Steppes, Downs
+Population => densest in South and East Asia; India and China have the most people
+
+# geography-world-geography
+## Continents
+@ worldmap | Seven continents and five oceans, crossed by the Equator and the two Tropics
+*By size => Asia, Africa, North America, South America, Antarctica, Europe, Australia
+*Asia => the largest and the most peopled
+Africa => crossed by the Equator and both Tropics; has the most countries
+Antarctica => the coldest, windiest and highest on average; no permanent people
+Australia => the smallest continent; an island continent
+Europe and Asia => divided by the Urals, the Caspian Sea and the Caucasus
+## Highest and lowest
+*Highest peak => Mount Everest (Asia), 8,849 m
+Highest in each continent => Aconcagua (South America), Denali (North America), Kilimanjaro (Africa), Elbrus (Europe), Vinson (Antarctica), Kosciuszko (Australia)
+*Lowest land => the shore of the Dead Sea
+Longest range; highest range => Andes; Himalayas
+Highest plateau => Tibet, the Roof of the World
+## Rivers and lakes
+*Longest river => Nile (Africa); the Amazon (South America) carries the most water
+Other long rivers => Yangtze (Asia), Mississippi-Missouri (North America), Volga (Europe), Murray-Darling (Australia)
+Rivers crossing the Equator twice => Congo
+*Largest lake => Caspian Sea (salt)
+Largest freshwater lake => Lake Superior; deepest lake, Baikal
+Highest navigable lake => Titicaca
+Highest waterfall => Angel Falls, Venezuela
+Canyon => Grand Canyon, on the Colorado
+## Deserts and grasslands
+*Largest hot desert => Sahara (Africa)
+Other deserts => Arabian, Gobi (cold, Asia), Kalahari and Namib (Africa), Atacama (South America, the driest), Great Victoria (Australia), Thar (India)
+*Temperate grasslands => Prairies (North America), Pampas (South America), Steppes (Eurasia), Veld (South Africa), Downs (Australia)
+Tropical grasslands => Savanna (Africa), Llanos (Venezuela), Campos (Brazil)
+! Prairie North, Pampas South, Veld Africa, Downs under | The grasslands and their continents.
+## Islands, straits and lines
+*Largest island => Greenland
+Largest country; smallest => Russia; Vatican City
+Country with most people => India and China are the two largest
+Landlocked countries near India => Nepal, Bhutan, Afghanistan
+*Durand Line => Pakistan and Afghanistan
+*Radcliffe Line => India and Pakistan
+*McMahon Line => India and China
+38th Parallel => North and South Korea
+49th Parallel => United States and Canada
+## Countries and capitals near India
+Nepal; Bhutan => Kathmandu; Thimphu
+Bangladesh; Sri Lanka => Dhaka; Colombo and Sri Jayawardenepura Kotte
+Myanmar; Maldives => Naypyidaw; Malé
+Afghanistan; Pakistan => Kabul; Islamabad
+China; Japan => Beijing; Tokyo
+## Names to know
+Land of the Rising Sun => Japan
+Land of the Midnight Sun => Norway
+Land of a Thousand Lakes => Finland
+Roof of the World => Tibet, the Pamirs
+Gift of the Nile => Egypt
+Sugar Bowl of the World => Cuba
+Dark Continent => Africa
+City of Seven Hills => Rome
+## People and their homes
+Eskimos (Inuit) => the Arctic; their snow house is the igloo
+Bushmen; Pygmies => Kalahari; Congo basin
+Masai => East Africa
+Bedouin => the Arabian desert
+Maoris => New Zealand
