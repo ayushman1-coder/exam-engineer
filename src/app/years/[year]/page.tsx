@@ -10,7 +10,7 @@ import { count, dateLabel, sittingLabel } from "@/lib/labels";
 type Props = { params: Promise<{ year: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  return { title: `JEE Main ${(await params).year} papers — Exam Engineer` };
+  return { title: `JEE Main ${(await params).year} papers — Every PYQ` };
 }
 
 export default async function YearPage({ params }: Props) {

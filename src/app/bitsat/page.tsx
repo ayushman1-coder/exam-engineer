@@ -9,7 +9,7 @@ import { durationText } from "@/lib/duration";
 import { subjectLabel } from "@/lib/labels";
 
 export const metadata: Metadata = {
-  title: "BITSAT practice papers by year — Exam Engineer",
+  title: "BITSAT practice papers by year — Every PYQ",
   description: "A full-length BITSAT practice paper on the pattern of every year since 2005, with solutions and a timed test.",
 };
 

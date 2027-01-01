@@ -5,7 +5,7 @@ import { SectionTabs } from "@/components/ui/SectionTabs";
 import { MAX_REVISION } from "@/lib/open-questions";
 import { RevisionView } from "./RevisionView";
 
-export const metadata: Metadata = { title: "Revision — Exam Engineer" };
+export const metadata: Metadata = { title: "Revision — Every PYQ" };
 
 export default function RevisionPage() {
   return (

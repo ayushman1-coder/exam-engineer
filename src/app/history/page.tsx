@@ -5,7 +5,7 @@ import { SectionTabs } from "@/components/ui/SectionTabs";
 import { savedSets } from "@/lib/saved-sets";
 import { HistoryView } from "./HistoryView";
 
-export const metadata: Metadata = { title: "History — Exam Engineer" };
+export const metadata: Metadata = { title: "History — Every PYQ" };
 
 export default function HistoryPage() {
   return (

@@ -11,7 +11,7 @@ import { neetChapters, neetPapers } from "@/lib/neet";
 import { sscPapers } from "@/lib/ssc";
 
 export const metadata: Metadata = {
-  title: "Custom test — Exam Engineer",
+  title: "Custom test — Every PYQ",
   description: "Build your own test from the previous-year questions of JEE Main, JEE Advanced, NEET, NDA, SSC CGL and SSC CHSL and from BITSAT practice questions, or mix them.",
 };
 

@@ -62,7 +62,7 @@ export function DataControls() {
     <section className="max-w-[68ch]">
       <h2>Move it to another phone or laptop</h2>
       <ol className="mt-3 list-decimal space-y-1 pl-6">
-        <li>On your old device, choose “Download my progress”. You get a file named exam-engineer-progress.json.</li>
+        <li>On your old device, choose “Download my progress”. You get a file named every-pyq-progress.json.</li>
         <li>Send the file to your new device, for example by email or USB cable.</li>
         <li>On the new device, open this page, choose “Restore my progress” and select the file.</li>
       </ol>

@@ -12,7 +12,7 @@ const SECONDS = 3 * 60 * 60;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = catalogPaper((await params).id);
-  return { title: p ? `JEE Main ${dateLabel(p.exam_date) || p.year} — Exam Engineer` : "Paper not found" };
+  return { title: p ? `JEE Main ${dateLabel(p.exam_date) || p.year} — Every PYQ` : "Paper not found" };
 }
 
 export default async function Page({ params }: Props) {

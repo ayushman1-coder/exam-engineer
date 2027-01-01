@@ -7,7 +7,7 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const info = advancedChapterInfo((await params).id);
-  return { title: info ? `${info.name} — JEE Advanced PYQs — Exam Engineer` : "Chapter not found" };
+  return { title: info ? `${info.name} — JEE Advanced PYQs — Every PYQ` : "Chapter not found" };
 }
 
 export default async function Page({ params }: Props) {

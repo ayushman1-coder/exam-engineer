@@ -6,7 +6,7 @@ import { SectionTabs } from "@/components/ui/SectionTabs";
 import { ndaChapterPages, ndaChapterPapers, ndaPaperInfo, ndaYears } from "@/lib/nda";
 
 export const metadata: Metadata = {
-  title: "NDA questions by chapter — Exam Engineer",
+  title: "NDA questions by chapter — Every PYQ",
   description:
     "NDA & NA questions sorted by chapter in Mathematics, English, Physics, Chemistry, General science, History, Geography and Current affairs.",
 };

@@ -114,7 +114,7 @@ export function readProgressFile(content: string): Store {
   }
   const data = file && typeof file === "object" ? (file as { data?: unknown }).data : null;
   if (!data || typeof data !== "object" || Array.isArray(data)) {
-    throw new Error("This is not a progress file from Exam Engineer. Choose the file named exam-engineer-progress.json.");
+    throw new Error("This is not a progress file from Every PYQ. Choose the file you got from “Download my progress”.");
   }
   const own = Object.entries(data).filter(([key]) => PREFIXES.some((p) => key.startsWith(p)));
   if (!own.length) throw new Error("This file holds no progress.");

@@ -7,7 +7,7 @@ import { catalogChapter, catalogChapters } from "@/lib/catalog";
 import { chapterLabel } from "@/lib/labels";
 
 export const metadata: Metadata = {
-  title: "JEE Main questions by chapter — Exam Engineer",
+  title: "JEE Main questions by chapter — Every PYQ",
   description: "JEE Main previous-year questions sorted by chapter in Physics, Chemistry and Mathematics.",
 };
 

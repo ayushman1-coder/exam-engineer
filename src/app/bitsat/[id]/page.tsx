@@ -12,7 +12,7 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const info = bitsatPaperInfo((await params).id);
-  return { title: info ? `${info.title} — Exam Engineer` : "Paper not found" };
+  return { title: info ? `${info.title} — Every PYQ` : "Paper not found" };
 }
 
 const RULES = ["Every question has one correct option: +3 for a correct answer, −1 for a wrong one, 0 if left blank."];

@@ -10,7 +10,7 @@ type Props = { params: Promise<{ year: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const year = Number((await params).year);
-  return { title: ndaYears().includes(year) ? `NDA ${year} papers — Exam Engineer` : "Year not found" };
+  return { title: ndaYears().includes(year) ? `NDA ${year} papers — Every PYQ` : "Year not found" };
 }
 
 export default async function NdaYearPage({ params }: Props) {

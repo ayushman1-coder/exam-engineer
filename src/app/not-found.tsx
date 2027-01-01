@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { EmptyState } from "@/components/EmptyState";
 import { PageHeader } from "@/components/ui/PageHeader";
 
-export const metadata: Metadata = { title: "Page not found — Exam Engineer" };
+export const metadata: Metadata = { title: "Page not found — Every PYQ" };
 
 // No drawing here: Next.js sends this page along with every other page of the site.
 export default function NotFound() {

@@ -8,7 +8,7 @@ import { YearSquares } from "@/components/YearSquares";
 import { count } from "@/lib/labels";
 
 export const metadata: Metadata = {
-  title: "JEE Main papers by year — Exam Engineer",
+  title: "JEE Main papers by year — Every PYQ",
   description: "Every JEE Main and AIEEE paper by year, date and shift, with answers and solutions.",
 };
 

@@ -23,7 +23,7 @@ export function downloadDeviceData() {
   const file = new Blob([JSON.stringify({ savedAt: new Date().toISOString(), data }, null, 2)], { type: "application/json" });
   const link = document.createElement("a");
   link.href = URL.createObjectURL(file);
-  link.download = "exam-engineer-progress.json";
+  link.download = "every-pyq-progress.json";
   link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
 }

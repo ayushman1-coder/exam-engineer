@@ -4,7 +4,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { ndaPapers } from "@/lib/nda";
 
 export const metadata: Metadata = {
-  title: "NDA practice papers — Exam Engineer",
+  title: "NDA practice papers — Every PYQ",
   description: "Original practice papers on the NDA pattern for Mathematics and the General Ability Test, with solutions.",
 };
 

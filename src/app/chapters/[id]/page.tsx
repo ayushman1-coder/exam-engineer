@@ -19,7 +19,7 @@ function find(raw: string) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = find((await params).id);
-  return { title: c ? `${chapterLabel(c.name)}, JEE Main ${subjectLabel(c.subject_id)} — Exam Engineer` : "Chapter not found" };
+  return { title: c ? `${chapterLabel(c.name)}, JEE Main ${subjectLabel(c.subject_id)} — Every PYQ` : "Chapter not found" };
 }
 
 export default async function Page({ params }: Props) {

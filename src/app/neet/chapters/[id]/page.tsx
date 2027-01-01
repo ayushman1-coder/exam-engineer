@@ -12,7 +12,7 @@ type Props = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const info = neetChapterInfo((await params).id);
-  return { title: info ? `${info.name}, NEET ${subjectLabel(info.subject)} — Exam Engineer` : "Chapter not found" };
+  return { title: info ? `${info.name}, NEET ${subjectLabel(info.subject)} — Every PYQ` : "Chapter not found" };
 }
 
 export default async function Page({ params }: Props) {

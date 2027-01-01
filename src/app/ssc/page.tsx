@@ -9,7 +9,7 @@ import { count, marks } from "@/lib/labels";
 import { SSC_NAME, sscPapers, type SscExam, type SscPaperInfo } from "@/lib/ssc";
 
 export const metadata: Metadata = {
-  title: "SSC CGL and CHSL papers — Exam Engineer",
+  title: "SSC CGL and CHSL papers — Every PYQ",
   description:
     "SSC CGL and CHSL previous year papers, shift by shift, in English and Hindi, with the answer key and a timed test.",
 };

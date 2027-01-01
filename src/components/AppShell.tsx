@@ -47,7 +47,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-4">
           <Link href="/" className="flex min-h-11 items-center gap-2.5 font-display text-[1.1875rem] font-extrabold tracking-[-0.025em] whitespace-nowrap">
             <Mark />
-            Exam Engineer
+            Every PYQ
           </Link>
           <nav aria-label="Main" className="hidden h-full lg:block">
             <ul className="flex h-full">
@@ -92,7 +92,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <div>
             <p className="flex items-center gap-2.5 font-display font-bold text-fg">
               <Mark small />
-              Exam Engineer
+              Every PYQ
             </p>
             <p className="mt-2 max-w-[56ch]">An independent practice site. It is not run by, or linked to, any exam authority or coaching institute.</p>
             <p className="mt-2">

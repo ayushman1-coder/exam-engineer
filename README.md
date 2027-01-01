@@ -1,4 +1,4 @@
-# Exam Engineer
+# Every PYQ
 
 [![CI](https://github.com/ayushman1-coder/exam-engineer/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushman1-coder/exam-engineer/actions/workflows/ci.yml)
 
@@ -84,4 +84,4 @@ docs/             Documentation
 
 The code is released under the [MIT License](LICENSE).
 
-The licence covers the code only. Exam names, question papers, answer keys, figures and other third-party material in `seed/` and `public/` belong to their respective owners. Exam Engineer is an independent project. It is not run by, or linked to, any exam authority or coaching institute.
+The licence covers the code only. Exam names, question papers, answer keys, figures and other third-party material in `seed/` and `public/` belong to their respective owners. Every PYQ is an independent project. It is not run by, or linked to, any exam authority or coaching institute.
