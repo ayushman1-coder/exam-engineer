@@ -64,7 +64,7 @@ export default async function Page({ params }: Props) {
         title: `More from ${[paper.session_label, paper.year].filter(Boolean).join(" ")}`,
         links: near.map((p) => ({
           href: `/papers/${p.id}`,
-          label: `${dateLabel(p.exam_date, false) || p.year}, ${sittingLabel(p).toLowerCase()}`,
+          label: `${dateLabel(p.exam_date, false) || p.year} · ${sittingLabel(p).toLowerCase()}`,
         })),
       }}
     />

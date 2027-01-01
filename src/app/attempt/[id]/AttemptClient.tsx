@@ -12,6 +12,7 @@ import { OptionList } from "@/components/OptionList";
 import { QuestionCard } from "@/components/QuestionCard";
 import { PALETTE_COLORS, PALETTE_LEGEND, PaletteLegend, QuestionPalette } from "@/components/QuestionPalette";
 import { ReportDialog } from "@/components/ReportDialog";
+import { ReportLink } from "@/components/ReportLink";
 import { ScoreBoard, type ScoreRow } from "@/components/ScoreBoard";
 import { Tick } from "@/components/Tick";
 import { Timer } from "@/components/Timer";
@@ -644,8 +645,10 @@ export default function AttemptClient() {
           tools={
             <>
               <BookmarkButton on={bookmarked} onToggle={toggleBookmark} />
-              {/* Reports need a database. Without one the server returns the attempt itself. */}
-              {data.state ? null : (
+              {/* Stored reports need a database. Without one the report goes by email. */}
+              {data.state ? (
+                <ReportLink questionId={current.question_id} />
+              ) : (
                 <button
                   type="button"
                   className="btn btn-ghost btn-icon"
