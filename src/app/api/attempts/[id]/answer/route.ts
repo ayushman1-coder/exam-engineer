@@ -12,6 +12,7 @@ import {
 import { databaseReady } from "@/lib/db";
 import { getOptionalGuestId } from "@/lib/guest";
 import { STATE_BYTES, json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
+import { countAnswers } from "@/lib/question-stats";
 
 const schema = z.object({
   questionId: z.string().min(1).max(160),
@@ -49,7 +50,10 @@ export async function POST(
     const state = readCatalogAttempt(id, guestId, incoming);
     if (!state) return jsonError("Attempt not found", 404);
     try {
-      return json(await saveCatalogAnswer(state, parsed.data));
+      const saved = await saveCatalogAnswer(state, parsed.data);
+      const { isCorrect, questionId } = saved.response;
+      if (isCorrect != null) countAnswers([{ id: questionId, outcome: isCorrect ? "correct" : "incorrect" }], body);
+      return json(saved);
     } catch (err) {
       if (err instanceof AttemptError) return jsonError(err.message, err.status);
       throw err;

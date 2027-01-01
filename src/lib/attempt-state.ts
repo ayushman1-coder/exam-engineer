@@ -4,6 +4,7 @@
  * record that history, revision and bookmarks fall back to.
  */
 import { playerOutcomes } from "./advanced-progress";
+import { TIMES, loadTimes, sumTimes } from "./question-times";
 
 const PREFIX = "exam-engineer-attempt:";
 const SUBJECTS = "exam-engineer-subjects";
@@ -67,7 +68,10 @@ export function saveAttemptState(attemptId: string, state: unknown) {
   // Make room: forget the oldest attempts.
   const old = deviceStates().slice(saved ? MAX_ATTEMPTS : 10);
   try {
-    for (const s of old) localStorage.removeItem(PREFIX + s.attempt.id);
+    for (const s of old) {
+      localStorage.removeItem(PREFIX + s.attempt.id);
+      localStorage.removeItem(`${TIMES}attempt:${s.attempt.id}`);
+    }
   } catch {
     /* storage is blocked */
   }
@@ -117,7 +121,11 @@ export function rememberSubjects(pairs: Array<[string, string | null | undefined
 
 /** Seconds spent on JEE Main questions. */
 export const deviceSeconds = () =>
-  deviceStates().reduce((n, { items }) => n + items.reduce((sum, item) => sum + (item.active_seconds || 0), 0), 0);
+  deviceStates().reduce(
+    (n, { attempt, items }) =>
+      n + (sumTimes(loadTimes(`attempt:${attempt.id}`)) || items.reduce((sum, item) => sum + (item.active_seconds || 0), 0)),
+    0,
+  );
 
 type MainCounts = { right: number; partial: number; wrong: number };
 

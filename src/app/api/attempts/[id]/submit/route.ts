@@ -12,6 +12,7 @@ import {
 import { databaseReady } from "@/lib/db";
 import { getOptionalGuestId } from "@/lib/guest";
 import { STATE_BYTES, json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
+import { countAnswers } from "@/lib/question-stats";
 
 export async function POST(
   req: Request,
@@ -24,8 +25,9 @@ export async function POST(
   const guestId = await getOptionalGuestId();
   if (!guestId) return jsonError("No guest session", 401);
   let incoming: CatalogAttemptState | null = null;
+  let body: { state?: CatalogAttemptState } | null = null;
   try {
-    const body = (await readJson(req, STATE_BYTES)) as { state?: CatalogAttemptState };
+    body = (await readJson(req, STATE_BYTES)) as { state?: CatalogAttemptState };
     incoming = body?.state ?? null;
   } catch {
     incoming = null;
@@ -37,7 +39,16 @@ export async function POST(
     const state = readCatalogAttempt(id, guestId, incoming);
     if (!state) return jsonError("Attempt not found", 404);
     try {
-      return json(await submitCatalogAttempt(state));
+      const result = await submitCatalogAttempt(state);
+      countAnswers(
+        state.items.map((item) => ({
+          id: item.question_id,
+          outcome: item.is_correct == null ? "unattempted" : item.is_correct ? "correct" : "incorrect",
+        })),
+        // Practice answers were counted one by one.
+        state.attempt.mode === "test" ? body : null,
+      );
+      return json(result);
     } catch (err) {
       if (err instanceof AttemptError) return jsonError(err.message, err.status);
       throw err;

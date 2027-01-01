@@ -17,6 +17,9 @@ export function jsonError(message: string, status: number, extra?: Record<string
 /** Requests that carry a whole attempt: up to 500 questions kept by the browser. */
 export const STATE_BYTES = 512 * 1024;
 
+/** A whole test: up to 500 questions with their answers and times. */
+export const TEST_BYTES = 256 * 1024;
+
 /** Read a JSON body, but stop as soon as it is larger than the route needs. */
 export async function readJson(req: Request, maxBytes = 64 * 1024): Promise<unknown> {
   const reader = req.body?.getReader();

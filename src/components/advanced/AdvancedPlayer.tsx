@@ -7,7 +7,7 @@ import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { BookmarkButton } from "@/components/BookmarkButton";
 import { ReportLink } from "@/components/ReportLink";
-import { ScoreBoard } from "@/components/ScoreBoard";
+import { QuestionTime, ResultSummary, typicalSeconds, type ResultItem } from "@/components/ResultSummary";
 import { ExamFrame, SubjectButtons, useArrowKeys } from "@/components/ExamFrame";
 import { AdvancedQuestionView } from "./AdvancedQuestionView";
 import { PALETTE_COLORS, PALETTE_LEGEND, PaletteLegend, QuestionPalette } from "@/components/QuestionPalette";
@@ -17,6 +17,7 @@ import { Loading } from "@/components/ui/Loading";
 import {
   loadPractice,
   loadTest,
+  loadTestLog,
   logTest,
   savePractice,
   saveTest,
@@ -39,6 +40,9 @@ import { apiGet, apiSend } from "@/lib/client-api";
 import { logAnswers } from "@/lib/day-log";
 import { loadCustomSet } from "@/lib/custom-sets";
 import { subjectLabel as label } from "@/lib/labels";
+import { useQuestionTimes } from "@/lib/use-question-times";
+import { useQuestionStats } from "@/lib/use-question-stats";
+import { useReview } from "@/lib/use-review";
 
 type Mode = "practice" | "test";
 /** Which section the paper belongs to. NEET, BITSAT and NDA papers and custom tests use the same player. */
@@ -141,6 +145,21 @@ export function AdvancedPlayer({
   const [, setBookmarkChanges] = useState(0);
   const [showPalette, setShowPalette] = useState(false);
   const submitting = useRef(false);
+  const [reviewing, setReviewing] = useReview();
+  // Practice answers counted for the site's averages in this visit: a second try is not counted again.
+  const counted = useRef(new Set<string>());
+
+  const shownId = paper?.questions[index]?.id;
+  const {
+    times,
+    read: readTimes,
+    clear: clearTimes,
+  } = useQuestionTimes(
+    `${mode}:${id}`,
+    shownId,
+    isTest ? Boolean(test && !test.submitted) : Boolean(shownId && !practice.checked[shownId]),
+    isTest ? test?.endsAt : null,
+  );
 
   useEffect(() => {
     let live = true;
@@ -153,6 +172,7 @@ export function AdvancedPlayer({
         const start = Math.max(0, at);
         setIndex(start);
         if (isTest) {
+          if (!saved) clearTimes();
           const state = (saved as TestState | null) || freshTest(loaded.durationSeconds);
           setTest({ ...state, visited: { ...state.visited, [loaded.questions[start]!.id]: true } });
         } else if (saved) {
@@ -164,7 +184,7 @@ export function AdvancedPlayer({
     return () => {
       live = false;
     };
-  }, [id, isTest, chapter, exam]);
+  }, [id, isTest, chapter, exam, clearTimes]);
 
   const raw = paper?.questions[index];
   const [lang, setLang] = useState<"en" | "hi">("en");
@@ -196,6 +216,26 @@ export function AdvancedPlayer({
   const responses = isTest ? test?.responses || {} : practice.responses;
   const response = (q && responses[q.id]) || {};
   const result = q ? (isTest ? (submitted ? results[q.id] : null) : results[q.id]) : null;
+  // The result has the summary first. Question by question is the analysis.
+  const summary = submitted && !reviewing;
+  const analysis = submitted && reviewing;
+  const statIds = useMemo(
+    () => (isTest ? (submitted && paper ? paper.questions.map((x) => x.id) : null) : raw && practice.checked[raw.id] ? [raw.id] : null),
+    [isTest, submitted, paper, raw, practice.checked],
+  );
+  const stats = useQuestionStats(statIds);
+  const items = useMemo<ResultItem[]>(
+    () =>
+      isTest && submitted && report && paper
+        ? paper.questions.map((x, i) => ({
+            id: x.id,
+            number: renumber ? i + 1 : x.number,
+            subject: x.subject,
+            outcome: results[x.id]?.outcome || "unattempted",
+          }))
+        : [],
+    [isTest, submitted, report, paper, results, renumber],
+  );
 
   useEffect(() => {
     if (paper && test) saveTest(id, { ...test, current: paper.questions[index]?.id });
@@ -205,11 +245,11 @@ export function AdvancedPlayer({
   }, [id, paper, isTest, practice, index]);
 
   const loadReport = useCallback(
-    async (state: TestState) => {
+    async (state: TestState, more: { count?: boolean; seconds?: Record<string, number> } = {}) => {
       const { result: marked } = await apiSend<{ result: AdvancedSubmitResult }>(
         exam === "custom" ? "/api/custom/submit" : `/api/${exam}/papers/${id}/submit`,
         "POST",
-        { responses: state.responses, ids: exam === "custom" ? loadCustomSet(id)?.ids : undefined },
+        { responses: state.responses, ids: exam === "custom" ? loadCustomSet(id)?.ids : undefined, ...more },
       );
       setReport(marked);
       setResults(marked.results);
@@ -238,8 +278,14 @@ export function AdvancedPlayer({
         const { result: checked } = await apiSend<{ result: AdvancedResult }>(
           exam === "custom" ? "/api/custom/check" : `/api/${exam}/papers/${paperId}/check`,
           "POST",
-          { questionId, response: answer },
+          {
+            questionId,
+            response: answer,
+            count: isNew && isAnswered(answer) && !counted.current.has(questionId),
+            seconds: { [questionId]: readTimes()[questionId] || 0 },
+          },
         );
+        if (isNew) counted.current.add(questionId);
         setResults((all) => ({ ...all, [questionId]: checked }));
         if (isNew) logAnswers(1);
         setPractice((p) => ({ ...p, checked: { ...p.checked, [questionId]: checked.outcome } }));
@@ -249,7 +295,7 @@ export function AdvancedPlayer({
         setBusy(false);
       }
     },
-    [exam],
+    [exam, readTimes],
   );
 
   // Practice: a question checked earlier shows its solution again.
@@ -325,7 +371,8 @@ export function AdvancedPlayer({
     setConfirm(null);
     setError(null);
     try {
-      const marked = await loadReport(test);
+      // Only the first try of a paper counts in the averages: later ones already know the answers.
+      const marked = await loadReport(test, { count: !loadTestLog().some((t) => t.id === id), seconds: readTimes() });
       logAnswers(Object.keys(test.responses).length);
       const at = new Date().toISOString();
       if (paper) {
@@ -342,14 +389,14 @@ export function AdvancedPlayer({
           right: Object.entries(marked.results).flatMap(([x, r]) => (r.outcome === "correct" ? [x] : [])),
         },
       });
-      window.scrollTo({ top: 0 });
+      setReviewing(false);
     } catch (e) {
       setError(`${errorText(e)}. Your answers are saved. Press Submit again.`);
     } finally {
       setBusy(false);
       submitting.current = false;
     }
-  }, [test, loadReport, paper, id]);
+  }, [test, loadReport, paper, id, readTimes, setReviewing]);
 
   function restart() {
     setConfirm(null);
@@ -357,7 +404,9 @@ export function AdvancedPlayer({
     setReport(null);
     setError(null);
     setIndex(0);
+    clearTimes();
     if (!paper) return;
+    setReviewing(false);
     if (isTest) {
       setTest({ ...freshTest(paper.durationSeconds), visited: { [paper.questions[0]!.id]: true } });
     } else {
@@ -396,8 +445,8 @@ export function AdvancedPlayer({
   }
 
   useArrowKeys(
-    () => previous != null && go(previous),
-    () => next != null && go(next),
+    () => !summary && previous != null && go(previous),
+    () => !summary && next != null && go(next),
   );
 
   if (error && !paper) {
@@ -459,7 +508,10 @@ export function AdvancedPlayer({
       </p>
       <PaletteLegend rows={legend} />
       <QuestionPalette
-        onPick={(key) => go(Number(key))}
+        onPick={(key) => {
+          go(Number(key));
+          if (submitted) setReviewing(true);
+        }}
         groups={(chapter
           ? // One list: a NEET chapter mixes "biology" (older papers) with "botany" or "zoology".
             ([["", paper.questions.map((_, i) => i)]] as Array<[string, number[]]>)
@@ -474,7 +526,7 @@ export function AdvancedPlayer({
               text: n,
               name: chapter ? `Question ${n}` : `${label(subject)} question ${n}`,
               colour: colour(x.id),
-              current: i === index,
+              current: !summary && i === index,
             };
           }),
         }))}
@@ -529,9 +581,9 @@ export function AdvancedPlayer({
         title={paper.title}
         tone={q.subject}
         kind={
-          chapter ? `${EXAM_NAME[exam]} chapter practice` : isTest ? (submitted ? "Test result" : "Timed test") : "Practice"
+          chapter ? `${EXAM_NAME[exam]} chapter practice` : isTest ? (analysis ? "Test analysis" : submitted ? "Test result" : "Timed test") : "Practice"
         }
-        position={`${index + 1} of ${paper.questions.length}`}
+        position={summary ? `${paper.questions.length} questions` : `${index + 1} of ${paper.questions.length}`}
         timer={isTest && !submitted ? <Timer endsAt={test!.endsAt} onExpire={submit} /> : null}
         headerAction={
           isTest && !submitted ? (
@@ -543,6 +595,10 @@ export function AdvancedPlayer({
             >
               Submit
             </button>
+          ) : analysis ? (
+            <button type="button" className="btn btn-secondary px-3 sm:px-4" onClick={() => setReviewing(false)}>
+              Summary
+            </button>
           ) : !isTest ? (
             <button type="button" className="btn btn-secondary px-3 sm:px-4" onClick={() => setConfirm("finish")}>
               Finish
@@ -551,123 +607,153 @@ export function AdvancedPlayer({
         }
         onExit={leave}
         sections={
-          <div className="flex items-center justify-between gap-3">
-            <div className={clsx("min-w-0 flex-1", hasHindi && "overflow-hidden [mask-image:linear-gradient(to_right,#000_calc(100%-1.5rem),transparent)]")}>
-              {chapter ? (
-                <div className="flex flex-wrap gap-2">
-                  <ChapterFilter questions={paper.questions} filter={filter} onChange={applyFilter} />
-                </div>
-              ) : (
-                <SubjectButtons
-                  onPick={(key) => go(subjects.find(([s]) => s === key)![1][0]!)}
-                  items={subjects.map(([subject, list]) => ({
-                    key: subject,
-                    label: label(subject),
-                    count: list.length,
-                    active: q.subject === subject,
-                  }))}
-                />
-              )}
+          summary ? null : (
+            <div className="flex items-center justify-between gap-3">
+              <div className={clsx("min-w-0 flex-1", hasHindi && "overflow-hidden [mask-image:linear-gradient(to_right,#000_calc(100%-1.5rem),transparent)]")}>
+                {chapter ? (
+                  <div className="flex flex-wrap gap-2">
+                    <ChapterFilter questions={paper.questions} filter={filter} onChange={applyFilter} />
+                  </div>
+                ) : (
+                  <SubjectButtons
+                    onPick={(key) => go(subjects.find(([s]) => s === key)![1][0]!)}
+                    items={subjects.map(([subject, list]) => ({
+                      key: subject,
+                      label: label(subject),
+                      count: list.length,
+                      active: q.subject === subject,
+                    }))}
+                  />
+                )}
+              </div>
+              {languages}
             </div>
-            {languages}
-          </div>
+          )
         }
         palette={palette}
         paletteOpen={showPalette}
         onPaletteOpen={setShowPalette}
         actions={
-          <>
-            <button
-              type="button"
-              className="btn btn-secondary btn-icon"
-              disabled={previous == null}
-              onClick={() => go(previous!)}
-              aria-label="Previous question"
-            >
-              <ArrowLeft aria-hidden size={20} />
-            </button>
-            {isTest && !submitted ? (
-              <>
-                <button
-                  type="button"
-                  className="btn btn-secondary"
-                  aria-label={test!.marked[q.id] ? "Remove the review mark" : "Mark for review"}
-                  onClick={markAndNext}
-                >
-                  {test!.marked[q.id] ? "Unmark" : <>Mark <span className="max-sm:hidden">for review</span></>}
-                </button>
-                <button
-                  type="button"
-                  className="btn btn-ghost"
-                  aria-label="Clear answer"
-                  disabled={!isAnswered(response)}
-                  onClick={() => setResponse({})}
-                >
-                  Clear <span className="max-sm:hidden">answer</span>
-                </button>
-                {nextButton(true)}
-              </>
-            ) : isTest || result ? (
-              <>
-                {!isTest && !written ? (
-                  <button type="button" className="btn btn-ghost" onClick={resetQuestion}>
-                    Try again
-                  </button>
-                ) : null}
-                {nextButton(true)}
-              </>
-            ) : (
-              <>
-                {written ? (
-                  <button
-                    type="button"
-                    className="btn btn-primary"
-                    disabled={busy}
-                    onClick={() => check(q.id, q.paperId || id, {})}
-                  >
-                    Show model answer
-                  </button>
-                ) : (
-                  <>
-                    <button
-                      type="button"
-                      className="btn btn-primary max-sm:flex-1"
-                      disabled={busy || !isAnswered(response)}
-                      onClick={() => check(q.id, q.paperId || id, response)}
-                    >
-                      Check answer
-                    </button>
-                    <button
-                      type="button"
-                      className="btn btn-ghost"
-                      aria-label="Show solution"
-                      disabled={busy}
-                      onClick={() => check(q.id, q.paperId || id, {})}
-                    >
-                      <span className="max-sm:hidden">Show solution</span>
-                      <span className="sm:hidden">Solution</span>
-                    </button>
-                  </>
-                )}
-                {nextButton(false)}
-              </>
-            )}
-          </>
-        }
-      >
-        {submitted && report ? (
-          <ScoreBoard
-            rows={report.subjects}
-            actions={
+          summary ? (
+            <>
               <button type="button" className="btn btn-secondary" onClick={() => setConfirm("reset")}>
                 Take it again
               </button>
-            }
+              <button
+                type="button"
+                className="btn btn-primary ml-auto"
+                disabled={!report}
+                onClick={() => {
+                  go(0);
+                  setReviewing(true);
+                }}
+              >
+                Start analysis <ArrowRight aria-hidden size={18} />
+              </button>
+            </>
+          ) : (
+            <>
+              <button
+                type="button"
+                className="btn btn-secondary btn-icon"
+                disabled={previous == null}
+                onClick={() => go(previous!)}
+                aria-label="Previous question"
+              >
+                <ArrowLeft aria-hidden size={20} />
+              </button>
+              {isTest && !submitted ? (
+                <>
+                  <button
+                    type="button"
+                    className="btn btn-secondary"
+                    aria-label={test!.marked[q.id] ? "Remove the review mark" : "Mark for review"}
+                    onClick={markAndNext}
+                  >
+                    {test!.marked[q.id] ? "Unmark" : <>Mark <span className="max-sm:hidden">for review</span></>}
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-ghost"
+                    aria-label="Clear answer"
+                    disabled={!isAnswered(response)}
+                    onClick={() => setResponse({})}
+                  >
+                    Clear <span className="max-sm:hidden">answer</span>
+                  </button>
+                  {nextButton(true)}
+                </>
+              ) : isTest || result ? (
+                <>
+                  {!isTest && !written ? (
+                    <button type="button" className="btn btn-ghost" onClick={resetQuestion}>
+                      Try again
+                    </button>
+                  ) : null}
+                  {nextButton(true)}
+                </>
+              ) : (
+                <>
+                  {written ? (
+                    <button
+                      type="button"
+                      className="btn btn-primary"
+                      disabled={busy}
+                      onClick={() => check(q.id, q.paperId || id, {})}
+                    >
+                      Show model answer
+                    </button>
+                  ) : (
+                    <>
+                      <button
+                        type="button"
+                        className="btn btn-primary max-sm:flex-1"
+                        disabled={busy || !isAnswered(response)}
+                        onClick={() => check(q.id, q.paperId || id, response)}
+                      >
+                        Check answer
+                      </button>
+                      <button
+                        type="button"
+                        className="btn btn-ghost"
+                        aria-label="Show solution"
+                        disabled={busy}
+                        onClick={() => check(q.id, q.paperId || id, {})}
+                      >
+                        <span className="max-sm:hidden">Show solution</span>
+                        <span className="sm:hidden">Solution</span>
+                      </button>
+                    </>
+                  )}
+                  {nextButton(false)}
+                </>
+              )}
+            </>
+          )
+        }
+      >
+        {summary && report ? (
+          <ResultSummary
+            rows={report.subjects}
+            items={items}
+            times={times}
+            stats={stats}
+            onOpen={(i) => {
+              go(i);
+              setReviewing(true);
+            }}
           />
         ) : null}
         {submitted && !report ? <Loading label="Loading your result" rows={2} /> : null}
 
-        {shown.length ? (
+        {result ? (
+          <QuestionTime
+            seconds={times[q.id]}
+            typical={analysis ? typicalSeconds(items, times, q.subject) : undefined}
+            stats={stats?.[q.id]}
+          />
+        ) : null}
+        {summary ? null : shown.length ? (
           <AdvancedQuestionView
             key={q.id}
             question={q}

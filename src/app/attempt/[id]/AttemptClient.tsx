@@ -13,7 +13,8 @@ import { QuestionCard } from "@/components/QuestionCard";
 import { PALETTE_COLORS, PALETTE_LEGEND, PaletteLegend, QuestionPalette } from "@/components/QuestionPalette";
 import { ReportDialog } from "@/components/ReportDialog";
 import { ReportLink } from "@/components/ReportLink";
-import { ScoreBoard, type ScoreRow } from "@/components/ScoreBoard";
+import { QuestionTime, ResultSummary, typicalSeconds, type ResultItem } from "@/components/ResultSummary";
+import type { ScoreRow } from "@/components/ScoreBoard";
 import { Tick } from "@/components/Tick";
 import { Timer } from "@/components/Timer";
 import { Dialog } from "@/components/ui/Dialog";
@@ -28,6 +29,10 @@ import {
 import { logAnswers } from "@/lib/day-log";
 import { subjectLabel } from "@/lib/labels";
 import { downloadAttemptPdf } from "@/lib/pdf-report";
+import { sumTimes } from "@/lib/question-times";
+import { useQuestionStats } from "@/lib/use-question-stats";
+import { useQuestionTimes } from "@/lib/use-question-times";
+import { useReview } from "@/lib/use-review";
 
 type AttemptQuestion = {
   id: string;
@@ -59,6 +64,7 @@ export default function AttemptClient() {
   const startedRef = useRef(0);
   const currentIdRef = useRef<string | null>(null);
   const submittingRef = useRef(false);
+  const [reviewing, setReviewing] = useReview();
 
   const reload = useCallback(async () => {
     const state = loadAttemptState(id);
@@ -115,6 +121,21 @@ export default function AttemptClient() {
   const canCheckPractice =
     Boolean(isPractice && !submitted && !practiceLocked) &&
     (q?.type === "numerical" ? numerical.trim() !== "" : Boolean(selected));
+
+  const { times: measured, read: readTimes } = useQuestionTimes(
+    `attempt:${id}`,
+    current?.question_id,
+    Boolean(attempt && !submitted && !practiceLocked),
+    isTest ? attempt?.expires_at : null,
+  );
+  // Sets from before the times were measured in the browser have the seconds that the server kept.
+  const times = sumTimes(measured)
+    ? measured
+    : Object.fromEntries(questions.filter((x) => x.active_seconds).map((x) => [x.question_id, x.active_seconds]));
+  const summary = submitted && !reviewing;
+  const stats = useQuestionStats(
+    submitted ? questions.map((x) => x.question_id) : practiceLocked && current ? [current.question_id] : null,
+  );
 
   const markVisitedLocal = useCallback((questionIds: Array<string | null | undefined>) => {
     const ids = new Set(questionIds.filter(Boolean) as string[]);
@@ -180,11 +201,12 @@ export default function AttemptClient() {
   async function flushTime(
     nextQuestionId?: string | null,
     previousQuestionId?: string | null,
+    since = startedRef.current,
   ) {
     const prev =
       previousQuestionId !== undefined ? previousQuestionId : currentIdRef.current;
     if (!prev && !nextQuestionId) return;
-    const seconds = Math.max(0, Math.round((Date.now() - startedRef.current) / 1000));
+    const seconds = Math.max(0, Math.round((Date.now() - since) / 1000));
     markVisitedLocal([prev, nextQuestionId]);
     const navRes = await fetch(`/api/attempts/${id}/navigate`, {
       method: "POST",
@@ -207,10 +229,11 @@ export default function AttemptClient() {
     const previousId = currentIdRef.current;
     // Instant UI: switch question + paint visited colour before the network round-trip.
     markVisitedLocal([previousId, target.question_id]);
+    const since = startedRef.current;
     currentIdRef.current = target.question_id;
     startedRef.current = Date.now();
     setIndex(questions.findIndex((x) => x.position === position));
-    void flushTime(target.question_id, previousId).catch(() => undefined);
+    void flushTime(target.question_id, previousId, since).catch(() => undefined);
   }
 
   async function saveAnswer(
@@ -224,6 +247,8 @@ export default function AttemptClient() {
       questionId: current.question_id,
       activeSecondsDelta: seconds,
       state: loadAttemptState(id),
+      count: isPractice,
+      seconds: isPractice ? { [current.question_id]: readTimes()[current.question_id] || 0 } : undefined,
     };
     if (!extra.clear && q.type === "numerical" && numerical !== "" && !Number.isFinite(Number(numerical))) {
       setBusy(false);
@@ -314,7 +339,7 @@ export default function AttemptClient() {
         method: "POST",
         credentials: "include",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ state: loadAttemptState(id) }),
+        body: JSON.stringify({ state: loadAttemptState(id), count: true, seconds: readTimes() }),
       });
       const json = await res.json();
       if (!res.ok) {
@@ -324,7 +349,7 @@ export default function AttemptClient() {
       rememberAttemptResponse(id, json);
       if (isTest) logAnswers(questions.filter((x) => x.selected_option || x.numerical_value != null).length);
       await reload();
-      window.scrollTo({ top: 0 });
+      setReviewing(false);
     } catch {
       setError("The set was not submitted. Your answers are saved. Check your internet connection and try again.");
     } finally {
@@ -390,7 +415,9 @@ export default function AttemptClient() {
         incorrect: s.incorrect,
         unattempted: s.unattempted,
         marks: s.marks,
-        timeSeconds: 0,
+        timeSeconds: Math.round(
+          questions.reduce((n, x) => n + (x.question?.subject_id === s.subjectId ? times[x.question_id] || 0 : 0), 0),
+        ),
       })),
       questions: (r.questions || []).map((row: any) => ({
         position: row.position,
@@ -406,7 +433,7 @@ export default function AttemptClient() {
             : row.isCorrect === false
               ? "Incorrect"
               : "Unattempted",
-        timeSeconds: row.activeSeconds,
+        timeSeconds: Math.round(times[row.questionId] || 0),
         solution: null,
       })),
     });
@@ -420,8 +447,8 @@ export default function AttemptClient() {
     window.scrollTo({ top: 0 });
   };
   useArrowKeys(
-    () => index > 0 && !busy && go(index),
-    () => index < questions.length - 1 && !busy && go(index + 2),
+    () => !summary && index > 0 && !busy && go(index),
+    () => !summary && index < questions.length - 1 && !busy && go(index + 2),
   );
 
   if (error && !data) {
@@ -491,7 +518,10 @@ export default function AttemptClient() {
       </p>
       <PaletteLegend rows={legend} />
       <QuestionPalette
-        onPick={(key) => go(Number(key))}
+        onPick={(key) => {
+          go(Number(key));
+          if (submitted) setReviewing(true);
+        }}
         groups={(sections.length ? sections : [{ key: "", items: questions }]).map((section) => ({
           label: sections.length > 1 ? subjectLabel(section.key) : undefined,
           items: section.items.map((x) => ({
@@ -499,7 +529,7 @@ export default function AttemptClient() {
             text: x.position,
             name: `Question ${x.position}`,
             colour: colourOf(x),
-            current: x.position === current.position,
+            current: !summary && x.position === current.position,
           })),
         }))}
       />
@@ -518,6 +548,13 @@ export default function AttemptClient() {
       unattempted: n(null),
     };
   });
+
+  const results: ResultItem[] = questions.map((x) => ({
+    id: x.question_id,
+    number: x.position,
+    subject: (x.question?.subject_id || "").toLowerCase(),
+    outcome: x.is_correct === true ? "correct" : x.is_correct === false ? "incorrect" : "unattempted",
+  }));
 
   const checked = Boolean(
     feedback && reveal && (current.selected_option != null || current.numerical_value != null || submitted),
@@ -539,11 +576,15 @@ export default function AttemptClient() {
       <ExamFrame
         title={attempt.title}
         tone={q.subject_id}
-        kind={submitted ? "Result" : isTest ? "Timed test" : "Practice"}
-        position={`${current.position} of ${questions.length}`}
+        kind={submitted ? (summary ? "Result" : "Analysis") : isTest ? "Timed test" : "Practice"}
+        position={summary ? `${questions.length} questions` : `${current.position} of ${questions.length}`}
         timer={isTest && !submitted ? <Timer endsAt={attempt.expires_at} onExpire={onExpire} /> : null}
         headerAction={
-          submitted ? (
+          submitted && reviewing ? (
+            <button type="button" className="btn btn-secondary px-3 sm:px-4" onClick={() => setReviewing(false)}>
+              Summary
+            </button>
+          ) : submitted ? (
             <button type="button" className="btn btn-secondary px-3" onClick={downloadPdf} aria-label="Download PDF report">
               <Download aria-hidden size={18} /> <span className="max-sm:hidden">PDF report</span>
             </button>
@@ -560,164 +601,198 @@ export default function AttemptClient() {
         }
         onExit={() => router.push(attempt.paper_id ? `/papers/${attempt.paper_id}` : "/dashboard")}
         sections={
-          <SubjectButtons
-            onPick={(key) => go(sections.find((s) => s.key === key)!.items[0]!.position)}
-            items={sections.map((s) => ({
-              key: s.key,
-              label: subjectLabel(s.key),
-              count: s.items.length,
-              active: (q.subject_id || "").toLowerCase() === s.key,
-            }))}
-          />
+          summary ? null : (
+            <SubjectButtons
+              onPick={(key) => go(sections.find((s) => s.key === key)!.items[0]!.position)}
+              items={sections.map((s) => ({
+                key: s.key,
+                label: subjectLabel(s.key),
+                count: s.items.length,
+                active: (q.subject_id || "").toLowerCase() === s.key,
+              }))}
+            />
+          )
         }
         palette={palette}
         paletteOpen={paletteOpen}
         onPaletteOpen={setPaletteOpen}
         actions={
-          <>
+          summary ? (
             <button
               type="button"
-              className="btn btn-secondary btn-icon"
-              disabled={busy || index === 0}
-              onClick={() => go(current.position - 1)}
-              aria-label="Previous question"
+              className="btn btn-primary ml-auto"
+              onClick={() => {
+                go(1);
+                setReviewing(true);
+              }}
             >
-              <ArrowLeft aria-hidden size={20} />
+              Start analysis <ArrowRight aria-hidden size={18} />
             </button>
-            {submitted || practiceLocked ? (
-              nextButton(true)
-            ) : isPractice ? (
-              <>
-                <button
-                  type="button"
-                  className="btn btn-primary max-sm:flex-1"
-                  disabled={busy || !canCheckPractice}
-                  onClick={() => saveAnswer({})}
-                >
-                  Check answer
-                </button>
-                {nextButton(false)}
-              </>
-            ) : (
-              <>
-                <button
-                  type="button"
-                  className="btn btn-secondary"
-                  disabled={busy}
-                  aria-label="Mark for review and go to the next question"
-                  onClick={() => saveAnswer({ markForReview: true, andNext: true })}
-                >
-                  Mark <span className="max-sm:hidden">for review</span>
-                </button>
-                <button
-                  type="button"
-                  className="btn btn-ghost"
-                  aria-label="Clear answer"
-                  disabled={busy || (selected == null && numerical === "")}
-                  onClick={() => saveAnswer({ clear: true })}
-                >
-                  Clear <span className="max-sm:hidden">answer</span>
-                </button>
-                <button
-                  type="button"
-                  className="btn btn-primary ml-auto max-sm:flex-1"
-                  disabled={busy}
-                  onClick={() => saveAnswer({ andNext: true })}
-                >
-                  {last ? "Save" : "Save and next"}
-                </button>
-              </>
-            )}
-          </>
-        }
-      >
-        {submitted ? (
-          <ScoreBoard rows={scoreRows} practice={isPractice} />
-        ) : null}
-
-        <QuestionCard
-          qNo={current.position}
-          subject={q.subject_id}
-          chapter={q.chapter_name}
-          type={q.type}
-          stem={q.stem_latex}
-          images={stemImages}
-          tools={
+          ) : (
             <>
-              <BookmarkButton on={bookmarked} onToggle={toggleBookmark} />
-              {/* Stored reports need a database. Without one the report goes by email. */}
-              {data.state ? (
-                <ReportLink questionId={current.question_id} />
+              <button
+                type="button"
+                className="btn btn-secondary btn-icon"
+                disabled={busy || index === 0}
+                onClick={() => go(current.position - 1)}
+                aria-label="Previous question"
+              >
+                <ArrowLeft aria-hidden size={20} />
+              </button>
+              {submitted || practiceLocked ? (
+                nextButton(true)
+              ) : isPractice ? (
+                <>
+                  <button
+                    type="button"
+                    className="btn btn-primary max-sm:flex-1"
+                    disabled={busy || !canCheckPractice}
+                    onClick={() => saveAnswer({})}
+                  >
+                    Check answer
+                  </button>
+                  {nextButton(false)}
+                </>
               ) : (
-                <button
-                  type="button"
-                  className="btn btn-ghost btn-icon"
-                  aria-label="Report a mistake in this question"
-                  title="Report a mistake"
-                  onClick={() => setReportOpen(true)}
-                >
-                  <Flag aria-hidden size={20} />
-                </button>
+                <>
+                  <button
+                    type="button"
+                    className="btn btn-secondary"
+                    disabled={busy}
+                    aria-label="Mark for review and go to the next question"
+                    onClick={() => saveAnswer({ markForReview: true, andNext: true })}
+                  >
+                    Mark <span className="max-sm:hidden">for review</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-ghost"
+                    aria-label="Clear answer"
+                    disabled={busy || (selected == null && numerical === "")}
+                    onClick={() => saveAnswer({ clear: true })}
+                  >
+                    Clear <span className="max-sm:hidden">answer</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn-primary ml-auto max-sm:flex-1"
+                    disabled={busy}
+                    onClick={() => saveAnswer({ andNext: true })}
+                  >
+                    {last ? "Save" : "Save and next"}
+                  </button>
+                </>
               )}
             </>
-          }
-        />
-
-        {q.type === "numerical" ? (
-          <label className="panel block rounded-xl p-4 font-semibold sm:px-6">
-            Your answer
-            <input
-              value={numerical}
-              disabled={submitted || practiceLocked}
-              onChange={(e) => setNumerical(e.target.value.replace("−", "-").replace(/[^0-9.\-]/g, "").slice(0, 16))}
-              className="field mt-2 max-w-xs text-lg font-normal"
-              inputMode="decimal"
-              autoComplete="off"
-              placeholder="Enter a number"
-            />
-          </label>
-        ) : (
-          <OptionList
-            options={q.options || []}
-            selected={selected}
-            disabled={submitted || practiceLocked}
-            onSelect={setSelected}
-            revealCorrect={Boolean(feedback) && reveal && (current.selected_option != null || submitted)}
-            correctOption={feedback?.correctOption}
+          )
+        }
+      >
+        {summary ? (
+          <ResultSummary
+            rows={scoreRows}
+            items={results}
+            times={times}
+            stats={stats}
+            practice={isPractice}
+            onOpen={(i) => {
+              go(results[i]!.number);
+              setReviewing(true);
+            }}
           />
-        )}
+        ) : (
+          <>
+            {checked ? (
+              <QuestionTime
+                seconds={times[current.question_id]}
+                typical={submitted ? typicalSeconds(results, times, (q.subject_id || "").toLowerCase()) : undefined}
+                stats={stats?.[current.question_id]}
+              />
+            ) : null}
+            <QuestionCard
+              qNo={current.position}
+              subject={q.subject_id}
+              chapter={q.chapter_name}
+              type={q.type}
+              stem={q.stem_latex}
+              images={stemImages}
+              tools={
+                <>
+                  <BookmarkButton on={bookmarked} onToggle={toggleBookmark} />
+                  {/* Stored reports need a database. Without one the report goes by email. */}
+                  {data.state ? (
+                    <ReportLink questionId={current.question_id} />
+                  ) : (
+                    <button
+                      type="button"
+                      className="btn btn-ghost btn-icon"
+                      aria-label="Report a mistake in this question"
+                      title="Report a mistake"
+                      onClick={() => setReportOpen(true)}
+                    >
+                      <Flag aria-hidden size={20} />
+                    </button>
+                  )}
+                </>
+              }
+            />
 
-        {checked ? (
-          <section className="panel rounded-xl p-4 sm:p-6" aria-live="polite">
-            <h2
-              className={clsx(
-                "flex items-center gap-2 text-2xl",
-                feedback.isCorrect ? "text-ok" : feedback.isCorrect === false ? "text-danger" : undefined,
-              )}
-            >
-              {feedback.isCorrect ? <Tick /> : null}
-              {feedback.isCorrect === true
-                ? "Correct"
-                : feedback.isCorrect === false
-                  ? "Incorrect"
-                  : feedback.correctOption || feedback.correctValue != null
-                    ? "Not attempted"
-                    : "No marks: this question was dropped"}
-            </h2>
-            {feedback.correctOption ? <p className="mt-1">Correct option: {feedback.correctOption}</p> : null}
-            {feedback.correctValue != null ? <p className="mt-1">Correct answer: {feedback.correctValue}</p> : null}
-            {feedback.solution ? (
-              <div className="mt-5">
-                <h3>Solution</h3>
-                <div className="mt-2 max-w-[78ch] scroll-x leading-7">
-                  <MathText latex={feedback.solution} />
-                </div>
-              </div>
+            {q.type === "numerical" ? (
+              <label className="panel block rounded-xl p-4 font-semibold sm:px-6">
+                Your answer
+                <input
+                  value={numerical}
+                  disabled={submitted || practiceLocked}
+                  onChange={(e) => setNumerical(e.target.value.replace("−", "-").replace(/[^0-9.\-]/g, "").slice(0, 16))}
+                  className="field mt-2 max-w-xs text-lg font-normal"
+                  inputMode="decimal"
+                  autoComplete="off"
+                  placeholder="Enter a number"
+                />
+              </label>
             ) : (
-              <p className="mt-2">A worked solution is not available for this question yet.</p>
+              <OptionList
+                options={q.options || []}
+                selected={selected}
+                disabled={submitted || practiceLocked}
+                onSelect={setSelected}
+                revealCorrect={Boolean(feedback) && reveal && (current.selected_option != null || submitted)}
+                correctOption={feedback?.correctOption}
+              />
             )}
-          </section>
-        ) : null}
+
+            {checked ? (
+              <section className="panel rounded-xl p-4 sm:p-6" aria-live="polite">
+                <h2
+                  className={clsx(
+                    "flex items-center gap-2 text-2xl",
+                    feedback.isCorrect ? "text-ok" : feedback.isCorrect === false ? "text-danger" : undefined,
+                  )}
+                >
+                  {feedback.isCorrect ? <Tick /> : null}
+                  {feedback.isCorrect === true
+                    ? "Correct"
+                    : feedback.isCorrect === false
+                      ? "Incorrect"
+                      : feedback.correctOption || feedback.correctValue != null
+                        ? "Not attempted"
+                        : "No marks: this question was dropped"}
+                </h2>
+                {feedback.correctOption ? <p className="mt-1">Correct option: {feedback.correctOption}</p> : null}
+                {feedback.correctValue != null ? <p className="mt-1">Correct answer: {feedback.correctValue}</p> : null}
+                {feedback.solution ? (
+                  <div className="mt-5">
+                    <h3>Solution</h3>
+                    <div className="mt-2 max-w-[78ch] scroll-x leading-7">
+                      <MathText latex={feedback.solution} />
+                    </div>
+                  </div>
+                ) : (
+                  <p className="mt-2">A worked solution is not available for this question yet.</p>
+                )}
+              </section>
+            ) : null}
+          </>
+        )}
 
         {error ? (
           <p className="text-danger" role="alert">

@@ -1,14 +1,15 @@
 import { advancedPack } from "@/lib/advanced";
 import { cleanAdvancedResponse, gradeAdvanced } from "@/lib/advanced-marking";
 import type { AdvancedResult, AdvancedSubjectScore } from "@/lib/advanced-types";
-import { json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
+import { TEST_BYTES, json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
+import { countAnswers } from "@/lib/question-stats";
 
 /** Test mode: mark the whole paper. */
 export async function POST(req: Request, ctx: { params: Promise<{ id: string }> }) {
   const denied = requireSameOrigin(req);
   if (denied) return denied;
   const { id } = await ctx.params;
-  const body = (await readJson(req).catch(() => null)) as { responses?: Record<string, unknown> } | null;
+  const body = (await readJson(req, TEST_BYTES).catch(() => null)) as { responses?: Record<string, unknown> } | null;
   try {
     const pack = await advancedPack(id);
     if (!pack) return jsonError("Paper not found", 404);
@@ -31,6 +32,7 @@ export async function POST(req: Request, ctx: { params: Promise<{ id: string }> 
       if (result.outcome !== "cancelled") row[result.outcome] += 1;
       subjects.set(q.subject, row);
     }
+    countAnswers(Object.entries(results).map(([q, r]) => ({ id: q, outcome: r.outcome })), body);
     const list = [...subjects.values()];
     return json({
       result: {
