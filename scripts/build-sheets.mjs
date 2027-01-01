@@ -36,16 +36,19 @@ function chemistry(tex) {
     out += outer || /[_^]$/.test(out) ? plain : plain.replace(/^\{([\s\S]*)\}$/, "$1 "); // the parser adds the braces itself
     i = j;
   }
+  // The parser adds invisible letters to level the small figures. They double the size of a page, so they go.
+  out = out.replace(/\{\\vphantom\{A\}\}/g, "{}").replace(/\\smash\[t\]\{([^{}]*)\}/g, "$1");
   return out.replace(/\\longrightleftharpoons/g, "\\rightleftharpoons").replace(/\\xrightleftharpoons\[\]/g, "\\xrightleftharpoons");
 }
 /** Lets a long line break after a comma and between words, but never inside a group. */
 function breakable(tex) {
   let out = "", depth = 0;
   for (let i = 0; i < tex.length; i++) {
-    if (!depth && tex.startsWith("\\text{", i)) {
+    const group = !depth && /^\\(text|textit)\{/.exec(tex.slice(i, i + 8));
+    if (group) {
       const end = tex.indexOf("}", i);
-      const words = tex.slice(i + 6, end);
-      if (words.length > 14 && !/[{$]/.test(words)) { out += words.split(/(?<=\S )(?=\S)/).map((w) => `\\text{${w}}`).join("\\allowbreak "); i = end; continue; }
+      const words = tex.slice(i + group[0].length, end);
+      if (words.length > 14 && !/[{$]/.test(words)) { out += words.split(/(?<=\S )(?=\S)/).map((w) => `${group[0]}${w}}`).join("\\allowbreak "); i = end; continue; }
     }
     if (tex.startsWith("\\left", i) && !/^\\left[a-z]/.test(tex.slice(i)) || tex.startsWith("\\begin{", i)) depth++;
     else if (tex.startsWith("\\right", i) && !/^\\right[a-z]/.test(tex.slice(i)) || tex.startsWith("\\end{", i)) depth--;
