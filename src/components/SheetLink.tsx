@@ -17,7 +17,7 @@ export function SheetLink({ id }: { id: string }) {
           <span className="block font-hand text-[1.375rem] leading-tight text-tone underline decoration-transparent underline-offset-4 group-hover:decoration-current">Formula sheet</span>
           <span className="mt-1 block text-sm text-muted">
             {sheet.size}
-            {sheet.tricks ? ` and ${count(sheet.tricks, "memory line")}` : ""}, on one page
+            {sheet.tricks ? ` and ${count(sheet.tricks, "memory line")}` : ""}
           </span>
         </span>
       </span>

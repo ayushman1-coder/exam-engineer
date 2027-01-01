@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!sheet) return { title: "Formula sheet not found" };
   return {
     title: `${sheet.name}: formula sheet, ${subjectLabel(sheet.subject)} — Every PYQ`,
-    description: `All formulas of ${sheet.name} (${subjectLabel(sheet.subject)}) on one short sheet, with figures and memory lines.`,
+    description: `The formulas of ${sheet.name} (${subjectLabel(sheet.subject)}) on one sheet, with figures and memory lines.`,
   };
 }
 

@@ -25,6 +25,23 @@ Mean absolute error :: \Delta a_{mean}=\frac{1}{n}\sum|a_{mean}-a_i|
 Vernier least count :: LC=1\,\text{MSD}-1\,\text{VSD}
 Screw gauge least count :: LC=\frac{\text{pitch}}{\text{divisions on circular scale}}
 *Reading :: \text{main}+n\times LC-(\text{zero error})
+## More dimensions
+Momentum, impulse :: [MLT^{-1}]
+Torque, work :: [ML^2T^{-2}]
+Moment of inertia :: [ML^2]
+Surface energy, spring constant :: [MT^{-2}]
+Electric field, flux :: [MLT^{-3}A^{-1}],\ [ML^3T^{-3}A^{-1}]
+Magnetic flux :: [ML^2T^{-2}A^{-1}]
+Latent heat, specific heat :: [L^2T^{-2}],\ [L^2T^{-2}K^{-1}]
+Thermal conductivity :: [MLT^{-3}K^{-1}]
+Stefan's constant, Wien's constant :: [MT^{-3}K^{-4}],\ [LK]
+Gas constant :: [ML^2T^{-2}K^{-1}\text{mol}^{-1}]
+Intensity :: [MT^{-3}]
+## Changing units
+*Same quantity, two systems :: n_1u_1=n_2u_2,\quad n_2=n_1\left(\frac{M_1}{M_2}\right)^a\left(\frac{L_1}{L_2}\right)^b\left(\frac{T_1}{T_2}\right)^c
+Relative, percentage error :: \frac{\Delta a_{mean}}{a_{mean}},\quad \frac{\Delta a_{mean}}{a_{mean}}\times100
+Useful units :: 1\ \text{ly}=9.46\times10^{15}\ \text m,\quad 1\ \text{AU}=1.496\times10^{11}\ \text m,\quad 1\ \text{pc}=3.08\times10^{16}\ \text m
+Parallax :: D=\frac b\theta
 
 # physics-experimental-physics
 ## Reading the instruments
@@ -48,6 +65,17 @@ Focal length, u–v method :: \frac1f=\frac1v-\frac1u\ (\text{lens}),\quad \frac
 Prism :: \mu=\frac{\sin\frac{A+\delta_m}{2}}{\sin\frac A2}
 Travelling microscope :: \mu=\frac{\text{real depth}}{\text{apparent depth}}
 - Semiconductor diode: knee voltage about $0.7$ V for Si, $0.3$ V for Ge. Zener works in reverse breakdown.
+## More experiments
+Potentiometer, two cells :: \frac{E_1}{E_2}=\frac{l_1}{l_2}
+Internal resistance :: r=R\left(\frac{l_1}{l_2}-1\right)
+Ohm's law slope :: R=\frac{\Delta V}{\Delta I}
+Metre bridge, with end errors :: \frac RS=\frac{l+\alpha}{(100-l)+\beta}
+Galvanometer to ammeter, voltmeter :: S=\frac{I_gG}{I-I_g},\quad R=\frac V{I_g}-G
+Concave mirror, lens: two-pin graph :: \frac1v\ \text{against}\ \frac1u:\ \text{intercepts}=\frac1f
+Glass slab, microscope readings :: \mu=\frac{R_3-R_1}{R_3-R_2} || $R_1$ mark, $R_2$ mark through slab, $R_3$ top of slab
+Searle, least count error :: \frac{\Delta Y}Y=\frac{\Delta L}L+2\frac{\Delta r}r+\frac{\Delta(\Delta L)}{\Delta L}
+Zener, diode resistance :: r=\frac{\Delta V}{\Delta I}
+Moments on a metre scale :: m_1gl_1=m_2gl_2
 
 # physics-mathematics-in-physics
 ## Vectors
@@ -69,6 +97,20 @@ Average value :: \bar y=\frac{1}{b-a}\int_a^b y\,dx
 Binomial :: (1+x)^n\approx1+nx\quad(x\ll1)
 Small angle :: \sin\theta\approx\tan\theta\approx\theta,\quad \cos\theta\approx1-\frac{\theta^2}{2}
 $a\sin\theta+b\cos\theta$ :: \text{lies between }\pm\sqrt{a^2+b^2}
+## More on vectors
+Parts of a vector :: A_x=A\cos\theta,\quad A_y=A\sin\theta
+Angles with the axes :: \cos\alpha=\frac{A_x}A,\quad \cos^2\alpha+\cos^2\beta+\cos^2\gamma=1
+Limits of a sum :: |A-B|\le R\le A+B
+Lami's theorem :: \frac{A}{\sin\alpha}=\frac{B}{\sin\beta}=\frac{C}{\sin\gamma}
+Cross product in parts :: \vec A\times\vec B=\begin{vmatrix}\hat i&\hat j&\hat k\\A_x&A_y&A_z\\B_x&B_y&B_z\end{vmatrix}
+Unit vectors :: \hat i\cdot\hat i=1,\ \hat i\cdot\hat j=0,\ \hat i\times\hat j=\hat k
+## More calculus
+Product, quotient :: (uv)'=u'v+uv',\quad \left(\frac uv\right)'=\frac{u'v-uv'}{v^2}
+Chain :: \frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}
+Integrals :: \int\sin x\,dx=-\cos x,\quad \int\cos x\,dx=\sin x,\quad \int\frac{dx}x=\ln x,\quad \int e^{ax}dx=\frac{e^{ax}}a
+Series sums :: S_{AP}=\frac n2[2a+(n-1)d],\quad S_{GP}=\frac a{1-r}
+Logs :: \log mn=\log m+\log n,\quad \ln x=2.303\log_{10}x
+Average of $\sin^2$ over a cycle :: \tfrac12
 
 # physics-motion-in-one-dimension
 ## Basics
@@ -93,6 +135,17 @@ Same height at $t_1$ and $t_2$ :: h=\tfrac12gt_1t_2,\quad u=\tfrac12g(t_1+t_2)
 ## Relative motion
 Relative velocity :: v_{AB}=v_A-v_B
 Two trains crossing :: t=\frac{L_1+L_2}{v_{rel}}
+## More results
+By mean speed :: s=\frac{u+v}2t,\quad s=vt-\tfrac12at^2
+Calculus :: \Delta x=\int v\,dt,\quad \Delta v=\int a\,dt,\quad \int v\,dv=\int a\,dx
+Speed up, slow down: distance :: s=\frac{\alpha\beta T^2}{2(\alpha+\beta)}
+Three equal distances :: v_{av}=\frac{3v_1v_2v_3}{v_1v_2+v_2v_3+v_3v_1}
+Half time at $v_1$, $v_2$ after first half distance at $v_0$ :: v_{av}=\frac{2v_0(v_1+v_2)}{2v_0+v_1+v_2}
+Thrown down, thrown up, dropped: times to ground :: t=\sqrt{t_1t_2}
+Thrown up from height $h$ :: -h=ut-\tfrac12gt^2
+Stopping with reaction time :: d=ut_r+\frac{u^2}{2a}
+Two bodies meeting, same acceleration :: t=\frac{d}{|u_1-u_2|}
+Graphs :: x\text{–}t\text{ slope}=v,\quad v\text{–}t\text{ slope}=a,\quad a\text{–}t\text{ area}=\Delta v
 
 # physics-motion-in-two-dimensions
 ## Projectile from the ground
@@ -114,6 +167,22 @@ Thrown down the plane :: R_{max}=\frac{u^2}{g(1-\sin\beta)}
 River, shortest time :: t=\frac{d}{v_b},\quad \text{drift}=\frac{v_rd}{v_b}
 River, shortest path :: \sin\theta=\frac{v_r}{v_b}\ (\text{upstream}),\quad t=\frac{d}{\sqrt{v_b^2-v_r^2}}
 Rain and man :: \tan\theta=\frac{v_m}{v_r} || Angle of the umbrella from the vertical, rain falling straight
+## More on projectiles
+Components :: u_x=u\cos\theta,\ u_y=u\sin\theta,\ x=u\cos\theta\,t,\ y=u\sin\theta\,t-\tfrac12gt^2
+Angle of motion :: \tan\alpha=\frac{u\sin\theta-gt}{u\cos\theta}
+Speed at height $y$ :: v=\sqrt{u^2-2gy}
+At the top :: K_{top}=K\cos^2\theta,\quad U_{top}=K\sin^2\theta
+Same height at $t_1,t_2$ :: t_1+t_2=T,\quad y=\tfrac12gt_1t_2
+Velocity at 90° to the start :: t=\frac{u}{g\sin\theta}
+Change of momentum, whole flight :: 2mu\sin\theta
+Radius of curvature at the top :: \frac{u^2\cos^2\theta}g
+Path, level throw :: y=\frac{gx^2}{2u^2}
+Range up an incline :: R=\frac{2u^2\sin(\theta-\beta)\cos\theta}{g\cos^2\beta}
+Best angle up an incline :: \theta=45^\circ+\frac\beta2\ \text{from the horizontal}
+## General and relative
+Position, velocity :: \vec r=x\hat i+y\hat j,\quad \vec v=\frac{d\vec r}{dt},\quad \vec a=\frac{d\vec v}{dt}
+Relative velocity :: |\vec v_{AB}|=\sqrt{v_A^2+v_B^2-2v_Av_B\cos\theta}
+Nearest approach :: d_{min}=d\sin\phi || $\phi$ between the joining line and $\vec v_{AB}$
 
 # physics-laws-of-motion
 ## Newton's laws
@@ -137,6 +206,24 @@ Rough and smooth incline, time $n$ times :: \mu=\tan\theta\left(1-\frac1{n^2}\ri
 Least force to move a block :: F_{min}=\frac{\mu mg}{\sqrt{1+\mu^2}}
 Block held on a wall by push $F$ :: F\ge\frac{mg}{\mu}
 Smooth wedge, block at rest on it :: a=g\tan\theta
+## More systems
+Equilibrium of three forces (Lami) :: \frac{F_1}{\sin\alpha}=\frac{F_2}{\sin\beta}=\frac{F_3}{\sin\gamma}
+Momentum change, average force :: F=\frac{\Delta p}{\Delta t},\quad F=\frac{dm}{dt}v
+Rocket acceleration :: a=\frac{v_{rel}}m\frac{dm}{dt}-g
+Smooth incline :: a=g\sin\theta,\quad N=mg\cos\theta
+Pulley in a lift going up at $a$ :: T=\frac{2m_1m_2(g+a)}{m_1+m_2}
+Push on the pulley :: F=2T=\frac{4m_1m_2g}{m_1+m_2}
+Incline and hanging mass :: a=\frac{(m_2-m_1\sin\theta)g}{m_1+m_2}
+Two inclines :: a=\frac{(m_1\sin\alpha-m_2\sin\beta)g}{m_1+m_2}
+Table with friction, one hanging :: a=\frac{(m_2-\mu m_1)g}{m_1+m_2}
+String constraint :: \sum T\cdot a=0
+## More friction
+Pull at angle $\theta$ :: N=mg-F\sin\theta,\quad F=\frac{\mu mg}{\cos\theta+\mu\sin\theta}
+Push at angle $\theta$ :: N=mg+F\sin\theta,\quad F=\frac{\mu mg}{\cos\theta-\mu\sin\theta}
+Force to hold, to move up an incline :: mg(\sin\theta-\mu\cos\theta),\quad mg(\sin\theta+\mu\cos\theta)
+Two blocks moving together :: a_{max}=\mu_sg
+Chain hanging from a table :: \frac{l}{L}=\frac{\mu}{1+\mu}
+Stopping by friction :: d=\frac{v^2}{2\mu g}
 
 # physics-circular-motion
 ## Turning
@@ -158,6 +245,22 @@ Tension at angle $\theta$ from the lowest point :: T=\frac{mv^2}{l}+mg\cos\theta
 Lowest and highest :: T_{low}-T_{top}=6mg
 On a rod :: v_{low}=\sqrt{4gl},\quad v_{top}=0
 Leaves a smooth sphere at height :: h=\tfrac23R\ \text{from the centre}
+## More results
+Vectors :: \vec v=\vec\omega\times\vec r,\quad \vec a_c=\vec\omega\times\vec v
+Centripetal force :: F=\frac{mv^2}r=m\omega^2r
+Angle turned in the $n$th second :: \theta_n=\omega_0+\frac\alpha2(2n-1)
+Least speed on a bank :: v_{min}=\sqrt{rg\,\frac{\tan\theta-\mu}{1+\mu\tan\theta}}
+Cyclist leans :: \tan\theta=\frac{v^2}{rg}
+Overturning car, track width $2a$, height $h$ :: v=\sqrt{\frac{gra}{h}}
+Convex, concave bridge :: N=mg-\frac{mv^2}r,\quad N=mg+\frac{mv^2}r
+Conical pendulum tension :: T=\frac{mg}{\cos\theta},\quad v=\sqrt{rg\tan\theta}
+Coin on a turntable :: \omega_{max}=\sqrt{\frac{\mu g}r}
+Turning liquid, bucket :: v_{top}\ge\sqrt{rg}
+Speed in the vertical circle :: v^2=v_{low}^2-2gl(1-\cos\theta)
+String slack between :: \sqrt{2gl}<v_{low}<\sqrt{5gl}
+Only swings :: v_{low}\le\sqrt{2gl}
+Tension at least speed: low, side, top :: 6mg,\ 3mg,\ 0
+Radius of curvature :: R=\frac{v^2}{a_\perp}
 
 # physics-work-power-energy
 ## Work
@@ -179,6 +282,22 @@ Chain, $\frac1n$ part hanging, pulled up :: W=\frac{MgL}{2n^2}
 Constant power from rest :: v\propto t^{1/2},\quad s\propto t^{3/2}
 Pump :: P=\frac{mgh+\frac12mv^2}{t}
 Efficiency :: \eta=\frac{\text{output}}{\text{input}}
+## More results
+Work in parts :: W=F_xx+F_yy+F_zz
+Spring, $x_1$ to $x_2$ :: W=\tfrac12k(x_2^2-x_1^2)
+Work against friction on an incline :: W=\mu mg\cos\theta\cdot s
+Small change in $p$ and $K$ :: \frac{\Delta K}K=2\frac{\Delta p}p
+Force from $U(x,y)$ :: \vec F=-\frac{\partial U}{\partial x}\hat i-\frac{\partial U}{\partial y}\hat j
+Two springs, same force :: \frac{U_1}{U_2}=\frac{k_2}{k_1}
+Two springs, same stretch :: \frac{U_1}{U_2}=\frac{k_1}{k_2}
+Mass dropped on a spring :: mg(h+x)=\tfrac12kx^2
+Load lowered slowly, dropped :: x=\frac{mg}k,\quad x=\frac{2mg}k
+Stopping distance :: s=\frac K{F}
+Lifting water from a well :: W=mgh_{cm}
+Car at constant speed, incline :: P=(mg\sin\theta+f)v
+Greatest speed :: v_{max}=\frac P{f}
+Units :: 1\ \text{hp}=746\ \text W,\quad 1\ \text{kWh}=3.6\times10^6\ \text J
+Mass and energy :: E=mc^2
 
 # physics-center-of-mass-momentum-and-collision
 ## Centre of mass
@@ -202,6 +321,21 @@ Energy lost :: \Delta K=\frac{m_1m_2}{2(m_1+m_2)}(1-e^2)(u_1-u_2)^2
 Ball on the floor, $n$ bounces :: h_n=e^{2n}h,\quad v_n=e^nv
 Total time of bouncing :: T=\sqrt{\frac{2h}{g}}\,\frac{1+e}{1-e}
 Ballistic pendulum :: v=\frac{m+M}{m}\sqrt{2gh}
+## More centres
+Rod, density $\lambda=\lambda_0+kx$ :: x=\frac{\int x\lambda\,dx}{\int\lambda\,dx}
+Arc, sector of half-angle $\alpha$ :: \frac{R\sin\alpha}\alpha,\quad \frac{2R\sin\alpha}{3\alpha}
+Man walks on a boat :: x_{boat}=\frac{mL}{m+M}
+## More collisions
+Impulse :: J=\int F\,dt=m(v-u)
+Head-on, any $e$ :: v_1=\frac{(m_1-em_2)u_1+(1+e)m_2u_2}{m_1+m_2}
+Second body, elastic :: v_2=\frac{(m_2-m_1)u_2+2m_1u_1}{m_1+m_2}
+Stick together :: v=\frac{m_1u_1+m_2u_2}{m_1+m_2},\quad \Delta K=\frac{m_1m_2(u_1-u_2)^2}{2(m_1+m_2)}
+Part of energy passed, target at rest :: \frac{4m_1m_2}{(m_1+m_2)^2}
+Equal masses, glancing, elastic :: \theta_1+\theta_2=90^\circ
+Ball on the floor at angle :: v_y=eu_y,\quad v_x=u_x
+Total distance of bouncing :: H=h\,\frac{1+e^2}{1-e^2}
+Energy in the CM frame :: K=\tfrac12\mu v_{rel}^2+\tfrac12Mv_{cm}^2,\quad \mu=\frac{m_1m_2}{m_1+m_2}
+Explosion into two :: \frac{K_1}{K_2}=\frac{m_2}{m_1}
 
 # physics-rotational-motion
 ## Moment of inertia
@@ -226,6 +360,30 @@ Energy :: K=\tfrac12Mv^2\left(1+\frac{k^2}{R^2}\right)
 Down an incline :: a=\frac{g\sin\theta}{1+k^2/R^2},\quad v=\sqrt{\frac{2gh}{1+k^2/R^2}}
 Friction needed :: \mu\ge\frac{\tan\theta}{1+R^2/k^2}
 ! Solid sphere, disc, hollow sphere, ring | This is the order in which they reach the bottom. The smaller $k^2/R^2$ ($\frac25,\frac12,\frac23,1$), the faster it rolls.
+## More moments of inertia
+Ring, disc: diameter :: \tfrac12MR^2,\quad \tfrac14MR^2
+Ring, disc: tangent in the plane :: \tfrac32MR^2,\quad \tfrac54MR^2
+Ring, disc: tangent at right angles :: 2MR^2,\quad \tfrac32MR^2
+Solid, hollow sphere: tangent :: \tfrac75MR^2,\quad \tfrac53MR^2
+Solid cylinder, across its centre :: M\left(\frac{R^2}4+\frac{L^2}{12}\right)
+Thick ring, radii $R_1,R_2$ :: \tfrac12M(R_1^2+R_2^2)
+Solid cone, own axis :: \tfrac3{10}MR^2
+Cube, side $a$ :: \tfrac16Ma^2
+Point masses :: I=\sum mr^2
+## More motion
+Equations :: \omega=\omega_0+\alpha t,\ \theta=\omega_0t+\tfrac12\alpha t^2,\ \omega^2=\omega_0^2+2\alpha\theta
+Angular impulse :: \int\tau\,dt=\Delta L
+Body moving and turning :: \vec L=\vec L_{cm}+M\vec r\times\vec v_{cm}
+Pulley with mass :: a=\frac{(m_1-m_2)g}{m_1+m_2+I/R^2}
+Mass on a string round a disc :: a=\frac{g}{1+I/mR^2}
+Falling rod, hinged :: \omega=\sqrt{\frac{3g(1-\cos\theta)}{L}},\quad \alpha_{level}=\frac{3g}{2L}
+Two discs joined :: \omega=\frac{I_1\omega_1+I_2\omega_2}{I_1+I_2},\quad \Delta K=\frac{I_1I_2(\omega_1-\omega_2)^2}{2(I_1+I_2)}
+Rolling: speed at top, contact, side :: 2v,\quad 0,\quad \sqrt2v
+Rolling: time down :: t=\frac1{\sin\theta}\sqrt{\frac{2h}g\left(1+\frac{k^2}{R^2}\right)}
+Friction while rolling down :: f=\frac{Mg\sin\theta}{1+R^2/k^2}
+Share of turning energy :: \frac{k^2/R^2}{1+k^2/R^2}
+Sliding to rolling, sphere :: v=\tfrac57v_0
+Tips before sliding :: \mu>\frac{b}{2h}\ \text{(pushed at the top, base }b)
 
 # physics-gravitation
 ## Force and field
@@ -249,6 +407,25 @@ Energies :: K=\frac{GMm}{2r},\quad U=-\frac{GMm}{r},\quad E=-\frac{GMm}{2r}
 Second law :: \frac{dA}{dt}=\frac{L}{2m}=\text{constant}
 Nearest and farthest point :: v_pr_p=v_ar_a
 Geostationary :: T=24\ \text{h},\quad h\approx36000\ \text{km}
+## More results
+Vector form :: \vec F=-\frac{Gm_1m_2}{r^3}\vec r
+Field of a shell: inside, outside :: 0,\quad \frac{GM}{r^2}
+Ring, on the axis :: E=\frac{GMx}{(R^2+x^2)^{3/2}},\quad V=-\frac{GM}{\sqrt{R^2+x^2}}
+Field from potential :: E=-\frac{dV}{dr}
+Shell, potential inside :: V=-\frac{GM}R
+No field between two masses :: x=\frac{d}{1+\sqrt{m_2/m_1}}\ \text{from }m_1
+At the pole, equator :: g_p=g,\quad g_e=g-\omega^2R
+Weightless at the equator :: \omega=\sqrt{\frac gR},\quad T\approx84.6\ \text{min}
+Thrown up at $v$ :: h=\frac{v^2R}{2gR-v^2}
+Thrown at $v>v_e$ :: v_\infty=\sqrt{v^2-v_e^2}
+Close satellite :: v_o=\sqrt{gR}=7.9\ \text{km/s},\quad T=2\pi\sqrt{\frac Rg}
+At height $h$ :: v_o=\sqrt{\frac{gR^2}{R+h}},\quad T=2\pi\sqrt{\frac{(R+h)^3}{gR^2}}
+Angular momentum :: L=m\sqrt{GMr}
+Energy to free a satellite :: \frac{GMm}{2r}
+Energy to shift orbit :: \frac{GMm}2\left(\frac1{r_1}-\frac1{r_2}\right)
+Two stars :: \omega=\sqrt{\frac{G(m_1+m_2)}{d^3}}
+Speeds on an ellipse :: v_p=\sqrt{\frac{GM(1+e)}{a(1-e)}},\quad v_a=\sqrt{\frac{GM(1-e)}{a(1+e)}}
+Self energy: shell, solid sphere :: -\frac{GM^2}{2R},\quad -\frac{3GM^2}{5R}
 
 # physics-mechanical-properties-of-solids
 ## Stress and strain
@@ -267,6 +444,20 @@ Thermal stress, ends fixed :: \sigma=Y\alpha\,\Delta T
 Longest wire hanging without breaking :: L=\frac{\text{breaking stress}}{\rho g}
 Ball taken to depth $h$ :: \frac{\Delta V}{V}=\frac{\rho gh}{B}
 - Breaking force depends on the area, not on the length. Steel is more elastic than rubber.
+## More results
+Shear angle, twist of a wire :: \theta=\frac{\Delta x}L,\quad \phi=\frac{r\theta}l
+Torque to twist a rod :: \tau=\frac{\pi\eta r^4\theta}{2l}
+Beam bends, load at the centre :: \delta=\frac{Wl^3}{4bd^3Y}
+Limits of Poisson's ratio :: -1<\sigma<\tfrac12
+Volume strain of a wire :: \frac{\Delta V}V=\frac{\Delta L}L(1-2\sigma)
+Two wires in series, parallel :: \frac1{k}=\frac1{k_1}+\frac1{k_2},\quad k=k_1+k_2
+Length under tensions $T_1,T_2$ :: L=\frac{L_1T_2-L_2T_1}{T_2-T_1}
+Rod pulled by $F$ at one end, smooth floor :: \Delta L=\frac{FL}{2AY}
+Turning rod :: \Delta L=\frac{\rho\omega^2L^3}{3Y}\ \text{(about one end)}
+Thermal force :: F=YA\alpha\Delta T
+Bulk modulus of a gas :: B_{iso}=P,\quad B_{adia}=\gamma P
+Density under pressure :: \rho'=\rho\left(1+\frac{\Delta P}B\right)
+Hooke :: \text{stress}=E\times\text{strain}
 
 # physics-mechanical-properties-of-fluids
 ## At rest
@@ -294,6 +485,31 @@ Tension, energy :: S=\frac FL=\frac{W}{\Delta A}
 *Excess pressure :: \text{drop }\frac{2S}{R},\quad \text{soap bubble }\frac{4S}{R}
 Capillary rise :: h=\frac{2S\cos\theta}{r\rho g}
 $n$ drops join :: R=n^{1/3}r,\quad E=4\pi R^2S(n^{1/3}-1)
+## More at rest
+Density of a mixture: equal volumes, equal masses :: \frac{\rho_1+\rho_2}2,\quad \frac{2\rho_1\rho_2}{\rho_1+\rho_2}
+In a lift :: P=P_0+\rho(g\pm a)h
+U-tube, two liquids :: \rho_1h_1=\rho_2h_2
+Weight in a liquid :: W'=W\left(1-\frac{\rho_l}{\rho_b}\right)
+Relative density :: \frac{W_{air}}{W_{air}-W_{water}}
+Force on a wall, height $h$, width $b$ :: F=\tfrac12\rho gbh^2,\quad \tau=\tfrac16\rho gbh^3
+Body sinks, rises :: a=g\left(1-\frac{\rho_l}{\rho_b}\right),\quad a=g\left(\frac{\rho_l}{\rho_b}-1\right)
+## More in flow
+Pressure energy, kinetic, height :: \frac P{\rho g}+\frac{v^2}{2g}+h=\text{constant}
+Pitot tube :: v=\sqrt{\frac{2\Delta P}\rho}
+Lift of a wing :: F=\tfrac12\rho(v_1^2-v_2^2)A
+Push of a jet, hole area $a$ :: F=2\rho agh
+Hole with pressure $P$ inside :: v=\sqrt{2gh+\frac{2(P-P_0)}\rho}
+## More on surfaces
+Work to blow: drop, bubble :: 4\pi R^2S,\quad 8\pi R^2S
+Wire ring, needle :: F=2(2\pi r)S,\quad F=2lS
+Excess pressure, air bubble in a liquid :: \frac{2S}R
+Two bubbles touch :: \frac1r=\frac1{r_1}-\frac1{r_2}
+Two bubbles join, vacuum :: r=\sqrt{r_1^2+r_2^2}
+Angle of contact :: \cos\theta=\frac{S_{SA}-S_{SL}}{S_{LA}}
+Zurin :: h\,r=\text{constant}
+Two plates, water film :: F=\frac{2SA}d
+Pipes in series, parallel :: R=\frac{8\eta L}{\pi r^4},\ \text{add as resistors}
+Drops join, terminal speed :: v'=n^{2/3}v
 
 # physics-thermal-properties-of-matter
 ## Temperature and expansion
@@ -319,6 +535,28 @@ Ice on a lake :: t=\frac{\rho L_f}{2K\theta}x^2
 Wien :: \lambda_mT=b=2.9\times10^{-3}\ \text{m K}
 Newton's law of cooling :: \frac{dT}{dt}=-k(T-T_0)
 In steps :: \frac{T_1-T_2}{t}=k\left(\frac{T_1+T_2}{2}-T_0\right)
+## More expansion
+Exact :: L=L_0(1+\alpha\Delta T),\quad V=V_0(1+\gamma\Delta T)
+Two rods, same difference :: L_1\alpha_1=L_2\alpha_2
+Bimetal strip :: R=\frac{d}{(\alpha_1-\alpha_2)\Delta T}
+Time lost in a day :: 43200\,\alpha\Delta\theta\ \text s
+Scale reads wrong :: L_{true}=L_{read}(1+\alpha\Delta T)
+Any thermometer :: \frac{X-X_{ice}}{X_{steam}-X_{ice}}=\text{same on all scales}
+Gas thermometer :: T=273.16\,\frac{P}{P_{tr}}
+## More heat
+Heat capacity, water equivalent :: C=mc,\quad W=\frac{mc}{c_w}
+Mixing :: T=\frac{\sum m_ic_iT_i}{\sum m_ic_i}
+Work to heat :: W=JQ,\quad J=4.18\ \text{J/cal}
+Falling, bullet :: \Delta T=\frac{gh}c,\quad \Delta T=\frac{v^2}{2c}
+Specific heat that changes :: Q=\int mc\,dT
+## More on flow
+Series, parallel, any size :: \frac{\sum L}{K}=\sum\frac{L_i}{K_i},\quad K=\frac{\sum K_iA_i}{\sum A_i}
+Joint temperature :: T=\frac{K_1T_1/L_1+K_2T_2/L_2}{K_1/L_1+K_2/L_2}
+Sphere shell, cylinder shell :: \frac{4\pi Kr_1r_2\Delta T}{r_2-r_1},\quad \frac{2\pi KL\Delta T}{\ln(r_2/r_1)}
+Kirchhoff :: \frac{e_\lambda}{a_\lambda}=E_\lambda,\quad a+r+t=1
+Cooling of a body :: \frac{dT}{dt}=-\frac{\sigma\varepsilon A(T^4-T_0^4)}{mc}
+Newton, exact :: T-T_0=(T_i-T_0)e^{-kt}
+Sun's heat at the earth :: S=\sigma T^4\left(\frac{R_s}d\right)^2
 
 # physics-kinetic-theory-of-gases
 ## Gas laws
@@ -341,6 +579,23 @@ Mixture :: C_V=\frac{n_1C_{V1}+n_2C_{V2}}{n_1+n_2}
 ## Collisions
 *Mean free path :: \lambda=\frac{1}{\sqrt2\,\pi d^2n}=\frac{kT}{\sqrt2\,\pi d^2P}
 Collision frequency :: f=\frac{v_{av}}{\lambda}
+## More results
+Boyle, Charles, Gay-Lussac :: PV=c,\quad \frac VT=c,\quad \frac PT=c
+Constants :: R=8.314\ \tfrac{\text J}{\text{mol K}},\quad k=\frac R{N_A}=1.38\times10^{-23}\ \tfrac{\text J}{\text K}
+Pressure from molecules :: P=\tfrac13mn\overline{v^2}=nkT
+Dalton :: P=P_1+P_2+\dots
+Two vessels joined :: P=\frac{P_1V_1+P_2V_2}{V_1+V_2}
+Mixture: molar mass, temperature :: M=\frac{n_1M_1+n_2M_2}{n_1+n_2},\quad T=\frac{\sum n_iC_{Vi}T_i}{\sum n_iC_{Vi}}
+Mixture: $\gamma$ :: \frac{n_1+n_2}{\gamma-1}=\frac{n_1}{\gamma_1-1}+\frac{n_2}{\gamma_2-1}
+Heat capacities from $\gamma$ :: C_V=\frac R{\gamma-1},\quad C_P=\frac{\gamma R}{\gamma-1}
+Per kilogram :: c_P-c_V=\frac RM
+Rms of a few speeds :: v_{rms}=\sqrt{\frac{v_1^2+v_2^2+\dots}n}
+Sound and rms :: v_{sound}=\sqrt{\frac\gamma3}\,v_{rms}
+Graham :: \frac{r_1}{r_2}=\sqrt{\frac{M_2}{M_1}}
+Diatomic that vibrates :: f=7,\quad \gamma=\tfrac97
+Solid (Dulong–Petit) :: C=3R
+Van der Waals :: \left(P+\frac{an^2}{V^2}\right)(V-nb)=nRT
+Mean time between hits :: \tau=\frac\lambda{v_{av}}
 
 # physics-thermodynamics
 ## First law
@@ -363,6 +618,23 @@ Efficiency :: \eta=\frac{W}{Q_1}=1-\frac{Q_2}{Q_1}
 Refrigerator :: \beta=\frac{Q_2}{W}=\frac{T_2}{T_1-T_2}=\frac{1-\eta}{\eta}
 Entropy :: \Delta S=\frac{Q}{T}
 Mixing at $T_1,T_2$, no heat lost :: \text{total }\Delta S>0
+## More results
+Isothermal, by pressure :: W=nRT\ln\frac{P_1}{P_2}
+Work of a cycle :: W=\text{area inside the loop}=Q_{net}
+Any process :: C=\frac Q{n\Delta T}
+Polytropic work :: W=\frac{nR(T_1-T_2)}{x-1}
+Free expansion :: W=0,\ Q=0,\ \Delta U=0,\ \Delta T=0
+Adiabatic, temperature :: T_2=T_1\left(\frac{V_1}{V_2}\right)^{\gamma-1}=T_1\left(\frac{P_2}{P_1}\right)^{(\gamma-1)/\gamma}
+Bulk modulus :: B_{iso}=P,\quad B_{adia}=\gamma P
+Process $P=aV$ :: C=C_V+\frac R2
+Straight line on P–V :: W=\tfrac12(P_1+P_2)(V_2-V_1)
+Heat pump :: COP=\frac{Q_1}W=\frac{T_1}{T_1-T_2}=1+\beta
+Carnot cycle :: \frac{Q_1}{Q_2}=\frac{T_1}{T_2}
+Engines one after another, same work :: T=\frac{T_1+T_2}2
+Same efficiency :: T=\sqrt{T_1T_2}
+Entropy of an ideal gas :: \Delta S=nC_V\ln\frac{T_2}{T_1}+nR\ln\frac{V_2}{V_1}
+Entropy, heating a body :: \Delta S=mc\ln\frac{T_2}{T_1}
+Evaporation :: \Delta U=mL-P(V_2-V_1)
 
 # physics-oscillations
 ## Simple harmonic motion
@@ -389,6 +661,29 @@ Centre to $\frac A2$, $\frac A2$ to the end :: \frac{T}{12},\quad \frac T6
 ## Two together, and damping
 Same line :: A=\sqrt{A_1^2+A_2^2+2A_1A_2\cos\phi}
 Damped :: A=A_0e^{-bt/2m},\quad \omega'=\sqrt{\frac km-\frac{b^2}{4m^2}}
+## More on SHM
+Equation :: \frac{d^2x}{dt^2}+\omega^2x=0
+Velocity, acceleration in time :: v=A\omega\cos(\omega t+\phi),\quad a=-A\omega^2\sin(\omega t+\phi)
+From $v_1,x_1$ and $v_2,x_2$ :: \omega=\sqrt{\frac{v_1^2-v_2^2}{x_2^2-x_1^2}}
+Amplitude from $x_0,v_0$ :: A=\sqrt{x_0^2+\frac{v_0^2}{\omega^2}}
+Average energy over time :: \overline K=\overline U=\tfrac14kA^2
+$K$ and $U$ repeat at :: 2f
+$a\sin\omega t+b\cos\omega t$ :: A=\sqrt{a^2+b^2},\quad \tan\phi=\frac ba
+Angular :: \tau=-C\theta,\quad \omega=\sqrt{\frac CI}
+## More systems
+Hanging spring :: T=2\pi\sqrt{\frac{\Delta l}g},\quad \Delta l=\frac{mg}k
+Spring with mass $m_s$ :: T=2\pi\sqrt{\frac{m+m_s/3}k}
+Long pendulum :: T=2\pi\sqrt{\frac{1}{g\left(\frac1l+\frac1R\right)}}
+Pendulum in a liquid :: T'=T\sqrt{\frac{\rho_b}{\rho_b-\rho_l}}
+Seconds pendulum :: T=2\ \text s,\quad l\approx1\ \text m
+Liquid in a U-tube, column $L$ :: T=2\pi\sqrt{\frac L{2g}}
+Floating cylinder, depth $d$ :: T=2\pi\sqrt{\frac dg}
+Ring, disc hung at the edge :: 2\pi\sqrt{\frac{2R}g},\quad 2\pi\sqrt{\frac{3R}{2g}}
+Ball in a bowl, sliding :: T=2\pi\sqrt{\frac{R-r}g}
+Gas piston :: T=2\pi\sqrt{\frac{mV}{\gamma PA^2}}
+At right angles, 90° apart :: \frac{x^2}{A_1^2}+\frac{y^2}{A_2^2}=1
+Damped energy :: E=E_0e^{-bt/m}
+Forced :: A=\frac{F_0}{\sqrt{m^2(\omega_0^2-\omega^2)^2+b^2\omega^2}}
 
 # physics-waves-and-sound
 ## Travelling wave
@@ -412,6 +707,28 @@ Interference :: I=I_1+I_2+2\sqrt{I_1I_2}\cos\phi
 ## Doppler effect
 *Heard frequency :: f'=f\,\frac{v\pm v_o}{v\mp v_s}
 ! Towards: top sign | Observer moving towards: plus on top. Source moving towards: minus below. Both make the pitch higher.
+## More on waves
+Wave equation :: \frac{\partial^2y}{\partial x^2}=\frac1{v^2}\frac{\partial^2y}{\partial t^2}
+Strain energy, power on a string :: P=\tfrac12\mu\omega^2A^2v
+String from the material :: v=\sqrt{\frac{\text{stress}}\rho}
+Hanging rope, height $y$ :: v=\sqrt{gy},\quad t=2\sqrt{\frac Lg}
+Reflected at a fixed end, free end :: \text{phase turns by }\pi,\quad \text{no change}
+Partly sent on :: A_r=\frac{v_2-v_1}{v_2+v_1}A_i,\quad A_t=\frac{2v_2}{v_1+v_2}A_i
+Standing wave, two ends moved :: \text{nodes }x=\frac{n\lambda}2,\quad \text{antinodes }(2n+1)\frac\lambda4
+## More on sound
+Newton, Laplace :: v=\sqrt{\frac P\rho},\quad v=\sqrt{\frac{\gamma P}\rho}
+With temperature :: v_t=v_0\sqrt{\frac T{273}}\approx332+0.61t\ \text{m/s}
+Pressure and displacement :: P_0=BAk,\quad I=\frac{P_0^2}{2\rho v}
+Point, line source :: I\propto\frac1{r^2},\quad I\propto\frac1r
+Level difference :: \beta_2-\beta_1=10\log\frac{I_2}{I_1}
+String :: f=\frac1{2L}\sqrt{\frac T\mu},\quad f_1L_1=f_2L_2
+Rod clamped in the middle :: f=\frac v{2L}
+Open, closed, with end correction :: \frac v{2(L+2e)},\quad \frac v{4(L+e)},\quad e=0.6r
+Loud, quiet :: \Delta x=n\lambda,\quad (2n+1)\frac\lambda2
+Kundt's tube :: \frac{v_1}{v_2}=\frac{\lambda_1}{\lambda_2}
+Doppler with wind $w$ :: f'=f\,\frac{v+w\pm v_o}{v+w\mp v_s}
+Beats: source to a wall, listener at rest behind :: \Delta f=\frac{2v_sv}{v^2-v_s^2}f
+Mach :: \sin\theta=\frac v{v_s}
 
 # physics-electrostatics
 ## Force and field
@@ -438,6 +755,34 @@ In a field :: \tau=pE\sin\theta,\quad U=-pE\cos\theta
 Energy in the field :: u=\tfrac12\varepsilon_0E^2
 Outward pressure on a conductor :: \frac{\sigma^2}{2\varepsilon_0}
 Flux through one face, charge at the cube's centre :: \frac{q}{6\varepsilon_0}
+## More fields
+Charge :: q=ne,\quad \text{density }\lambda,\ \sigma,\ \rho
+In a medium :: F'=\frac FK,\quad \varepsilon=K\varepsilon_0
+Vector form :: \vec F=\frac{kq_1q_2}{r^3}\vec r
+Neutral point, like charges :: x=\frac{d}{1+\sqrt{q_2/q_1}}
+Two hanging balls, small angle :: x=\left(\frac{2kq^2l}{mg}\right)^{1/3}
+Arc of angle $\theta$, at the centre :: E=\frac{2k\lambda\sin(\theta/2)}R
+Half ring, quarter ring :: \frac{2k\lambda}R,\quad \frac{\sqrt2k\lambda}R
+Disc, on the axis :: E=\frac\sigma{2\varepsilon_0}\left(1-\frac x{\sqrt{x^2+R^2}}\right)
+Finite wire, equal ends :: E=\frac{2k\lambda}r\sin\theta
+Shell: outside, surface :: \frac{kQ}{r^2},\quad \frac{\sigma}{\varepsilon_0}
+Long cylinder, inside :: \frac{\rho r}{2\varepsilon_0}
+Flux :: \phi=\vec E\cdot\vec A=EA\cos\theta
+## More potential
+Ring, disc on the axis :: \frac{kQ}{\sqrt{R^2+x^2}},\quad \frac\sigma{2\varepsilon_0}\left(\sqrt{x^2+R^2}-x\right)
+Parts of the field :: E_x=-\frac{\partial V}{\partial x},\quad V_A-V_B=\int_A^B\vec E\cdot d\vec r
+Solid sphere, centre :: V=\tfrac32\frac{kQ}R
+Long wire, two points :: V_1-V_2=2k\lambda\ln\frac{r_2}{r_1}
+Many charges :: U=\sum\frac{kq_iq_j}{r_{ij}}
+Self energy: shell, solid sphere :: \frac{kQ^2}{2R},\quad \frac{3kQ^2}{5R}
+Two balls joined by a wire :: \frac{q_1}{q_2}=\frac{r_1}{r_2},\quad \frac{\sigma_1}{\sigma_2}=\frac{r_2}{r_1}
+Charge in a field :: a=\frac{qE}m,\quad y=\frac{qEx^2}{2mu^2}
+## More on dipoles
+Field at any angle :: E=\frac{kp}{r^3}\sqrt{1+3\cos^2\theta},\quad \tan\alpha=\tfrac12\tan\theta
+Work to turn :: W=pE(\cos\theta_1-\cos\theta_2)
+Small swings :: T=2\pi\sqrt{\frac I{pE}}
+Force in an uneven field :: F=p\frac{dE}{dr}
+Two dipoles in line :: F=\frac{6kp_1p_2}{r^4}
 
 # physics-capacitance
 ## Capacitors
@@ -464,6 +809,23 @@ Induced charge :: Q_i=Q\left(1-\frac1K\right)
 *Charging :: q=CV(1-e^{-t/RC}),\quad i=\frac VRe^{-t/RC}
 Discharging :: q=q_0e^{-t/RC}
 Time constant :: \tau=RC || 63% charged after one $\tau$
+## More results
+Equal $C$: series, parallel :: \frac Cn,\quad nC
+Charge, voltage share in series :: V_1=\frac{C_2}{C_1+C_2}V
+Charge share in parallel :: Q_1=\frac{C_1}{C_1+C_2}Q
+$n$ plates, alternate ones joined :: C=(n-1)\frac{\varepsilon_0A}d
+Outer sphere earthed, inner earthed :: \frac{4\pi\varepsilon_0ab}{b-a},\quad \frac{4\pi\varepsilon_0b^2}{b-a}
+Field, voltage :: E=\frac\sigma{\varepsilon_0K}=\frac Vd
+Energy density :: u=\tfrac12K\varepsilon_0E^2
+Plates with charges $Q_1,Q_2$ :: q_{inner}=\pm\frac{Q_1-Q_2}2,\quad q_{outer}=\frac{Q_1+Q_2}2
+Force on a slab going in, fixed $V$ :: F=\frac{\varepsilon_0b(K-1)V^2}{2d}
+Two joined, + to − :: V=\frac{C_1V_1-C_2V_2}{C_1+C_2}
+Battery gives, half is lost :: W=CV^2,\quad \text{heat}=\tfrac12CV^2
+$n$ drops join :: C'=n^{1/3}C,\quad U'=n^{5/3}U
+Polarisation :: P=\varepsilon_0\chi E,\quad K=1+\chi
+Time to half charge :: t=0.693\,RC
+At the start, after long :: \text{acts as a wire},\quad \text{acts as a gap}
+Balanced bridge of capacitors :: \frac{C_1}{C_2}=\frac{C_3}{C_4}
 
 # physics-current-electricity
 ## Current and resistance
@@ -491,6 +853,29 @@ Bulbs :: \text{series }\frac1P=\frac1{P_1}+\frac1{P_2},\quad \text{parallel }P=P
 Ammeter shunt :: S=\frac{I_gG}{I-I_g}
 Voltmeter :: R=\frac{V}{I_g}-G
 ! B B ROY of Great Britain had a Very Good Wife | Colour code: Black Brown Red Orange Yellow Green Blue Violet Grey White = 0 to 9. Gold ±5%, silver ±10%.
+## More on resistance
+Current density :: \vec J=ne\vec v_d=\frac{\vec E}\rho
+Same volume :: R\propto l^2\propto\frac1{A^2}\propto\frac1{r^4}
+$n$ equal: series, parallel :: nR,\quad \frac Rn
+Two in parallel :: \frac{R_1R_2}{R_1+R_2}
+Current divides, voltage divides :: I_1=\frac{R_2}{R_1+R_2}I,\quad V_1=\frac{R_1}{R_1+R_2}V
+$\alpha$ for series, parallel :: \frac{R_1\alpha_1+R_2\alpha_2}{R_1+R_2},\quad \frac{R_2\alpha_1+R_1\alpha_2}{R_1+R_2}
+Delta to star :: R_1=\frac{R_{12}R_{13}}{R_{12}+R_{23}+R_{13}}
+Endless ladder, $R$ in series, $R$ across :: \frac{1+\sqrt5}2R
+Semiconductor :: \rho=\rho_0e^{E_g/2kT}
+## More on cells
+Current :: I=\frac E{R+r}
+$n$ in series, $m$ in parallel, mixed :: \frac{nE}{R+nr},\quad \frac{mE}{mR+r},\quad \frac{nE}{R+nr/m}
+Greatest current, mixed :: R=\frac{nr}m
+Internal resistance :: r=\left(\frac EV-1\right)R
+$n$ cells, $m$ reversed :: (n-2m)E
+Potential gradient :: x=\frac Vl=\frac{IR_w}l
+Bridge in balance, resistance :: \frac{(P+Q)(R+S)}{P+Q+R+S}
+## More on heating
+Two heaters, time to boil: series, parallel :: t_1+t_2,\quad \frac{t_1t_2}{t_1+t_2}
+Bulb on a lower voltage :: P'=P\left(\frac{V'}V\right)^2
+Fuse :: I\propto r^{3/2}
+Efficiency of a cell :: \eta=\frac R{R+r}
 
 # physics-magnetic-effects-of-current
 ## Field of a current
@@ -516,6 +901,31 @@ Force on a wire :: F=BIl\sin\theta
 Coil :: M=NIA,\quad \tau=MB\sin\theta,\quad U=-MB\cos\theta
 Galvanometer :: I=\frac{k}{NAB}\theta,\quad S_I=\frac{NAB}{k}
 Charge going round :: M=\frac{qvr}{2},\quad \frac ML=\frac{q}{2m}
+## More fields
+Half loop, quarter :: \frac{\mu_0I}{4R},\quad \frac{\mu_0I}{8R}
+Half-endless wire, at its end :: \frac{\mu_0I}{4\pi r}
+Square loop, side $a$, centre :: \frac{2\sqrt2\mu_0I}{\pi a}
+Regular $n$ sides, distance $d$ to a side :: \frac{\mu_0nI}{2\pi d}\sin\frac\pi n
+Solenoid, general :: B=\tfrac12\mu_0nI(\cos\theta_1-\cos\theta_2)
+Solenoid with a core :: B=\mu_0\mu_rnI
+Toroid :: B=\frac{\mu_0NI}{2\pi r}
+Hollow pipe: inside, outside :: 0,\quad \frac{\mu_0I}{2\pi r}
+Coaxial far point :: B\approx\frac{\mu_0}{4\pi}\frac{2M}{x^3}
+Moving charge :: \vec B=\frac{\mu_0}{4\pi}\frac{q\vec v\times\hat r}{r^2}
+Sheet of current $K$ :: B=\tfrac12\mu_0K
+## More on force
+Helix radius :: r=\frac{mv\sin\theta}{qB}
+Sideways turn, field of width $d$ :: \sin\alpha=\frac dr
+Same $K$; same $V$ :: r\propto\frac{\sqrt m}q;\quad r\propto\sqrt{\frac mq}
+Cyclotron frequency :: f=\frac{qB}{2\pi m}
+Force between moving charges :: \frac{F_m}{F_e}=\frac{v^2}{c^2}
+Bent wire :: \vec F=I\vec l_{straight}\times\vec B
+Closed loop, even field :: F=0
+Wire floats :: \frac{\mu_0I_1I_2}{2\pi d}=\frac mlg
+Coil, $\theta$ with the plane :: \tau=NIAB\cos\theta
+Voltage sensitivity :: S_V=\frac{NAB}{kG}
+Electron in an atom :: M=\frac{evr}2,\quad \mu_B=\frac{eh}{4\pi m}=9.27\times10^{-24}\ \text{A m}^2
+Turning disc, charge $Q$ :: M=\tfrac14Q\omega R^2
 
 # physics-magnetic-properties-of-matter
 ## Bar magnet
@@ -538,6 +948,20 @@ Curie's law :: \chi=\frac CT,\quad \text{iron above }T_C:\ \chi=\frac{C}{T-T_C}
 - Ferromagnetic: $\chi$ very large (Fe, Co, Ni).
 @ hyst | Retentivity on the $B$ axis, coercivity on the $H$ axis
 - Permanent magnet: high coercivity (steel). Electromagnet: thin loop, low coercivity (soft iron).
+## More results
+Force between poles :: F=\frac{\mu_0}{4\pi}\frac{m_1m_2}{r^2}
+Field at any angle :: B=\frac{\mu_0}{4\pi}\frac M{r^3}\sqrt{1+3\cos^2\theta}
+Flux through a closed surface :: \oint\vec B\cdot d\vec A=0
+Two magnets, sum and difference :: \frac{M_1}{M_2}=\frac{T_2^2+T_1^2}{T_2^2-T_1^2}
+Tangent law :: B=B_H\tan\theta
+Tangent galvanometer :: I=\frac{2rB_H}{\mu_0N}\tan\theta
+Neutral point: axis, equator :: B_{axis}=B_H,\quad B_{eq}=B_H
+Two dips at 90° planes :: \cot^2\delta=\cot^2\delta_1+\cot^2\delta_2
+Swinging :: \frac{B_1}{B_2}=\frac{T_2^2}{T_1^2}
+Magnet bent to a half circle :: M'=\frac{2M}\pi
+Magnetisation :: M=\frac{\text{moment}}{\text{volume}},\quad H=nI
+Permeability :: \mu=\mu_0\mu_r=\frac BH
+Energy lost in a loop :: E=\text{area}\times V\times f\times t
 
 # physics-electromagnetic-induction
 ## Faraday and Lenz
@@ -562,6 +986,24 @@ Growth :: I=\frac ER(1-e^{-Rt/L}),\quad \tau=\frac LR
 Decay :: I=I_0e^{-Rt/L}
 LC swing :: \omega=\frac{1}{\sqrt{LC}}
 - Just after closing, an inductor acts like an open switch; after a long time, like a plain wire.
+## More on induction
+Flux that changes :: e=-\left(A\cos\theta\frac{dB}{dt}+B\cos\theta\frac{dA}{dt}-BA\sin\theta\frac{d\theta}{dt}\right)
+Moving wire, any angle :: e=(\vec v\times\vec B)\cdot\vec l=Blv\sin\theta
+Rod falls on rails :: v_T=\frac{mgR}{B^2l^2}
+Rod slowed by its current :: v=v_0e^{-B^2l^2t/mR}
+Field round changing flux, outside :: E=\frac{R^2}{2r}\frac{dB}{dt}
+Turning coil, greatest :: e_0=NBA\omega,\quad \frac{d\phi}{dt}\text{ greatest when }\phi=0
+Motor :: I=\frac{V-e}R,\quad \eta=\frac eV
+Eddy currents :: \text{brakes, furnace; cut by thin sheets}
+## More on coils
+Loop of wire :: L\propto N^2
+With a core :: L=\mu_0\mu_rn^2Al
+Series, close: helping, against :: L=L_1+L_2\pm2M
+Mutual emf :: e_2=-M\frac{dI_1}{dt}
+Long wire and a rectangle :: M=\frac{\mu_0a}{2\pi}\ln\frac{d+b}d
+Coaxial cable :: L=\frac{\mu_0l}{2\pi}\ln\frac ba
+LC energy :: \tfrac12LI_0^2=\frac{q_0^2}{2C},\quad I_0=q_0\omega
+LR: time to half :: t=0.693\frac LR
 
 # physics-alternating-current
 ## Values
@@ -583,6 +1025,22 @@ Wattless current :: I_{rms}\sin\phi
 *Transformer :: \frac{V_s}{V_p}=\frac{N_s}{N_p}=\frac{I_p}{I_s},\quad \eta=\frac{V_sI_s}{V_pI_p}
 LC circuit :: q=q_0\cos\omega t,\quad \frac{q_0^2}{2C}=\tfrac12LI_0^2
 Loss in the line :: I^2R=\frac{P^2R}{V^2}
+## More results
+Instant values :: V=V_0\sin\omega t,\quad I=I_0\sin(\omega t-\phi)
+Rms, any wave :: I_{rms}=\sqrt{\frac1T\int_0^TI^2dt}
+Mix of dc and ac :: I_{rms}=\sqrt{I_{dc}^2+\frac{I_0^2}2}
+Half wave, full wave, square, triangle rms :: \frac{I_0}2,\ \frac{I_0}{\sqrt2},\ I_0,\ \frac{I_0}{\sqrt3}
+Form factor :: \frac{V_{rms}}{V_{av}}=1.11
+Series RL, RC :: \sqrt{R^2+X_L^2},\quad \sqrt{R^2+X_C^2}
+Phase, RL and RC :: \tan\phi=\frac{X_L}R,\quad \tan\phi=\frac{X_C}R
+*Resonance :: \omega_0=\frac1{\sqrt{LC}},\quad Z=R,\quad I=\frac VR
+Half-power points :: \omega=\omega_0\pm\frac R{2L}
+Parallel LC at resonance :: Z\ \text{greatest},\ I\ \text{least}
+Parallel RLC :: I=\sqrt{I_R^2+(I_L-I_C)^2}
+Power :: P=\frac{V_{rms}^2R}{Z^2},\quad S=V_{rms}I_{rms}
+Pure L or C :: P=0
+Choke coil :: \cos\phi=\frac R{\sqrt{R^2+\omega^2L^2}}
+Step up, step down :: N_s>N_p,\quad N_s<N_p
 
 # physics-electromagnetic-waves
 ## Displacement current
@@ -601,6 +1059,20 @@ Momentum, pressure :: p=\frac Uc,\quad P=\frac Ic\ (\text{absorbed}),\quad \frac
 ! Raja Mange Indian Vada, Ungli X Ghee | Radio, Microwave, Infrared, Visible, Ultraviolet, X-ray, Gamma: wavelength falls, frequency and energy rise.
 - Radio: TV, mobile. Micro: radar, oven. Infrared: remote, heat. Ultraviolet: purifying water. X-ray: bones. Gamma: killing cancer cells.
 - Visible light is about 400 to 700 nm. Ozone stops ultraviolet.
+## Maxwell's four
+Gauss, electric :: \oint\vec E\cdot d\vec A=\frac q{\varepsilon_0}
+Gauss, magnetic :: \oint\vec B\cdot d\vec A=0
+Faraday :: \oint\vec E\cdot d\vec l=-\frac{d\phi_B}{dt}
+## More results
+Displacement current, capacitor :: I_d=C\frac{dV}{dt}=\varepsilon_0A\frac{dE}{dt}
+Field inside plates, radius $r$ :: B=\frac{\mu_0I_dr}{2\pi R^2}
+Poynting :: \vec S=\frac1{\mu_0}\vec E\times\vec B
+Intensity :: I=uc=\frac{E_0B_0}{2\mu_0}=\frac{cB_0^2}{2\mu_0}
+Force on a surface :: F=\frac{IA}c(1+r) || $r$ is the part reflected
+Refractive index :: n=\sqrt{\mu_r\varepsilon_r}
+Impedance of space :: \frac{E_0}{H_0}=\sqrt{\frac{\mu_0}{\varepsilon_0}}=377\ \Omega
+Wave made by :: f_{wave}=f_{charge}
+Wavelengths :: \text{radio}>0.1\ \text m,\ \text{micro }0.1\ \text m\text{–}1\ \text{mm},\ \text{IR }1\ \text{mm}\text{–}700\ \text{nm},\ \text{UV }400\text{–}1\ \text{nm},\ \text{X }1\text{–}10^{-3}\ \text{nm}
 
 # physics-ray-optics
 ## Mirrors
@@ -631,6 +1103,37 @@ Simple microscope :: m=1+\frac Df\ (\text{near point}),\quad \frac Df\ (\text{re
 Compound microscope :: m=\frac{L}{f_o}\cdot\frac{D}{f_e}
 *Telescope :: m=\frac{f_o}{f_e},\quad L=f_o+f_e\ (\text{relaxed})
 ! VIBGYOR | Violet bends most and has the shortest wavelength; red bends least.
+## More on mirrors
+Turn a mirror by $\theta$ :: \text{ray turns by }2\theta
+Deviation: one, two mirrors :: \pi-2i,\quad 360^\circ-2\theta
+Smallest mirror to see yourself :: \tfrac12\ \text{height}
+Magnification :: m=\frac f{f-u}=\frac{f-v}f
+Length along the axis, area :: m_L=-m^2,\quad m_A=m^2
+Speed of the image :: v_I=-m^2v_O
+Newton :: xy=f^2
+## More on refraction
+Index :: {}_1\mu_2=\frac{\mu_2}{\mu_1}=\frac{v_1}{v_2}=\frac{\lambda_1}{\lambda_2}
+Many layers :: d'=\sum\frac{d_i}{\mu_i}
+Bird and fish :: \text{fish sees }\mu h+d,\quad \text{bird sees }h+\frac d\mu
+Optical path :: \mu t
+Cauchy :: \mu=A+\frac B{\lambda^2}
+Magnification, curved surface :: m=\frac{\mu_1v}{\mu_2u}
+Light fibre :: \sin i_{max}=\sqrt{\mu_1^2-\mu_2^2}
+## More on lenses
+Magnification :: m=\frac f{f+u}=\frac{f-v}f
+In a liquid :: \frac{f_l}{f_a}=\frac{\mu_g-1}{\mu_g/\mu_l-1}
+Equal curves :: f=\frac R{2(\mu-1)};\quad \text{one flat }f=\frac R{\mu-1}
+Touching lenses :: \frac1f=\frac1{f_1}+\frac1{f_2}
+Least distance, object to real image :: 4f
+Displacement :: m_1m_2=1,\quad f=\frac{x}{m_1-m_2}
+## More on prisms and tools
+Passes only if :: \mu<\frac1{\sin(A/2)}
+Spread, thin prism :: \theta=(\mu_v-\mu_r)A
+Two thin prisms: no spread, no bend :: \frac{A'}A=-\frac{\mu_v-\mu_r}{\mu_v'-\mu_r'},\quad \frac{A'}A=-\frac{\mu-1}{\mu'-1}
+Compound, near point :: m=\frac{v_o}{u_o}\left(1+\frac D{f_e}\right)
+Telescope, near point :: m=\frac{f_o}{f_e}\left(1+\frac{f_e}D\right)
+Land telescope :: L=f_o+4f+f_e
+Eye: short sight, long sight :: P=-\frac1{d_{far}},\quad P=\frac1{0.25}-\frac1{d_{near}}
 
 # physics-wave-optics
 ## Interference
@@ -655,6 +1158,28 @@ Microscope resolving power :: \frac1d=\frac{2\mu\sin\theta}{1.22\lambda}
 ## Polarisation
 *Malus :: I=I_0\cos^2\theta || First sheet halves ordinary light
 Brewster :: \tan i_p=\mu,\quad i_p+r=90^\circ
+## More on interference
+Phase, path, time :: \phi=\frac{2\pi}\lambda\Delta x=\frac{2\pi}T\Delta t
+Amplitude :: A=\sqrt{a_1^2+a_2^2+2a_1a_2\cos\phi}
+Intensity and slit width :: \frac{I_1}{I_2}=\frac{w_1}{w_2}=\frac{a_1^2}{a_2^2}
+Visibility :: V=\frac{I_{max}-I_{min}}{I_{max}+I_{min}}=\frac{2\sqrt{I_1I_2}}{I_1+I_2}
+Independent sources :: I=I_1+I_2
+Intensity at $y$ :: I=I_{max}\cos^2\frac{\pi dy}{\lambda D}
+Fringes shifted by a sheet :: n=\frac{(\mu-1)t}\lambda
+Biprism :: \beta=\frac{\lambda D}{2a(\mu-1)\alpha},\quad d=\sqrt{d_1d_2}
+Lloyd's mirror :: \text{centre is dark}
+Thin film, reflected dark :: 2\mu t\cos r=n\lambda
+Newton's rings, dark, bright :: r_n=\sqrt{n\lambda R},\quad r_n=\sqrt{(n-\tfrac12)\lambda R}
+Number of fringes :: n_{max}=\left[\frac d\lambda\right]
+## More on diffraction and polarisation
+Single slit, bright :: a\sin\theta=(2n+1)\frac\lambda2
+Intensity :: I=I_0\left(\frac{\sin\beta}\beta\right)^2,\quad \beta=\frac{\pi a\sin\theta}\lambda
+Grating :: (a+b)\sin\theta=n\lambda
+Fringes inside the centre band :: \frac{2d}a-1
+Ordinary light through two sheets :: I=\tfrac12I_0\cos^2\theta
+Three sheets, outer two crossed :: I=\tfrac18I_0\sin^22\theta
+Degree of polarisation :: \frac{I_{max}-I_{min}}{I_{max}+I_{min}}
+Doppler for light :: \frac{\Delta\lambda}\lambda=\frac vc
 
 # physics-dual-nature-of-matter
 ## Photon
@@ -675,6 +1200,21 @@ Charge through $V$ volts :: \lambda=\frac{h}{\sqrt{2mqV}}
 Gas molecule, slow neutron :: \lambda=\frac{h}{\sqrt{3mkT}}
 Davisson–Germer :: 2d\sin\theta=n\lambda || 54 V electrons: 1.67 Å
 Uncertainty :: \Delta x\,\Delta p\ge\frac{h}{4\pi}
+## More results
+Photon :: \text{rest mass }0,\quad m=\frac h{c\lambda}
+Intensity and photons :: I=\frac{nh\nu}{A},\quad n=5\times10^{24}P\lambda
+Current at most :: I=\eta\,n\,e
+Greatest speed :: v=\sqrt{\frac{2(h\nu-\phi)}m}
+In wavelengths :: eV_0=hc\left(\frac1\lambda-\frac1{\lambda_0}\right)
+Two lights on one metal :: h=\frac{e(V_1-V_2)}{\nu_1-\nu_2}
+Proton, deuteron, alpha through $V$ :: \frac{0.286}{\sqrt V},\ \frac{0.202}{\sqrt V},\ \frac{0.101}{\sqrt V}\ \text Å
+Neutron, energy in eV :: \lambda=\frac{0.286}{\sqrt E}\ \text Å
+Electron in orbit :: 2\pi r=n\lambda
+Same $\lambda$: photon, electron :: \frac{E_{ph}}{K_e}=\frac{2mc\lambda}h
+Specific charge (Thomson) :: \frac em=\frac{E^2}{2VB^2}=1.76\times10^{11}\ \text{C/kg}
+Millikan :: q=\frac{6\pi\eta r(v_1+v_2)}E
+Charged particle in $B$ :: \lambda=\frac h{qBr}
+Uncertainty in time :: \Delta E\,\Delta t\ge\frac h{4\pi}
 
 # physics-atomic-physics
 ## Rutherford
@@ -697,6 +1237,23 @@ Recoil of the atom :: v=\frac{h}{m\lambda}
 ## X-rays
 Shortest wavelength :: \lambda_{min}=\frac{hc}{eV}=\frac{12400}{V}\ \text{Å}
 Moseley :: \sqrt\nu=a(Z-b),\quad \frac{1}{\lambda_{K\alpha}}=\tfrac34R(Z-1)^2
+## More on Bohr
+Force balance :: \frac{mv^2}r=\frac{kZe^2}{r^2}
+Radius, formula :: r_n=\frac{n^2h^2\varepsilon_0}{\pi mZe^2}
+Frequency, current :: f\propto\frac{Z^2}{n^3},\quad I=ef
+Field at the centre, moment :: B\propto\frac{Z^3}{n^5},\quad M=\frac{neh}{4\pi m}
+Energy values, hydrogen :: -13.6,\ -3.4,\ -1.51,\ -0.85,\ -0.54\ \text{eV}
+Ionisation, excitation :: 13.6\frac{Z^2}{n^2},\quad E_{n}-E_1
+Quantum of light :: h\nu=E_2-E_1
+Moving nucleus :: \mu=\frac{mM}{m+M}:\ E\propto\mu,\ r\propto\frac1\mu
+Lines, $n_2$ to $n_1$ :: \frac{(n_2-n_1)(n_2-n_1+1)}2
+Limit of a series :: \lambda=\frac{n_1^2}{RZ^2}
+First line of a series :: \lambda=\frac{n^2(n+1)^2}{(2n+1)RZ^2}
+## More on X-rays
+K alpha energy :: E=10.2(Z-1)^2\ \text{eV}
+K, L lines :: K_\alpha:L\to K,\quad K_\beta:M\to K,\quad L_\alpha:M\to L
+Absorbing :: I=I_0e^{-\mu x},\quad x_{1/2}=\frac{0.693}\mu
+Bragg :: 2d\sin\theta=n\lambda
 
 # physics-nuclear-physics
 ## Nucleus
@@ -718,6 +1275,24 @@ Alpha energy :: K_\alpha=\frac{A-4}{A}Q
 Fission :: {}^{235}U+n\to{}^{144}Ba+{}^{89}Kr+3n || About 200 MeV
 Fusion in the sun :: 4\,{}^1H\to{}^4He+2e^++2\nu+26.7\ \text{MeV}
 - Same $Z$: isotopes. Same $A$: isobars. Same $A-Z$: isotones.
+## More results
+Density :: \rho=\frac{3m}{4\pi R_0^3}
+Per nucleon :: \frac{BE}A,\ \text{about }8\ \text{MeV, highest }8.8
+Nuclear force :: \text{short range, no care for charge, pulls beyond }0.8\ \text{fm}
+Part left after $n$ half-lives :: \frac N{N_0}=\left(\tfrac12\right)^n
+Part decayed :: 1-e^{-\lambda t};\quad \text{in one }\tau:\ 63\%
+Activity in time :: A=A_0e^{-\lambda t}
+Time between two activities :: t=\frac{1}{\lambda}\ln\frac{A_1}{A_2}
+Made at rate $R$ while it decays :: N=\frac R\lambda(1-e^{-\lambda t})
+Atoms in $m$ grams :: N=\frac mMN_A
+Daughter to parent :: t=\frac1\lambda\ln\left(1+\frac{N_D}{N_P}\right)
+Beta minus, beta plus: Q :: Q=(M_X-M_Y)c^2,\quad Q=(M_X-M_Y-2m_e)c^2
+Electron capture :: p+e^-\to n+\nu
+Gamma :: {}^A_ZX^*\to{}^A_ZX+\gamma
+Reactor :: k=\frac{\text{neutrons made}}{\text{neutrons lost}}:\ k=1\ \text{steady}
+Fuel used :: \frac{dm}{dt}=\frac P{c^2}
+Deuterium–tritium :: {}^2H+{}^3H\to{}^4He+n+17.6\ \text{MeV}
+1 rutherford :: 10^6\ \text{decays/s}
 
 # physics-semiconductors
 ## Carriers
@@ -742,6 +1317,24 @@ Gain, common emitter :: A_V=\beta\frac{R_C}{R_{in}},\quad A_P=\beta^2\frac{R_C}{
 NAND, NOR, XOR :: \overline{A\cdot B},\quad \overline{A+B},\quad A\bar B+\bar AB
 De Morgan :: \overline{A+B}=\bar A\cdot\bar B,\quad \overline{A\cdot B}=\bar A+\bar B
 ! Break the bar, change the sign | De Morgan's two laws in one line.
+## More results
+Carriers and heat :: n_i\propto T^{3/2}e^{-E_g/2kT}
+Doped n, p :: n_e\approx N_D,\ n_h=\frac{n_i^2}{N_D};\quad n_h\approx N_A,\ n_e=\frac{n_i^2}{N_A}
+Total current :: I=I_e+I_h
+Diode current :: I=I_0(e^{eV/kT}-1)
+Barrier field :: E=\frac{V_B}d
+Series circuit :: I=\frac{V-V_D}R
+Half wave, full wave rms :: \frac{V_0}2,\quad \frac{V_0}{\sqrt2}
+Ripple, efficiency: half :: 1.21,\quad 40.6\%
+Ripple, efficiency: full :: 0.48,\quad 81.2\%
+Transistor, $\alpha$ from $\beta$ :: \alpha=\frac\beta{1+\beta}
+Input, output resistance :: r_i=\frac{\Delta V_{BE}}{\Delta I_B},\quad r_o=\frac{\Delta V_{CE}}{\Delta I_C}
+ac gain :: \beta_{ac}=\frac{\Delta I_C}{\Delta I_B},\quad g_m=\frac{\Delta I_C}{\Delta V_{BE}}
+Output side :: V_{CC}=I_CR_C+V_{CE},\quad V_{BB}=I_BR_B+V_{BE}
+Oscillator :: f=\frac1{2\pi\sqrt{LC}},\quad A\beta=1
+Gate rules :: A+\bar A=1,\ A\bar A=0,\ A+AB=A,\ A+\bar AB=A+B
+XNOR :: AB+\bar A\bar B
+NAND as NOT, AND, OR :: 1,\ 2,\ 3\ \text{gates}
 
 # physics-communication-system
 ## Range
@@ -761,3 +1354,18 @@ Detector :: \frac{1}{f_c}\ll RC\ll\frac{1}{f_m}
 Critical frequency :: f_c=9\sqrt{N_{max}}
 Number of channels :: \frac{\text{total band}}{\text{band for each}}
 - Bands: speech 2.8 kHz, music 20 kHz, video 4.2 MHz, TV channel 6 MHz.
+## More results
+Side band amplitude :: \frac{\mu A_c}2
+Greatest, least amplitude :: A_c(1+\mu),\quad A_c(1-\mu)
+Current in the aerial :: I_t=I_c\sqrt{1+\frac{\mu^2}2}
+Power in the side bands :: P_{SB}=\frac{\mu^2}2P_c,\quad \frac{P_{SB}}{P_t}=\frac{\mu^2}{2+\mu^2}
+Many signals :: \mu=\sqrt{\mu_1^2+\mu_2^2+\dots}
+FM index, band :: \beta=\frac{\Delta f}{f_m},\quad BW=2(\Delta f+f_m)
+Power radiated :: P\propto\left(\frac l\lambda\right)^2
+Ionosphere :: n=\sqrt{1-\frac{81N}{f^2}}
+Highest usable frequency :: f=\frac{f_c}{\cos i}
+Skip distance :: D=2h\sqrt{\left(\frac{f}{f_c}\right)^2-1}
+Loss in a line :: dB=10\log\frac{P_2}{P_1}
+Sampling :: f_s\ge2f_m
+Satellite :: \text{three at }36000\ \text{km see almost all the earth}
+

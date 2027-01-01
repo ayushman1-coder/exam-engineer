@@ -1,731 +1,731 @@
 {
  "biology-living-world": {
-  "formulas": 5,
+  "formulas": 16,
   "tricks": 1,
   "figure": "ladder"
  },
  "biology-biological-classification": {
-  "formulas": 2,
+  "formulas": 18,
   "tricks": 2,
   "figure": "kingdoms"
  },
  "biology-plant-kingdom": {
-  "formulas": 4,
+  "formulas": 16,
   "tricks": 2,
   "figure": "alternation"
  },
  "biology-animal-kingdom": {
-  "formulas": 8,
+  "formulas": 30,
   "tricks": 1,
   "figure": "coelom"
  },
  "biology-morphology-of-flowering-plants": {
-  "formulas": 7,
+  "formulas": 27,
   "tricks": 2,
   "figure": "flower"
  },
  "biology-anatomy-of-flowering-plants": {
-  "formulas": 18,
+  "formulas": 37,
   "tricks": 1,
   "figure": "stems"
  },
  "biology-structural-organisation-in-animals": {
-  "formulas": 10,
+  "formulas": 30,
   "tricks": 2,
   "figure": "tissues"
  },
  "biology-cell-the-unit-of-life": {
-  "formulas": 14,
+  "formulas": 32,
   "tricks": 1,
   "figure": "cell2"
  },
  "biology-biomolecules": {
-  "formulas": 22,
+  "formulas": 42,
   "tricks": 2,
   "figure": "helix"
  },
  "biology-cell-cycle-and-cell-division": {
-  "formulas": 13,
+  "formulas": 28,
   "tricks": 2,
   "figure": "cycle"
  },
  "biology-transport-in-plants": {
-  "formulas": 15,
+  "formulas": 30,
   "tricks": 1,
   "figure": "osmosis"
  },
  "biology-mineral-nutrition": {
-  "formulas": 10,
+  "formulas": 22,
   "tricks": 1,
   "figure": "leafdef"
  },
  "biology-photosynthesis-in-higher-plants": {
-  "formulas": 20,
+  "formulas": 36,
   "tricks": 1,
   "figure": "zscheme"
  },
  "biology-respiration-in-plants": {
-  "formulas": 15,
+  "formulas": 28,
   "tricks": 1,
   "figure": "respire"
  },
  "biology-plant-growth-and-development": {
-  "formulas": 12,
+  "formulas": 30,
   "tricks": 1,
   "figure": "sigmoid"
  },
  "biology-digestion-and-absorption": {
-  "formulas": 14,
+  "formulas": 26,
   "tricks": 1,
   "figure": "gut"
  },
  "biology-breathing-and-exchange-of-gases": {
-  "formulas": 16,
+  "formulas": 33,
   "tricks": 1,
   "figure": "spiro"
  },
  "biology-body-fluids-and-circulation": {
-  "formulas": 20,
+  "formulas": 37,
   "tricks": 2,
   "figure": "ecg"
  },
  "biology-excretory-products-and-their-elimination": {
-  "formulas": 12,
+  "formulas": 29,
   "tricks": 1,
   "figure": "nephron"
  },
  "biology-locomotion-and-movement": {
-  "formulas": 13,
+  "formulas": 30,
   "tricks": 2,
   "figure": "sarcomere"
  },
  "biology-neural-control-and-coordination": {
-  "formulas": 11,
+  "formulas": 34,
   "tricks": 3,
   "figure": "actionpot"
  },
  "biology-chemical-coordination-and-integration": {
-  "formulas": 13,
+  "formulas": 31,
   "tricks": 2,
   "figure": "glands"
  },
  "biology-sexual-reproduction-in-flowering-plants": {
-  "formulas": 13,
+  "formulas": 32,
   "tricks": 1,
   "figure": "embryosac"
  },
  "biology-human-reproduction": {
-  "formulas": 19,
+  "formulas": 37,
   "tricks": 1,
   "figure": "menses"
  },
  "biology-reproductive-health": {
-  "formulas": 17,
+  "formulas": 30,
   "tricks": 2,
   "figure": "shield"
  },
  "biology-principles-of-inheritance-and-variation": {
-  "formulas": 21,
+  "formulas": 45,
   "tricks": 2,
   "figure": "punnett"
  },
  "biology-molecular-basis-of-inheritance": {
-  "formulas": 23,
+  "formulas": 50,
   "tricks": 2,
   "figure": "helix"
  },
  "biology-evolution": {
-  "formulas": 13,
+  "formulas": 30,
   "tricks": 2,
   "figure": "limbs"
  },
  "biology-human-health-and-disease": {
-  "formulas": 11,
+  "formulas": 29,
   "tricks": 2,
   "figure": "antibody"
  },
  "biology-strategies-for-enhancement-in-food-production": {
-  "formulas": 14,
+  "formulas": 32,
   "tricks": 1,
   "figure": "breed"
  },
  "biology-microbes-in-human-welfare": {
-  "formulas": 16,
+  "formulas": 30,
   "tricks": 1,
   "figure": "flask"
  },
  "biology-biotechnology-principles-and-processes": {
-  "formulas": 22,
+  "formulas": 40,
   "tricks": 1,
   "figure": "plasmid"
  },
  "biology-biotechnology-and-its-applications": {
-  "formulas": 13,
+  "formulas": 25,
   "tricks": 1,
   "figure": "insulin"
  },
  "biology-organisms-and-populations": {
-  "formulas": 12,
+  "formulas": 30,
   "tricks": 1,
   "figure": "jands"
  },
  "biology-ecosystem": {
-  "formulas": 14,
+  "formulas": 32,
   "tricks": 2,
   "figure": "pyramid"
  },
  "biology-biodiversity-and-conservation": {
-  "formulas": 20,
+  "formulas": 34,
   "tricks": 1,
   "figure": "speciesarea"
  },
  "biology-environmental-issues": {
-  "formulas": 14,
+  "formulas": 33,
   "tricks": 1,
   "figure": "biomag"
  },
  "biology-cells-and-tissues": {
-  "formulas": 17,
+  "formulas": 33,
   "tricks": 2,
   "figure": "cell2"
  },
  "biology-plants": {
-  "formulas": 14,
+  "formulas": 28,
   "tricks": 2,
   "figure": "leafwork"
  },
  "biology-animals": {
-  "formulas": 7,
+  "formulas": 21,
   "tricks": 2,
   "figure": "hearts"
  },
  "biology-human-body": {
-  "formulas": 24,
+  "formulas": 44,
   "tricks": 1,
   "figure": "hearts4"
  },
  "biology-heredity": {
-  "formulas": 21,
+  "formulas": 34,
   "tricks": 1,
   "figure": "punnett"
  },
  "biology-nutrition-and-health": {
-  "formulas": 13,
+  "formulas": 24,
   "tricks": 2,
   "figure": "plate"
  },
  "chemistry-some-basic-concepts-of-chemistry": {
-  "formulas": 20,
+  "formulas": 39,
   "tricks": 0,
   "figure": "mole"
  },
  "chemistry-structure-of-atom": {
-  "formulas": 22,
+  "formulas": 53,
   "tricks": 1,
   "figure": "aufbau"
  },
  "chemistry-classification-of-elements-and-periodicity-in-properties": {
-  "formulas": 12,
+  "formulas": 35,
   "tricks": 9,
   "figure": "trends"
  },
  "chemistry-chemical-bonding-and-molecular-structure": {
-  "formulas": 12,
+  "formulas": 44,
   "tricks": 0,
   "figure": "vsepr"
  },
  "chemistry-states-of-matter": {
-  "formulas": 19,
+  "formulas": 48,
   "tricks": 0,
   "figure": "isotherm"
  },
  "chemistry-thermodynamics": {
-  "formulas": 21,
+  "formulas": 54,
   "tricks": 0,
   "figure": "hess"
  },
  "chemistry-chemical-equilibrium": {
-  "formulas": 17,
+  "formulas": 38,
   "tricks": 1,
   "figure": "quotient"
  },
  "chemistry-ionic-equilibrium": {
-  "formulas": 23,
+  "formulas": 53,
   "tricks": 0,
   "figure": "buffer"
  },
  "chemistry-redox-reactions": {
-  "formulas": 19,
+  "formulas": 41,
   "tricks": 1,
   "figure": "redox"
  },
  "chemistry-solid-state": {
-  "formulas": 22,
+  "formulas": 58,
   "tricks": 1,
   "figure": "cells"
  },
  "chemistry-solutions": {
-  "formulas": 12,
+  "formulas": 31,
   "tricks": 0,
   "figure": "raoult"
  },
  "chemistry-electrochemistry": {
-  "formulas": 20,
+  "formulas": 54,
   "tricks": 1,
   "figure": "cell"
  },
  "chemistry-chemical-kinetics": {
-  "formulas": 21,
+  "formulas": 50,
   "tricks": 0,
   "figure": "orders"
  },
  "chemistry-surface-chemistry": {
-  "formulas": 7,
+  "formulas": 32,
   "tricks": 1,
   "figure": "freundlich"
  },
  "chemistry-general-principles-and-processes-of-isolation-of-metals": {
-  "formulas": 11,
+  "formulas": 32,
   "tricks": 2,
   "figure": "ellingham"
  },
  "chemistry-hydrogen": {
-  "formulas": 19,
+  "formulas": 45,
   "tricks": 1,
   "figure": "peroxide"
  },
  "chemistry-s-block-elements": {
-  "formulas": 11,
+  "formulas": 42,
   "tricks": 4,
   "figure": "flames"
  },
  "chemistry-p-block-elements-group-13-14": {
-  "formulas": 18,
+  "formulas": 54,
   "tricks": 2,
   "figure": "diborane"
  },
  "chemistry-p-block-elements-group-15-16-17-18": {
-  "formulas": 31,
+  "formulas": 91,
   "tricks": 4,
   "figure": "oxoacids"
  },
  "chemistry-d-and-f-block-elements": {
-  "formulas": 9,
+  "formulas": 42,
   "tricks": 2,
   "figure": "moment"
  },
  "chemistry-coordination-compounds": {
-  "formulas": 10,
+  "formulas": 41,
   "tricks": 1,
   "figure": "cft"
  },
  "chemistry-environmental-chemistry": {
-  "formulas": 12,
+  "formulas": 34,
   "tricks": 1,
   "figure": "smog"
  },
  "chemistry-general-organic-chemistry": {
-  "formulas": 20,
+  "formulas": 55,
   "tricks": 3,
   "figure": "stability"
  },
  "chemistry-hydrocarbons": {
-  "formulas": 20,
+  "formulas": 66,
   "tricks": 2,
   "figure": "newman"
  },
  "chemistry-haloalkanes-and-haloarenes": {
-  "formulas": 27,
+  "formulas": 62,
   "tricks": 1,
   "figure": "sn2"
  },
  "chemistry-alcohols-phenols-and-ethers": {
-  "formulas": 23,
+  "formulas": 61,
   "tricks": 2,
   "figure": "phenol"
  },
  "chemistry-aldehydes-and-ketones": {
-  "formulas": 16,
+  "formulas": 52,
   "tricks": 3,
   "figure": "carbonyl"
  },
  "chemistry-carboxylic-acid-derivatives": {
-  "formulas": 20,
+  "formulas": 51,
   "tricks": 1,
   "figure": "acylorder"
  },
  "chemistry-amines": {
-  "formulas": 20,
+  "formulas": 49,
   "tricks": 2,
   "figure": "aminebase"
  },
  "chemistry-biomolecules": {
-  "formulas": 9,
+  "formulas": 39,
   "tricks": 3,
   "figure": "glucose"
  },
  "chemistry-polymers": {
-  "formulas": 15,
+  "formulas": 32,
   "tricks": 2,
   "figure": "chain"
  },
  "chemistry-chemistry-in-everyday-life": {
-  "formulas": 6,
+  "formulas": 26,
   "tricks": 1,
   "figure": "pill"
  },
  "chemistry-practical-chemistry": {
-  "formulas": 12,
+  "formulas": 43,
   "tricks": 1,
   "figure": "groups"
  },
  "chemistry-nuclear-chemistry": {
-  "formulas": 18,
+  "formulas": 44,
   "tricks": 1,
   "figure": "becurve"
  },
  "mathematics-basic-of-mathematics": {
-  "formulas": 23,
+  "formulas": 49,
   "tricks": 0,
   "figure": "log"
  },
  "mathematics-sets-and-relations": {
-  "formulas": 22,
+  "formulas": 42,
   "tricks": 1,
   "figure": "venn"
  },
  "mathematics-functions": {
-  "formulas": 26,
+  "formulas": 52,
   "tricks": 0,
   "figure": "mapping"
  },
  "mathematics-quadratic-equation": {
-  "formulas": 22,
+  "formulas": 45,
   "tricks": 0,
   "figure": "parabola"
  },
  "mathematics-complex-number": {
-  "formulas": 27,
+  "formulas": 67,
   "tricks": 0,
   "figure": "argand"
  },
  "mathematics-sequences-and-series": {
-  "formulas": 30,
+  "formulas": 62,
   "tricks": 0,
   "figure": "gp"
  },
  "mathematics-permutation-combination": {
-  "formulas": 25,
+  "formulas": 59,
   "tricks": 1,
   "figure": "gaps"
  },
  "mathematics-binomial-theorem": {
-  "formulas": 22,
+  "formulas": 49,
   "tricks": 0,
   "figure": "pascal"
  },
  "mathematics-matrices": {
-  "formulas": 23,
+  "formulas": 47,
   "tricks": 1,
   "figure": "rowcol"
  },
  "mathematics-determinants": {
-  "formulas": 20,
+  "formulas": 41,
   "tricks": 0,
   "figure": "signs"
  },
  "mathematics-trigonometric-ratios-identities": {
-  "formulas": 27,
+  "formulas": 66,
   "tricks": 2,
   "figure": "astc"
  },
  "mathematics-trigonometric-equations": {
-  "formulas": 18,
+  "formulas": 34,
   "tricks": 0,
   "figure": "sineq"
  },
  "mathematics-inverse-trigonometric-functions": {
-  "formulas": 18,
+  "formulas": 41,
   "tricks": 1,
   "figure": "arctan"
  },
  "mathematics-properties-of-triangles": {
-  "formulas": 24,
+  "formulas": 53,
   "tricks": 0,
   "figure": "triangle"
  },
  "mathematics-heights-and-distances": {
-  "formulas": 15,
+  "formulas": 26,
   "tricks": 1,
   "figure": "tower"
  },
  "mathematics-straight-lines": {
-  "formulas": 25,
+  "formulas": 53,
   "tricks": 0,
   "figure": "euler"
  },
  "mathematics-circle": {
-  "formulas": 26,
+  "formulas": 53,
   "tricks": 0,
   "figure": "tangent"
  },
  "mathematics-parabola": {
-  "formulas": 25,
+  "formulas": 56,
   "tricks": 0,
   "figure": "parabola2"
  },
  "mathematics-ellipse": {
-  "formulas": 23,
+  "formulas": 49,
   "tricks": 0,
   "figure": "ellipse2"
  },
  "mathematics-hyperbola": {
-  "formulas": 23,
+  "formulas": 52,
   "tricks": 1,
   "figure": "hyperbola2"
  },
  "mathematics-limits": {
-  "formulas": 22,
+  "formulas": 56,
   "tricks": 0,
   "figure": "limit"
  },
  "mathematics-continuity-and-differentiability": {
-  "formulas": 16,
+  "formulas": 35,
   "tricks": 1,
   "figure": "corner"
  },
  "mathematics-differentiation": {
-  "formulas": 28,
+  "formulas": 53,
   "tricks": 1,
   "figure": "secant"
  },
  "mathematics-application-of-derivatives": {
-  "formulas": 29,
+  "formulas": 64,
   "tricks": 1,
   "figure": "maxmin"
  },
  "mathematics-indefinite-integration": {
-  "formulas": 22,
+  "formulas": 54,
   "tricks": 1,
   "figure": "tri"
  },
  "mathematics-definite-integration": {
-  "formulas": 21,
+  "formulas": 50,
   "tricks": 1,
   "figure": "evenodd"
  },
  "mathematics-area-under-curves": {
-  "formulas": 21,
+  "formulas": 39,
   "tricks": 0,
   "figure": "area"
  },
  "mathematics-differential-equations": {
-  "formulas": 20,
+  "formulas": 46,
   "tricks": 1,
   "figure": "family"
  },
  "mathematics-vector-algebra": {
-  "formulas": 19,
+  "formulas": 48,
   "tricks": 1,
   "figure": "cross"
  },
  "mathematics-three-dimensional-geometry": {
-  "formulas": 23,
+  "formulas": 56,
   "tricks": 0,
   "figure": "skew"
  },
  "mathematics-probability": {
-  "formulas": 23,
+  "formulas": 55,
   "tricks": 1,
   "figure": "tree"
  },
  "mathematics-statistics": {
-  "formulas": 21,
+  "formulas": 50,
   "tricks": 1,
   "figure": "bell"
  },
  "mathematics-mathematical-induction": {
-  "formulas": 20,
+  "formulas": 39,
   "tricks": 1,
   "figure": "domino"
  },
  "mathematics-mathematical-reasoning": {
-  "formulas": 19,
+  "formulas": 38,
   "tricks": 1,
   "figure": "truth"
  },
  "mathematics-number-systems": {
-  "formulas": 19,
+  "formulas": 42,
   "tricks": 1,
   "figure": "hcf"
  },
  "mathematics-linear-programming": {
-  "formulas": 9,
+  "formulas": 22,
   "tricks": 1,
   "figure": "lpp"
  },
  "physics-units-and-dimensions": {
-  "formulas": 21,
+  "formulas": 40,
   "tricks": 0,
   "figure": "vernier"
  },
  "physics-experimental-physics": {
-  "formulas": 18,
+  "formulas": 29,
   "tricks": 0,
   "figure": "vernier"
  },
  "physics-mathematics-in-physics": {
-  "formulas": 22,
+  "formulas": 42,
   "tricks": 0,
   "figure": "vecadd"
  },
  "physics-motion-in-one-dimension": {
-  "formulas": 23,
+  "formulas": 38,
   "tricks": 0,
   "figure": "vt"
  },
  "physics-motion-in-two-dimensions": {
-  "formulas": 20,
+  "formulas": 38,
   "tricks": 0,
   "figure": "projectile"
  },
  "physics-laws-of-motion": {
-  "formulas": 22,
+  "formulas": 43,
   "tricks": 0,
   "figure": "atwood"
  },
  "physics-circular-motion": {
-  "formulas": 21,
+  "formulas": 39,
   "tricks": 0,
   "figure": "vertical"
  },
  "physics-work-power-energy": {
-  "formulas": 18,
+  "formulas": 35,
   "tricks": 0,
   "figure": "well"
  },
  "physics-center-of-mass-momentum-and-collision": {
-  "formulas": 22,
+  "formulas": 39,
   "tricks": 0,
   "figure": "cmshapes"
  },
  "physics-rotational-motion": {
-  "formulas": 27,
+  "formulas": 57,
   "tricks": 1,
   "figure": "inertia"
  },
  "physics-gravitation": {
-  "formulas": 21,
+  "formulas": 47,
   "tricks": 0,
   "figure": "gvsr"
  },
  "physics-mechanical-properties-of-solids": {
-  "formulas": 16,
+  "formulas": 32,
   "tricks": 0,
   "figure": "stress"
  },
  "physics-mechanical-properties-of-fluids": {
-  "formulas": 23,
+  "formulas": 50,
   "tricks": 0,
   "figure": "efflux"
  },
  "physics-thermal-properties-of-matter": {
-  "formulas": 25,
+  "formulas": 51,
   "tricks": 0,
   "figure": "heating"
  },
  "physics-kinetic-theory-of-gases": {
-  "formulas": 17,
+  "formulas": 39,
   "tricks": 1,
   "figure": "maxwell"
  },
  "physics-thermodynamics": {
-  "formulas": 22,
+  "formulas": 39,
   "tricks": 0,
   "figure": "pv"
  },
  "physics-oscillations": {
-  "formulas": 27,
+  "formulas": 54,
   "tricks": 0,
   "figure": "shmenergy"
  },
  "physics-waves-and-sound": {
-  "formulas": 21,
+  "formulas": 52,
   "tricks": 1,
   "figure": "standing"
  },
  "physics-electrostatics": {
-  "formulas": 25,
+  "formulas": 60,
   "tricks": 0,
   "figure": "esphere"
  },
  "physics-capacitance": {
-  "formulas": 23,
+  "formulas": 46,
   "tricks": 0,
   "figure": "caps"
  },
  "physics-current-electricity": {
-  "formulas": 31,
+  "formulas": 57,
   "tricks": 1,
   "figure": "bridge"
  },
  "physics-magnetic-effects-of-current": {
-  "formulas": 24,
+  "formulas": 51,
   "tricks": 0,
   "figure": "righthand"
  },
  "physics-magnetic-properties-of-matter": {
-  "formulas": 19,
+  "formulas": 34,
   "tricks": 0,
   "figure": "hyst"
  },
  "physics-electromagnetic-induction": {
-  "formulas": 24,
+  "formulas": 43,
   "tricks": 0,
   "figure": "rod"
  },
  "physics-alternating-current": {
-  "formulas": 21,
+  "formulas": 43,
   "tricks": 1,
   "figure": "phasor"
  },
  "physics-electromagnetic-waves": {
-  "formulas": 13,
+  "formulas": 25,
   "tricks": 1,
   "figure": "emwave"
  },
  "physics-ray-optics": {
-  "formulas": 33,
+  "formulas": 67,
   "tricks": 1,
   "figure": "lens"
  },
  "physics-wave-optics": {
-  "formulas": 22,
+  "formulas": 45,
   "tricks": 0,
   "figure": "ydse"
  },
  "physics-dual-nature-of-matter": {
-  "formulas": 14,
+  "formulas": 30,
   "tricks": 0,
   "figure": "photo"
  },
  "physics-atomic-physics": {
-  "formulas": 17,
+  "formulas": 38,
   "tricks": 1,
   "figure": "levels"
  },
  "physics-nuclear-physics": {
-  "formulas": 20,
+  "formulas": 39,
   "tricks": 0,
   "figure": "becurve"
  },
  "physics-semiconductors": {
-  "formulas": 25,
+  "formulas": 50,
   "tricks": 1,
   "figure": "diode"
  },
  "physics-communication-system": {
-  "formulas": 12,
+  "formulas": 28,
   "tricks": 0,
   "figure": "am"
  }
