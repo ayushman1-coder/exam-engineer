@@ -476,11 +476,16 @@ export default function AttemptClient() {
           ? PALETTE_COLORS.not_answered!
           : PALETTE_COLORS.not_visited!
       : PALETTE_COLORS[x.status] || PALETTE_COLORS.not_visited!;
+  // Review marks stay visible once the test is submitted.
+  const isFlagged = (x: AttemptQuestion) => Boolean(isTest && submitted && /marked/.test(x.status || ""));
+  const flagged = questions.filter(isFlagged);
+  const flaggedAnswered = flagged.filter(isDone).length;
   const legend = showsMarks
     ? [
         { colour: PALETTE_COLORS.answered!, label: "Correct" },
         { colour: PALETTE_COLORS.not_answered!, label: "Incorrect" },
         { colour: PALETTE_COLORS.not_visited!, label: submitted ? "Not attempted" : "Not checked yet" },
+        ...(flagged.length ? [{ colour: "", label: "Marked for review", flag: true }] : []),
       ]
     : PALETTE_LEGEND.map((row) => ({ colour: PALETTE_COLORS[row.status]!, label: row.label }));
 
@@ -489,6 +494,11 @@ export default function AttemptClient() {
       <p className="font-semibold">
         {doneCount} of {questions.length} {isPractice ? "checked" : "answered"}
       </p>
+      {flagged.length ? (
+        <p className="text-sm text-muted">
+          {flagged.length} marked for review: {flaggedAnswered} answered, {flagged.length - flaggedAnswered} not answered
+        </p>
+      ) : null}
       <PaletteLegend rows={legend} />
       <QuestionPalette
         onPick={(key) => go(Number(key))}
@@ -500,6 +510,7 @@ export default function AttemptClient() {
             name: `Question ${x.position}`,
             colour: colourOf(x),
             current: x.position === current.position,
+            flagged: isFlagged(x),
           })),
         }))}
       />

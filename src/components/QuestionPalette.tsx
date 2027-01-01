@@ -20,7 +20,7 @@ export const PALETTE_LEGEND: Array<{ status: string; label: string }> = [
 
 export type PaletteGroup = {
   label?: string;
-  items: Array<{ key: string; text: string | number; name: string; colour: string; current: boolean }>;
+  items: Array<{ key: string; text: string | number; name: string; colour: string; current: boolean; flagged?: boolean }>;
 };
 
 /** Every question as a bubble, coloured by its state. */
@@ -35,11 +35,12 @@ export function QuestionPalette({ groups, onPick }: { groups: PaletteGroup[]; on
               <button
                 key={item.key}
                 type="button"
-                aria-label={item.name}
+                aria-label={item.flagged ? `${item.name}, marked for review` : item.name}
                 aria-current={item.current ? "true" : undefined}
                 onClick={() => onPick(item.key)}
-                className="flex h-11 items-center justify-center rounded-full"
+                className="relative flex h-11 items-center justify-center rounded-full"
               >
+                {item.flagged ? <ReviewFlag className="absolute right-0 top-0" /> : null}
                 <span
                   className={clsx(
                     "flex size-9 items-center justify-center rounded-full text-sm font-bold tabular-nums transition-transform",
@@ -59,12 +60,27 @@ export function QuestionPalette({ groups, onPick }: { groups: PaletteGroup[]; on
   );
 }
 
-export function PaletteLegend({ rows }: { rows: Array<{ colour: string; label: string }> }) {
+/** The mark a question keeps after the test is submitted, when it was marked for review. */
+export function ReviewFlag({ className }: { className?: string }) {
+  return (
+    <span
+      aria-hidden
+      className={clsx("z-10 size-3.5 rounded-full border-2 border-[var(--color-elevated,white)]", className)}
+      style={{ background: "var(--palette-marked)" }}
+    />
+  );
+}
+
+export function PaletteLegend({ rows }: { rows: Array<{ colour: string; label: string; flag?: boolean }> }) {
   return (
     <ul className="grid grid-cols-2 gap-x-4 gap-y-1.5 text-sm">
       {rows.map((row) => (
         <li key={row.label} className="flex items-center gap-2">
-          <span aria-hidden className="size-3 shrink-0 rounded-full" style={{ background: row.colour }} />
+          {row.flag ? (
+            <ReviewFlag className="shrink-0" />
+          ) : (
+            <span aria-hidden className="size-3 shrink-0 rounded-full" style={{ background: row.colour }} />
+          )}
           {row.label}
         </li>
       ))}
