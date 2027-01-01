@@ -41,7 +41,7 @@ export default async function Page({ params }: Props) {
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_21rem]">
         <PaperChapterSetup exam="nda" id={info.id} title={info.name} questions={info.questions} groups={groups} minutesEach={info.subject === "mathematics" ? 1.25 : 1} />
         <div className="space-y-6">
-          <SheetLink id={info.id} />
+          <SheetLink id={info.id} exam="nda" />
           <YearTally rows={groups} />
         </div>
       </div>

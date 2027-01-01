@@ -47,7 +47,7 @@ export default async function Page({ params }: Props) {
             .map((year) => ({ label: year, questions: yearCounts[year]! }))}
         />
         <div className="space-y-6">
-          <SheetLink id={info.id} />
+          <SheetLink id={info.id} exam="neet" />
           <YearTally rows={Object.entries(yearCounts).map(([label, questions]) => ({ label, questions }))} />
         </div>
       </div>

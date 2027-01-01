@@ -37,7 +37,7 @@ export default function AdvancedChaptersPage() {
           questions: c.questions,
           recent: YEARS.map((y) => idsOf.get(c.id)?.filter((id) => id.startsWith(`${y}_`)).length || 0),
           href: `/advanced/chapters/${c.id}/practice`,
-          sheet: sheetKey(c.id) ? `/formulas/${sheetKey(c.id)}` : undefined,
+          sheet: sheetKey(c.id) ? `/formulas/${sheetKey(c.id)}?exam=advanced` : undefined,
         }))}
       />
     </div>
