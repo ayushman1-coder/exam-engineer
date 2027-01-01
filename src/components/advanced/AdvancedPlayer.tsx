@@ -10,7 +10,7 @@ import { ReportLink } from "@/components/ReportLink";
 import { QuestionTime, ResultSummary, typicalSeconds, type ResultItem } from "@/components/ResultSummary";
 import { ExamFrame, SubjectButtons, useArrowKeys } from "@/components/ExamFrame";
 import { AdvancedQuestionView } from "./AdvancedQuestionView";
-import { PALETTE_COLORS, PALETTE_LEGEND, PaletteLegend, QuestionPalette } from "@/components/QuestionPalette";
+import { PALETTE_COLORS, PALETTE_LEGEND, PaletteLegend, QuestionPalette, ReviewFlag } from "@/components/QuestionPalette";
 import { Timer } from "@/components/Timer";
 import { Dialog } from "@/components/ui/Dialog";
 import { Loading } from "@/components/ui/Loading";
@@ -488,6 +488,9 @@ export function AdvancedPlayer({
       ? { ...basePassage, text: raw?.hi?.passage || basePassage.textHi! }
       : basePassage;
   const written = q.type === "descriptive";
+  // Review marks stay visible after the test is submitted.
+  const flaggedIds = isTest && submitted ? paper.questions.filter((x) => test?.marked[x.id]).map((x) => x.id) : [];
+  const flaggedAnswered = flaggedIds.filter((x) => isAnswered(responses[x])).length;
   const legend =
     isTest && !submitted
       ? PALETTE_LEGEND.map((row) => ({ colour: PALETTE_COLORS[row.status]!, label: row.label }))
@@ -497,6 +500,7 @@ export function AdvancedPlayer({
           { colour: OUTCOME_COLORS.incorrect, label: "Incorrect" },
           { colour: OUTCOME_COLORS.cancelled, label: "Cancelled" },
           { colour: OUTCOME_COLORS.unattempted, label: isTest ? "Not attempted" : "Not checked yet" },
+          ...(isTest && flaggedIds.length ? [{ colour: "", label: "Marked for review", flag: true }] : []),
         ];
 
   const palette = (
@@ -506,6 +510,11 @@ export function AdvancedPlayer({
           ? `${answeredCount} of ${paper.questions.length} answered`
           : `${checkedCount} of ${paper.questions.length} checked`}
       </p>
+      {flaggedIds.length ? (
+        <p className="text-sm text-muted">
+          {flaggedIds.length} marked for review: {flaggedAnswered} answered, {flaggedIds.length - flaggedAnswered} not answered
+        </p>
+      ) : null}
       <PaletteLegend rows={legend} />
       <QuestionPalette
         onPick={(key) => {
@@ -527,6 +536,7 @@ export function AdvancedPlayer({
               name: chapter ? `Question ${n}` : `${label(subject)} question ${n}`,
               colour: colour(x.id),
               current: !summary && i === index,
+              flagged: isTest && submitted && Boolean(test?.marked[x.id]),
             };
           }),
         }))}
@@ -752,6 +762,12 @@ export function AdvancedPlayer({
             typical={analysis ? typicalSeconds(items, times, q.subject) : undefined}
             stats={stats?.[q.id]}
           />
+        ) : null}
+        {analysis && test?.marked[q.id] ? (
+          <p className="flex items-center gap-2 text-sm font-medium">
+            <ReviewFlag />
+            You marked this question for review{isAnswered(responses[q.id]) ? " and answered it" : " and left it unanswered"}.
+          </p>
         ) : null}
         {summary ? null : shown.length ? (
           <AdvancedQuestionView
