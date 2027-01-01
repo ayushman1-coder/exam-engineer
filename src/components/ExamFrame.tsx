@@ -158,7 +158,7 @@ export function SubjectButtons({
       <div className="flex min-w-max gap-2">
         {items.map((s) => (
           <button key={s.key} type="button" data-tone={s.key.toLowerCase()} aria-pressed={s.active} className="chip" onClick={() => onPick(s.key)}>
-            {s.label} <span className="opacity-75">{s.count}</span>
+            {s.label} <span className="opacity-90">{s.count}</span>
           </button>
         ))}
       </div>

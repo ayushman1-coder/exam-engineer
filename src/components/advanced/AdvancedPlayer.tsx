@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { BookmarkButton } from "@/components/BookmarkButton";
+import { ReportLink } from "@/components/ReportLink";
 import { ScoreBoard } from "@/components/ScoreBoard";
 import { ExamFrame, SubjectButtons, useArrowKeys } from "@/components/ExamFrame";
 import { AdvancedQuestionView } from "./AdvancedQuestionView";
@@ -676,7 +677,12 @@ export function AdvancedPlayer({
             result={result}
             number={renumber ? index + 1 : undefined}
             source={source}
-            tools={<BookmarkButton on={bookmarked} onToggle={toggleBookmark} />}
+            tools={
+              <>
+                <BookmarkButton on={bookmarked} onToggle={toggleBookmark} />
+                <ReportLink questionId={q.id} where={source || `${paper.title}, question ${q.number}`} />
+              </>
+            }
           />
         ) : (
           <div className="panel rounded-xl p-5">

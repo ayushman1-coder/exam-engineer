@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { CONTACT_EMAIL } from "@/lib/contact";
 import { Dialog } from "./ui/Dialog";
 
 const CATEGORIES = [
@@ -41,7 +42,7 @@ export function ReportDialog({
           details: details.trim() || null,
         }),
       });
-      if (!res.ok) throw new Error("The report was not sent. Reports are not available right now.");
+      if (!res.ok) throw new Error("The report could not be sent from this page.");
       onSubmitted?.();
       onClose();
       setDetails("");
@@ -51,6 +52,11 @@ export function ReportDialog({
       setBusy(false);
     }
   }
+
+  // The same report as an email, for when the site cannot store it.
+  const mailLink = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Report: ${category} (question ${questionId})`)}&body=${encodeURIComponent(
+    `Question: ${questionId}\nProblem: ${category}\n\n${details.trim()}`,
+  )}`;
 
   return (
     <Dialog open={open} onClose={onClose} title="Report this question">
@@ -78,7 +84,14 @@ export function ReportDialog({
             placeholder="Describe what looks wrong…"
           />
         </label>
-        {error ? <p className="mt-2 text-sm text-danger">{error}</p> : null}
+        {error ? (
+          <p className="mt-2 text-sm text-danger" role="alert">
+            {error}{" "}
+            <a className="font-semibold underline" href={mailLink}>
+              Send it by email instead
+            </a>
+          </p>
+        ) : null}
         <div className="mt-6 flex justify-end gap-2">
           <button type="button" className="btn btn-ghost" onClick={onClose} disabled={busy}>
             Cancel
