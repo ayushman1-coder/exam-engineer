@@ -37,7 +37,7 @@ Each finished test writes one row for each question that was opened. The browser
 
 ## Release
 
-1. Test the change with `npm run preview`, then `npm test` in a second terminal.
+1. Create the local table once with `npx wrangler d1 migrations apply question-stats --local`, then test the change with `npm run preview`, then `npm test` in a second terminal.
 2. Open a pull request. `main` accepts it only when the `checks` and `security-tests` jobs pass.
 3. Merge. Cloudflare builds and deploys the new version.
 
