@@ -29,22 +29,25 @@ export function ScoreBoard({ rows, practice = false, actions }: { rows: ScoreRow
   const seconds = rows.reduce((n, r) => n + (r.seconds || 0), 0);
   const tried = sum("correct") + sum("partial") + sum("incorrect");
   const share = tried ? sum("correct") / tried : 0;
+  // Accuracy alone would praise a test that was left almost blank.
+  const scored = practice || !sum("total") ? 1 : sum("marks") / sum("total");
+  const mostlyBlank = !practice && sum("unattempted") > tried;
   const best = rows
     .map((r) => ({ subject: r.subject, tried: r.correct + (r.partial || 0) + r.incorrect, right: r.correct }))
     .filter((r) => r.tried >= 3)
     .sort((a, b) => b.right / b.tried - a.right / a.tried);
   const [top, low] = [best[0], best.at(-1)];
-  const remark = !tried
-    ? "Nothing answered yet."
-    : top && low && top !== low && top.right / top.tried - low.right / low.tried >= 0.15
-      ? `${subjectLabel(top.subject)} went best. Look at ${subjectLabel(low.subject)} again.`
-      : share >= 0.9
-        ? "Excellent. Very little to correct."
-        : share >= 0.7
-          ? "Good work. Read the few you missed."
-          : share >= 0.4
-            ? "A fair start. Go through the wrong ones."
-            : "Read the solutions, then try this set again.";
+  const remark = () => {
+    if (!tried) return "Nothing answered yet.";
+    if (mostlyBlank) return "Most questions were left blank. Try more of them next time.";
+    if (top && low && top !== low && top.right / top.tried - low.right / low.tried >= 0.15)
+      return `${subjectLabel(top.subject)} went best. Look at ${subjectLabel(low.subject)} again.`;
+    if (share >= 0.7 && scored < (share >= 0.9 ? 0.75 : 0.5)) return "Good accuracy. Try more questions for a higher score.";
+    if (share >= 0.9) return "Excellent. Very little to correct.";
+    if (share >= 0.7) return "Good work. Read the few you missed.";
+    if (share >= 0.4) return "A fair start. Go through the wrong ones.";
+    return "Read the solutions, then try this set again.";
+  };
   const facts = [
     ["Accuracy", tried ? `${Math.round((sum("correct") / tried) * 100)}%` : "None yet"],
     ["Correct", sum("correct")],
@@ -69,7 +72,7 @@ export function ScoreBoard({ rows, practice = false, actions }: { rows: ScoreRow
               </svg>
             </p>
           </div>
-          <p className="chalk max-w-[22ch] text-2xl leading-snug max-sm:order-last sm:text-right">{remark}</p>
+          <p className="chalk max-w-[22ch] text-2xl leading-snug max-sm:order-last sm:text-right">{remark()}</p>
           {actions}
         </div>
         <dl className="mt-6 flex flex-wrap gap-x-10 gap-y-3">
