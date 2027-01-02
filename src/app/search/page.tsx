@@ -12,7 +12,7 @@ export default function Page() {
   return (
     <div className="space-y-6">
       <PageHeader title="Search" sketch={<Sketch name="lens" />}>
-        Find questions of every exam here by the words in them.
+        Open a chapter or a paper by its name, or find questions of every exam by the words in them.
       </PageHeader>
       <SearchClient />
     </div>

@@ -2,6 +2,7 @@
 
 import { NotebookPen } from "lucide-react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { PaperProgress } from "@/components/advanced/PaperProgress";
 import { count, subjectLabel } from "@/lib/labels";
@@ -57,6 +58,7 @@ export function ChapterBrowser({
   mostLabel?: string;
   showProgress?: boolean;
 }) {
+  const router = useRouter();
   const subjects = [...new Set(chapters.map((c) => c.subject))];
   const [subject, setSubject] = useState(subjects[0]!);
   const [find, setFind] = useState("");
@@ -103,6 +105,9 @@ export function ChapterBrowser({
             type="search"
             value={find}
             onChange={(e) => setFind(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" && words && list[0]) router.push(list[0].href);
+            }}
             className="field sm:w-52"
             placeholder="Find a chapter"
             aria-label="Find a chapter"

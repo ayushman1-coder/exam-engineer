@@ -21,7 +21,7 @@
     "start": "next start --port 3850",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/restore.test.mjs tests/security.test.mjs",
+    "test": "node --test tests/restore.test.mjs tests/suggest.test.mjs tests/security.test.mjs",
     "catalog": "node scripts/build-catalog.mjs",
     "drawings": "node scripts/draw-chapters.mjs",
     "sheets": "node scripts/build-sheets.mjs",
