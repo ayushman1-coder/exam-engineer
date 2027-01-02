@@ -25,10 +25,12 @@ If a secret is ever committed, replace it at the provider first. Deleting the fi
 
 ## Question statistics
 
-"Average time of others" and "Others who got it right" need a Cloudflare D1 database. Without it the site works, counts nothing and shows only the visitor's own times.
+"Average time of others" and "Others who got it right" come from the Cloudflare D1 database `question-stats`, bound as `STATS` in `wrangler.jsonc`. Without it the site works, counts nothing and shows only the visitor's own times.
+
+To set it up in another account:
 
 1. `npx wrangler d1 create question-stats`
-2. Add the printed id to `wrangler.jsonc`: `"d1_databases": [{ "binding": "STATS", "database_name": "question-stats", "database_id": "…", "migrations_dir": "migrations/stats" }]`
+2. Put the printed id in `wrangler.jsonc` as the `database_id`.
 3. `npx wrangler d1 migrations apply question-stats --remote`
 
 Each finished test writes one row for each question that was opened. The browser reports the times, so the averages are a guide and not a measurement.
