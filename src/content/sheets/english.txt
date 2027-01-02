@@ -1,0 +1,632 @@
+# english-synonyms
+## How to answer
+@ alike | A synonym keeps the sense and the word class of the given word
+- Read the word inside its sentence. A word can have two senses: *fair* (just) and *fair* (light in colour).
+- Match the word class first: a noun for a noun, a verb for a verb, the same tense and number.
+- Put your choice in place of the word. The sentence must still read right and mean the same.
+- Strike out the opposite first. Most sets hold one antonym as a trap.
+- Prefer the closest word in strength: *angry* is nearer to *annoyed* than to *furious*.
+## Words asked often: A to D
+abandon => desert, forsake, give up
+*abundant => plentiful, ample, copious
+adverse => unfavourable, hostile
+*alleviate => ease, relieve, lessen
+ambiguous => unclear, vague, doubtful
+amicable => friendly, cordial
+arduous => hard, laborious, difficult
+*audacious => bold, daring
+austere => stern, severe, plain
+benevolent => kind, generous, charitable
+brevity => shortness, conciseness
+candid => frank, honest, open
+*conceal => hide, cover, mask
+condemn => blame, censure, denounce
+contempt => scorn, disdain
+*courteous => polite, civil, well-mannered
+deceive => cheat, mislead, trick
+*diligent => hard-working, industrious
+dubious => doubtful, suspicious
+dwindle => shrink, lessen, decline
+## E to M
+eminent => famous, distinguished, noted
+*enormous => huge, vast, immense
+eradicate => root out, destroy, wipe out
+erroneous => wrong, mistaken
+fatal => deadly, lethal
+feeble => weak, frail
+*frugal => thrifty, economical, sparing
+futile => useless, vain, pointless
+genuine => real, authentic, true
+gloomy => dark, sad, dismal
+hazardous => dangerous, risky, perilous
+hostile => unfriendly, opposed
+humble => modest, meek
+*impartial => fair, just, unbiased
+inevitable => unavoidable, certain
+*lucid => clear, easy to follow
+meticulous => careful, exact, thorough
+mitigate => lessen, soften, ease
+mundane => ordinary, dull, everyday
+## N to Z
+notorious => infamous, ill-famed
+*obsolete => outdated, out of use
+obstinate => stubborn, unyielding
+ominous => threatening, ill-boding
+*prudent => wise, careful, sensible
+reluctant => unwilling, hesitant
+resilient => tough, quick to recover
+rigid => stiff, strict, unbending
+scarce => rare, in short supply
+serene => calm, peaceful, tranquil
+*tedious => boring, tiresome, dull
+tranquil => calm, quiet, still
+trivial => petty, unimportant, slight
+valour => courage, bravery
+vigilant => watchful, alert
+*zeal => eagerness, enthusiasm, passion
+## Pairs that look alike
+- *Eminent* is famous; *imminent* is about to happen. *Ingenious* is clever; *ingenuous* is simple and frank.
+- *Industrious* is hard-working; *industrial* is of industry. *Momentary* is brief; *momentous* is very important.
+- *Credible* can be believed; *credulous* believes too easily. *Sensible* is wise; *sensitive* feels quickly.
+! Same class, same sense, same strength | The three tests a synonym must pass before you mark it.
+
+# english-antonyms
+## How to answer
+@ opposites | An antonym stands at the other end of the same line
+- Find the sense of the word in its sentence, then look for the word that turns that sense round.
+- The answer is of the same word class. Do not mark a noun as the opposite of an adjective.
+- Strike out the synonym first. The set nearly always holds one.
+- A word that is only different is not an opposite: the opposite of *generous* is *mean*, not *poor*.
+## Opposites made with a prefix
+un- => happy, unhappy; able, unable; fair, unfair
+in-, im-, il-, ir- => visible, invisible; possible, impossible; legal, illegal; regular, irregular
+dis- => honest, dishonest; obey, disobey; appear, disappear
+mis-, non- => trust, mistrust; violent, non-violent
+-ful, -less => careful, careless; useful, useless
+- Take care: *invaluable* means priceless, and *inflammable* means able to burn. Neither is an opposite.
+## Words asked often: A to D
+*abundant => scarce, meagre
+accept => reject, refuse
+acquit => convict
+admire => despise
+*ancient => modern
+arrogant => humble, modest
+ascend => descend
+barren => fertile
+benevolent => malevolent, cruel
+*bold => timid, cowardly
+brief => lengthy, long
+cautious => reckless, careless
+*conceal => reveal, disclose
+condemn => praise, approve
+create => destroy
+*diligent => lazy, idle
+doubtful => certain, sure
+## E to M
+eminent => obscure, unknown
+encourage => discourage, deter
+*expand => contract, shrink
+fertile => barren, sterile
+flexible => rigid, stiff
+*frugal => extravagant, wasteful
+generous => mean, miserly
+genuine => fake, false
+*hostile => friendly
+humble => proud, arrogant
+include => exclude
+innocent => guilty
+*lenient => strict, harsh
+loyal => disloyal, treacherous
+major => minor
+*optimist => pessimist
+## N to Z
+natural => artificial
+*obscure => clear, famous
+permanent => temporary
+*prosperity => adversity, poverty
+rapid => slow
+*reluctant => willing, eager
+rigid => flexible
+scarce => plentiful
+sharp => blunt, dull
+*transparent => opaque
+victory => defeat
+*vague => clear, definite
+virtue => vice
+wisdom => folly
+zenith => nadir
+! Turn the sense, keep the class | An opposite reverses the meaning and stays the same kind of word.
+
+# english-one-word-substitution
+## How to answer
+@ oneword | A whole phrase gives way to one exact word
+- Break the word into root and ending. The root usually names the idea.
+- Learn the words in families. One root then answers many questions.
+## Roots that build the words
+-cide (killing) => homicide (a person), suicide (oneself), patricide (father), matricide (mother), fratricide (brother), regicide (king), infanticide (infant), genocide (a people)
+-cracy (rule) => democracy (people), autocracy (one person), aristocracy (nobles), plutocracy (the rich), bureaucracy (officials), theocracy (priests)
+-archy (government) => monarchy (one), oligarchy (a few), anarchy (none)
+-phobia (fear) => hydrophobia (water), claustrophobia (closed places), acrophobia (heights), xenophobia (strangers)
+-logy (study) => zoology (animals), ecology (surroundings), biology (life), theology (religion), etymology (word origins), entomology (insects), ornithology (birds)
+-vorous (eating) => herbivorous (plants), carnivorous (flesh), omnivorous (both)
+omni- (all) => omnipotent (all-powerful), omniscient (all-knowing), omnipresent (present everywhere)
+## People
+*One who does not believe in God => atheist
+One who is not sure that God exists => agnostic
+One who loves mankind => philanthropist
+*One who hates mankind => misanthrope
+One who looks at the bright side => optimist
+One who looks at the dark side => pessimist
+One who eats no meat => vegetarian
+One who walks on foot => pedestrian
+One who knows many languages => polyglot, linguist
+*One who speaks for others => spokesperson
+One who cannot read or write => illiterate
+One who is new to a trade => novice
+One who has changed sides => turncoat
+One who leaves his country to settle abroad => emigrant
+One who comes to a country to settle => immigrant
+One who lives at the same time as another => contemporary
+One who can use both hands equally well => ambidextrous
+*One who pretends to be what he is not => hypocrite
+One who spends too much => spendthrift
+One who dies for a cause => martyr
+One who has served long and well => veteran
+## Things and states
+*That which cannot be seen => invisible
+That which cannot be heard => inaudible
+That which cannot be read => illegible
+That which cannot be avoided => inevitable
+That which cannot be corrected => incorrigible
+That which cannot be believed => incredible
+*That which lasts for ever => eternal
+That which is fit to be eaten => edible
+That which is against the law => illegal
+A thing no longer in use => obsolete
+A remedy for all ills => panacea
+Happening once a year => annual
+Happening once in two years => biennial
+A speech made without preparation => extempore
+*Life history written by oneself => autobiography
+Life history written by another => biography
+A work published after the author's death => posthumous
+Words written on a tomb => epitaph
+A statement whose parts seem to contradict each other => paradox
+## Places and groups
+A place where birds are kept => aviary
+A place where bees are kept => apiary
+A place where weapons are stored => arsenal
+A place where the dead are buried => cemetery
+A place where coins are made => mint
+*A government by the people => democracy
+A group of ships => fleet
+A group of stars => constellation
+A group of soldiers => regiment, battalion
+A list of things to be done at a meeting => agenda
+! Root first, ending second | *-cide* kills, *-cracy* rules, *-phobia* fears, *-logy* studies.
+
+# english-idioms-and-phrases
+## How to answer
+@ idiom | An idiom means something other than its words
+- Never take the words one by one. The meaning belongs to the whole phrase.
+- The sentence around the idiom shows its mood: praise, blame, hurry, or trouble.
+- Strike out the literal meaning. It is there as a trap.
+## Idioms asked often: A to C
+*A bolt from the blue => a sudden, unexpected event
+A bone of contention => a cause of quarrel
+A red-letter day => an important, happy day
+*A white elephant => a costly thing of little use
+A wild goose chase => a useless search
+An apple of discord => a cause of quarrel
+*At sixes and sevens => in disorder
+At the eleventh hour => at the last moment
+*Beat about the bush => avoid the main point
+Bite the dust => be defeated
+Blow one's own trumpet => praise oneself
+*Break the ice => start a talk and end the silence
+Burn the midnight oil => work or study late
+Bury the hatchet => make peace
+By hook or by crook => by any means
+*Call a spade a spade => speak plainly
+Carry coals to Newcastle => do something needless
+Cry over spilt milk => grieve over what cannot be undone
+Cut a sorry figure => make a poor show
+## D to L
+Eat humble pie => admit a fault and say sorry
+*Face the music => bear the results of one's act
+Feather one's own nest => make money for oneself unfairly
+Fish in troubled waters => gain from others' trouble
+Get the better of => defeat
+*Give up the ghost => die
+Hit the nail on the head => say exactly the right thing
+In black and white => in writing
+*In the long run => in the end
+Keep the wolf from the door => avoid hunger
+Kick the bucket => die
+*Leave no stone unturned => try every means
+Let the cat out of the bag => give away a secret
+Look down upon => hate, think little of
+## M to Z
+*Make both ends meet => live within one's income
+Nip in the bud => stop at the start
+Once in a blue moon => very rarely
+*Pull a long face => look sad
+Put the cart before the horse => do things in the wrong order
+Rain cats and dogs => rain heavily
+*Read between the lines => find the hidden meaning
+See eye to eye => agree fully
+Smell a rat => suspect something wrong
+*Spill the beans => give away a secret
+Take to task => scold
+The lion's share => the largest part
+*Through thick and thin => in good times and bad
+Throw cold water on => discourage
+Turn a deaf ear => refuse to listen
+*Turn over a new leaf => change for the better
+With flying colours => with great success
+## Phrasal verbs asked often
+bring up => raise a child; mention a topic
+call off => cancel
+*carry out => do, perform
+come across => meet or find by chance
+give in => yield
+*look after => take care of
+look into => examine
+make out => understand
+*put off => postpone
+put up with => bear, tolerate
+run out of => have no more of
+*turn down => refuse
+turn up => arrive
+! Whole phrase, never word by word | The literal meaning is the trap in every set.
+
+# english-foreign-phrases
+## How to answer
+@ phrase | Latin and French phrases that English uses as they are
+- Most are Latin. *Ad* means to, *ante* before, *post* after, *pro* for, *bona* good, *mala* bad.
+- Learn them by their use: law, office, and daily speech.
+## Latin: daily and office use
+*ad hoc => for this purpose only
+ad infinitum => without end
+ad valorem => according to value
+*bona fide => in good faith, genuine
+de facto => in fact, whether by right or not
+*de jure => by right, by law
+et cetera => and the rest
+ex officio => by virtue of the office held
+*ex gratia => as a favour, not as a right
+in toto => as a whole, entirely
+inter alia => among other things
+*ipso facto => by that very fact
+modus operandi => a way of working
+per annum => for each year
+per capita => for each person
+*per se => by itself
+post mortem => after death
+prima facie => at first sight
+*pro rata => in proportion
+quid pro quo => something given in return for something
+*sine die => with no date fixed
+status quo => the present state of things
+*via media => a middle course
+vice versa => the other way round
+viva voce => by word of mouth, an oral test
+## Latin: law and argument
+a priori => from cause to effect, before experience
+a posteriori => from effect to cause, after experience
+alma mater => the school or college one attended
+*alter ego => another self, a close friend
+carpe diem => seize the day
+*ex post facto => acting on what is already done, retrospective
+in camera => in private, not in open court
+locus standi => the right to be heard in court
+mala fide => in bad faith
+*sub judice => under the consideration of a court
+ultra vires => beyond one's legal power
+*persona non grata => an unwelcome person
+magnum opus => a great work, a masterpiece
+## French
+*au revoir => goodbye till we meet again
+bon voyage => have a good journey
+coup d'état => a sudden seizure of power
+*en route => on the way
+en masse => in a body, all together
+esprit de corps => the spirit of loyalty within a group
+fait accompli => a thing already done
+*faux pas => a social blunder
+laissez-faire => a policy of not interfering
+*tête-à-tête => a private talk between two
+vis-à-vis => in relation to, face to face with
+résumé => a summary; an account of one's career
+! De facto is fact, de jure is law | The pair asked most often: in fact, and by right.
+
+# english-spotting-errors
+## How to answer
+@ spoterror | Read part by part and test the verb against its subject first
+- Find the subject and the verb of each clause, and see that they agree.
+- Then test tense, pronoun, article, preposition and word order, in that order.
+- If every part is right, the answer is "No error".
+## Subject and verb
+*Two singular subjects joined by *and* => plural verb: *Ram and Shyam are here*
+Either ... or, neither ... nor => the verb agrees with the nearer subject
+*Each, every, either, neither, one of => singular verb: *Each of the boys has a pen*
+As well as, along with, together with => the verb agrees with the first subject
+A number of; the number of => *a number of* takes a plural verb, *the number of* a singular one
+Collective noun as one unit => singular verb: *The jury has given its verdict*
+*News, mathematics, physics, furniture, advice, scenery => singular verb
+Trousers, scissors, spectacles, thanks => plural verb
+## Tense
+*Point of past time (yesterday, last year, in 2010) => simple past, never present perfect
+Since, for with a period up to now => present perfect or perfect continuous
+Two past actions => the earlier one in past perfect
+*If clause for a real condition => *If it rains, I shall stay*: no *will* in the if clause
+If clause for an unreal condition => *If I were you, I would go*
+Universal truth in reported speech => the tense does not change
+## Noun, pronoun, article
+*Uncountable nouns take no plural => information, luggage, equipment, poetry, machinery
+One of the + plural noun => *one of the best players*
+*Pronoun after a preposition => object form: *between you and me*
+Each other; one another => two persons; more than two
+*Who and whom => *who* for the subject, *whom* for the object
+A, an => by sound: *an hour, a university, an MLA, a European*
+The => rivers, seas, ranges, holy books, superlatives, unique things: *the Ganga, the Himalayas, the Sun*
+No article => before proper names, meals, games and languages: *He plays cricket*
+## Adjective, adverb, comparison
+*Comparative with *than*; superlative with *the* => *taller than*, *the tallest*
+No double comparative => *more better* is wrong
+*Senior, junior, superior, inferior, prior, prefer => followed by *to*, not *than*
+Fewer; less => *fewer* for number, *less* for quantity
+*Hardly, scarcely; no sooner => *hardly ... when*; *no sooner ... than*
+Too ... to; so ... that => *too weak to walk*; *so weak that he cannot walk*
+## Prepositions that go together
+*Agree with a person, to a proposal => also *angry with*, *good at*, *afraid of*
+Die of a disease, from a cause => *die of cholera*
+*Discuss, enter, order, reach, resemble => no preposition after them: *discuss the matter*
+Prefer, listen, object => followed by *to*
+Congratulate on; insist on; rely on => followed by *on*
+*Between; among => two; more than two
+Since; for => a point of time; a length of time
+## Words used twice by mistake
+- *Return back, repeat again, cousin brother, reason because, equally as good, suppose if*: drop one word.
+- *Though ... but* and *because ... so* do not go together. Use one joining word only.
+! Subject, verb, tense, pronoun, preposition | The order in which to test each part of the sentence.
+
+# english-sentence-improvement
+## How to answer
+@ improve | Change only what is wrong and keep the sense
+- Read the whole sentence first. Decide what is wrong before you look at the choices.
+- The rules are those of spotting errors. Here you also choose the right form.
+- If the sentence is already right, mark "No improvement".
+- Prefer the shortest choice that is correct. Extra words are usually wrong.
+## Verb forms
+*After *to* => first form of the verb: *to go*
+After a preposition => *-ing* form: *fond of reading*
+*Look forward to, be used to, with a view to, object to => *-ing* form: *look forward to meeting you*
+After *let, make, bid, see, hear* => first form without *to*: *Let him go*
+After modals (can, may, must, should) => first form: *He must go*
+*Had better, would rather => first form: *You had better leave*
+It is time + subject => past tense: *It is time we left*
+Wish, as if => *were* for an unreal state: *I wish I were rich*
+## Tense and time
+*Has, have + past time word => wrong: write *He came yesterday*
+For, since => *for two years*, *since 2020*
+By the time + past => past perfect in the main clause
+*When, before, after, until, as soon as for the future => present tense in that clause: *when he comes*
+## Conditionals
+*Type 1: likely => *If you work, you will pass*
+Type 2: unlikely now => *If you worked, you would pass*
+*Type 3: past, did not happen => *If you had worked, you would have passed*
+Unless => means *if not*; never add another *not*
+## Question tags and short forms
+*Positive statement, negative tag => *He is here, isn't he?*
+Negative statement, positive tag => *He isn't here, is he?*
+I am => the tag is *aren't I?*
+*Let us; an order => *shall we?*; *will you?*
+Hardly, seldom, never, few, little => they are negative, so the tag is positive
+## Word order and linking
+*Only, even, almost => placed just before the word they limit
+Not only ... but also => followed by the same kind of word on both sides
+*Both ... and; either ... or; neither ... nor => each pair keeps to its own partner
+Lest => followed by *should*: *Work hard lest you should fail*
+Enough => after an adjective, before a noun: *old enough*, *enough money*
+## Common corrections
+- *He is elder than me* becomes *older than I*. *Elder* is for members of a family and takes *to*.
+- *One should do his duty* becomes *one's duty*. *One* keeps to *one's*.
+- *The climate of Delhi is hotter than Shimla* becomes *than that of Shimla*.
+- *He told to me* becomes *He told me*. *Say* takes *to*; *tell* does not.
+! Shortest right choice wins | Four words doing the work of two are nearly always the wrong answer.
+
+# english-fill-in-the-blanks
+## How to answer
+@ blank | The blank takes the word that fits both the grammar and the sense
+- Read the whole sentence. Words such as *but, although, so, because* show whether the blank agrees or contrasts.
+- Decide the kind of word needed: noun, verb, adjective, preposition or article.
+- Try each choice in the blank and read the sentence again.
+## Clue words
+*but, although, though, yet, however => the blank is the opposite of the other half
+because, since, so, therefore => the blank follows from the other half
+*and, also, moreover, similarly => the blank agrees with the other half
+not only ... but also => the second word is stronger than the first
+## Prepositions of time and place
+*at => a point of time or a small place: *at 5 o'clock, at the gate*
+on => days, dates and surfaces: *on Monday, on the table*
+*in => months, years, seasons and large places: *in May, in India*
+by; till => not later than; up to
+since; for => from a point; through a period
+*between; among => two; more than two
+beside; besides => at the side of; in addition to
+into; in => movement to the inside; position inside
+over; above => covering or across; higher than
+## Fixed prepositions
+*accused of, fond of, proud of, afraid of, capable of, aware of => *of*
+good at, bad at, surprised at, aim at => *at*
+*interested in, believe in, succeed in, confident in => *in*
+depend on, insist on, rely on, congratulate on => *on*
+*agree with, angry with, pleased with, deal with => *with*
+addicted to, devoted to, accustomed to, prefer to, similar to => *to*
+suffer from, differ from, prevent from, abstain from => *from*
+apply for, famous for, sorry for, search for => *for*
+## Articles
+*a => before a consonant sound: *a boy, a one-rupee note, a university*
+an => before a vowel sound: *an egg, an honest man, an hour, an MP*
+*the => a thing already known, a unique thing, a superlative, a river or range
+no article => names of persons, cities, languages, games and meals
+## Words that are mixed up
+*accept; except => receive; leave out
+affect; effect => to act upon (verb); a result (noun)
+*principal; principle => chief, head; a rule
+stationary; stationery => not moving; writing material
+*advice; advise => noun; verb
+lose; loose => fail to keep; not tight
+*its; it's => belonging to it; it is
+quite; quiet => fully; silent
+farther; further => more distant; additional
+complement; compliment => that which completes; praise
+## Cloze passages
+- Read the whole passage once before filling any blank. Later sentences decide earlier blanks.
+- Keep the tense of the passage steady. A passage told in the past stays in the past.
+! Sense first, grammar second, sound third | Test each choice in that order.
+
+# english-sentence-order
+## How to answer
+@ jumble | Find the opening part, then chain the rest by their links
+- Two kinds are asked: parts of one sentence (P, Q, R, S), and sentences of a paragraph between S1 and S6.
+- Look at the choices as you go. One sure link removes two or three of them.
+## Parts of one sentence
+*Start with the subject => the part with the doer and no joining word before it
+Then the verb => the part that tells what the subject did
+*Then object, place, time => *what, where, when* in that order
+Who, which, that => stand just after the noun they describe
+*A preposition at the end of a part => is followed by the part that starts with its noun
+An article or adjective at the end => is followed by the part that starts with the noun
+## Sentences of a paragraph
+*The first sentence => names the person or topic in full, with no *he, it, this*
+Pronouns => *he, she, it, they* come after the noun they stand for
+*This, that, these, such => point back to the sentence just before
+Links of contrast => *but, however, yet* follow the idea they oppose
+*Links of result => *so, therefore, thus, hence* follow the cause
+Links of addition => *also, moreover, besides* follow the first point
+Time order => *first, then, later, finally*; earlier dates come first
+*The last sentence => sums up, gives a result or a moral
+## Fixed pairs
+- A question is followed by its answer. A problem is followed by its solution.
+- A general statement is followed by its example: look for *for example, for instance*.
+- With S1 and S6 given, find the sentence that must follow S1 and the one that must lead into S6. The middle then falls into place.
+! Noun before pronoun, cause before result | The two links that settle most sets.
+
+# english-reading-comprehension
+## How to answer
+@ reading | Read the questions first, then read the passage with them in mind
+- Glance at the questions, then read the passage once with care. Mark names, dates and turning words.
+- The answer must come from the passage, not from what you know.
+- Go back to the lines for each question. Do not answer from memory.
+## Kinds of question
+*Main idea or title => covers the whole passage, neither too wide nor too narrow
+Fact from the passage => stated in the lines, often in other words
+*Inference => not stated, but must follow from what is stated
+Meaning of a word => the sense it has in that line
+Author's tone => praising, critical, neutral, humorous, worried
+*True or not true => check each statement against the lines
+## Choices to reject
+*Too wide => says more than the passage does
+Too narrow => true of one paragraph only
+*Extreme => has *always, never, all, only, must* when the passage does not
+Out of scope => true in life but not in the passage
+Twisted => uses the passage's words with a changed meaning
+## Turning words
+*but, however, yet, although => the author's own view usually follows
+therefore, thus, hence, so => a conclusion follows
+for example, such as => an illustration of the point before
+in short, in brief => a summary follows
+## Tone words
+praising => appreciative, admiring, laudatory
+blaming => critical, disapproving, sarcastic
+neither => objective, neutral, analytical
+hopeful; doubtful => optimistic; sceptical
+! Answer from the lines, not from life | A choice can be true and still be wrong for the passage.
+
+# english-parts-of-speech
+## The eight classes
+@ wordclass | Every word does one of eight jobs in a sentence
+*Noun => names a person, place, thing or idea: *Ravi, Delhi, book, honesty*
+Pronoun => stands for a noun: *he, they, who, this, each*
+*Verb => tells an action or a state: *run, is, become*
+Adjective => describes a noun: *tall, three, this, some*
+*Adverb => adds to a verb, adjective or adverb: *quickly, very, now, here*
+Preposition => shows the relation of a noun to another word: *in, on, at, by, with*
+Conjunction => joins words or clauses: *and, but, because, if*
+Interjection => a sudden feeling: *oh, alas, hurrah*
+- The job decides the class. *Fast* is an adjective in *a fast train* and an adverb in *He runs fast*.
+## Kinds of noun
+proper; common => *India*; *country*
+collective => a group as one: *army, team, jury*
+abstract => a quality or state: *courage, childhood*
+material => a substance: *gold, water*
+## Forms of the verb
+*Gerund => *-ing* form used as a noun: **Swimming** is good exercise
+*Participle => *-ing* or third form used as an adjective: a **running** stream, a **broken** chair
+Infinitive => *to* + verb: He wants **to go**
+Transitive; intransitive => takes an object; takes none
+Auxiliary => helps the main verb: *is, has, do, can, will*
+## Words with more than one job
+*after => preposition: *after lunch*; conjunction: *after he came*; adverb: *soon after*
+but => conjunction: *poor but honest*; preposition: *all but one*
+*except => preposition: *all except him*; conjunction when a clause follows
+that => pronoun: *that is mine*; adjective: *that book*; conjunction: *he said that ...*
+*round => noun, adjective, verb, adverb and preposition, by its use
+well => adverb: *sings well*; adjective: *I am well*; noun: *a deep well*
+## Phrases that act as one word
+*by dint of, in spite of, on account of, in front of => phrase prepositions
+as soon as, as well as, so that, even if => phrase conjunctions
+*now and again, by and by, at once, here and there => adverb phrases
+## Degrees and kinds
+Degrees of comparison => positive, comparative, superlative: *good, better, best*
+Kinds of adverb => manner, place, time, frequency, degree
+Kinds of pronoun => personal, reflexive, relative, demonstrative, indefinite, interrogative
+! Ask what the word does, not what it looks like | The same word changes class with its job.
+
+# english-voice-and-narration
+## Active to passive
+@ voices | The object becomes the subject, and the verb takes a form of *be* with the third form
+*Pattern => object + *be* form + third form of the verb + *by* + doer
+Simple present => *He writes a letter* becomes *A letter is written by him*
+*Present continuous => *is writing* becomes *is being written*
+Present perfect => *has written* becomes *has been written*
+Simple past => *wrote* becomes *was written*
+*Past continuous => *was writing* becomes *was being written*
+Past perfect => *had written* becomes *had been written*
+Simple future => *will write* becomes *will be written*
+Modals => *can do* becomes *can be done*
+- The perfect continuous tenses and the future continuous have no passive in common use.
+## Special cases
+*Orders => *Shut the door* becomes *Let the door be shut*
+Requests => *Please help me* becomes *You are requested to help me*
+*Questions => *Who wrote it?* becomes *By whom was it written?*
+Two objects => either can lead: *I was given a book* or *A book was given to me*
+Verbs with fixed prepositions => *known to, surprised at, pleased with, interested in*, not *by*
+Pronoun change => *I* to *me*, *he* to *him*, *she* to *her*, *we* to *us*, *they* to *them*
+## Direct to indirect speech: statements
+*Reporting verb in the past => the tense of the speech moves one step back
+Present simple => past simple: *"I am ill"* becomes *he said that he was ill*
+*Present continuous => past continuous
+Present perfect; past simple => both become past perfect
+Will, can, may => would, could, might
+*Reporting verb in the present or future => no change of tense
+Universal truth or habit => no change of tense: *He said that the Earth is round*
+## Changes of person, time and place
+*Pronouns => first person follows the speaker, second follows the listener, third stays
+now; today; tonight => then; that day; that night
+*yesterday; tomorrow => the previous day; the next day
+ago; last week => before; the previous week
+this, these; here => that, those; there
+come => go, when the place changes
+! S O N: Subject, Object, No change | First person changes with the subject, second with the object, third does not change.
+## Other kinds of sentence
+*Question with a question word => *asked* + the word + statement order: *He asked where I lived*
+Yes or no question => *asked if* or *asked whether*: *He asked if I was ready*
+*Order or request => *told, ordered, requested* + *to* + verb: *He told me to sit*
+Negative order => *not to*: *He told me not to go*
+Exclamation => *exclaimed with joy, sorrow, surprise that ...*
+Wish => *wished* or *prayed that ... might*
+Let us => *suggested* or *proposed that they should*
+- No question mark, and no *said to* for a question. Use *asked*. The joining word *that* is used only for statements.

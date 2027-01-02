@@ -7,7 +7,7 @@ import { ChapterSketch } from "@/components/Sketch";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { subjectLabel } from "@/lib/labels";
 import { sheetExams } from "@/lib/sheet-exams";
-import { sheetInfo, sheetKey, sheetList } from "@/lib/sheets";
+import { sheetInfo, sheetKey, sheetList, sheetWord } from "@/lib/sheets";
 import { wallExams } from "@/lib/wall";
 
 type Props = { params: Promise<{ key: string }>; searchParams: Promise<{ exam?: string | string[] }> };
@@ -16,8 +16,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const sheet = sheetInfo((await params).key);
   if (!sheet) return { title: "Formula sheet not found" };
   return {
-    title: `${sheet.name}: formula sheet, ${subjectLabel(sheet.subject)} — Every PYQ`,
-    description: `The formulas of ${sheet.name} (${subjectLabel(sheet.subject)}) on one sheet, with figures and memory lines.`,
+    title: `${sheet.name}: ${sheetWord(sheet.subject).toLowerCase()}, ${subjectLabel(sheet.subject)} — Every PYQ`,
+    description: sheet.notes
+      ? `Short notes on ${sheet.name} (${subjectLabel(sheet.subject)}) on one sheet: the points to know and lines to remember them by.`
+      : `The formulas of ${sheet.name} (${subjectLabel(sheet.subject)}) on one sheet, with figures and memory lines.`,
   };
 }
 
@@ -37,7 +39,7 @@ export default async function Page({ params, searchParams }: Props) {
   const beside = [all[at - 1], all[at + 1]];
   return (
     <div className="sheet-page space-y-6">
-      <PageHeader title={sheet.name} drawing sketch={<ChapterSketch id={sheet.key} subject={sheet.subject} />} back={{ href: `/formulas?${exam ? `exam=${exam}&` : ""}subject=${sheet.subject}`, label: `${subjectLabel(sheet.subject)} formula sheets` }}>
+      <PageHeader title={sheet.name} drawing sketch={<ChapterSketch id={sheet.key} subject={sheet.subject} />} back={{ href: `/formulas?${exam ? `exam=${exam}&` : ""}subject=${sheet.subject}`, label: `${subjectLabel(sheet.subject)} ${sheetWord(sheet.subject, true).toLowerCase()}` }}>
         {sheet.size}. The highlighted ones are used most.
       </PageHeader>
       <div className="sheet-tools flex flex-wrap items-center gap-x-5 gap-y-3">
@@ -53,7 +55,7 @@ export default async function Page({ params, searchParams }: Props) {
           </p>
         ) : null}
       </div>
-      <FormulaSheet id={sheet.key} title={sheet.name} subject={sheet.subject} />
+      <FormulaSheet id={sheet.key} title={sheet.name} subject={sheet.subject} notes={sheet.notes} />
       <nav aria-label="Other sheets" className="sheet-tools flex justify-between gap-6">
         {beside.map((s, i) =>
           s ? (
