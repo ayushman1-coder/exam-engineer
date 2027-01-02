@@ -44,7 +44,7 @@ function sheetRows(): SheetRow[] {
           ? {
               mark: "N",
               name: `NEET ${year}`,
-              href: inNeet.length === 1 ? `/neet/${inNeet[0]!.id}` : `/neet#y${year}`,
+              href: inNeet.length === 1 ? `/neet/${inNeet[0]!.id}` : `/neet/years/${year}`,
               ids: inNeet.map((p) => p.id),
               kind: "device",
             }
