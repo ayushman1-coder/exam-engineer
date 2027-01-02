@@ -172,6 +172,17 @@ test("a custom test can be made from SSC questions", async () => {
   assert.deepEqual(answersIn(open.data), []);
 });
 
+test("question statistics hold totals only, and bad lists are refused", async () => {
+  const ok = await call("/api/stats", { method: "POST", body: { ids: ["2024-paper-1-q1"] } });
+  assert.equal(ok.status, 200);
+  assert.deepEqual(Object.keys(ok.data).sort(), ["on", "stats"]);
+  assert.deepEqual(answersIn(ok.data), []);
+  for (const body of [{}, { ids: [] }, { ids: "x" }, { ids: Array(501).fill("x") }, { ids: [{ a: 1 }] }]) {
+    assert.equal((await call("/api/stats", { method: "POST", body })).status, 400);
+  }
+  assert.equal((await call("/api/stats", { method: "POST", body: { ids: ["x"] }, site: "cross-site" })).status, 403);
+});
+
 test("the session cookie is safe", async () => {
   const { setCookie } = await start();
   for (const flag of ["HttpOnly", "Secure", "SameSite=lax", "Path=/"]) {

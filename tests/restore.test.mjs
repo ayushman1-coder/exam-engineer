@@ -184,3 +184,17 @@ test("another file is refused with a clear message", () => {
   assert.throws(() => readProgressFile('{"savedAt":"x","data":{"token":"1"}}'), /holds no progress/);
   assert.deepEqual(readProgressFile('{"data":{"pyq_theme":"dark","token":"1"}}'), { pyq_theme: "dark" });
 });
+
+test("the time on each question goes with the answers that are kept", () => {
+  const T = "exam-engineer-times:test:custom-one";
+  const file = { ...FILE, [T]: { q1: 42.5, q2: 10 } };
+  assert.deepEqual(after(file)[T], { q1: 42.5, q2: 10 });
+  // A newer test here keeps its own times.
+  const here = { "custom:v1:sets": [set("one")], "advanced:v1:test:custom-one": finished("2026-12-31T09:00:00Z", 100), [T]: { q1: 7 } };
+  assert.deepEqual(after(file, here)[T], { q1: 7 });
+  // An older test here is replaced, and its times with it.
+  const old = { ...here, "advanced:v1:test:custom-one": finished("2026-12-29T09:00:00Z", 100) };
+  assert.deepEqual(after(file, old)[T], { q1: 42.5, q2: 10 });
+  assert.equal(after(FILE, old)[T], undefined);
+  assert.equal(after({ ...FILE, [T]: { q1: "long" } })[T], undefined);
+});

@@ -44,6 +44,7 @@ jobs:
       - run: npx opennextjs-cloudflare build
       - name: Test the built Worker
         run: |
+          npx wrangler d1 migrations apply question-stats --local
           npx wrangler dev --port 8787 > worker.log 2>&1 &
           timeout 120 sh -c 'until curl -sf localhost:8787/api/health; do sleep 2; done'
           npm test || { tail -50 worker.log; exit 1; }

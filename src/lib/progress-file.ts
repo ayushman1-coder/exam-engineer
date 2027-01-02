@@ -19,6 +19,7 @@ export type Restored = {
 };
 
 const ATTEMPT = "exam-engineer-attempt:";
+const TIMES = "exam-engineer-times:";
 const SUBJECTS = "exam-engineer-subjects";
 const BOOKMARKS = "exam-engineer-bookmarks";
 const DAYS = "exam-engineer-days";
@@ -102,6 +103,7 @@ const customSet = z.object({
   seconds: n.min(0),
   createdAt: date,
 });
+const times = z.record(id, n.min(0).max(1_000_000));
 const days = z.record(z.string().regex(/^\d{4}-\d\d-\d\d$/), z.number().int().min(1).max(100_000));
 
 /** The saved entries inside the text of a progress file. Throws a message for the visitor when it is another file. */
@@ -250,6 +252,35 @@ export function mergeProgress(file: Store, keys: string[], read: (key: string) =
     const score = JSON.stringify(mineS.lastTest) !== JSON.stringify(bothS.lastTest);
     if (answersChanged || theirP || theirT || score) save(SUMMARY + paper, mineS, bothS);
     if ((answersChanged || score) && !custom) counts.sets += 1;
+  }
+
+  // The seconds on each question go with the answers that are kept.
+  const sets: Array<[key: string, set: string]> = [...entries.keys()].flatMap((key): Array<[string, string]> =>
+    key.startsWith(ATTEMPT)
+      ? [[key, `attempt:${key.slice(ATTEMPT.length)}`]]
+      : key.startsWith(TEST)
+        ? [[key, `test:${key.slice(TEST.length)}`]]
+        : key.startsWith(PRACTICE)
+          ? [[key, `practice:${key.slice(PRACTICE.length)}`]]
+          : [],
+  );
+  for (const [key, set] of sets) {
+    const theirs = parse(times, file[TIMES + set]);
+    if (key.startsWith(PRACTICE)) {
+      if (theirs) entries.set(TIMES + set, { ...theirs, ...mine(times, TIMES + set) });
+    } else if (theirs) entries.set(TIMES + set, theirs);
+    // Times of an older try would be wrong for these answers.
+    else if (keys.includes(TIMES + set)) removed.push(TIMES + set);
+  }
+  for (const key of [...removed]) {
+    const set = key.startsWith(ATTEMPT)
+      ? `attempt:${key.slice(ATTEMPT.length)}`
+      : key.startsWith(TEST)
+        ? `test:${key.slice(TEST.length)}`
+        : key.startsWith(PRACTICE)
+          ? `practice:${key.slice(PRACTICE.length)}`
+          : null;
+    if (set && keys.includes(TIMES + set)) removed.push(TIMES + set);
   }
 
   // The log of finished tests: the same test has the same time on both devices.

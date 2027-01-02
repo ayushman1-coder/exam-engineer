@@ -23,9 +23,21 @@ Every setting is optional. For local development, copy `.env.example` to `.env.l
 
 If a secret is ever committed, replace it at the provider first. Deleting the file is not enough, because the Git history keeps it.
 
+## Question statistics
+
+"Average time of others" and "Others who got it right" come from the Cloudflare D1 database `question-stats`, bound as `STATS` in `wrangler.jsonc`. Without it the site works, counts nothing and shows only the visitor's own times.
+
+To set it up in another account:
+
+1. `npx wrangler d1 create question-stats`
+2. Put the printed id in `wrangler.jsonc` as the `database_id`.
+3. `npx wrangler d1 migrations apply question-stats --remote`
+
+Each finished test writes one row for each question that was opened. The browser reports the times, so the averages are a guide and not a measurement.
+
 ## Release
 
-1. Test the change with `npm run preview`, then `npm test` in a second terminal.
+1. Create the local table once with `npx wrangler d1 migrations apply question-stats --local`, then test the change with `npm run preview`, then `npm test` in a second terminal.
 2. Open a pull request. `main` accepts it only when the `checks` and `security-tests` jobs pass.
 3. Merge. Cloudflare builds and deploys the new version.
 

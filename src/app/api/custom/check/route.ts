@@ -1,6 +1,7 @@
 import { cleanAdvancedResponse, gradeAdvanced } from "@/lib/advanced-marking";
 import { customIdsSchema, customQuestions } from "@/lib/custom";
 import { json, jsonError, readJson, requireSameOrigin } from "@/lib/http";
+import { countAnswers } from "@/lib/question-stats";
 
 /** Practice mode: check one answer and return its solution. */
 export async function POST(req: Request) {
@@ -12,7 +13,9 @@ export async function POST(req: Request) {
   try {
     const question = (await customQuestions(ids.data)).questions[0];
     if (!question) return jsonError("Question not found", 404);
-    return json({ result: gradeAdvanced(question, cleanAdvancedResponse(body?.response)) });
+    const result = gradeAdvanced(question, cleanAdvancedResponse(body?.response));
+    countAnswers([{ id: question.id, outcome: result.outcome }], body);
+    return json({ result });
   } catch (err) {
     console.error("custom/check", err);
     return jsonError("Could not check this answer", 500);

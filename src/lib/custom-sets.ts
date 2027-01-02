@@ -34,6 +34,7 @@ export function saveCustomSet(set: CustomSet) {
     localStorage.setItem(KEY, JSON.stringify(all.slice(0, MAX)));
     for (const old of all.slice(MAX)) {
       for (const kind of ["practice", "test", "summary"]) localStorage.removeItem(`advanced:v1:${kind}:${old.id}`);
+      for (const kind of ["practice", "test"]) localStorage.removeItem(`exam-engineer-times:${kind}:${old.id}`);
     }
     return true;
   } catch {

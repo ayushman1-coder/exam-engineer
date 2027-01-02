@@ -1,3 +1,4 @@
+import { spentText } from "@/lib/duration";
 import { marks, subjectLabel } from "@/lib/labels";
 
 export type ScoreRow = {
@@ -8,6 +9,8 @@ export type ScoreRow = {
   partial?: number;
   incorrect: number;
   unattempted: number;
+  /** Time spent on the questions of this subject, when it was measured. */
+  seconds?: number;
 };
 
 const STATES = [
@@ -23,6 +26,7 @@ const tidy = (n: number) => Math.round(n * 100) / 100;
 export function ScoreBoard({ rows, practice = false, actions }: { rows: ScoreRow[]; practice?: boolean; actions?: React.ReactNode }) {
   const sum = (key: "marks" | "total" | "correct" | "partial" | "incorrect" | "unattempted") =>
     tidy(rows.reduce((n, r) => n + (r[key] || 0), 0));
+  const seconds = rows.reduce((n, r) => n + (r.seconds || 0), 0);
   const tried = sum("correct") + sum("partial") + sum("incorrect");
   const share = tried ? sum("correct") / tried : 0;
   const best = rows
@@ -47,6 +51,7 @@ export function ScoreBoard({ rows, practice = false, actions }: { rows: ScoreRow
     ...(sum("partial") ? [["Partly correct", sum("partial")]] : []),
     ["Incorrect", sum("incorrect")],
     ["Not attempted", sum("unattempted")],
+    ...(seconds ? [["Time spent", spentText(seconds)]] : []),
   ];
   return (
     <section aria-label="Result" className="panel overflow-hidden rounded-xl">
@@ -95,12 +100,18 @@ export function ScoreBoard({ rows, practice = false, actions }: { rows: ScoreRow
                   <span key={s.key} style={{ flexGrow: s.n, background: s.colour }} />
                 ))}
               </div>
-              <p className="mt-2 text-sm text-muted">{parts.map((s) => `${s.n} ${s.label}`).join(", ")}</p>
+              <div className="mt-2 flex flex-wrap justify-between gap-x-4 text-sm text-muted">
+                <p>{parts.map((s) => `${s.n} ${s.label}`).join(", ")}</p>
+                {seconds ? (
+                  <p>
+                    Time spent: <span className="font-semibold text-fg tabular-nums">{spentText(r.seconds || 0)}</span>
+                  </p>
+                ) : null}
+              </div>
             </li>
           );
         })}
       </ul>
-      <p className="border-t border-rule px-5 py-4 sm:px-8">Open any question to see its answer and solution.</p>
     </section>
   );
 }
