@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/nda/practice-papers",
     ...catalogYears().map((y) => `/years/${y.year}`),
     ...ndaYears().map((y) => `/nda/years/${y}`),
+    ...[...new Set(neetPapers().map((p) => p.year))].map((y) => `/neet/years/${y}`),
     ...sheetList().map((s) => `/formulas/${s.key}`),
     ...under("/papers", catalogPaperList({})),
     ...under("/advanced", advancedPapers()),
