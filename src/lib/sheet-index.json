@@ -384,6 +384,156 @@
   "tricks": 1,
   "figure": "becurve"
  },
+ "current-affairs-defence": {
+  "formulas": 84,
+  "tricks": 1,
+  "figure": "defence"
+ },
+ "current-affairs-international-affairs": {
+  "formulas": 75,
+  "tricks": 1,
+  "figure": "nations"
+ },
+ "current-affairs-national-affairs": {
+  "formulas": 71,
+  "tricks": 1,
+  "figure": "parliament"
+ },
+ "current-affairs-science-and-space": {
+  "formulas": 64,
+  "tricks": 1,
+  "figure": "rocket"
+ },
+ "current-affairs-sports": {
+  "formulas": 64,
+  "tricks": 1,
+  "figure": "podium"
+ },
+ "english-synonyms": {
+  "formulas": 55,
+  "tricks": 1,
+  "figure": "alike"
+ },
+ "english-antonyms": {
+  "formulas": 53,
+  "tricks": 1,
+  "figure": "opposites"
+ },
+ "english-one-word-substitution": {
+  "formulas": 57,
+  "tricks": 1,
+  "figure": "oneword"
+ },
+ "english-idioms-and-phrases": {
+  "formulas": 63,
+  "tricks": 1,
+  "figure": "idiom"
+ },
+ "english-foreign-phrases": {
+  "formulas": 50,
+  "tricks": 1,
+  "figure": "phrase"
+ },
+ "english-spotting-errors": {
+  "formulas": 35,
+  "tricks": 1,
+  "figure": "spoterror"
+ },
+ "english-sentence-improvement": {
+  "formulas": 26,
+  "tricks": 1,
+  "figure": "improve"
+ },
+ "english-fill-in-the-blanks": {
+  "formulas": 35,
+  "tricks": 1,
+  "figure": "blank"
+ },
+ "english-sentence-order": {
+  "formulas": 14,
+  "tricks": 1,
+  "figure": "jumble"
+ },
+ "english-reading-comprehension": {
+  "formulas": 19,
+  "tricks": 1,
+  "figure": "reading"
+ },
+ "english-parts-of-speech": {
+  "formulas": 29,
+  "tricks": 1,
+  "figure": "wordclass"
+ },
+ "english-voice-and-narration": {
+  "formulas": 35,
+  "tricks": 1,
+  "figure": "voices"
+ },
+ "geography-earth-and-maps": {
+  "formulas": 46,
+  "tricks": 2,
+  "figure": "globe"
+ },
+ "geography-landforms-and-rocks": {
+  "formulas": 47,
+  "tricks": 1,
+  "figure": "landform"
+ },
+ "geography-climate": {
+  "formulas": 54,
+  "tricks": 1,
+  "figure": "climatezones"
+ },
+ "geography-oceans": {
+  "formulas": 49,
+  "tricks": 1,
+  "figure": "tides"
+ },
+ "geography-physical-geography-of-india": {
+  "formulas": 53,
+  "tricks": 0,
+  "figure": "indiamap"
+ },
+ "geography-economic-geography": {
+  "formulas": 55,
+  "tricks": 0,
+  "figure": "industry"
+ },
+ "geography-world-geography": {
+  "formulas": 50,
+  "tricks": 1,
+  "figure": "worldmap"
+ },
+ "history-and-polity-ancient-india": {
+  "formulas": 52,
+  "tricks": 1,
+  "figure": "stupa"
+ },
+ "history-and-polity-medieval-india": {
+  "formulas": 45,
+  "tricks": 2,
+  "figure": "fort"
+ },
+ "history-and-polity-modern-india": {
+  "formulas": 52,
+  "tricks": 1,
+  "figure": "ship"
+ },
+ "history-and-polity-freedom-movement": {
+  "formulas": 52,
+  "tricks": 1,
+  "figure": "charkha"
+ },
+ "history-and-polity-indian-constitution": {
+  "formulas": 54,
+  "tricks": 1,
+  "figure": "statute"
+ },
+ "history-and-polity-world-history": {
+  "formulas": 43,
+  "tricks": 1,
+  "figure": "timeline"
+ },
  "mathematics-basic-of-mathematics": {
   "formulas": 49,
   "tricks": 0,

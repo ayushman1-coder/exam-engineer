@@ -1,0 +1,434 @@
+# current-affairs-defence
+## How to use this sheet
+- These are the lasting facts behind defence questions. For events, follow the news of the twelve months before your exam.
+## Command of the forces
+@ defence | Three services under one Supreme Commander, the President
+*Supreme Commander => the President of India
+*Chief of Defence Staff => post created in 2019; the first was General Bipin Rawat (2020)
+Heads of the services => Chief of the Army Staff (General), Chief of the Naval Staff (Admiral), Chief of the Air Staff (Air Chief Marshal)
+*Field Marshals => Sam Manekshaw (1973) and K. M. Cariappa (1986)
+Marshal of the Air Force => Arjan Singh (2002)
+First Indian Commander-in-Chief => General K. M. Cariappa, 15 January 1949: kept as Army Day
+## Ranks, lowest officer rank first
+*Army => Lieutenant, Captain, Major, Lieutenant Colonel, Colonel, Brigadier, Major General, Lieutenant General, General
+*Navy => Sub Lieutenant, Lieutenant, Lieutenant Commander, Commander, Captain, Commodore, Rear Admiral, Vice Admiral, Admiral
+*Air Force => Flying Officer, Flight Lieutenant, Squadron Leader, Wing Commander, Group Captain, Air Commodore, Air Vice Marshal, Air Marshal, Air Chief Marshal
+Equal ranks => Colonel, Captain (Navy) and Group Captain; Brigadier, Commodore and Air Commodore
+## Commands
+*Army (seven) => Northern (Udhampur), Western (Chandimandir), Eastern (Kolkata), Southern (Pune), Central (Lucknow), South Western (Jaipur), Training (Shimla)
+*Navy (three) => Western (Mumbai), Eastern (Visakhapatnam), Southern (Kochi)
+*Air Force (seven) => Western (New Delhi), Eastern (Shillong), Central (Prayagraj), Southern (Thiruvananthapuram), South Western (Gandhinagar), Training (Bengaluru), Maintenance (Nagpur)
+Tri-service command => Andaman and Nicobar Command, Port Blair
+## Training
+*National Defence Academy => Khadakwasla, Pune; motto *Seva Paramo Dharma*
+Indian Military Academy => Dehradun
+Officers Training Academy => Chennai and Gaya
+*Indian Naval Academy => Ezhimala, Kerala
+*Air Force Academy => Dundigal, Hyderabad
+Defence Services Staff College => Wellington, Tamil Nadu
+National Defence College => New Delhi
+Rashtriya Indian Military College => Dehradun
+## Mottos and days
+Army; Navy; Air Force => "Service Before Self"; *Sham No Varunah*; *Nabhah Sprisham Deeptam* (Touch the sky with glory)
+Coast Guard => *Vayam Rakshamah* (We protect)
+*Army Day; Air Force Day; Navy Day => 15 January; 8 October; 4 December
+Kargil Vijay Diwas; Vijay Diwas => 26 July; 16 December
+Armed Forces Flag Day => 7 December
+## Gallantry awards
+*In war => Param Vir Chakra, Maha Vir Chakra, Vir Chakra
+*In peace => Ashoka Chakra, Kirti Chakra, Shaurya Chakra
+First Param Vir Chakra => Major Somnath Sharma, 1947
+## Missiles
+! PATNA | Prithvi, Agni, Trishul, Nag, Akash: the five missiles of the 1983 programme led by Dr A. P. J. Abdul Kalam.
+*Agni => surface-to-surface ballistic missiles; Agni-V reaches beyond 5,000 km
+*Prithvi => short range, surface to surface; *Dhanush* is its naval form
+*Akash; Trishul => surface to air
+*Nag => anti-tank
+*BrahMos => supersonic cruise missile, with Russia; named after the Brahmaputra and the Moskva
+Astra => air to air, beyond visual range
+Nirbhay => subsonic cruise missile
+K-15 (Sagarika), K-4 => launched from submarines
+Pinaka => multi-barrel rocket launcher
+## Ships, aircraft and tanks
+*INS Vikrant => the first aircraft carrier built in India, commissioned 2022
+INS Vikramaditya => aircraft carrier, from Russia
+*INS Arihant => the first nuclear-powered ballistic missile submarine built in India; INS Arighaat followed in 2024
+Tejas => light combat aircraft, by HAL
+Rafale; Sukhoi-30 MKI => from France; from Russia
+Prachand; Dhruv => light combat helicopter; advanced light helicopter
+Arjun => main battle tank
+S-400 => air defence system, from Russia
+## Exercises with other countries
+*Malabar => navies of India, the United States, Japan and Australia
+*Yudh Abhyas; Vajra Prahar => United States
+*Indra => Russia
+Garuda (air), Varuna (navy), Shakti (army) => France
+Hand-in-Hand => China
+*Surya Kiran => Nepal
+Sampriti => Bangladesh
+Mitra Shakti; SLINEX => Sri Lanka
+Dharma Guardian; JIMEX => Japan
+AUSINDEX => Australia
+SIMBEX => Singapore
+Nomadic Elephant => Mongolia
+Ekuverin => Maldives
+Konkan (navy), Ajeya Warrior (army), Indradhanush (air) => Britain
+MILAN => many navies, hosted by India
+## Operations and wars
+*Wars => 1947-48 and 1965 with Pakistan; 1962 with China; 1971 (Bangladesh freed); 1999 Kargil
+*Operation Vijay => Kargil, 1999; also Goa, 1961
+*Operation Meghdoot => Siachen, 1984
+Operation Polo => Hyderabad, 1948
+Operation Cactus => Maldives, 1988
+Operation Pawan => the peace-keeping force in Sri Lanka, 1987
+Operation Trident => the navy's attack on Karachi, 4 December 1971
+Operation Safed Sagar => the air force at Kargil
+Operation Rahat; Operation Ganga => bringing Indians home from Yemen (2015); from Ukraine (2022)
+## Other forces
+*Border Security Force => the borders with Pakistan and Bangladesh; raised 1965
+*Indo-Tibetan Border Police => the border with China
+Sashastra Seema Bal => the borders with Nepal and Bhutan
+*Assam Rifles => the oldest paramilitary force; the border with Myanmar
+CRPF; CISF => internal security; guards industries and airports
+*National Security Guard => the "Black Cats", raised 1984, against terrorism
+Coast Guard => raised 1978
+Special forces => Para SF (Army), MARCOS (Navy), Garud (Air Force), CoBRA (CRPF), CORAS (Railways)
+## Makers and schemes
+DRDO => defence research, set up 1958
+Hindustan Aeronautics => Bengaluru: aircraft
+Mazagon Dock; Garden Reach => Mumbai; Kolkata: warships
+Bharat Dynamics => Hyderabad: missiles
+Agnipath => from 2022: Agniveers serve for four years
+
+# current-affairs-international-affairs
+## How to use this sheet
+- These are the lasting facts behind world affairs questions. For summits, elections and new members, follow the news of the twelve months before your exam.
+## The United Nations
+@ nations | Nations joined in one body to keep the peace
+*Founded; headquarters => 24 October 1945; New York
+*Members => 193; the newest is South Sudan (2011)
+*Six organs => General Assembly, Security Council, Economic and Social Council, Trusteeship Council, International Court of Justice, Secretariat
+*Security Council => 15 members: 5 permanent with the veto (the United States, Britain, France, Russia, China) and 10 elected for two years
+International Court of Justice => The Hague; 15 judges, for 9 years
+Official languages => Arabic, Chinese, English, French, Russian, Spanish
+UN Day; Human Rights Day => 24 October; 10 December
+## UN bodies and where they sit
+*UNESCO => Paris: education, science, culture
+*UNICEF => New York: children
+*WHO; ILO; WTO => Geneva: health; labour; trade
+*IMF; World Bank => Washington, D.C.
+*FAO => Rome: food and farming
+IAEA; UNIDO => Vienna: atomic energy; industry
+UNEP; UN-Habitat => Nairobi: environment; settlements
+ICAO => Montreal: civil aviation
+IMO => London: shipping
+UPU => Berne: posts
+UNHCR; WIPO; ITU; WMO => Geneva: refugees; patents; telecom; weather
+WTO => began 1995, in place of GATT (1948)
+## Groups of countries
+*SAARC => 1985, Dhaka; secretariat at Kathmandu; 8 members: India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives, Afghanistan
+*ASEAN => 1967; secretariat at Jakarta
+*BRICS => Brazil, Russia, India, China, South Africa; more members joined from 2024; New Development Bank at Shanghai
+*G20 => 19 countries, the European Union and the African Union; India held the presidency in 2023 (New Delhi summit)
+*G7 => United States, Britain, France, Germany, Italy, Canada, Japan
+Quad => India, the United States, Japan, Australia
+*SCO => Shanghai Cooperation Organisation, 2001; secretariat at Beijing; India joined in 2017
+BIMSTEC => 1997; seven countries round the Bay of Bengal; secretariat at Dhaka
+*NATO => 1949; Brussels
+European Union => Brussels; currency the euro; Britain left in 2020
+*OPEC => 1960; Vienna: oil exporters
+Commonwealth => London: countries once under British rule
+African Union => Addis Ababa
+Arab League; OIC => Cairo; Jeddah
+Non-Aligned Movement => 1961, Belgrade
+International Solar Alliance => 2015, by India and France; Gurugram
+Asian Development Bank; AIIB => Manila; Beijing
+## Other world bodies
+*Red Cross => Geneva; founded 1863 by Henry Dunant
+Amnesty International => London: human rights
+Interpol => Lyon
+International Criminal Court => The Hague
+Greenpeace; WWF => Amsterdam; Gland (Switzerland)
+International Olympic Committee; FIFA => Lausanne; Zurich
+## Treaties and agreements
+*Panchsheel => India and China, 1954: five principles of peaceful coexistence
+Indus Waters Treaty => India and Pakistan, 1960, with the World Bank
+Tashkent Declaration; Shimla Agreement => 1966; 1972
+*NPT; CTBT => 1968; 1996: India has signed neither
+*Montreal Protocol => 1987: to protect the ozone layer
+*Kyoto Protocol; Paris Agreement => 1997; 2015: on climate change
+Earth Summit => Rio de Janeiro, 1992
+## Awards
+*Nobel Prizes => from 1901; Physics, Chemistry, Medicine, Literature, Peace; Economics added in 1969; Peace is given at Oslo, the rest at Stockholm
+*Indian winners => Rabindranath Tagore (Literature, 1913), C. V. Raman (Physics, 1930), Mother Teresa (Peace, 1979), Amartya Sen (Economics, 1998), Kailash Satyarthi (Peace, 2014)
+Indian-born winners abroad => Har Gobind Khorana (1968), S. Chandrasekhar (1983), Venkatraman Ramakrishnan (2009), Abhijit Banerjee (2019)
+Ramon Magsaysay Award => the Philippines: "the Nobel of Asia"
+Booker Prize; Pulitzer Prize => fiction in English; journalism and letters in the United States
+Abel Prize; Fields Medal => mathematics
+Oscar; Grammy => films; music
+## Parliaments and currencies
+*United States => Congress; dollar
+*Britain => Parliament; pound sterling
+Japan => Diet; yen
+Russia => Duma (lower house); rouble
+China => National People's Congress; yuan (renminbi)
+Israel => Knesset; shekel
+Iran => Majlis; rial
+Germany => Bundestag; euro
+Bangladesh => Jatiya Sangsad; taka
+Nepal; Bhutan => rupee; ngultrum
+Afghanistan => Shora; afghani
+## Days to remember
+World Health Day => 7 April
+Earth Day => 22 April
+*World Environment Day => 5 June
+International Day of Yoga => 21 June
+World Population Day => 11 July
+Ozone Day => 16 September
+International Women's Day => 8 March
+World AIDS Day => 1 December
+! Five with the veto: U.S., Britain, France, Russia, China | The permanent members of the Security Council.
+
+# current-affairs-national-affairs
+## How to use this sheet
+- These are the lasting facts behind national affairs questions. For new schemes, awards and appointments, follow the news of the twelve months before your exam.
+## National symbols
+@ parliament | The Republic: its symbols, its bodies and its honours
+*Emblem => the lion capital of Ashoka at Sarnath; adopted 26 January 1950; motto *Satyameva Jayate*
+*Flag => adopted 22 July 1947; ratio 3 : 2; saffron, white, green; the chakra has 24 spokes; designed by Pingali Venkayya
+*Anthem => *Jana Gana Mana*, by Tagore; adopted 24 January 1950; sung in 52 seconds; first sung in 1911 at Calcutta
+*Song => *Vande Mataram*, by Bankim Chandra Chattopadhyay
+Animal; bird; flower => tiger; peacock; lotus
+Tree; fruit; river => banyan; mango; Ganga
+Aquatic animal; heritage animal => Gangetic dolphin; elephant
+*Calendar => Saka era, beginning with Chaitra; adopted 22 March 1957
+Rupee symbol => adopted 2010; designed by D. Udaya Kumar
+## States and people
+*States and Union Territories => 28 states and 8 Union Territories
+Newest state => Telangana, 2014
+Jammu and Kashmir, and Ladakh => made Union Territories in 2019
+*Largest; smallest state by area => Rajasthan; Goa
+Most; fewest people => Uttar Pradesh; Sikkim
+*Census 2011 => 121 crore people; literacy 74%; 943 women for 1,000 men; 382 persons per sq km
+Highest; lowest literacy (2011) => Kerala; Bihar
+## Bodies and laws
+*NITI Aayog => 1 January 2015, in place of the Planning Commission (1950)
+*Reserve Bank of India => set up 1935; nationalised 1949; headquarters Mumbai
+SEBI; NABARD => 1992, share markets; 1982, rural credit
+*Goods and Services Tax => from 1 July 2017
+*Right to Information Act => 2005
+Lokpal Act => 2013
+Aadhaar => issued by UIDAI, from 2009
+Five-Year Plans => the first in 1951 (farming); the second in 1956 (industry, the Mahalanobis model); the twelfth and last ended in 2017
+## Schemes
+*MGNREGA => 2005: 100 days of paid work a year for a rural household
+*Jan Dhan Yojana => 2014: a bank account for every household
+*Swachh Bharat => 2 October 2014: cleanliness
+Make in India; Digital India => 2014; 2015
+Beti Bachao Beti Padhao => 2015, from Panipat
+Ujjwala Yojana => 2016: cooking gas for poor households
+*Ayushman Bharat => 2018: health cover of 5 lakh rupees a family each year
+PM-KISAN => 2019: 6,000 rupees a year to farmers
+Jal Jeevan Mission => 2019: tap water for rural homes
+Startup India; Skill India => 2016; 2015
+National Education Policy => 2020
+## Honours
+*Bharat Ratna => the highest civilian honour, from 1954; first given to C. Rajagopalachari, S. Radhakrishnan and C. V. Raman
+*Padma awards => Padma Vibhushan, Padma Bhushan, Padma Shri, in that order
+*Jnanpith Award => literature; first to G. Sankara Kurup (1965)
+Sahitya Akademi Award => literature, in each language
+*Dadasaheb Phalke Award => cinema; first to Devika Rani (1969)
+Shanti Swarup Bhatnagar Prize => science
+Gandhi Peace Prize => from 1995
+## National days
+*Republic Day; Independence Day => 26 January; 15 August
+*Gandhi Jayanti; Martyrs' Day => 2 October; 30 January
+National Youth Day => 12 January: birthday of Vivekananda
+National Voters' Day => 25 January
+*National Science Day => 28 February: the Raman effect
+Panchayati Raj Day => 24 April
+National Technology Day => 11 May: the Pokhran tests of 1998
+National Sports Day => 29 August: birthday of Dhyan Chand
+*Teachers' Day => 5 September: birthday of Dr Radhakrishnan
+Hindi Diwas; Engineers' Day => 14 September; 15 September
+National Unity Day => 31 October: birthday of Sardar Patel
+*Children's Day => 14 November: birthday of Nehru
+Constitution Day => 26 November
+Farmers' Day; Good Governance Day => 23 December; 25 December
+## Firsts in India
+*First President; first Prime Minister => Dr Rajendra Prasad; Jawaharlal Nehru
+*First woman Prime Minister; President => Indira Gandhi; Pratibha Patil
+First woman Governor; Chief Minister => Sarojini Naidu; Sucheta Kripalani
+First Speaker of the Lok Sabha => G. V. Mavalankar
+First Chief Election Commissioner => Sukumar Sen
+First woman judge of the Supreme Court => Fathima Beevi
+First woman IPS officer => Kiran Bedi
+First Indian woman on Everest => Bachendri Pal
+First Indian in space => Rakesh Sharma, 1984
+## Classical dances
+*Bharatanatyam => Tamil Nadu
+*Kathak => north India
+Kathakali; Mohiniyattam => Kerala
+Kuchipudi => Andhra Pradesh
+Odissi => Odisha
+Manipuri; Sattriya => Manipur; Assam
+! 28 and 8 | Twenty-eight states and eight Union Territories.
+
+# current-affairs-science-and-space
+## How to use this sheet
+- These are the lasting facts behind science and space questions. For new launches and discoveries, follow the news of the twelve months before your exam.
+## ISRO
+@ rocket | A launcher lifts a satellite into orbit round the Earth
+*Founded; headquarters => 15 August 1969; Bengaluru
+*Father of the space programme => Dr Vikram Sarabhai
+*Launch centre => Satish Dhawan Space Centre, Sriharikota, Andhra Pradesh
+Vikram Sarabhai Space Centre => Thiruvananthapuram: rockets; first launches from Thumba
+Space Applications Centre => Ahmedabad
+Commercial arm => NewSpace India Limited; earlier Antrix
+## Satellites and launchers
+*Aryabhata => the first Indian satellite, 1975, launched by the Soviet Union
+Bhaskara => 1979: Earth observation
+*Rohini => 1980: the first put into orbit by an Indian rocket, SLV-3
+APPLE => 1981: the first communication satellite
+INSAT and GSAT; IRS => communication and weather; remote sensing
+*Launchers in order => SLV, ASLV, PSLV, GSLV, LVM3; SSLV for small satellites
+*PSLV => the workhorse; it placed 104 satellites in one flight in 2017
+NavIC => India's own navigation system
+Astrosat => 2015: the first Indian space observatory
+## Missions to the Moon, Mars and the Sun
+*Chandrayaan-1 => 2008: found water molecules on the Moon
+*Mangalyaan => launched 5 November 2013; reached Mars on 24 September 2014, at the first attempt
+Chandrayaan-2 => 2019: the orbiter works; the lander was lost
+*Chandrayaan-3 => landed on 23 August 2023 near the south pole of the Moon; lander Vikram, rover Pragyan; India was the fourth country to land softly and the first near the south pole
+National Space Day => 23 August
+*Aditya-L1 => 2023: to study the Sun from the L1 point
+Gaganyaan => the programme to send Indians to space on an Indian rocket
+Indians in space => Rakesh Sharma (1984, on a Soviet craft); Shubhanshu Shukla went to the International Space Station in 2025
+## Space firsts of the world
+*First satellite => Sputnik 1, Soviet Union, 1957
+*First man; first woman in space => Yuri Gagarin, 1961; Valentina Tereshkova, 1963
+*First men on the Moon => Neil Armstrong and Buzz Aldrin, Apollo 11, 20 July 1969
+First animal in orbit => the dog Laika
+Kalpana Chawla => the first woman of Indian origin in space, 1997
+Space telescopes => Hubble (1990), James Webb (2021)
+Space agencies => NASA (United States, 1958), ESA (Europe), Roscosmos (Russia), CNSA (China), JAXA (Japan)
+## Atomic energy
+*Father of the nuclear programme => Dr Homi J. Bhabha
+*Pokhran tests => 18 May 1974 ("Smiling Buddha"); 11 and 13 May 1998 (Operation Shakti)
+Bhabha Atomic Research Centre => Trombay, Mumbai
+Apsara => the first reactor in Asia, 1956
+Fuel => uranium and plutonium; India has large reserves of thorium
+## Research centres
+Indian Institute of Science => Bengaluru
+Tata Institute of Fundamental Research => Mumbai
+*Indian Agricultural Research Institute => New Delhi (Pusa)
+Forest Research Institute => Dehradun
+National Institute of Oceanography => Goa
+National Institute of Virology => Pune
+Central Drug Research Institute => Lucknow
+National Physical Laboratory => New Delhi
+*Antarctic stations => Dakshin Gangotri (1983, the first), Maitri, Bharati
+Arctic station => Himadri
+Supercomputer => PARAM, by C-DAC, Pune
+## Inventions and discoveries
+*Telephone; radio => Graham Bell; Marconi
+Electric bulb; television => Edison; J. L. Baird
+*Aeroplane => the Wright brothers, 1903
+Steam engine; printing press => James Watt; Gutenberg
+*Penicillin => Alexander Fleming
+Smallpox vaccine; polio vaccine => Edward Jenner; Jonas Salk
+X-rays; radioactivity; radium => Röntgen; Becquerel; Marie and Pierre Curie
+Electron; proton; neutron => J. J. Thomson; Rutherford; Chadwick
+*Laws of motion and gravitation; relativity => Newton; Einstein
+Laws of heredity; evolution => Mendel; Darwin
+Structure of DNA => Watson and Crick
+Dynamite => Alfred Nobel
+World Wide Web => Tim Berners-Lee
+*Raman effect => C. V. Raman, 1928
+## Technology in daily life
+UPI => instant payments, by NPCI, from 2016
+5G services in India => from 2022
+Bt cotton => the first genetically modified crop grown in India
+Covid-19 vaccines made in India => Covaxin (Bharat Biotech), Covishield (Serum Institute)
+! SLV, ASLV, PSLV, GSLV, LVM3 | India's launchers from the smallest and oldest to the heaviest.
+
+# current-affairs-sports
+## How to use this sheet
+- These are the lasting facts behind sports questions. For winners of the last year, follow the news of the twelve months before your exam.
+## Olympic Games
+@ podium | Gold, silver and bronze: first, second and third
+*Ancient; modern => 776 BCE at Olympia; 1896 at Athens, revived by Pierre de Coubertin
+*Motto => *Citius, Altius, Fortius - Communiter*: Faster, Higher, Stronger - Together
+*Five rings => blue, yellow, black, green, red: the five inhabited continents
+Held => every four years; the Winter Games began in 1924
+*Hosts => 2016 Rio de Janeiro, 2020 Tokyo (held in 2021), 2024 Paris, 2028 Los Angeles, 2032 Brisbane
+## India at the Olympics
+*Hockey => eight gold medals, from 1928 to 1980
+*First individual medal => K. D. Jadhav, bronze in wrestling, 1952
+First woman to win a medal => Karnam Malleswari, bronze in weightlifting, 2000
+*First individual gold => Abhinav Bindra, 10 m air rifle, 2008
+*First athletics gold => Neeraj Chopra, javelin, Tokyo 2020; silver at Paris 2024
+Best Games => Tokyo 2020, with seven medals
+Paris 2024 => six medals; Manu Bhaker won two bronze medals in shooting
+P. V. Sindhu => silver in 2016, bronze in 2020, in badminton
+## Other Games
+*Commonwealth Games => first in 1930 at Hamilton, Canada; New Delhi hosted in 2010
+*Asian Games => first in 1951 at New Delhi; New Delhi hosted again in 1982; India won 107 medals at Hangzhou (held in 2023)
+Paralympics => for athletes with disabilities, after each Olympics
+## Cricket
+*ICC => headquarters Dubai
+*World Cup (one-day) => India won in 1983 (captain Kapil Dev) and 2011 (M. S. Dhoni)
+*T20 World Cup => India won in 2007 and 2024
+Pitch => 22 yards (20.12 m)
+*Trophies in India => Ranji, Duleep, Irani, Deodhar, Vijay Hazare, Syed Mushtaq Ali
+The Ashes => England and Australia
+Border-Gavaskar Trophy => India and Australia
+Sachin Tendulkar => 100 international centuries; Bharat Ratna in 2014
+## Football and hockey
+*FIFA World Cup => first in 1930 in Uruguay; every four years; Argentina won in 2022 in Qatar
+Football trophies in India => Durand Cup (the oldest in Asia), Santosh Trophy, Subroto Cup, IFA Shield, Rovers Cup
+*Hockey trophies => Agha Khan Cup, Beighton Cup, Rangaswami Cup, Sultan Azlan Shah Cup
+Dhyan Chand => "the Wizard" of hockey; his birthday, 29 August, is National Sports Day
+## Tennis, badminton and others
+*Grand Slams => Australian Open (hard court), French Open (clay), Wimbledon (grass, the oldest, 1877), US Open (hard court)
+*Davis Cup => men's team tennis
+*Thomas Cup; Uber Cup => men's; women's team badminton
+Sudirman Cup => mixed team badminton
+Swaythling Cup; Corbillon Cup => men's; women's table tennis
+Ryder Cup; Walker Cup => golf
+Ezra Cup => polo
+Chess => Viswanathan Anand was India's first Grandmaster (1988) and a five-time world champion; D. Gukesh became world champion in 2024
+## Players in a side
+*Cricket, football, hockey => 11 each
+*Kabaddi; kho-kho => 7; 9
+Basketball; volleyball => 5; 6
+Polo; water polo => 4; 7
+Baseball; rugby union => 9; 15
+## Words of the games
+*Cricket => googly, yorker, LBW, maiden over, hat-trick, silly point, no-ball
+*Football => offside, penalty, corner, free kick, throw-in
+*Hockey => bully, penalty corner, dribble, scoop, stick
+*Tennis => ace, deuce, love, volley, let, smash
+Badminton => smash, drop, love, shuttlecock
+Golf => birdie, eagle, bogey, tee, putt, caddie
+Boxing => knockout, jab, hook, upper cut
+Chess => checkmate, stalemate, gambit, castling
+Basketball => dunk, dribble, free throw
+Billiards => cue, cannon, pot
+## Grounds
+Eden Gardens => Kolkata
+Wankhede Stadium => Mumbai
+*Narendra Modi Stadium => Ahmedabad: the largest cricket stadium
+Major Dhyan Chand National Stadium => New Delhi: hockey
+Lord's; Wimbledon => London: cricket; tennis
+## Sports honours of India
+*Major Dhyan Chand Khel Ratna => the highest; named so in 2021
+*Arjuna Award => for players, from 1961
+*Dronacharya Award => for coaches, from 1985
+Maulana Abul Kalam Azad Trophy => for universities
+## Names people gave them
+Milkha Singh => the Flying Sikh
+P. T. Usha => the Payyoli Express
+Sachin Tendulkar => the Master Blaster
+Kapil Dev => the Haryana Hurricane
+! Thomas for men, Uber for women | The two team cups of badminton.

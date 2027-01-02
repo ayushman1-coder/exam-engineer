@@ -9,6 +9,7 @@
  *   # key            a new sheet, named like its chapter ("physics-gravitation")
  *   ## heading       a new part
  *   label :: latex || note     a formula; a * in front marks the ones used most
+ *   label => words || note     the same row in plain words, for the subjects without formulas
  *   - text           a fact
  *   ! line | meaning a memory line
  *   @ figure | caption
@@ -98,7 +99,14 @@ for (const file of readdirSync(DIR).filter((n) => n.endsWith(".txt"))) {
       else { if (!FIGURES[head]) problems.push(`${where}: no figure "${head}"`); used.add(head); part.rows.push({ figure: head, caption: tail }); }
     } else {
       const top = line.startsWith("*");
-      const [label, rest] = (top ? line.slice(1) : line).split(" :: ");
+      const body = top ? line.slice(1) : line;
+      if (!body.includes(" :: ") && body.includes(" => ")) {
+        const [label, rest] = body.split(" => ");
+        const [say, note] = rest.split(" || ");
+        part.rows.push({ label: prose(label, where), say: prose(say, where), ...(note ? { note: prose(note, where) } : {}), ...(top ? { top: 1 } : {}) });
+        return;
+      }
+      const [label, rest] = body.split(" :: ");
       if (!rest) { problems.push(`${where}: " :: " is missing`); return; }
       const [formula, note] = rest.split(" || ");
       part.rows.push({ label: prose(label, where), tex: tex(formula, where), ...(note ? { note: prose(note, where) } : {}), ...(top ? { top: 1 } : {}) });
@@ -123,7 +131,7 @@ for (const name of Object.keys(FIGURES).sort()) {
   figures[name] = paths.join("") + labels.filter((l) => l[2]).map(([x, y, s, size]) => `<text x="${Math.round(x)}" y="${Math.round(y)}" font-size="${size}" fill="var(--fg)">${escape(s)}</text>`).join("");
 }
 const count = (parts, test) => parts.reduce((sum, part) => sum + part.rows.filter(test).length, 0);
-const index = Object.fromEntries(Object.entries(sheets).map(([key, parts]) => [key, { formulas: parts.flatMap((q) => q.rows).reduce((sum, r) => sum + (r.tex ? pieces(r.tex) : 0), 0), tricks: count(parts, (r) => r.trick), figure: parts.flatMap((q) => q.rows).find((r) => r.figure)?.figure }]));
+const index = Object.fromEntries(Object.entries(sheets).map(([key, parts]) => [key, { formulas: parts.flatMap((q) => q.rows).reduce((sum, r) => sum + (r.tex ? pieces(r.tex) : r.say ? 1 : 0), 0), tricks: count(parts, (r) => r.trick), figure: parts.flatMap((q) => q.rows).find((r) => r.figure)?.figure }]));
 for (const [key, i] of Object.entries(index)) if (!i.figure) problems.push(`${key}: no figure`);
 
 if (problems.length) { console.error(problems.join("\n")); console.error(`${problems.length} problems`); process.exitCode = 1; }
