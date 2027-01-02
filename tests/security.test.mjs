@@ -157,6 +157,15 @@ test("search covers every exam and holds no answers", async () => {
   assert.equal((await call("/api/search?q=capacitor&exam=nothing")).status, 400);
 });
 
+test("the suggestions list chapters, papers and words, and nothing else", async () => {
+  const res = await call("/search/suggestions");
+  assert.equal(res.status, 200);
+  assert.deepEqual(Object.keys(res.data).sort(), ["chapters", "papers", "words"]);
+  assert.ok(res.data.words.includes("benzene"));
+  assert.ok(res.data.chapters.length > 200 && res.data.papers.length > 100);
+  assert.deepEqual(answersIn(res.data), []);
+});
+
 test("a custom test can be made from SSC questions", async () => {
   const filters = { subjects: ["reasoning"], chapters: [], years: [2025], types: [] };
   const count = await call("/api/custom/count", { method: "POST", body: filters });

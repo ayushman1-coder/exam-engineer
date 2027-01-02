@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { QuestionPreview } from "@/components/QuestionPreview";
+import { SearchBox } from "@/components/SearchBox";
 import { Loading } from "@/components/ui/Loading";
 import { apiGet } from "@/lib/client-api";
 import { EXAM_PLACES } from "@/lib/exams";
@@ -94,28 +95,12 @@ function SearchInner() {
 
   return (
     <div className="space-y-6">
-      <form
-        role="search"
-        className="flex max-w-2xl gap-2"
-        onSubmit={(e) => {
-          e.preventDefault();
-          void run({ q, exam: choice?.exam ?? null, subject: null });
-        }}
-      >
-        <input
-          type="search"
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          className="field"
-          placeholder="For example, capacitor"
-          maxLength={100}
-          aria-label="Search questions"
-          autoFocus
-        />
-        <button className="btn btn-primary" type="submit">
-          Search
-        </button>
-      </form>
+      <SearchBox
+        value={q}
+        onChange={setQ}
+        exam={choice?.exam ?? null}
+        onSearch={(text) => void run({ q: text, exam: choice?.exam ?? null, subject: null })}
+      />
       {error ? (
         <p role="alert" className="text-danger">
           {error}
