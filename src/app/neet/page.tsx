@@ -26,7 +26,11 @@ export default function NeetPage() {
       <ul className="ruled lg:grid-cols-2">
         {years.map((year) => (
           <li key={year} data-tone="neet" id={`y${year}`} className="flex scroll-mt-24 items-start gap-3 sm:gap-5">
-            <h2 className="year w-18 shrink-0 pt-4 text-[1.625rem] leading-none sm:w-24 sm:text-[2rem]">{year}</h2>
+            <h2 className="year w-18 shrink-0 pt-4 text-[1.625rem] leading-none sm:w-24 sm:text-[2rem]">
+              <Link href={`/neet/years/${year}`} className="hover:underline" aria-label={`NEET ${year} papers`}>
+                {year}
+              </Link>
+            </h2>
             <div className="flex-1 py-1.5">
               {papers
                 .filter((p) => p.year === year)
